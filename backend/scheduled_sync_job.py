@@ -79,6 +79,10 @@ def deploy_github_pages() -> bool:
             print("[Pages 警告] 出力ディレクトリ (out/dist) が見つかりません", flush=True)
             return False
 
+        # public/data の最新JSONを確実に out/data へ同期コピー（Next.jsビルド時の取りこぼし恒久防止）
+        pub_data = fe_dir / "public" / "data"
+        if pub_data.exists():
+            shutil.copytree(pub_data, out_dir / "data", dirs_exist_ok=True)
         (out_dir / ".nojekyll").write_text("", encoding="utf-8")
         print(f"[Pages] 2/3 gh-pages ブランチへ同期中 ({out_dir.name})...", flush=True)
 
@@ -158,7 +162,7 @@ def sync_all_targets(target_dates: list[str], commit_msg: str) -> int:
     import sync_netlify as sn
     d = root_dir / "frontend" / "public" / "data"
     (d / "races").mkdir(parents=True, exist_ok=True)
-    races = sn.get_races() if hasattr(sn, "get_races") else []
+    races = sn.list_races() if hasattr(sn, "list_races") else []
     if races:
         (d / "races.json").write_text(json.dumps(races, ensure_ascii=False), encoding="utf-8")
     if hasattr(sn, "get_portfolio"):
