@@ -153,6 +153,24 @@ def sync_all_targets(target_dates: list[str], commit_msg: str) -> int:
         if df is not None and not df.empty:
             total_races += df["race_id"].nunique()
 
+    # 全レース一覧 (races.json / races/*.json / portfolio.json) を対象日限定で高速最新化
+    print("[Export] races.json / portfolio.json / races/*.json 書き出し開始...", flush=True)
+    import sync_netlify as sn
+    d = root_dir / "frontend" / "public" / "data"
+    (d / "races").mkdir(parents=True, exist_ok=True)
+    races = sn.get_races() if hasattr(sn, "get_races") else []
+    if races:
+        (d / "races.json").write_text(json.dumps(races, ensure_ascii=False), encoding="utf-8")
+    if hasattr(sn, "get_portfolio"):
+        (d / "portfolio.json").write_text(json.dumps(sn.get_portfolio(), ensure_ascii=False), encoding="utf-8")
+    if hasattr(sn, "get_race_detail"):
+        target_r = [r for r in races if str(r.get("date") or r.get("race_date") or "")[:10] in target_dates]
+        print(f"[Export] 対象日レース詳細 {len(target_r)}件 書き出し中...", flush=True)
+        for r in target_r:
+            rid = str(r["race_id"])
+            (d / "races" / f"{rid}.json").write_text(json.dumps(sn.get_race_detail(rid), ensure_ascii=False), encoding="utf-8")
+    print("[Export] 全レースJSON書き出し完了", flush=True)
+
     out_dir = root_dir / "frontend" / "public" / "data"
     (out_dir / "karte").mkdir(parents=True, exist_ok=True)
     karte_races = list_karte_races()
