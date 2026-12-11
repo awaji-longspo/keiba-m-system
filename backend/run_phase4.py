@@ -241,7 +241,28 @@ def run_prediction(target_date=None, target_race_id=None, stage="eve", as_of_dat
             _min_c4_chk = int(r.get("min_past_c4") or _p2_pos_chk or 99)
             _has_front_exp = (1 <= _min_c4_chk <= 5)
             _pace_val = str(r.get("pace_code") or r.get("pred_pace") or r.get("pace") or "").upper()
-            _is_slow_pred = ("SLOW" in str(locals().values())) or (_pace_val in ("S", "SLOW", "スロー"))
+            if "_slow_races_set" not in globals():
+                _slow_races_set = set()
+                try:
+                    # 出走メンバー内で過去または前走に4角4番手以内の先行実績がある馬が2頭以下のレースをSLOWと判定
+                    for _rid_s, _front_cnt in con.execute("""
+                        SELECT re.race_id,
+                               COUNT(DISTINCT CASE WHEN mf_c4.min_c4 <= 4 THEN re.horse_id END) AS front_cnt
+                        FROM race_entries re
+                        LEFT JOIN (
+                            SELECT horse_id, MIN(corner4_pos) AS min_c4
+                            FROM race_results
+                            WHERE corner4_pos > 0 AND SUBSTR(race_id, 1, 8) < '20261212'
+                            GROUP BY horse_id
+                        ) mf_c4 ON re.horse_id = mf_c4.horse_id
+                        WHERE SUBSTR(re.race_id, 1, 8) >= '20261212'
+                        GROUP BY re.race_id
+                    """).fetchall():
+                        if int(_front_cnt or 0) <= 2:
+                            _slow_races_set.add(str(_rid_s))
+                except Exception:
+                    pass
+            _is_slow_pred = (str(r.get("race_id") or "") in _slow_races_set) or (_pace_val in ("S", "SLOW", "スロー"))
 
             if _has_front_exp and _is_slow_pred:
                 # A1: 位置取りショック(過去先行->前走後方脚余し) × スロー想定 [実測ROI:90%]
