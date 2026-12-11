@@ -64,16 +64,65 @@ for name, fn in inspect.getmembers(import_real_jv, inspect.isfunction):
         return False
 
 def deploy_github_pages() -> bool:
-    """frontend を静的ビルドし、gh-pages ブランチへ直接デプロイする"""
+    """frontend を静的ビルドし、gh-pages ブランチへ確実にデプロイする（ハング・ロック防止版）"""
     fe_dir = root_dir / "frontend"
     npm_bin = "npm.cmd" if os.name == "nt" else "npm"
-    npx_bin = "npx.cmd" if os.name == "nt" else "npx"
     try:
-        print("[Pages] フロントエンド静的ビルド開始...", flush=True)
-        b_res = subprocess.run([npm_bin, "run", "build"], cwd=str(fe_dir), capture_output=True, text=True, encoding="utf-8", errors="ignore")
+        print("[Pages] 1/3 フロントエンド静的ビルド開始...", flush=True)
+        b_res = subprocess.run([npm_bin, "run", "build"], cwd=str(fe_dir), text=True, encoding="utf-8", errors="ignore")
         if b_res.returncode != 0:
-            print(f"[Pages ビルド失敗] {b_res.stderr[-400:]}", flush=True)
+            print("[Pages ビルド失敗] npm run build がエラー終了しました", flush=True)
             return False
+
+        out_dir = fe_dir / "out" if (fe_dir / "out").exists() else (fe_dir / "dist" if (fe_dir / "dist").exists() else None)
+        if not out_dir:
+            print("[Pages 警告] 出力ディレクトリ (out/dist) が見つかりません", flush=True)
+            return False
+
+        (out_dir / ".nojekyll").write_text("", encoding="utf-8")
+        print(f"[Pages] 2/3 gh-pages ブランチへ同期中 ({out_dir.name})...", flush=True)
+
+        wt_dir = root_dir / ".gh-pages-wt"
+        subprocess.run(["git", "worktree", "remove", "-f", str(wt_dir)], cwd=str(root_dir), capture_output=True)
+        if wt_dir.exists():
+            shutil.rmtree(wt_dir, ignore_errors=True)
+
+        subprocess.run(["git", "fetch", "origin", "gh-pages"], cwd=str(root_dir), capture_output=True)
+        wt_add = subprocess.run(["git", "worktree", "add", "-B", "gh-pages", str(wt_dir), "origin/gh-pages"], cwd=str(root_dir), capture_output=True)
+        if wt_add.returncode != 0:
+            subprocess.run(["git", "worktree", "add", "--orphan", "-b", "gh-pages", str(wt_dir)], cwd=str(root_dir), check=True)
+
+        # 既存ファイルをクリアして out_dir の最新ビルド物をコピー
+        for item in wt_dir.iterdir():
+            if item.name == ".git":
+                continue
+            if item.is_dir():
+                shutil.rmtree(item, ignore_errors=True)
+            else:
+                item.unlink(missing_ok=True)
+
+        for item in out_dir.iterdir():
+            dest = wt_dir / item.name
+            if item.is_dir():
+                shutil.copytree(item, dest, dirs_exist_ok=True)
+            else:
+                shutil.copy2(item, dest)
+
+        print("[Pages] 3/3 gh-pages ブランチを GitHub へプッシュ中...", flush=True)
+        subprocess.run(["git", "add", "-A"], cwd=str(wt_dir), check=True)
+        diff = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=str(wt_dir))
+        if diff.returncode != 0:
+            subprocess.run(["git", "commit", "-m", "deploy: sync latest frontend & karte json"], cwd=str(wt_dir), check=True)
+            subprocess.run(["git", "push", "-f", "origin", "gh-pages"], cwd=str(wt_dir), check=True)
+            print("[Pages] gh-pages ブランチへの公開デプロイ完了！", flush=True)
+        else:
+            print("[Pages] gh-pages 差分なし（最新状態）", flush=True)
+
+        subprocess.run(["git", "worktree", "remove", "-f", str(wt_dir)], cwd=str(root_dir), capture_output=True)
+        return True
+    except Exception as e:
+        print(f"[Pages 例外] {e}", flush=True)
+        return False
 
         out_dir = fe_dir / "out" if (fe_dir / "out").exists() else (fe_dir / "dist" if (fe_dir / "dist").exists() else None)
         if not out_dir:
