@@ -361,7 +361,7 @@ def run_prediction(target_date=None, target_race_id=None, stage="eve", as_of_dat
         if int(r["is_danger_next"]) == 1:
             m_minus += 12.0; s_notes.append("⚠️前走人気完敗")
 
-        matched_3 = [(roi, 10.0, title) for roi, title in matched]
+        matched_3 = [(roi, -8.0 if roi < 80.0 else 10.0, title) for roi, title in matched]
         hyb = apply_hybrid_m_rules(
             base_ab=base_ab,
             matched=matched_3,
@@ -481,6 +481,9 @@ def apply_hybrid_m_rules(
     rname: str,
     sec_odds: float,
 ):
+    _neg_pen = sum(abs(float(p)) for r_v, p, _ in (matched or []) if float(r_v) < 80.0)
+    _neg_titles = [t for r_v, _, t in (matched or []) if float(r_v) < 80.0]
+    matched = [(r_v, p, t) for r_v, p, t in (matched or []) if float(r_v) >= 80.0]
     """最終ハイブリッド版：短距離S・ダート→芝・中距離内枠逃げ再現・危険な人気馬(1.2-9.9倍)を統合評価"""
     # 1. 短距離パターンS（厳選3シグナル：1000-1600m）
     if cnt >= 1 and surf == "Turf" and 1200 <= int(dist) <= 1400 and dist_diff <= -200:
@@ -543,6 +546,12 @@ def apply_hybrid_m_rules(
     rs_str = " / ".join([x[2] for x in matched]) if matched else f"基礎能力:{base_ab:.0f}"
     if d_reasons:
         rs_str = f"[危険:{'+'.join(d_reasons)}] " + rs_str
+
+    if _neg_pen > 0:
+        m_score = round(float(m_score) - _neg_pen, 1)
+        is_dominant_fav = 0
+        if _neg_titles:
+            reason = (reason + " / " if reason else "") + " / ".join(_neg_titles)
 
     return {
         "matched": matched,
