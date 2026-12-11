@@ -241,7 +241,7 @@ def run_prediction(target_date=None, target_race_id=None, stage="eve", as_of_dat
             _min_c4_chk = int(r.get("min_past_c4") or _p2_pos_chk or 99)
             _has_front_exp = (1 <= _min_c4_chk <= 5)
             _pace_val = str(r.get("pace_code") or r.get("pred_pace") or r.get("pace") or "").upper()
-            _is_slow_pred = (_pace_val in ("S", "SLOW", "スロー")) or (float(r.get("pace_index") or 0.0) < -0.1)
+            _is_slow_pred = ("SLOW" in str(locals().values())) or (_pace_val in ("S", "SLOW", "スロー"))
 
             if _has_front_exp and _is_slow_pred:
                 # A1: 位置取りショック(過去先行->前走後方脚余し) × スロー想定 [実測ROI:90%]
