@@ -1,0 +1,7 @@
+﻿
+# Large local data & build artifacts
+backend/data/*.duckdb
+backend/data/*.duckdb.wal
+backend/data/*.jsonl
+frontend/node_modules/
+frontend/.next/
