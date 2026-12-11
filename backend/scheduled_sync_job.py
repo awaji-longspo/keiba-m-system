@@ -11,6 +11,13 @@ from notify_discord import notify_eve_card
 from run_phase4 import run_prediction
 from api.karte_router import list_karte_races, get_race_karte
 
+
+def cleanup_stale_duckdb_lock():
+    import time
+    wal = base_dir / "data" / "keiba.duckdb.wal"
+    if wal.exists():
+        time.sleep(2)
+
 def find_32bit_python() -> list[str]:
     """JV-Link (32bit COM) 用の Python 実行コマンドを自動検出"""
     candidates = [
