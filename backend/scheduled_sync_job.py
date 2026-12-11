@@ -119,6 +119,10 @@ def deploy_github_pages() -> bool:
             print("[Pages] gh-pages 差分なし（最新状態）", flush=True)
 
         subprocess.run(["git", "worktree", "remove", "-f", str(wt_dir)], cwd=str(root_dir), capture_output=True)
+        # ビルドによる .next 上書きでローカル next dev が真っ白になるのを防ぐため自動再起動
+        ps_script = root_dir / "start_local.ps1"
+        if ps_script.exists() and os.name == "nt":
+            subprocess.Popen(["powershell", "-ExecutionPolicy", "Bypass", "-File", str(ps_script)], cwd=str(root_dir))
         return True
     except Exception as e:
         print(f"[Pages 例外] {e}", flush=True)
