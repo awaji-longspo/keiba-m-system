@@ -5,3 +5,5 @@ backend/data/*.duckdb.wal
 backend/data/*.jsonl
 frontend/node_modules/
 frontend/.next/
+backend/logs/*.log
+frontend/out/
