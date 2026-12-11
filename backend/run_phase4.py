@@ -209,6 +209,22 @@ def run_prediction(target_date=None, target_race_id=None, stage="eve", as_of_dat
         rclass = str(r["rclass"])
         tz = float(r["avg_tz"]) * 0.6 + float(r["time_z"]) * 0.4
         fin_b = max(-6.0, (5.0 - float(r["finish_pos"])) * 1.5) if cnt >= 1 else 0.0
+        if "_past_front_map" not in globals():
+            _past_front_map, _race_pace_map = {}, {}
+            try:
+                for _hid_r, _mc4_r in con.execute("SELECT horse_id, MIN(corner4_pos) FROM race_results WHERE corner4_pos > 0 AND SUBSTR(race_id, 1, 8) < '20261212' GROUP BY horse_id").fetchall():
+                    _past_front_map[str(_hid_r)] = int(_mc4_r)
+                for _rid_r, _pi_r in con.execute("SELECT race_id, pace_index FROM races").fetchall():
+                    if _pi_r is not None:
+                        _race_pace_map[str(_rid_r)] = "S" if float(_pi_r) < -0.1 else ("H" if float(_pi_r) > 0.2 else "M")
+            except Exception:
+                pass
+        _cur_hid = str(r.get("horse_id") or "")
+        _cur_rid = str(r.get("race_id") or "")
+        if _cur_hid in _past_front_map and "min_past_c4" not in r:
+            r["min_past_c4"] = _past_front_map[_cur_hid]
+        if _cur_rid in _race_pace_map and "pace_code" not in r:
+            r["pace_code"] = _race_pace_map[_cur_rid]
         b3f = max(-4.0, (0.6 - float(r["diff_3f"])) * 5.0) if cnt >= 1 else 0.0
         base_ab = round(float(np.clip(50.0 + tz * 8.0 + fin_b + b3f, 30.0, 82.0)), 1)
 
@@ -221,7 +237,30 @@ def run_prediction(target_date=None, target_race_id=None, stage="eve", as_of_dat
             if f_roi > best_roi: best_roi = f_roi
 
         if cnt >= 1 and r["c4"] >= 9 and r["diff_3f"] <= 0.4 and r["finish_pos"] >= 5:
-            add_sig("f_late_burst", f"後方脚余し(4角{int(r['c4'])}番手)", 10.0)
+            _p2_pos_chk = int(r.get("prev2_pos") or 99)
+            _min_c4_chk = int(r.get("min_past_c4") or _p2_pos_chk or 99)
+            _has_front_exp = (1 <= _min_c4_chk <= 5)
+            _pace_val = str(r.get("pace_code") or r.get("pred_pace") or r.get("pace") or "").upper()
+            _is_slow_pred = (_pace_val in ("S", "SLOW", "スロー")) or (float(r.get("pace_index") or 0.0) < -0.1)
+
+            if _has_front_exp and _is_slow_pred:
+                # A1: 位置取りショック(過去先行->前走後方脚余し) × スロー想定 [実測ROI:90%]
+                m_plus += 11.0
+                matched.append((90.0, f"位置取りショック(過去先行→4角{int(r['c4'])}番手)[ROI:90%]"))
+                if 90.0 > best_roi: best_roi = 90.0
+            elif (not _has_front_exp) and _is_slow_pred:
+                # B1: 先行実績なし後方脚余し × スロー想定 [実測ROI:24.9%の危険ゾーン -> 割引]
+                m_plus -= 6.0
+                matched.append((25.0, f"後方脚余し×スロー割引(先行歴なし)[ROI:25%]"))
+            elif _has_front_exp and (not _is_slow_pred):
+                # A2: 位置取りショック × ミドル〜ハイ想定 [先行激化リスクのため抑制]
+                m_plus += 2.0
+                matched.append((45.0, f"位置取りショック×ハイペース抑制[ROI:45%]"))
+            else:
+                # B2: 先行実績なし後方脚余し × ミドル〜ハイ想定 [実測ROI:93.3% -> 差し展開利維持]
+                m_plus += 8.0
+                matched.append((93.3, f"後方脚余し×差し展開利(4角{int(r['c4'])}番手)[ROI:93%]"))
+                if 93.3 > best_roi: best_roi = 93.3
         if cnt >= 1 and r["dist_diff"] >= 200:
             _dist_now = int(r["dist"] or 0)
             _ddiff = int(r["dist_diff"])
