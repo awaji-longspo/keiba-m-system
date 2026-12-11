@@ -202,6 +202,11 @@ def run_prediction(target_date=None, target_race_id=None, stage="eve", as_of_dat
         return v[1] if len(v) >= 2 else 99.0
     m["sec_odds"] = m["race_id"].map(m.groupby("race_id")["live_odds"].apply(second_odds).to_dict()).fillna(99.0)
 
+    _slow_rids_df = set()
+    if "had_front_run" in m.columns:
+        for _rid_k, _grp in m.groupby("race_id"):
+            if int((_grp["had_front_run"].fillna(0) >= 1).sum()) <= 2:
+                _slow_rids_df.add(str(_rid_k))
     rows_out = []
     for _, r in m.iterrows():
         od, pop, cnt = float(r["live_odds"]), int(r["live_pop"]), int(r["cnt"])
@@ -239,7 +244,7 @@ def run_prediction(target_date=None, target_race_id=None, stage="eve", as_of_dat
         if cnt >= 1 and r["c4"] >= 9 and r["diff_3f"] <= 0.4 and r["finish_pos"] >= 5:
             _p2_pos_chk = int(r.get("prev2_pos") or 99)
             _min_c4_chk = int(r.get("min_past_c4") or _p2_pos_chk or 99)
-            _has_front_exp = (1 <= _min_c4_chk <= 5)
+            _has_front_exp = (int(r.get("had_front_run") or 0) >= 1) or (1 <= _min_c4_chk <= 5)
             _pace_val = str(r.get("pace_code") or r.get("pred_pace") or r.get("pace") or "").upper()
             if "_slow_races_set" not in globals():
                 _slow_races_set = set()
@@ -262,7 +267,7 @@ def run_prediction(target_date=None, target_race_id=None, stage="eve", as_of_dat
                             _slow_races_set.add(str(_rid_s))
                 except Exception:
                     pass
-            _is_slow_pred = (str(r.get("race_id") or "") in _slow_races_set) or (_pace_val in ("S", "SLOW", "スロー"))
+            _is_slow_pred = (str(r.get("race_id") or "") in _slow_rids_df) or (str(r.get("race_id") or "") in _slow_races_set) or (_pace_val in ("S", "SLOW", "スロー"))
 
             if _has_front_exp and _is_slow_pred:
                 # A1: 位置取りショック(過去先行->前走後方脚余し) × スロー想定 [実測ROI:90%]
@@ -447,6 +452,109 @@ def run_prediction(target_date=None, target_race_id=None, stage="eve", as_of_dat
     con.close()
     print(f"=== 全頭評価完了: 全{len(pred_df)}頭 ===")
     return pred_df
+
+
+
+
+def apply_hybrid_m_rules(
+    *,
+    base_ab: float,
+    matched: list,
+    surf: str,
+    dist: int,
+    waku: int,
+    n_runners: int,
+    od: float,
+    wdiff: int,
+    prev_surf: str,
+    dist_diff: int,
+    c3: int,
+    c4: int,
+    diff_3f: float,
+    l_fin: int,
+    l_pop: int,
+    pwdiff: int,
+    avg_c3: float,
+    had_front_run: bool,
+    had_turf_in3: bool,
+    cnt: int,
+    rname: str,
+    sec_odds: float,
+):
+    """最終ハイブリッド版：短距離S・ダート→芝・中距離内枠逃げ再現・危険な人気馬(1.2-9.9倍)を統合評価"""
+    # 1. 短距離パターンS（厳選3シグナル：1000-1600m）
+    if cnt >= 1 and surf == "Turf" and 1200 <= int(dist) <= 1400 and dist_diff <= -200:
+        if not any("芝スプリント短縮" in x[2] for x in matched):
+            matched.append((119.1, 11.0, f"芝スプリント短縮({dist_diff}m)"))
+    if cnt >= 1 and int(dist) <= 1600 and dist_diff <= -400:
+        if not any("急短縮ショック" in x[2] for x in matched):
+            matched.append((119.3, 12.0, f"急短縮ショック({dist_diff}m)"))
+    if cnt >= 1 and prev_surf == "Turf" and surf == "Dirt" and int(dist) <= 1400:
+        if not any("砂替わりショック" in x[2] for x in matched):
+            matched.append((101.6, 10.0, "砂替わりショック(芝→ダート1400m以下)"))
+
+    # 2. 新Mルール1: ダート→芝ショック（ヤマニンブークリエ型）
+    if cnt >= 1 and prev_surf == "Dirt" and surf == "Turf" and (had_turf_in3 or l_fin <= 5):
+        if not any("ダート→芝ショック" in x[2] for x in matched):
+            matched.append((106.2, 11.0, "ダート→芝ショック(馬場替わり激変)"))
+
+    # 3. 新Mルール2: 中距離(1700-2000m) × 1〜3枠の逃げ再現ショック（ホウオウビスケッツ型）
+    if cnt >= 2 and 1700 <= int(dist) <= 2000 and 1 <= int(waku) <= 3 and had_front_run and c3 >= 2 and l_fin >= 4:
+        if not any("中距離内枠逃げ再現" in x[2] for x in matched):
+            matched.append((171.0, 15.0, f"中距離内枠逃げ再現({waku}枠・前走3角{c3}番手)"))
+
+    # 4. 新Mルール3: 危険な人気馬（1.2〜9.9倍）ストレス凡走判定
+    d_reasons = []
+    if 1.2 <= od <= 9.9:
+        if wdiff <= -10 or (pwdiff <= -8 and wdiff <= -4):
+            d_reasons.append(f"馬体減ストレス({wdiff:+d}kg)")
+        if n_runners >= 15 and int(waku) == 1 and avg_c3 >= 6.0:
+            d_reasons.append("多頭数1枠差し揉まれ")
+        if cnt >= 1 and l_fin <= 2 and diff_3f <= 0.2 and 0 < c3 <= 3:
+            d_reasons.append("前走先行激走消耗")
+
+    is_danger = 1 if len(d_reasons) >= 1 else 0
+    m_minus = (
+        (7.0 if cnt >= 1 and l_fin <= 2 and diff_3f <= 0.2 and 0 < c3 <= 3 else 0.0)
+        + (10.0 if pwdiff <= -10 and wdiff <= -6 else (8.0 if wdiff <= -12 else 0.0))
+        + (12.0 if is_danger == 1 else 0.0)
+    )
+
+    m_plus = sum(x[1] for x in matched)
+    best_roi = max([x[0] for x in matched], default=0.0)
+    m_score = round(base_ab + (min(m_plus, 4.0) if od > 50.0 else m_plus) - m_minus, 1)
+
+    is_lower = not any(k in str(rname) for k in ("G1", "G2", "G3", "OP", "L", "オープン", "重賞", "ステークス", "記念", "杯", "賞"))
+    is_dom = 1 if (is_lower and 1.1 <= od <= 2.2 and (sec_odds / od if od > 0 else 0) >= 2.5 and cnt <= 5 and wdiff > -10) else 0
+    prob = (
+        round(min(0.35, 0.065 * (best_roi / 100.0) + 0.015 * (len(matched) - 1)), 4)
+        if matched
+        else round(max(0.01, min(0.45, (base_ab - 35.0) * 0.005)), 4)
+    )
+    ev = round(prob * min(od, 50.0), 2) if od > 0 else 0.0
+
+    if is_danger == 1:
+        jg = f"⚠️ 危険な人気馬({'+'.join(d_reasons)})"
+    elif matched and od > 0 and 3.5 <= od <= 29.9 and ev >= 0.85 and m_score >= 54.0 and m_minus < 8.0:
+        jg = "🔥 GO (買い)"
+    else:
+        jg = "⏸ 見送り"
+
+    rs_str = " / ".join([x[2] for x in matched]) if matched else f"基礎能力:{base_ab:.0f}"
+    if d_reasons:
+        rs_str = f"[危険:{'+'.join(d_reasons)}] " + rs_str
+
+    return {
+        "matched": matched,
+        "m_score": m_score,
+        "best_roi": best_roi,
+        "prob": prob,
+        "ev": ev,
+        "judge": jg,
+        "reason": rs_str,
+        "is_dominant_fav": is_dom,
+        "is_danger_fav": is_danger,
+    }
 
 if __name__ == "__main__":
     run_prediction(target_date=sys.argv[1] if len(sys.argv) > 1 else None)
