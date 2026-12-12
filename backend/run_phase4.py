@@ -34,17 +34,28 @@ def run_prediction(target_date=None, target_race_id=None, stage="eve", as_of_dat
 
     norm_rr = "CASE WHEN INSTR(res.horse_id, '(') > 0 THEN REPLACE(SPLIT_PART(res.horse_id, '(', 2), ')', '') ELSE TRIM(res.horse_id) END"
     hist = con.execute(f"""
-        WITH all_res AS (
+        WITH win_margins AS (
+            SELECT race_id,
+                   MAX(CASE WHEN finish_pos = 2 THEN finish_time END) - MAX(CASE WHEN finish_pos = 1 THEN finish_time END) AS real_win_margin
+            FROM horse_full_results
+            WHERE finish_pos IN (1, 2) AND finish_time > 0
+            GROUP BY race_id
+        ),
+        all_res AS (
             SELECT f.horse_id_10 AS hid10,
                    SUBSTR(CAST(r.date AS VARCHAR), 1, 10) AS dt,
                    r.race_id, r.surface, r.distance,
                    f.finish_pos, f.popularity, f.odds AS prev_odds,
-                   COALESCE(res.corner3_pos, 0) AS c3,
-                   COALESCE(res.corner4_pos, 0) AS c4,
-                   COALESCE(res.last_3f, 0.0) AS l3f,
-                   COALESCE(res.finish_time, 0.0) AS ftime,
+                   COALESCE(res.corner3_pos, f.c3, 0) AS c3,
+                   COALESCE(res.corner4_pos, f.c4, 0) AS c4,
+                   COALESCE(NULLIF(res.last_3f, 0), f.last_3f, 0.0) AS l3f,
+                   COALESCE(NULLIF(res.finish_time, 0), f.finish_time, 0.0) AS ftime,
                    COALESCE(res.weight_diff, 0) AS prev_wdiff,
-                   COALESCE(res.time_diff, 1.0) AS prev_tdiff,
+                   CASE
+                       WHEN f.finish_pos = 1 AND wm.real_win_margin IS NOT NULL AND wm.real_win_margin > 0 THEN ROUND(wm.real_win_margin, 2)
+                       WHEN res.time_diff IS NOT NULL THEN res.time_diff
+                       ELSE 0.0
+                   END AS prev_tdiff,
                    CASE
                        WHEN COALESCE(ld.grade, '') = 'A' THEN 8
                        WHEN COALESCE(ld.grade, '') = 'B' THEN 7
@@ -58,9 +69,14 @@ def run_prediction(target_date=None, target_race_id=None, stage="eve", as_of_dat
             FROM horse_full_results f
             JOIN races r ON f.race_id = r.race_id
             LEFT JOIN race_lap_details ld ON f.race_id = ld.race_id
+            LEFT JOIN win_margins wm ON f.race_id = wm.race_id
             LEFT JOIN race_results res ON f.race_id = res.race_id AND f.horse_id_10 = ({norm_rr})
             WHERE f.finish_pos BETWEEN 1 AND 18
               AND (? IS NULL OR SUBSTR(CAST(r.date AS VARCHAR), 1, 10) < ?)
+            QUALIFY ROW_NUMBER() OVER (
+                PARTITION BY f.horse_id_10, SUBSTR(CAST(r.date AS VARCHAR), 1, 10)
+                ORDER BY CASE WHEN r.race_class NOT LIKE '% 12R' AND r.race_class NOT LIKE '% 2R' AND r.race_class NOT LIKE '% 1R' THEN 0 ELSE 1 END, f.race_id ASC
+            ) = 1
         ),
         m3 AS (
             SELECT race_id,
