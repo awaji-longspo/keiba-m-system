@@ -436,7 +436,7 @@ def run_prediction(target_date=None, target_race_id=None, stage="eve", as_of_dat
         if r["is_dominant_fav"] == 1: return "DOMINANT_FAV"
         od = float(r["live_odds"])
         if 0 < od <= 6.9 and r["m_minus"] >= 8.0: return "DANGER_FAV"
-        if 0 < od <= 6.9 and r["m_minus"] <= 3.0 and r["eval_rank"] <= 3: return "TRUST_AXIS"
+        if 0 < od <= 6.9 and r["m_minus"] <= 3.0 and r["eval_rank"] <= 2 and (r["m_plus"] > 0 or r["prob"] >= 0.10): return "TRUST_AXIS"
         if r["best_roi"] > 0 and 7.0 <= od <= 79.9 and r["m_minus"] < 10.0: return "VALUE_AXIS"
         if r["eval_rank"] <= 4 and 0 < od <= 49.9: return "HIMO"
         return "NONE"
