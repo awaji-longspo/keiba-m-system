@@ -55,7 +55,7 @@ for name, fn in inspect.getmembers(import_real_jv, inspect.isfunction):
         break
 """
     try:
-        res = subprocess.run(py32 + ["-c", code], timeout=30, capture_output=True, text=True, encoding="utf-8", errors="ignore")
+        res = subprocess.run([sys.executable, "-c", code], timeout=30, capture_output=True, text=True, encoding="utf-8", errors="ignore")
         if res.stdout:
             print(res.stdout.strip(), flush=True)
         if res.returncode != 0 and res.stderr:
