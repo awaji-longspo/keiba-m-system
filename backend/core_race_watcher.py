@@ -370,6 +370,14 @@ def run_race_checkpoint(race_id: str, target_date_str: str, stage: str, minutes_
             )
         if placed > 0:
             lines.append(f"💰 **テスト運用台帳へ自動エントリー完了（計{placed}頭）**")
+        try:
+            from ticket_builder import build_ticket_block
+            _tb = build_ticket_block(rows, stage=stage)
+            if _tb:
+                lines.append("")
+                lines.append(_tb)
+        except Exception as _tbe:
+            log(f"[WARN] ticket_builder ??? ({race_id}): {_tbe}")
         send_discord("\n".join(lines))
 
     # 4. Webサイト同期は非同期で裏へ投げる（メイン監視をブロックしない）
