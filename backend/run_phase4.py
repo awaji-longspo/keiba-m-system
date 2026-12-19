@@ -497,6 +497,7 @@ def apply_hybrid_m_rules(
     rname: str,
     sec_odds: float,
 ):
+    reason = ""
     _neg_pen = sum(abs(float(p)) for r_v, p, _ in (matched or []) if float(r_v) < 80.0)
     _neg_titles = [t for r_v, _, t in (matched or []) if float(r_v) < 80.0]
     matched = [(r_v, p, t) for r_v, p, t in (matched or []) if float(r_v) >= 80.0]
@@ -610,6 +611,7 @@ def apply_hybrid_m_rules(
     rname: str,
     sec_odds: float,
 ):
+    reason = ""
     """最終ハイブリッド版：短距離S・ダート→芝・中距離内枠逃げ再現・危険な人気馬(1.2-9.9倍)を統合評価"""
     # 1. 短距離パターンS（厳選3シグナル：1000-1600m）
     if cnt >= 1 and surf == "Turf" and 1200 <= int(dist) <= 1400 and dist_diff <= -200:
