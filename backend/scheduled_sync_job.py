@@ -134,7 +134,11 @@ def sync_all_targets(target_dates: list[str], commit_msg: str) -> int:
     (d / "races").mkdir(parents=True, exist_ok=True)
     races = sn.list_races() if hasattr(sn, "list_races") else []
     if races:
-        (d / "races.json").write_text(json.dumps(races, ensure_ascii=False), encoding="utf-8")
+        import sys as _sys
+        if str(root_dir / "backend") not in _sys.path:
+            _sys.path.insert(0, str(root_dir / "backend"))
+        import site_publisher as _sp
+        (d / "races.json").write_text(json.dumps(_sp._sync_all_with_paper_trader(None, race_list=races), ensure_ascii=False), encoding="utf-8")
     if hasattr(sn, "get_portfolio"):
         (d / "portfolio.json").write_text(json.dumps(sn.get_portfolio(), ensure_ascii=False), encoding="utf-8")
     if hasattr(sn, "get_race_detail"):
@@ -142,7 +146,7 @@ def sync_all_targets(target_dates: list[str], commit_msg: str) -> int:
         print(f"[Export] 対象日レース詳細 {len(target_r)}件 書き出し中...", flush=True)
         for r in target_r:
             rid = str(r["race_id"])
-            (d / "races" / f"{rid}.json").write_text(json.dumps(sn.get_race_detail(rid), ensure_ascii=False), encoding="utf-8")
+            (d / "races" / f"{rid}.json").write_text(json.dumps(_sp._sync_all_with_paper_trader(None, rid=rid, detail_obj=sn.get_race_detail(rid)), ensure_ascii=False), encoding="utf-8")
     print("[Export] 全レースJSON書き出し完了", flush=True)
 
     out_dir = root_dir / "frontend" / "public" / "data"
