@@ -481,22 +481,86 @@
     "nige": [],
     "senko": [],
     "sashi": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16
+      {
+        "horse_num": 1,
+        "horse_name": "シビックミニスター",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 2,
+        "horse_name": "オースミルーナ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 3,
+        "horse_name": "セレナオトワ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "エクセルスレーブ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "カウペンス",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "メイショウホクト",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "ミクニブレイブ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "バンブーウォッチ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "ノボリジャズダンス",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "キタノデンジャラス",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "ユイノネライウチ",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "ジャンブルビー",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "ゴーゴーノリチャン",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "グレートディール",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "マナアウラ",
+        "bracket_num": 8
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "アオイノランチ",
+        "bracket_num": 8
+      }
     ],
     "oikomi": []
   },

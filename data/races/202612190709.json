@@ -355,23 +355,67 @@
   "pressure_score": 3.76,
   "formation": {
     "nige": [
-      5,
-      9,
-      11
+      {
+        "horse_num": 5,
+        "horse_name": "シグレ",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "ベニーバローズ",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "ジャスパートレノ",
+        "bracket_num": 8
+      }
     ],
     "senko": [
-      1,
-      7
+      {
+        "horse_num": 1,
+        "horse_name": "タイフーンナイン",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "ダイシンドラゴン",
+        "bracket_num": 6
+      }
     ],
     "sashi": [
-      2,
-      3,
-      4,
-      6
+      {
+        "horse_num": 2,
+        "horse_name": "ダイメイビッグボス",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 3,
+        "horse_name": "ミラクルサリチャン",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "ショウナンカノア",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "コパノアクション",
+        "bracket_num": 6
+      }
     ],
     "oikomi": [
-      8,
-      10
+      {
+        "horse_num": 8,
+        "horse_name": "タナコクシテンホウ",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "ベルメサージュ",
+        "bracket_num": 8
+      }
     ]
   },
   "position_shocks": [

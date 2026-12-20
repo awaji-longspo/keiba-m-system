@@ -724,30 +724,102 @@
   "pressure_score": 4.36,
   "formation": {
     "nige": [
-      14,
-      17
+      {
+        "horse_num": 14,
+        "horse_name": "マヴリスキア",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 17,
+        "horse_name": "フロレゾンシチー",
+        "bracket_num": 8
+      }
     ],
     "senko": [
-      3,
-      4,
-      7,
-      9,
-      11,
-      15
+      {
+        "horse_num": 3,
+        "horse_name": "ジョルティーニ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "マリアネーラ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "エコログレイス",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "ランゲ",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "クラフティ",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "ブレイズカルナバル",
+        "bracket_num": 7
+      }
     ],
     "sashi": [
-      2,
-      6,
-      8,
-      12,
-      16,
-      18
+      {
+        "horse_num": 2,
+        "horse_name": "サマーキューピッド",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "レインボースター",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "ノルトハウゼン",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "アンスラレイ",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "ニシノタカオ",
+        "bracket_num": 8
+      },
+      {
+        "horse_num": 18,
+        "horse_name": "トゥルーライフ",
+        "bracket_num": 8
+      }
     ],
     "oikomi": [
-      1,
-      5,
-      10,
-      13
+      {
+        "horse_num": 1,
+        "horse_name": "ナリタライズ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "リヴィエラヴィル",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "ミクニルミナス",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "ヘルズゲート",
+        "bracket_num": 7
+      }
     ]
   },
   "position_shocks": [

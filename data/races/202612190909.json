@@ -391,22 +391,70 @@
   "pressure_score": 5.5,
   "formation": {
     "nige": [
-      6,
-      11
+      {
+        "horse_num": 6,
+        "horse_name": "リーチツモドライチ",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "チュウワアーチ",
+        "bracket_num": 8
+      }
     ],
     "senko": [
-      1,
-      2,
-      5,
-      10
+      {
+        "horse_num": 1,
+        "horse_name": "サンライズレガシー",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 2,
+        "horse_name": "ティエルニート",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "ストライクアロー",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "デュランバローズ",
+        "bracket_num": 7
+      }
     ],
     "sashi": [
-      3,
-      4,
-      7,
-      8,
-      9,
-      12
+      {
+        "horse_num": 3,
+        "horse_name": "ニシノマサムネ",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "ワンダーマーベル",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "エコロヴァルド",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "エピドゥブレ",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "ヤマニンガルブ",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "ユイノリュウギ",
+        "bracket_num": 8
+      }
     ],
     "oikomi": []
   },

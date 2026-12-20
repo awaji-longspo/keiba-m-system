@@ -507,28 +507,92 @@
   "pressure_score": 2.72,
   "formation": {
     "nige": [
-      2,
-      11
+      {
+        "horse_num": 2,
+        "horse_name": "サトノエスパーダ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "ブレッシングロード",
+        "bracket_num": 6
+      }
     ],
     "senko": [
-      3,
-      5,
-      9,
-      12
+      {
+        "horse_num": 3,
+        "horse_name": "マイネルヘルリッヒ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "ニシノメガミサマ",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "ロードキャピタル",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "プレママドンナ",
+        "bracket_num": 6
+      }
     ],
     "sashi": [
-      1,
-      4,
-      6,
-      8,
-      15
+      {
+        "horse_num": 1,
+        "horse_name": "コンクレデンツァ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "コックコート",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "カペラテソーロ",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "ホウオウビリーヴ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "コンフィアル",
+        "bracket_num": 8
+      }
     ],
     "oikomi": [
-      7,
-      10,
-      13,
-      14,
-      16
+      {
+        "horse_num": 7,
+        "horse_name": "コスモフィデリタス",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "ガガインフェルノ",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "ラブジェンヌ",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "メイダイ",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "セイウントレジャ",
+        "bracket_num": 8
+      }
     ]
   },
   "position_shocks": [

@@ -594,22 +594,86 @@
     "nige": [],
     "senko": [],
     "sashi": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16
+      {
+        "horse_num": 1,
+        "horse_name": "マンリーダッシュ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 2,
+        "horse_name": "ファーストペンギン",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 3,
+        "horse_name": "バトルディサイシブ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "カセノライジング",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "スタールーラー",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "カイノアカフジ",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "クルーズキャプテン",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "エスライン",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "カーミントラウム",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "アルーアウインド",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "ライラザハビーヤ",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "ボーヴァン",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "ナヴィールドール",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "セドゥクトーラ",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "エレシュキガル",
+        "bracket_num": 8
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "ロイヤルブラック",
+        "bracket_num": 8
+      }
     ],
     "oikomi": []
   },

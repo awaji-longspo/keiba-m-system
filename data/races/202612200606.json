@@ -559,21 +559,81 @@
     "nige": [],
     "senko": [],
     "sashi": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15
+      {
+        "horse_num": 1,
+        "horse_name": "クランユニティ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 2,
+        "horse_name": "ココエクラ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 3,
+        "horse_name": "ボンジュールショウ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "シリウスザナイト",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "ララマルベック",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "スペースコースト",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "ジャクヤク",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "ラブフォーリア",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "シュッセガシラ",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "トレジャーチェスト",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "エトワールレーヌ",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "チイサナコイノウタ",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "キタノマイスター",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "キタノウィザード",
+        "bracket_num": 8
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "セニトアスール",
+        "bracket_num": 8
+      }
     ],
     "oikomi": []
   },

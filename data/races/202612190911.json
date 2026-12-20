@@ -497,28 +497,92 @@
   "pressure_score": 1.88,
   "formation": {
     "nige": [
-      5
+      {
+        "horse_num": 5,
+        "horse_name": "ジャスパーディビネ",
+        "bracket_num": 3
+      }
     ],
     "senko": [
-      7,
-      8,
-      9,
-      10,
-      14
+      {
+        "horse_num": 7,
+        "horse_name": "フィオライア",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "ベイビーキッス",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "ウイングレイテスト",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "メイショウソラフネ",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "シンバーシア",
+        "bracket_num": 7
+      }
     ],
     "sashi": [
-      1,
-      3,
-      6,
-      11,
-      12,
-      13,
-      15,
-      16
+      {
+        "horse_num": 1,
+        "horse_name": "プロトポロス",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 3,
+        "horse_name": "ティニア",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "シュタールヴィント",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "ウインモナーク",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "サンアントワーヌ",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "ナムラローズマリー",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "デュガ",
+        "bracket_num": 8
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "アクートゥス",
+        "bracket_num": 8
+      }
     ],
     "oikomi": [
-      2,
-      4
+      {
+        "horse_num": 2,
+        "horse_name": "テーオーダヴィンチ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "ブーケファロス",
+        "bracket_num": 2
+      }
     ]
   },
   "position_shocks": [

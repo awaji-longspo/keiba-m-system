@@ -503,26 +503,90 @@
   "pressure_score": 2.68,
   "formation": {
     "nige": [
-      5,
-      9
+      {
+        "horse_num": 5,
+        "horse_name": "ベルソテイラ",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "サクラパステル",
+        "bracket_num": 5
+      }
     ],
     "senko": [
-      2,
-      11,
-      13
+      {
+        "horse_num": 2,
+        "horse_name": "サルワールカミーズ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "コイタマチャン",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "リリーズブルーム",
+        "bracket_num": 7
+      }
     ],
     "sashi": [
-      1,
-      3,
-      4,
-      6,
-      7,
-      8,
-      10,
-      12,
-      14,
-      15,
-      16
+      {
+        "horse_num": 1,
+        "horse_name": "ラグナトーレ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 3,
+        "horse_name": "エコロストーム",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "ワイルドミュール",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "カルダモン",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "ギンケイ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "ウンナターシャ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "ブルーメサンライズ",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "グラシアムヘール",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "メイショウバスク",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "ブーケドグレイス",
+        "bracket_num": 8
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "サリーチェ",
+        "bracket_num": 8
+      }
     ],
     "oikomi": []
   },

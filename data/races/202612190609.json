@@ -267,17 +267,49 @@
   "pressure_score": 4.1,
   "formation": {
     "nige": [
-      1,
-      5,
-      7,
-      8
+      {
+        "horse_num": 1,
+        "horse_name": "アヴィアトーレ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "レッドシーカー",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "サトノフルーク",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "スパリエーラ",
+        "bracket_num": 8
+      }
     ],
     "senko": [],
     "sashi": [
-      2,
-      3,
-      4,
-      6
+      {
+        "horse_num": 2,
+        "horse_name": "モンビスキュイ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 3,
+        "horse_name": "トゥザファイナル",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "フィリオソラーレ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "ラードンチェイス",
+        "bracket_num": 6
+      }
     ],
     "oikomi": []
   },

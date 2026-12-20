@@ -410,22 +410,62 @@
   "pressure_score": 2.14,
   "formation": {
     "nige": [
-      5
+      {
+        "horse_num": 5,
+        "horse_name": "ディアサンライズ",
+        "bracket_num": 5
+      }
     ],
     "senko": [
-      3,
-      6,
-      10
+      {
+        "horse_num": 3,
+        "horse_name": "エーゲフレイバー",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "シブレット",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "グロウビルド",
+        "bracket_num": 8
+      }
     ],
     "sashi": [
-      4
+      {
+        "horse_num": 4,
+        "horse_name": "ソーハッピー",
+        "bracket_num": 4
+      }
     ],
     "oikomi": [
-      1,
-      2,
-      7,
-      8,
-      9
+      {
+        "horse_num": 1,
+        "horse_name": "ツーエムマドンナ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 2,
+        "horse_name": "キャンディデイト",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "アストラルライト",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "テムバンヴァン",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "ヒガンバナ",
+        "bracket_num": 8
+      }
     ]
   },
   "position_shocks": [

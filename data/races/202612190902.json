@@ -509,26 +509,90 @@
   "pressure_score": 2.64,
   "formation": {
     "nige": [
-      2,
-      4,
-      5,
-      13,
-      14
+      {
+        "horse_num": 2,
+        "horse_name": "オーシンヒマワリ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "インワンズブラッド",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "ジョワイエトワール",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "フライウィズユー",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "アレオクール",
+        "bracket_num": 7
+      }
     ],
     "senko": [
-      1,
-      6,
-      8,
-      9,
-      10,
-      12,
-      15
+      {
+        "horse_num": 1,
+        "horse_name": "ワンダープレマ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "ジャストワナフライ",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "リボンロゼッタ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "ヴィシュヌ",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "ロンリーマン",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "プラナベルデ",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "スターオブザイヤー",
+        "bracket_num": 8
+      }
     ],
     "sashi": [
-      3,
-      7,
-      11,
-      16
+      {
+        "horse_num": 3,
+        "horse_name": "マッセート",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "ヴァシロピタ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "ヴィヴィアンリーチ",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "ウインガウェイン",
+        "bracket_num": 8
+      }
     ],
     "oikomi": []
   },

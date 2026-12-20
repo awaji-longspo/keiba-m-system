@@ -511,28 +511,92 @@
   "pressure_score": 5.14,
   "formation": {
     "nige": [
-      1
+      {
+        "horse_num": 1,
+        "horse_name": "セイウンラミエル",
+        "bracket_num": 1
+      }
     ],
     "senko": [
-      2,
-      4,
-      7,
-      8,
-      9,
-      13
+      {
+        "horse_num": 2,
+        "horse_name": "オペレッタテソーロ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "ラルコ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "クシャナーダ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "フジセイフウ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "ベルグラース",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "イタリアンキッス",
+        "bracket_num": 7
+      }
     ],
     "sashi": [
-      5,
-      10,
-      11
+      {
+        "horse_num": 5,
+        "horse_name": "エルエシック",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "ゴールデンダンス",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "テリオスブギ",
+        "bracket_num": 6
+      }
     ],
     "oikomi": [
-      3,
-      6,
-      12,
-      14,
-      15,
-      16
+      {
+        "horse_num": 3,
+        "horse_name": "レムニスケート",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "チークキス",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "アマンドショコラ",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "ルージュロア",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "ヘヴンリーワールド",
+        "bracket_num": 8
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "スミダコンジャク",
+        "bracket_num": 8
+      }
     ]
   },
   "position_shocks": [

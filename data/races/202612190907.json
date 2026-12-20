@@ -567,30 +567,102 @@
   "pressure_score": 4.13,
   "formation": {
     "nige": [
-      4,
-      6,
-      7,
-      11,
-      17
+      {
+        "horse_num": 4,
+        "horse_name": "スペクトリオン",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "ゼヴィウス",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "サターンテソーロ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "エイカイコールマン",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 17,
+        "horse_name": "ロードムーブオン",
+        "bracket_num": 8
+      }
     ],
     "senko": [
-      2,
-      8,
-      12,
-      13,
-      14,
-      15
+      {
+        "horse_num": 2,
+        "horse_name": "タガノフリアン",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "ドナズエクリプス",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "フューチャー",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "キュールエポルト",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "ラッキースパークル",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "ニューイントリーグ",
+        "bracket_num": 7
+      }
     ],
     "sashi": [
-      1,
-      3,
-      5,
-      9,
-      16
+      {
+        "horse_num": 1,
+        "horse_name": "ランドジャイアンツ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 3,
+        "horse_name": "セブンサークル",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "ダブルブロッサム",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "ジーエゴイスト",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "ヒグマドン",
+        "bracket_num": 8
+      }
     ],
     "oikomi": [
-      10,
-      18
+      {
+        "horse_num": 10,
+        "horse_name": "ルクスグレイス",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 18,
+        "horse_name": "インディゴアワー",
+        "bracket_num": 8
+      }
     ]
   },
   "position_shocks": [

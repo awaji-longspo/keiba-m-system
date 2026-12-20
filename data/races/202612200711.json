@@ -621,26 +621,90 @@
   "formation": {
     "nige": [],
     "senko": [
-      3,
-      5,
-      6,
-      12,
-      13,
-      14
+      {
+        "horse_num": 3,
+        "horse_name": "ドラゴンテイラー",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "ピエマンソン",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "アスクアイルビゼア",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "ゲイルライダー",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "エスカル",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "ルクスデイジー",
+        "bracket_num": 7
+      }
     ],
     "sashi": [
-      4,
-      7,
-      8,
-      9,
-      10,
-      11,
-      15
+      {
+        "horse_num": 4,
+        "horse_name": "フェルヴェンテ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "マジッククッキー",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "スマートジュリアス",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "モンブランミノル",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "メイクアリープ",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "オウギノカナメ",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "ヨリノレジェンド",
+        "bracket_num": 8
+      }
     ],
     "oikomi": [
-      1,
-      2,
-      16
+      {
+        "horse_num": 1,
+        "horse_name": "ナイトアクアリウム",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 2,
+        "horse_name": "バトゥーキ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "クインズデネブ",
+        "bracket_num": 8
+      }
     ]
   },
   "position_shocks": [

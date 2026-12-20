@@ -503,28 +503,92 @@
   "pressure_score": 2.76,
   "formation": {
     "nige": [
-      9
+      {
+        "horse_num": 9,
+        "horse_name": "マイネルステラート",
+        "bracket_num": 5
+      }
     ],
     "senko": [
-      2,
-      3,
-      4,
-      6,
-      11,
-      12
+      {
+        "horse_num": 2,
+        "horse_name": "シスター",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 3,
+        "horse_name": "エルムラント",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "ハニーオーケストラ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "ブーケドリス",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "フロウアンドライム",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "ショーモッシュ",
+        "bracket_num": 6
+      }
     ],
     "sashi": [
-      1,
-      5,
-      7,
-      10,
-      13,
-      14,
-      15,
-      16
+      {
+        "horse_num": 1,
+        "horse_name": "パシーヴ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "ヴェネチアンキング",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "ステラノヴァ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "アースミューズ",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "マーガレットクレア",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "ネクストブレイク",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "パープルガーネット",
+        "bracket_num": 8
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "チケットトゥヘブン",
+        "bracket_num": 8
+      }
     ],
     "oikomi": [
-      8
+      {
+        "horse_num": 8,
+        "horse_name": "ガールネクストドア",
+        "bracket_num": 4
+      }
     ]
   },
   "position_shocks": []

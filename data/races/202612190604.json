@@ -481,22 +481,86 @@
     "nige": [],
     "senko": [],
     "sashi": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16
+      {
+        "horse_num": 1,
+        "horse_name": "メガブーン",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 2,
+        "horse_name": "アマランテ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 3,
+        "horse_name": "ジーティートリオン",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "ブラックバレル",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "マルゴ",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "ミラコローサ",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "ダンディゾン",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "サザンミコマレディ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "レッドアブソルート",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "クラール",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "タイキモンブラン",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "エバーサニーサイド",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "ワイズシリウス",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "クリュソス",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "ルヴァンアレー",
+        "bracket_num": 8
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "ウイントレゾール",
+        "bracket_num": 8
+      }
     ],
     "oikomi": []
   },

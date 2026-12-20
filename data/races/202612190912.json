@@ -505,26 +505,90 @@
   "pressure_score": 2.11,
   "formation": {
     "nige": [
-      10
+      {
+        "horse_num": 10,
+        "horse_name": "タナスーペルノーバ",
+        "bracket_num": 5
+      }
     ],
     "senko": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      9,
-      13,
-      14
+      {
+        "horse_num": 1,
+        "horse_name": "クイーンズデイ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 2,
+        "horse_name": "マナボニート",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 3,
+        "horse_name": "メランコリニスタ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "デイトナチャンプ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "シーグルロス",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "ミキノバカラ",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "マウンテンバローズ",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "スウィッチインラヴ",
+        "bracket_num": 7
+      }
     ],
     "sashi": [
-      6,
-      7,
-      8,
-      11,
-      12,
-      15,
-      16
+      {
+        "horse_num": 6,
+        "horse_name": "グッドピース",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "スイミーユニバンス",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "スネーフリンガ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "ルージュサウダージ",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "ツーネサーン",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "シュブロンレーヴル",
+        "bracket_num": 8
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "パリコレジェンヌ",
+        "bracket_num": 8
+      }
     ],
     "oikomi": []
   },

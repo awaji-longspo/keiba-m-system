@@ -505,28 +505,92 @@
   "pressure_score": 1.82,
   "formation": {
     "nige": [
-      9,
-      11
+      {
+        "horse_num": 9,
+        "horse_name": "ダイシンレジウス",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "ルクスラモン",
+        "bracket_num": 6
+      }
     ],
     "senko": [
-      2,
-      4,
-      5,
-      6,
-      12,
-      13,
-      16
+      {
+        "horse_num": 2,
+        "horse_name": "テンカ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "ムーンパッセ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "スティルラブハー",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "インユアスカイ",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "テーオーダーウィン",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "ノーブルヴィジョン",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "フィオッコローザ",
+        "bracket_num": 8
+      }
     ],
     "sashi": [
-      1,
-      7,
-      8,
-      10,
-      15
+      {
+        "horse_num": 1,
+        "horse_name": "レイティス",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "カルネアデス",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "エルタワー",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "ルクシエル",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "ユウスカイ",
+        "bracket_num": 8
+      }
     ],
     "oikomi": [
-      3,
-      14
+      {
+        "horse_num": 3,
+        "horse_name": "キングゴールド",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "ヴィルダースヴィル",
+        "bracket_num": 7
+      }
     ]
   },
   "position_shocks": [

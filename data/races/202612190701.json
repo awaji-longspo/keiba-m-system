@@ -503,28 +503,92 @@
   "pressure_score": 2.76,
   "formation": {
     "nige": [
-      2,
-      6,
-      11,
-      12
+      {
+        "horse_num": 2,
+        "horse_name": "タイセイパーシスト",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "ムーチョブロンコ",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "ダノンアズール",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "ナムラアラバイ",
+        "bracket_num": 6
+      }
     ],
     "senko": [
-      4,
-      13,
-      15
+      {
+        "horse_num": 4,
+        "horse_name": "ユイノキャッツアイ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "ナムラクロエ",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "フレイムオブキング",
+        "bracket_num": 8
+      }
     ],
     "sashi": [
-      1,
-      3,
-      7,
-      9,
-      10,
-      14,
-      16
+      {
+        "horse_num": 1,
+        "horse_name": "サザンヴィターレ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 3,
+        "horse_name": "ブリガディア",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "ルクスマグナ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "セイトゥゴールド",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "エーオープリマ",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "バトルディーバ",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "スイートモンブラン",
+        "bracket_num": 8
+      }
     ],
     "oikomi": [
-      5,
-      8
+      {
+        "horse_num": 5,
+        "horse_name": "ヴィクトールジェイ",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "コロラート",
+        "bracket_num": 4
+      }
     ]
   },
   "position_shocks": [

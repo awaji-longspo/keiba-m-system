@@ -444,26 +444,82 @@
   "pressure_score": 4.57,
   "formation": {
     "nige": [
-      12,
-      13
+      {
+        "horse_num": 12,
+        "horse_name": "ブラックシールド",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "タガノバルコス",
+        "bracket_num": 8
+      }
     ],
     "senko": [
-      1,
-      7,
-      10
+      {
+        "horse_num": 1,
+        "horse_name": "サマーアゲイン",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "ゲレル",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "サルサロッサ",
+        "bracket_num": 6
+      }
     ],
     "sashi": [
-      2,
-      3,
-      6,
-      8,
-      11,
-      14
+      {
+        "horse_num": 2,
+        "horse_name": "アルヴィア",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 3,
+        "horse_name": "アルマーザアミール",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "コンバスチョン",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "ハーバーライト",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "コスモゴレアドール",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "トーアマリシテン",
+        "bracket_num": 8
+      }
     ],
     "oikomi": [
-      4,
-      5,
-      9
+      {
+        "horse_num": 4,
+        "horse_name": "ロードオールライト",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "ビーンスターク",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "エーオーキング",
+        "bracket_num": 6
+      }
     ]
   },
   "position_shocks": [

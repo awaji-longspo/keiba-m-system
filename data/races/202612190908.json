@@ -330,22 +330,62 @@
   "pressure_score": 5.8,
   "formation": {
     "nige": [
-      4
+      {
+        "horse_num": 4,
+        "horse_name": "アメリカンバー",
+        "bracket_num": 4
+      }
     ],
     "senko": [
-      1,
-      7,
-      10
+      {
+        "horse_num": 1,
+        "horse_name": "ゲタリア",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "レッドフレーザー",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "エチゴドラゴン",
+        "bracket_num": 8
+      }
     ],
     "sashi": [
-      3,
-      9
+      {
+        "horse_num": 3,
+        "horse_name": "インターポーザー",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "クラックショット",
+        "bracket_num": 8
+      }
     ],
     "oikomi": [
-      2,
-      5,
-      6,
-      8
+      {
+        "horse_num": 2,
+        "horse_name": "レッドホット",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "ココロヅヨサ",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "チェイスザウィンド",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "メイショウオグマ",
+        "bracket_num": 7
+      }
     ]
   },
   "position_shocks": []

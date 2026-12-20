@@ -639,28 +639,92 @@
   "pressure_score": 1.06,
   "formation": {
     "nige": [
-      7,
-      11,
-      13,
-      14
+      {
+        "horse_num": 7,
+        "horse_name": "トップエンドパワー",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "ジャスコヒラリアス",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "カンソウシタイナ",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "トラゲット",
+        "bracket_num": 7
+      }
     ],
     "senko": [
-      1,
-      5
+      {
+        "horse_num": 1,
+        "horse_name": "ニホンピロブルース",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "タイガーストリート",
+        "bracket_num": 3
+      }
     ],
     "sashi": [
-      2,
-      3,
-      8,
-      9,
-      12,
-      15,
-      16
+      {
+        "horse_num": 2,
+        "horse_name": "スターペスアサミ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 3,
+        "horse_name": "カツダルマ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "タマコイファルコン",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "タイセイプリュム",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "ガリー",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "ホーショプレート",
+        "bracket_num": 8
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "ナムラレーヴ",
+        "bracket_num": 8
+      }
     ],
     "oikomi": [
-      4,
-      6,
-      10
+      {
+        "horse_num": 4,
+        "horse_name": "ニドヅケキンシ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "キュウダイメ",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "ダルマレッド",
+        "bracket_num": 5
+      }
     ]
   },
   "position_shocks": [

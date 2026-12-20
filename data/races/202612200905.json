@@ -476,19 +476,71 @@
     "nige": [],
     "senko": [],
     "sashi": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13
+      {
+        "horse_num": 1,
+        "horse_name": "キタノビスケッツ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 2,
+        "horse_name": "アイスレグルス",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 3,
+        "horse_name": "ミクニオブカイザー",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "ウイントリスタン",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "メイガスナイト",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "サウンドスイープ",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "ラロックガジャック",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "ショウナンラプソ",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "エムズグレイ",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "サトノガウディ",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "サルフォード",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "ランスオブプレッジ",
+        "bracket_num": 8
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "ティグリディア",
+        "bracket_num": 8
+      }
     ],
     "oikomi": []
   },

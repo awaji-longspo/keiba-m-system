@@ -567,30 +567,102 @@
   "pressure_score": 5.11,
   "formation": {
     "nige": [
-      15
+      {
+        "horse_num": 15,
+        "horse_name": "ミクニエクリプス",
+        "bracket_num": 7
+      }
     ],
     "senko": [
-      3,
-      5,
-      6,
-      16,
-      17
+      {
+        "horse_num": 3,
+        "horse_name": "ナイトインチュニス",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "マンハッタンモーン",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "スロノス",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "アルバドラータ",
+        "bracket_num": 8
+      },
+      {
+        "horse_num": 17,
+        "horse_name": "ポエジア",
+        "bracket_num": 8
+      }
     ],
     "sashi": [
-      2,
-      7,
-      11,
-      12,
-      13,
-      18
+      {
+        "horse_num": 2,
+        "horse_name": "ポルターガイスト",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "アルフレッド",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "プリームスリール",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "オーロラトレイル",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "ラスリーズプレミア",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 18,
+        "horse_name": "ローザベッラ",
+        "bracket_num": 8
+      }
     ],
     "oikomi": [
-      1,
-      4,
-      8,
-      9,
-      10,
-      14
+      {
+        "horse_num": 1,
+        "horse_name": "ヴェルソドルチェ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "ピュティアス",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "ワンダーラヴグッド",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "パッションノーヴァ",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "ゾーン",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "トウシンシーザー",
+        "bracket_num": 7
+      }
     ]
   },
   "position_shocks": [

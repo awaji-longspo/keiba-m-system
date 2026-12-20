@@ -507,28 +507,92 @@
   "pressure_score": 2.63,
   "formation": {
     "nige": [
-      12
+      {
+        "horse_num": 12,
+        "horse_name": "エイユーサクラ",
+        "bracket_num": 6
+      }
     ],
     "senko": [
-      3,
-      5,
-      10,
-      14,
-      16
+      {
+        "horse_num": 3,
+        "horse_name": "タイセイブロウ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "レオナルドスター",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "ジーティーエスピ",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "オンザノアール",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "ワンウェイトゥヘル",
+        "bracket_num": 8
+      }
     ],
     "sashi": [
-      1,
-      4,
-      6,
-      7,
-      8,
-      9,
-      13,
-      15
+      {
+        "horse_num": 1,
+        "horse_name": "ツァレヴナ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "ミラビリオン",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "タイガーロード",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "グランデスフィーダ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "ビスケットアソート",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "ミスターバッドガイ",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "マイネルブリオン",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "アイアンナックル",
+        "bracket_num": 8
+      }
     ],
     "oikomi": [
-      2,
-      11
+      {
+        "horse_num": 2,
+        "horse_name": "メイショウハッケイ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "フリッシュ",
+        "bracket_num": 6
+      }
     ]
   },
   "position_shocks": [

@@ -503,28 +503,92 @@
   "pressure_score": 1.51,
   "formation": {
     "nige": [
-      4
+      {
+        "horse_num": 4,
+        "horse_name": "レッドレグルス",
+        "bracket_num": 2
+      }
     ],
     "senko": [
-      12
+      {
+        "horse_num": 12,
+        "horse_name": "ジェゼロ",
+        "bracket_num": 6
+      }
     ],
     "sashi": [
-      1,
-      3,
-      5,
-      9,
-      10,
-      13,
-      14,
-      15
+      {
+        "horse_num": 1,
+        "horse_name": "ウインヘリオドール",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 3,
+        "horse_name": "コレデヨカロウ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "サイモンノーブル",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "シュプリームレルム",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "サウジバラード",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "ユメシルベ",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "ウルフマン",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "カフェブーケット",
+        "bracket_num": 8
+      }
     ],
     "oikomi": [
-      2,
-      6,
-      7,
-      8,
-      11,
-      16
+      {
+        "horse_num": 2,
+        "horse_name": "ケイツールピア",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "ピエナオルフェ",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "アドミラルシップ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "チャイボーグ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "ブリガンティン",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "パーシャングレー",
+        "bracket_num": 8
+      }
     ]
   },
   "position_shocks": []

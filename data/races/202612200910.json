@@ -637,28 +637,92 @@
   "pressure_score": 2.54,
   "formation": {
     "nige": [
-      16
+      {
+        "horse_num": 16,
+        "horse_name": "サイモンシュバリエ",
+        "bracket_num": 8
+      }
     ],
     "senko": [
-      2,
-      3,
-      5,
-      6,
-      8,
-      11,
-      12,
-      13,
-      15
+      {
+        "horse_num": 2,
+        "horse_name": "ソーニーイシュー",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 3,
+        "horse_name": "クインズショコラ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "キングスコール",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "ゴールデンクラウド",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "トリポリタニア",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "ミッキーヌチバナ",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "シンビリーブ",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "リアライズカミオン",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "ショウナンバンライ",
+        "bracket_num": 8
+      }
     ],
     "sashi": [
-      4,
-      7,
-      10,
-      14
+      {
+        "horse_num": 4,
+        "horse_name": "ハナウマビーチ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "ベルウェザー",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "アピーリングルック",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "カナルビーグル",
+        "bracket_num": 7
+      }
     ],
     "oikomi": [
-      1,
-      9
+      {
+        "horse_num": 1,
+        "horse_name": "ヴァンヤール",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "マイノワール",
+        "bracket_num": 5
+      }
     ]
   },
   "position_shocks": [

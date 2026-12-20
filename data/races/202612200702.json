@@ -626,26 +626,90 @@
   "pressure_score": 2.58,
   "formation": {
     "nige": [
-      7
+      {
+        "horse_num": 7,
+        "horse_name": "タガノアルブラック",
+        "bracket_num": 4
+      }
     ],
     "senko": [
-      8,
-      9,
-      11,
-      12,
-      16
+      {
+        "horse_num": 8,
+        "horse_name": "キンダープンシュ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "メイショウナナユキ",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "スーパーガール",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "ノーブルクロンヌ",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "ゴールドドレッサ",
+        "bracket_num": 8
+      }
     ],
     "sashi": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      10,
-      13,
-      14,
-      15
+      {
+        "horse_num": 1,
+        "horse_name": "ミヤジマナ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 2,
+        "horse_name": "カフジラクレット",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 3,
+        "horse_name": "ダンシングドール",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "アンジェラス",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "スタートレイン",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "フィアーブル",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "ピースフルワールド",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "ワンダーイロネ",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "ルージュダリア",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "タガノプディング",
+        "bracket_num": 8
+      }
     ],
     "oikomi": []
   },

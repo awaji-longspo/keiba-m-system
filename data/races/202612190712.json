@@ -567,28 +567,100 @@
   "pressure_score": 4.49,
   "formation": {
     "nige": [
-      7,
-      11
+      {
+        "horse_num": 7,
+        "horse_name": "ホーリーステップ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "ベルサ",
+        "bracket_num": 6
+      }
     ],
     "senko": [
-      2,
-      13,
-      18
+      {
+        "horse_num": 2,
+        "horse_name": "ペプチドドリーム",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "シャインフォーミー",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 18,
+        "horse_name": "モンシーク",
+        "bracket_num": 8
+      }
     ],
     "sashi": [
-      1,
-      3,
-      4,
-      5,
-      6,
-      8,
-      9,
-      10,
-      12,
-      14,
-      15,
-      16,
-      17
+      {
+        "horse_num": 1,
+        "horse_name": "タイキオーベロン",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 3,
+        "horse_name": "セクシーマージュ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "ヤマニンアレシス",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "コヴェナント",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "ラプランセス",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "マテンロウカナロア",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "スリラーナイト",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "ペールノエル",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "カズノダイジョウ",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "フロンティエール",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "ソリスディエス",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "トワニ",
+        "bracket_num": 8
+      },
+      {
+        "horse_num": 17,
+        "horse_name": "ベイリークロア",
+        "bracket_num": 8
+      }
     ],
     "oikomi": []
   },

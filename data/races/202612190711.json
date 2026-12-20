@@ -391,24 +391,72 @@
   "pressure_score": 3.18,
   "formation": {
     "nige": [
-      3,
-      8
+      {
+        "horse_num": 3,
+        "horse_name": "ロードヴォイジャー",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "ジョータルマエ",
+        "bracket_num": 6
+      }
     ],
     "senko": [
-      4,
-      5,
-      9,
-      10
+      {
+        "horse_num": 4,
+        "horse_name": "ケーヴァラ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "タマモキャリコ",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "ドラゴン",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "ショウサンジョージ",
+        "bracket_num": 7
+      }
     ],
     "sashi": [
-      2,
-      6,
-      7,
-      12
+      {
+        "horse_num": 2,
+        "horse_name": "ミスタージーティー",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "タガノアバンドーネ",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "ロカヒ",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "ロフティストーリー",
+        "bracket_num": 8
+      }
     ],
     "oikomi": [
-      1,
-      11
+      {
+        "horse_num": 1,
+        "horse_name": "アラレタバシル",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "メイショウシナノ",
+        "bracket_num": 8
+      }
     ]
   },
   "position_shocks": [

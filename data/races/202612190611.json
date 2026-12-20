@@ -501,28 +501,92 @@
   "pressure_score": 3.35,
   "formation": {
     "nige": [
-      2,
-      15,
-      16
+      {
+        "horse_num": 2,
+        "horse_name": "エリカエクスプレス",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "ワタシマツワ",
+        "bracket_num": 8
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "ルージュソリテール",
+        "bracket_num": 8
+      }
     ],
     "senko": [
-      5,
-      10
+      {
+        "horse_num": 5,
+        "horse_name": "ランフォーヴァウ",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "マピュース",
+        "bracket_num": 5
+      }
     ],
     "sashi": [
-      1,
-      3,
-      4,
-      6,
-      9,
-      12,
-      13,
-      14
+      {
+        "horse_num": 1,
+        "horse_name": "ミアネーロ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 3,
+        "horse_name": "ワイドラトゥール",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "タイセイボーグ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "リラボニート",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "ナムラコスモス",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "ジョイフルニュース",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "ドロップオブライト",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "マスターソアラ",
+        "bracket_num": 7
+      }
     ],
     "oikomi": [
-      7,
-      8,
-      11
+      {
+        "horse_num": 7,
+        "horse_name": "サキドリトッケン",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "セフィロ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "ウイントワイライト",
+        "bracket_num": 6
+      }
     ]
   },
   "position_shocks": [

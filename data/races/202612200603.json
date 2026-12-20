@@ -641,28 +641,92 @@
   "pressure_score": 1.84,
   "formation": {
     "nige": [
-      3
+      {
+        "horse_num": 3,
+        "horse_name": "サントシャペル",
+        "bracket_num": 2
+      }
     ],
     "senko": [
-      2,
-      4,
-      9,
-      14,
-      15
+      {
+        "horse_num": 2,
+        "horse_name": "エンポリアム",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "ディアム",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "ウイニングレイ",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "ライヴテキーラ",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "ケイツーラリ",
+        "bracket_num": 8
+      }
     ],
     "sashi": [
-      1,
-      5,
-      6,
-      7,
-      8,
-      10,
-      13,
-      16
+      {
+        "horse_num": 1,
+        "horse_name": "コイゾラ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "ラヴレイン",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "マデイラシトリン",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "リゼスカーレット",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "ライフオンマーズ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "タンタトリス",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "ユースフルゼスト",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "サラサシンシアズ",
+        "bracket_num": 8
+      }
     ],
     "oikomi": [
-      11,
-      12
+      {
+        "horse_num": 11,
+        "horse_name": "ファジュルナ",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "ウィナーズチェック",
+        "bracket_num": 6
+      }
     ]
   },
   "position_shocks": [

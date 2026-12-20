@@ -724,28 +724,100 @@
   "pressure_score": 2.84,
   "formation": {
     "nige": [
-      1,
-      5,
-      8,
-      11
+      {
+        "horse_num": 1,
+        "horse_name": "フォルテム",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "ホウオウシェリー",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "エヴァンスウィート",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "レッドキングリー",
+        "bracket_num": 6
+      }
     ],
     "senko": [
-      9,
-      12,
-      14,
-      16,
-      17
+      {
+        "horse_num": 9,
+        "horse_name": "スライビングロード",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "エルハーベン",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "スカイハイ",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "アンダースコア",
+        "bracket_num": 8
+      },
+      {
+        "horse_num": 17,
+        "horse_name": "エマヌエーレ",
+        "bracket_num": 8
+      }
     ],
     "sashi": [
-      2,
-      3,
-      4,
-      6,
-      7,
-      10,
-      13,
-      15,
-      18
+      {
+        "horse_num": 2,
+        "horse_name": "ジョヴィアン",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 3,
+        "horse_name": "チューラワンサ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "ガンマジーティーピ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "ヨウシタンレイ",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "レッドアトレーヴ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "マテンロウサン",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "ドゥカート",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "グーテンベルク",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 18,
+        "horse_name": "ポペット",
+        "bracket_num": 8
+      }
     ],
     "oikomi": []
   },

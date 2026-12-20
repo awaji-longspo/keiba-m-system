@@ -719,30 +719,102 @@
   "pressure_score": 1.32,
   "formation": {
     "nige": [
-      9
+      {
+        "horse_num": 9,
+        "horse_name": "アスクゴクジョウ",
+        "bracket_num": 5
+      }
     ],
     "senko": [
-      3,
-      6,
-      8,
-      11,
-      18
+      {
+        "horse_num": 3,
+        "horse_name": "ルーメンルーナエ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "ブレイズベイ",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "トロフィーズ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "コスモクラウン",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 18,
+        "horse_name": "マーガライト",
+        "bracket_num": 8
+      }
     ],
     "sashi": [
-      1,
-      2,
-      4,
-      5,
-      10,
-      13,
-      14,
-      15,
-      16,
-      17
+      {
+        "horse_num": 1,
+        "horse_name": "アシャカブラーヴ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 2,
+        "horse_name": "トルネードサンダー",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "ナムラファロス",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "ナックカナロア",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "テンハッピー",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "エドッコ",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "タワーウマザンマイ",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "コジアン",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "クリノアペイロン",
+        "bracket_num": 8
+      },
+      {
+        "horse_num": 17,
+        "horse_name": "ダヌラーサナ",
+        "bracket_num": 8
+      }
     ],
     "oikomi": [
-      7,
-      12
+      {
+        "horse_num": 7,
+        "horse_name": "サーモダイナミクス",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "セイウンランウェイ",
+        "bracket_num": 6
+      }
     ]
   },
   "position_shocks": [

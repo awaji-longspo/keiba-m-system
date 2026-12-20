@@ -641,28 +641,92 @@
   "pressure_score": 3.82,
   "formation": {
     "nige": [
-      1,
-      9,
-      13,
-      14
+      {
+        "horse_num": 1,
+        "horse_name": "サイン",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "ロードスタニング",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "フォーオール",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "ユキノサイエンス",
+        "bracket_num": 7
+      }
     ],
     "senko": [
-      4,
-      10,
-      11,
-      15
+      {
+        "horse_num": 4,
+        "horse_name": "アスクドゥチャンプ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "トゥントゥントゥン",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "ドラゴンパッセ",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "ジャスティンダラス",
+        "bracket_num": 8
+      }
     ],
     "sashi": [
-      2,
-      5,
-      6,
-      8
+      {
+        "horse_num": 2,
+        "horse_name": "スナークシャラク",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "モヴレクス",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "レッドシュテルン",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "オルブライト",
+        "bracket_num": 4
+      }
     ],
     "oikomi": [
-      3,
-      7,
-      12,
-      16
+      {
+        "horse_num": 3,
+        "horse_name": "ケナゲ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "テイエムスターラン",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "ベルウッドピース",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "ゴールドコット",
+        "bracket_num": 8
+      }
     ]
   },
   "position_shocks": [

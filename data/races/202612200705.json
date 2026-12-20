@@ -629,23 +629,91 @@
     "nige": [],
     "senko": [],
     "sashi": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17
+      {
+        "horse_num": 1,
+        "horse_name": "テーオーテスラ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 2,
+        "horse_name": "アスクカツカレー",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 3,
+        "horse_name": "ラディアンスララ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "マルモリサンライズ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "ウインエレノア",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "サフランルビー",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "シェリールリアン",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "ハクサンギルド",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "ヴェトラータ",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "シーサイドステップ",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "リープハーベン",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "フェアディスタンス",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "メティステラ",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "サイドポンツーン",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "カーソンスルー",
+        "bracket_num": 8
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "クリムゾンヒート",
+        "bracket_num": 8
+      },
+      {
+        "horse_num": 17,
+        "horse_name": "ヴェロキタス",
+        "bracket_num": 8
+      }
     ],
     "oikomi": []
   },

@@ -507,28 +507,92 @@
   "pressure_score": 1.99,
   "formation": {
     "nige": [
-      2,
-      5,
-      14
+      {
+        "horse_num": 2,
+        "horse_name": "イチザハッピー",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "スノーノート",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "ダノンマローネ",
+        "bracket_num": 7
+      }
     ],
     "senko": [
-      1,
-      6,
-      7,
-      9,
-      13,
-      16
+      {
+        "horse_num": 1,
+        "horse_name": "マイトレーヤー",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "カレラ",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "ニシノドリーマー",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "サンクレセント",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "サノノベリー",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "コーズサム",
+        "bracket_num": 8
+      }
     ],
     "sashi": [
-      3,
-      8,
-      11,
-      12,
-      15
+      {
+        "horse_num": 3,
+        "horse_name": "カゼノセイレイ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "サザンレガシー",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "サイモンオリエント",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "ジンクピリチオン",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "ヤマニンスペッキオ",
+        "bracket_num": 8
+      }
     ],
     "oikomi": [
-      4,
-      10
+      {
+        "horse_num": 4,
+        "horse_name": "フランベリー",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "クロヌドーレ",
+        "bracket_num": 5
+      }
     ]
   },
   "position_shocks": [

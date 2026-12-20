@@ -391,22 +391,62 @@
   "pressure_score": 1.56,
   "formation": {
     "nige": [
-      8
+      {
+        "horse_num": 8,
+        "horse_name": "ホウオウバリスタ",
+        "bracket_num": 7
+      }
     ],
     "senko": [
-      3
+      {
+        "horse_num": 3,
+        "horse_name": "メディチパワー",
+        "bracket_num": 3
+      }
     ],
     "sashi": [
-      1,
-      2,
-      4,
-      7,
-      9
+      {
+        "horse_num": 1,
+        "horse_name": "シーズザスローン",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 2,
+        "horse_name": "ヴァナルガンド",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "オレデイイノカ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "エリカサファイア",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "サトミノエンジェル",
+        "bracket_num": 8
+      }
     ],
     "oikomi": [
-      5,
-      6,
-      10
+      {
+        "horse_num": 5,
+        "horse_name": "プレシャスデイ",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "キョウエイフロイデ",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "ラフエイジアン",
+        "bracket_num": 8
+      }
     ]
   },
   "position_shocks": [],

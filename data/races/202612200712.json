@@ -718,30 +718,102 @@
   "pressure_score": 3.83,
   "formation": {
     "nige": [
-      3,
-      18
+      {
+        "horse_num": 3,
+        "horse_name": "キャッスルレイク",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 18,
+        "horse_name": "ストップザタイム",
+        "bracket_num": 8
+      }
     ],
     "senko": [
-      1,
-      2,
-      5,
-      6,
-      14,
-      15
+      {
+        "horse_num": 1,
+        "horse_name": "ステキサプライズ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 2,
+        "horse_name": "レイククレセント",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "ブルーサンセット",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "サディーク",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "チュウワメロディー",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "クォーツァイト",
+        "bracket_num": 7
+      }
     ],
     "sashi": [
-      4,
-      7,
-      9,
-      10,
-      11,
-      12,
-      13,
-      16
+      {
+        "horse_num": 4,
+        "horse_name": "アロンソア",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "ネッタイヤライ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "メイケイバートン",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "ビッグフラワー",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "アスクドリームモア",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "ムーンライトダイヤ",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "レッドバレンティア",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "ワインクーラー",
+        "bracket_num": 8
+      }
     ],
     "oikomi": [
-      8,
-      17
+      {
+        "horse_num": 8,
+        "horse_name": "セルズパワー",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 17,
+        "horse_name": "ストレイトアスク",
+        "bracket_num": 8
+      }
     ]
   },
   "position_shocks": [

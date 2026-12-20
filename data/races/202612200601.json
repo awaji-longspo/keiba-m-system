@@ -633,28 +633,92 @@
   "pressure_score": 2.88,
   "formation": {
     "nige": [
-      6,
-      13
+      {
+        "horse_num": 6,
+        "horse_name": "メテオテソーロ",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "クロノスフィア",
+        "bracket_num": 7
+      }
     ],
     "senko": [
-      4,
-      8,
-      10,
-      11,
-      12,
-      16
+      {
+        "horse_num": 4,
+        "horse_name": "ブルーリボン",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "ミツカネブレイブ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "ルスデルカミーノ",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "パルジャニア",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "ファイティングボス",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "アンバーバレット",
+        "bracket_num": 8
+      }
     ],
     "sashi": [
-      1,
-      2,
-      5,
-      9,
-      14,
-      15
+      {
+        "horse_num": 1,
+        "horse_name": "キーチパティーナ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 2,
+        "horse_name": "ナバラ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "ジャストピーチー",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "ニシノムホウモノ",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "ノアヴェルテ",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "オフピステ",
+        "bracket_num": 8
+      }
     ],
     "oikomi": [
-      3,
-      7
+      {
+        "horse_num": 3,
+        "horse_name": "アルノチャン",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "ヴェルデノヴァ",
+        "bracket_num": 4
+      }
     ]
   },
   "position_shocks": [

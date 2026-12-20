@@ -480,25 +480,85 @@
   "formation": {
     "nige": [],
     "senko": [
-      8
+      {
+        "horse_num": 8,
+        "horse_name": "リベロスピリット",
+        "bracket_num": 5
+      }
     ],
     "sashi": [
-      1,
-      2,
-      3,
-      5,
-      7,
-      10,
-      12,
-      13,
-      14,
-      15
+      {
+        "horse_num": 1,
+        "horse_name": "メイワモットキラリ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 2,
+        "horse_name": "スナークゴーギャン",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 3,
+        "horse_name": "ジェントル",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "テクノロージア",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "シグナルカード",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "ローザセレステ",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "ダルマパワー",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "アルギエバ",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "タイセイアレグロ",
+        "bracket_num": 8
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "ゴルトシェーン",
+        "bracket_num": 8
+      }
     ],
     "oikomi": [
-      4,
-      6,
-      9,
-      11
+      {
+        "horse_num": 4,
+        "horse_name": "キタノライコウ",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "カクエイ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "ベヒル",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "ウィモウェ",
+        "bracket_num": 6
+      }
     ]
   },
   "position_shocks": [

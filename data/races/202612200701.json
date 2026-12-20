@@ -564,22 +564,78 @@
   "formation": {
     "nige": [],
     "senko": [
-      7,
-      9
+      {
+        "horse_num": 7,
+        "horse_name": "ブレイヴモナーク",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "ミンコフスキー",
+        "bracket_num": 6
+      }
     ],
     "sashi": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      8,
-      10,
-      11,
-      12,
-      13,
-      14
+      {
+        "horse_num": 1,
+        "horse_name": "カクシンゴールド",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 2,
+        "horse_name": "サクシードシチー",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 3,
+        "horse_name": "レアアース",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "ヴァンダローム",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "マルジョレーヌ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "アポカリプト",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "アイデア",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "カリスマン",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "ストロングボイス",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "ノヴァアクレイム",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "サウザンボム",
+        "bracket_num": 8
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "ナニワダマシイ",
+        "bracket_num": 8
+      }
     ],
     "oikomi": []
   },

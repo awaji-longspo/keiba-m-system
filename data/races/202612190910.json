@@ -300,19 +300,55 @@
   "formation": {
     "nige": [],
     "senko": [
-      3,
-      7
+      {
+        "horse_num": 3,
+        "horse_name": "メディテラニアン",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "レイクラシック",
+        "bracket_num": 7
+      }
     ],
     "sashi": [
-      6,
-      9
+      {
+        "horse_num": 6,
+        "horse_name": "ハイディージェン",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "メイショウナルカミ",
+        "bracket_num": 8
+      }
     ],
     "oikomi": [
-      1,
-      2,
-      4,
-      5,
-      8
+      {
+        "horse_num": 1,
+        "horse_name": "ニュークレド",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 2,
+        "horse_name": "シホノペルフェット",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "スズカミエール",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "アルベリック",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "ライフセービング",
+        "bracket_num": 8
+      }
     ]
   },
   "position_shocks": [

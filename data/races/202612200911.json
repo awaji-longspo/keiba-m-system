@@ -727,28 +727,100 @@
   "pressure_score": 6.6,
   "formation": {
     "nige": [
-      2,
-      6,
-      8,
-      11,
-      12,
-      13
+      {
+        "horse_num": 2,
+        "horse_name": "ブルージェイ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "ロンドンガーズ",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "イッペイ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "ブラッドバローズ",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "ラスゲアード",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "シェフザーデ",
+        "bracket_num": 7
+      }
     ],
     "senko": [
-      3,
-      4,
-      7,
-      17,
-      18
+      {
+        "horse_num": 3,
+        "horse_name": "レゾルーティオ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "サトノハクマイ",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "ティフォシ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 17,
+        "horse_name": "レッチュベルク",
+        "bracket_num": 8
+      },
+      {
+        "horse_num": 18,
+        "horse_name": "ディープリメンバー",
+        "bracket_num": 8
+      }
     ],
     "sashi": [
-      1,
-      5,
-      9,
-      10,
-      14,
-      15,
-      16
+      {
+        "horse_num": 1,
+        "horse_name": "ニシノフランケン",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "ブレイクソロ",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "カレンハウ",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "トウシンマジック",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "ボーデコール",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "ホウキフジ",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "レッドレヴェリー",
+        "bracket_num": 8
+      }
     ],
     "oikomi": []
   },

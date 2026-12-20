@@ -635,26 +635,90 @@
   "formation": {
     "nige": [],
     "senko": [
-      2,
-      5,
-      10
+      {
+        "horse_num": 2,
+        "horse_name": "スペシャルブレンド",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 5,
+        "horse_name": "ロジグローリー",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 10,
+        "horse_name": "グランレーヴ",
+        "bracket_num": 5
+      }
     ],
     "sashi": [
-      1,
-      3,
-      7,
-      8,
-      11,
-      12,
-      13,
-      14
+      {
+        "horse_num": 1,
+        "horse_name": "フェデュデスタン",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 3,
+        "horse_name": "サンプラザマツモト",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 7,
+        "horse_name": "タカシーズ",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 8,
+        "horse_name": "コスモセイント",
+        "bracket_num": 4
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "アニマルセンス",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "リキマル",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 13,
+        "horse_name": "セレスタイト",
+        "bracket_num": 7
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "アークレイリ",
+        "bracket_num": 7
+      }
     ],
     "oikomi": [
-      4,
-      6,
-      9,
-      15,
-      16
+      {
+        "horse_num": 4,
+        "horse_name": "クリムゾンペタル",
+        "bracket_num": 2
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "ルミエールノット",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "フレンドクール",
+        "bracket_num": 5
+      },
+      {
+        "horse_num": 15,
+        "horse_name": "ハワイミソロジー",
+        "bracket_num": 8
+      },
+      {
+        "horse_num": 16,
+        "horse_name": "プロテウス",
+        "bracket_num": 8
+      }
     ]
   },
   "position_shocks": [],
