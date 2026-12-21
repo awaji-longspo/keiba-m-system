@@ -1,0 +1,1229 @@
+{
+  "key": "g_目黒記念",
+  "race_name": "目黒記念",
+  "distance": 0,
+  "is_non_konkan": false,
+  "sample_races": 10,
+  "years": "2017〜2026",
+  "updated_at": "2026-12-21 22:54",
+  "highlights": {
+    "buy": [
+      {
+        "section": "④ 経験リンク（個別重賞）",
+        "label": "京都新聞杯(G2) 連対経験",
+        "record": "0-0-2-2",
+        "n": 4,
+        "win": 0,
+        "top3": 2,
+        "top3_rate": 50.0,
+        "win_roi": 0.0,
+        "place_roi": 1000.0
+      },
+      {
+        "section": "① カテゴリー＆ストレス（前走格 × 前走着順）",
+        "label": "条件/他 × 7着~",
+        "record": "0-0-1-8",
+        "n": 9,
+        "win": 0,
+        "top3": 1,
+        "top3_rate": 11.1,
+        "win_roi": 0.0,
+        "place_roi": 400.0
+      },
+      {
+        "section": "⑩ 馬齢 × 牡馬牝馬（クロス）",
+        "label": "6歳+ × セ",
+        "record": "1-0-1-9",
+        "n": 11,
+        "win": 1,
+        "top3": 2,
+        "top3_rate": 18.2,
+        "win_roi": 173.6,
+        "place_roi": 376.4
+      },
+      {
+        "section": "⑦ 脚質別推移（前々走 → 前走）",
+        "label": "追→差",
+        "record": "0-1-2-13",
+        "n": 16,
+        "win": 0,
+        "top3": 3,
+        "top3_rate": 18.8,
+        "win_roi": 0.0,
+        "place_roi": 265.6
+      },
+      {
+        "section": "⑩ 馬齢 × 牡馬牝馬（クロス）",
+        "label": "4歳 × 牝",
+        "record": "1-1-1-1",
+        "n": 4,
+        "win": 1,
+        "top3": 3,
+        "top3_rate": 75.0,
+        "win_roi": 415.0,
+        "place_roi": 265.0
+      },
+      {
+        "section": "⑨ 斤量（斤量帯 × 牡馬牝馬 × 前走比増減）",
+        "label": "セ",
+        "record": "2-0-1-14",
+        "n": 17,
+        "win": 2,
+        "top3": 3,
+        "top3_rate": 17.6,
+        "win_roi": 132.9,
+        "place_roi": 252.9
+      }
+    ],
+    "fade": [
+      {
+        "section": "⑦ 脚質別推移（前々走 → 前走）",
+        "label": "追→追",
+        "record": "0-0-0-18",
+        "n": 18,
+        "win": 0,
+        "top3": 0,
+        "top3_rate": 0.0,
+        "win_roi": 0.0,
+        "place_roi": 0.0
+      },
+      {
+        "section": "血統：母父 (bms)",
+        "label": "ディープインパクト",
+        "record": "0-0-0-11",
+        "n": 11,
+        "win": 0,
+        "top3": 0,
+        "top3_rate": 0.0,
+        "win_roi": 0.0,
+        "place_roi": 0.0
+      },
+      {
+        "section": "⑥ 人気帯 × 馬齢（クロス）",
+        "label": "10人気~ × 5歳",
+        "record": "0-1-0-19",
+        "n": 20,
+        "win": 0,
+        "top3": 1,
+        "top3_rate": 5.0,
+        "win_roi": 0.0,
+        "place_roi": 26.0
+      }
+    ]
+  },
+  "sections": {
+    "1_category_stress": {
+      "title": "① カテゴリー＆ストレス（前走格 × 前走着順）",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "条件/他 × 7着~",
+          "record": "0-0-1-8",
+          "n": 9,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 11.1,
+          "win_roi": 0.0,
+          "place_roi": 400.0
+        },
+        {
+          "label": "G3 × 4-6着",
+          "record": "2-0-0-3",
+          "n": 5,
+          "win": 2,
+          "top3": 2,
+          "top3_rate": 40.0,
+          "win_roi": 528.0,
+          "place_roi": 156.0
+        },
+        {
+          "label": "条件/他 × 1-3着",
+          "record": "0-1-2-8",
+          "n": 11,
+          "win": 0,
+          "top3": 3,
+          "top3_rate": 27.3,
+          "win_roi": 0.0,
+          "place_roi": 107.3
+        },
+        {
+          "label": "OP/L × 4-6着",
+          "record": "0-0-1-8",
+          "n": 9,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 11.1,
+          "win_roi": 0.0,
+          "place_roi": 98.9
+        },
+        {
+          "label": "G2 × 4-6着",
+          "record": "1-1-1-7",
+          "n": 10,
+          "win": 1,
+          "top3": 3,
+          "top3_rate": 30.0,
+          "win_roi": 78.0,
+          "place_roi": 98.0
+        },
+        {
+          "label": "G2 × 1-3着",
+          "record": "2-0-3-4",
+          "n": 9,
+          "win": 2,
+          "top3": 5,
+          "top3_rate": 55.6,
+          "win_roi": 93.3,
+          "place_roi": 90.0
+        },
+        {
+          "label": "OP/L × 1-3着",
+          "record": "3-5-0-31",
+          "n": 39,
+          "win": 3,
+          "top3": 8,
+          "top3_rate": 20.5,
+          "win_roi": 64.4,
+          "place_roi": 57.4
+        },
+        {
+          "label": "G2 × 7着~",
+          "record": "1-0-1-16",
+          "n": 18,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 11.1,
+          "win_roi": 92.2,
+          "place_roi": 56.1
+        },
+        {
+          "label": "G1 × 7着~",
+          "record": "0-1-1-11",
+          "n": 13,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 15.4,
+          "win_roi": 0.0,
+          "place_roi": 55.4
+        },
+        {
+          "label": "条件/他 × 4-6着",
+          "record": "0-1-0-8",
+          "n": 9,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 11.1,
+          "win_roi": 0.0,
+          "place_roi": 46.7
+        },
+        {
+          "label": "G3 × 7着~",
+          "record": "0-1-0-9",
+          "n": 10,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 10.0,
+          "win_roi": 0.0,
+          "place_roi": 38.0
+        },
+        {
+          "label": "G3 × 1-3着",
+          "record": "1-0-0-3",
+          "n": 4,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 25.0,
+          "win_roi": 115.0,
+          "place_roi": 37.5
+        }
+      ]
+    },
+    "2_distance_konkan": {
+      "title": "② 距離適性＆根幹・非根幹（延長 / 同距離 / 短縮）",
+      "status": "ok",
+      "note": "対象距離 0m（根幹）｜laps_json から前走距離を復元",
+      "rows": []
+    },
+    "3_lap_profile": {
+      "title": "③ ラップ適性（5F＋3F二段判定）",
+      "status": "ok",
+      "summary": {
+        "wave": "後傾瞬発型",
+        "front_5f": 60.85,
+        "back_5f": 59.22,
+        "diff_5f": -1.63,
+        "front_3f": 36.22,
+        "back_3f": 34.59,
+        "diff_3f": -1.63
+      },
+      "rows": []
+    },
+    "4_experience_link": {
+      "title": "④ 経験リンク（個別重賞の連対実績 ＋ 同競馬場連対）",
+      "status": "ok",
+      "note": "該当する個別重賞リンクがない場合は『特筆リンクなし』",
+      "linked_races": [
+        {
+          "label": "京都新聞杯(G2) 連対経験",
+          "record": "0-0-2-2",
+          "n": 4,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 1000.0
+        },
+        {
+          "label": "福島記念(G3) 連対経験",
+          "record": "0-0-1-3",
+          "n": 4,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 25.0,
+          "win_roi": 0.0,
+          "place_roi": 100.0
+        },
+        {
+          "label": "ダイヤモンドステークス(G3) 連対経験",
+          "record": "2-0-0-7",
+          "n": 9,
+          "win": 2,
+          "top3": 2,
+          "top3_rate": 22.2,
+          "win_roi": 263.3,
+          "place_roi": 76.7
+        },
+        {
+          "label": "日経賞(G2) 連対経験",
+          "record": "2-0-1-4",
+          "n": 7,
+          "win": 2,
+          "top3": 3,
+          "top3_rate": 42.9,
+          "win_roi": 120.0,
+          "place_roi": 72.9
+        },
+        {
+          "label": "七夕賞(G3) 連対経験",
+          "record": "1-0-0-3",
+          "n": 4,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 25.0,
+          "win_roi": 195.0,
+          "place_roi": 55.0
+        },
+        {
+          "label": "チャレンジカップ(G3) 連対経験",
+          "record": "1-0-0-3",
+          "n": 4,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 25.0,
+          "win_roi": 195.0,
+          "place_roi": 55.0
+        }
+      ],
+      "rows": [
+        {
+          "label": "なし",
+          "record": "3-2-2-50",
+          "n": 57,
+          "win": 3,
+          "top3": 7,
+          "top3_rate": 12.3,
+          "win_roi": 42.1,
+          "place_roi": 97.9
+        },
+        {
+          "label": "あり",
+          "record": "7-8-8-80",
+          "n": 103,
+          "win": 7,
+          "top3": 23,
+          "top3_rate": 22.3,
+          "win_roi": 63.0,
+          "place_roi": 73.6
+        }
+      ]
+    },
+    "5_waku_style": {
+      "title": "⑤ 枠順 × 脚質 × バイアス",
+      "status": "ok",
+      "note": "単体脚質（4角位置）を表示中 ※過去10年の枠番・馬番はDuckDB未収録のため取込待ち",
+      "rows": [
+        {
+          "label": "先",
+          "record": "4-4-3-29",
+          "n": 40,
+          "win": 4,
+          "top3": 11,
+          "top3_rate": 27.5,
+          "win_roi": 73.5,
+          "place_roi": 184.5
+        },
+        {
+          "label": "逃",
+          "record": "0-1-1-8",
+          "n": 10,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 20.0,
+          "win_roi": 0.0,
+          "place_roi": 82.0
+        },
+        {
+          "label": "差",
+          "record": "1-5-5-34",
+          "n": 45,
+          "win": 1,
+          "top3": 11,
+          "top3_rate": 24.4,
+          "win_roi": 39.3,
+          "place_roi": 76.2
+        },
+        {
+          "label": "追",
+          "record": "5-0-1-59",
+          "n": 65,
+          "win": 5,
+          "top3": 6,
+          "top3_rate": 9.2,
+          "win_roi": 64.3,
+          "place_roi": 23.5
+        }
+      ]
+    },
+    "6_pop_age": {
+      "title": "⑥ 人気帯 × 馬齢（クロス）",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "7-9人気 × 6歳+",
+          "record": "1-0-2-7",
+          "n": 10,
+          "win": 1,
+          "top3": 3,
+          "top3_rate": 30.0,
+          "win_roi": 191.0,
+          "place_roi": 149.0
+        },
+        {
+          "label": "7-9人気 × 5歳",
+          "record": "1-0-2-7",
+          "n": 10,
+          "win": 1,
+          "top3": 3,
+          "top3_rate": 30.0,
+          "win_roi": 177.0,
+          "place_roi": 140.0
+        },
+        {
+          "label": "1-3人気 × 6歳+",
+          "record": "2-1-2-3",
+          "n": 8,
+          "win": 2,
+          "top3": 5,
+          "top3_rate": 62.5,
+          "win_roi": 152.5,
+          "place_roi": 113.8
+        },
+        {
+          "label": "10人気~ × 6歳+",
+          "record": "0-1-2-44",
+          "n": 47,
+          "win": 0,
+          "top3": 3,
+          "top3_rate": 6.4,
+          "win_roi": 0.0,
+          "place_roi": 106.4
+        },
+        {
+          "label": "4-6人気 × 6歳+",
+          "record": "1-2-0-6",
+          "n": 9,
+          "win": 1,
+          "top3": 3,
+          "top3_rate": 33.3,
+          "win_roi": 86.7,
+          "place_roi": 94.4
+        },
+        {
+          "label": "1-3人気 × 4歳",
+          "record": "3-2-2-10",
+          "n": 17,
+          "win": 3,
+          "top3": 7,
+          "top3_rate": 41.2,
+          "win_roi": 70.6,
+          "place_roi": 67.1
+        },
+        {
+          "label": "4-6人気 × 4歳",
+          "record": "0-2-0-10",
+          "n": 12,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 16.7,
+          "win_roi": 0.0,
+          "place_roi": 63.3
+        },
+        {
+          "label": "7-9人気 × 4歳",
+          "record": "1-0-0-8",
+          "n": 9,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 11.1,
+          "win_roi": 184.4,
+          "place_roi": 56.7
+        },
+        {
+          "label": "4-6人気 × 5歳",
+          "record": "0-1-0-8",
+          "n": 9,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 11.1,
+          "win_roi": 0.0,
+          "place_roi": 46.7
+        },
+        {
+          "label": "1-3人気 × 5歳",
+          "record": "1-0-0-4",
+          "n": 5,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 20.0,
+          "win_roi": 70.0,
+          "place_roi": 32.0
+        },
+        {
+          "label": "10人気~ × 5歳",
+          "record": "0-1-0-19",
+          "n": 20,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 5.0,
+          "win_roi": 0.0,
+          "place_roi": 26.0
+        },
+        {
+          "label": "10人気~ × 4歳",
+          "record": "0-0-0-4",
+          "n": 4,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0
+        }
+      ]
+    },
+    "7_style_transition": {
+      "title": "⑦ 脚質別推移（前々走 → 前走）",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "追→差",
+          "record": "0-1-2-13",
+          "n": 16,
+          "win": 0,
+          "top3": 3,
+          "top3_rate": 18.8,
+          "win_roi": 0.0,
+          "place_roi": 265.6
+        },
+        {
+          "label": "先→先",
+          "record": "1-1-2-10",
+          "n": 14,
+          "win": 1,
+          "top3": 4,
+          "top3_rate": 28.6,
+          "win_roi": 29.3,
+          "place_roi": 126.4
+        },
+        {
+          "label": "先→追",
+          "record": "1-1-0-6",
+          "n": 8,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 25.0,
+          "win_roi": 207.5,
+          "place_roi": 103.8
+        },
+        {
+          "label": "差→先",
+          "record": "2-3-0-16",
+          "n": 21,
+          "win": 2,
+          "top3": 5,
+          "top3_rate": 23.8,
+          "win_roi": 60.5,
+          "place_roi": 77.6
+        },
+        {
+          "label": "先→差",
+          "record": "1-1-3-15",
+          "n": 20,
+          "win": 1,
+          "top3": 5,
+          "top3_rate": 25.0,
+          "win_roi": 23.0,
+          "place_roi": 76.5
+        },
+        {
+          "label": "差→追",
+          "record": "1-0-1-12",
+          "n": 14,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 14.3,
+          "win_roi": 136.4,
+          "place_roi": 74.3
+        },
+        {
+          "label": "差→差",
+          "record": "2-3-1-22",
+          "n": 28,
+          "win": 2,
+          "top3": 6,
+          "top3_rate": 21.4,
+          "win_roi": 38.6,
+          "place_roi": 45.7
+        },
+        {
+          "label": "追→先",
+          "record": "0-0-1-7",
+          "n": 8,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 12.5,
+          "win_roi": 0.0,
+          "place_roi": 21.2
+        },
+        {
+          "label": "追→追",
+          "record": "0-0-0-18",
+          "n": 18,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0
+        }
+      ]
+    },
+    "8_rote_p1": {
+      "title": "⑧-1 ローテ：前走レース名（勝利数上位5 / 下位5隠し）",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "日経賞",
+          "record": "4-0-2-14",
+          "n": 20,
+          "win": 4,
+          "top3": 6,
+          "top3_rate": 30.0,
+          "win_roi": 164.0,
+          "place_roi": 87.0
+        },
+        {
+          "label": "ダイヤモンドステークス",
+          "record": "2-0-0-5",
+          "n": 7,
+          "win": 2,
+          "top3": 2,
+          "top3_rate": 28.6,
+          "win_roi": 338.6,
+          "place_roi": 98.6
+        },
+        {
+          "label": "大阪―ハンブルクカップ",
+          "record": "1-2-0-9",
+          "n": 12,
+          "win": 1,
+          "top3": 3,
+          "top3_rate": 25.0,
+          "win_roi": 27.5,
+          "place_roi": 40.8
+        },
+        {
+          "label": "新潟大賞典",
+          "record": "1-0-0-7",
+          "n": 8,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 12.5,
+          "win_roi": 91.2,
+          "place_roi": 30.0
+        },
+        {
+          "label": "湾岸ステークス",
+          "record": "1-0-0-2",
+          "n": 3,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 33.3,
+          "win_roi": 136.7,
+          "place_roi": 66.7
+        }
+      ],
+      "hidden_rows": [
+        {
+          "label": "烏丸ステークス",
+          "record": "0-0-0-6",
+          "n": 6,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0
+        },
+        {
+          "label": "六社ステークス",
+          "record": "0-0-0-4",
+          "n": 4,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0
+        },
+        {
+          "label": "御堂筋ステークス",
+          "record": "0-0-0-4",
+          "n": 4,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0
+        },
+        {
+          "label": "サンシャインステークス",
+          "record": "0-0-0-3",
+          "n": 3,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0
+        },
+        {
+          "label": "京都記念",
+          "record": "0-0-0-3",
+          "n": 3,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0
+        }
+      ]
+    },
+    "8_rote_p2": {
+      "title": "⑧-2 ローテ：前々走レース名（勝利数上位5 / 下位5隠し）",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "日経賞",
+          "record": "1-2-1-12",
+          "n": 16,
+          "win": 1,
+          "top3": 4,
+          "top3_rate": 25.0,
+          "win_roi": 45.6,
+          "place_roi": 92.5
+        },
+        {
+          "label": "アメリカジョッキークラブカップ",
+          "record": "1-0-1-6",
+          "n": 8,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 25.0,
+          "win_roi": 61.3,
+          "place_roi": 43.8
+        },
+        {
+          "label": "アルゼンチン共和国杯",
+          "record": "1-0-0-4",
+          "n": 5,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 20.0,
+          "win_roi": 156.0,
+          "place_roi": 44.0
+        },
+        {
+          "label": "ジャパンカップ",
+          "record": "1-0-0-3",
+          "n": 4,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 25.0,
+          "win_roi": 477.5,
+          "place_roi": 135.0
+        },
+        {
+          "label": "湾岸ステークス",
+          "record": "1-0-0-3",
+          "n": 4,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 25.0,
+          "win_roi": 415.0,
+          "place_roi": 127.5
+        }
+      ],
+      "hidden_rows": [
+        {
+          "label": "日経新春杯",
+          "record": "0-0-0-6",
+          "n": 6,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0
+        },
+        {
+          "label": "阪神大賞典",
+          "record": "0-0-0-5",
+          "n": 5,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0
+        },
+        {
+          "label": "御堂筋ステークス",
+          "record": "0-0-0-4",
+          "n": 4,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0
+        },
+        {
+          "label": "スポーツニッポン賞ステイヤーズステークス",
+          "record": "0-0-0-3",
+          "n": 3,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0
+        },
+        {
+          "label": "松籟ステークス",
+          "record": "0-0-0-3",
+          "n": 3,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0
+        }
+      ]
+    },
+    "8_rote_cross": {
+      "title": "⑧-3 ローテ：前々走 × 前走クロス（勝利数上位5 / 下位5隠し）",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "アメリカジョッキークラブカップ → 日経賞",
+          "record": "1-0-1-4",
+          "n": 6,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 33.3,
+          "win_roi": 81.7,
+          "place_roi": 58.3
+        },
+        {
+          "label": "日経賞 → 新潟大賞典",
+          "record": "1-0-0-2",
+          "n": 3,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 33.3,
+          "win_roi": 243.3,
+          "place_roi": 80.0
+        },
+        {
+          "label": "アルゼンチン共和国杯 → 日経賞",
+          "record": "1-0-0-1",
+          "n": 2,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 390.0,
+          "place_roi": 110.0
+        },
+        {
+          "label": "ジャパンカップ → ダイヤモンドステークス",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 1910.0,
+          "place_roi": 540.0
+        },
+        {
+          "label": "ジャパンカップ２０２３年ロンジンワールドベストレース受賞記念 → 日経賞",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 350.0,
+          "place_roi": 160.0
+        }
+      ],
+      "hidden_rows": [
+        {
+          "label": "ダイヤモンドステークス → メトロポリタンステークス",
+          "record": "0-0-0-5",
+          "n": 5,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0
+        },
+        {
+          "label": "ダイヤモンドステークス → 大阪―ハンブルクカップ",
+          "record": "0-0-0-4",
+          "n": 4,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0
+        },
+        {
+          "label": "阪神大賞典 → 天皇賞（春）",
+          "record": "0-0-0-4",
+          "n": 4,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0
+        },
+        {
+          "label": "御堂筋ステークス → メトロポリタンステークス",
+          "record": "0-0-0-3",
+          "n": 3,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0
+        },
+        {
+          "label": "アルゼンチン共和国杯 → ダイヤモンドステークス",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0
+        }
+      ]
+    },
+    "9_kinryo_sex": {
+      "title": "⑨ 斤量（斤量帯 × 牡馬牝馬 × 前走比増減）",
+      "status": "ok",
+      "note": "性別（牡/牝/セ）を表示中 ※過去10年の斤量データはDuckDB未収録のため取込待ち",
+      "rows": [
+        {
+          "label": "セ",
+          "record": "2-0-1-14",
+          "n": 17,
+          "win": 2,
+          "top3": 3,
+          "top3_rate": 17.6,
+          "win_roi": 132.9,
+          "place_roi": 252.9
+        },
+        {
+          "label": "牝",
+          "record": "1-1-2-6",
+          "n": 10,
+          "win": 1,
+          "top3": 4,
+          "top3_rate": 40.0,
+          "win_roi": 166.0,
+          "place_roi": 156.0
+        },
+        {
+          "label": "牡",
+          "record": "7-9-7-110",
+          "n": 133,
+          "win": 7,
+          "top3": 23,
+          "top3_rate": 17.3,
+          "win_roi": 37.4,
+          "place_roi": 54.9
+        }
+      ]
+    },
+    "10_age_sex": {
+      "title": "⑩ 馬齢 × 牡馬牝馬（クロス）",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "6歳+ × セ",
+          "record": "1-0-1-9",
+          "n": 11,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 18.2,
+          "win_roi": 173.6,
+          "place_roi": 376.4
+        },
+        {
+          "label": "4歳 × 牝",
+          "record": "1-1-1-1",
+          "n": 4,
+          "win": 1,
+          "top3": 3,
+          "top3_rate": 75.0,
+          "win_roi": 415.0,
+          "place_roi": 265.0
+        },
+        {
+          "label": "5歳 × 牝",
+          "record": "0-0-1-2",
+          "n": 3,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 33.3,
+          "win_roi": 0.0,
+          "place_roi": 166.7
+        },
+        {
+          "label": "6歳+ × 牡",
+          "record": "3-4-5-48",
+          "n": 60,
+          "win": 3,
+          "top3": 12,
+          "top3_rate": 20.0,
+          "win_roi": 33.3,
+          "place_roi": 68.5
+        },
+        {
+          "label": "5歳 × 牡",
+          "record": "1-2-1-31",
+          "n": 35,
+          "win": 1,
+          "top3": 4,
+          "top3_rate": 11.4,
+          "win_roi": 50.6,
+          "place_roi": 52.6
+        },
+        {
+          "label": "4歳 × 牡",
+          "record": "3-3-1-31",
+          "n": 38,
+          "win": 3,
+          "top3": 7,
+          "top3_rate": 18.4,
+          "win_roi": 31.6,
+          "place_roi": 35.5
+        },
+        {
+          "label": "5歳 × セ",
+          "record": "1-0-0-5",
+          "n": 6,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 16.7,
+          "win_roi": 58.3,
+          "place_roi": 26.7
+        },
+        {
+          "label": "6歳+ × 牝",
+          "record": "0-0-0-3",
+          "n": 3,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0
+        }
+      ]
+    },
+    "pedigree_sire": {
+      "title": "血統：父 (sire)",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "ハーツクライ",
+          "record": "1-0-1-17",
+          "n": 19,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 10.5,
+          "win_roi": 100.5,
+          "place_roi": 217.9
+        },
+        {
+          "label": "ステイゴールド",
+          "record": "1-0-2-2",
+          "n": 5,
+          "win": 1,
+          "top3": 3,
+          "top3_rate": 60.0,
+          "win_roi": 146.0,
+          "place_roi": 162.0
+        },
+        {
+          "label": "スクリーンヒーロー",
+          "record": "0-1-1-4",
+          "n": 6,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 33.3,
+          "win_roi": 0.0,
+          "place_roi": 135.0
+        },
+        {
+          "label": "ディープインパクト",
+          "record": "0-4-3-17",
+          "n": 24,
+          "win": 0,
+          "top3": 7,
+          "top3_rate": 29.2,
+          "win_roi": 0.0,
+          "place_roi": 130.8
+        },
+        {
+          "label": "ゴールドシップ",
+          "record": "1-0-1-6",
+          "n": 8,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 25.0,
+          "win_roi": 207.5,
+          "place_roi": 126.2
+        },
+        {
+          "label": "ロードカナロア",
+          "record": "1-0-1-3",
+          "n": 5,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 40.0,
+          "win_roi": 82.0,
+          "place_roi": 70.0
+        },
+        {
+          "label": "キングカメハメハ",
+          "record": "3-1-0-9",
+          "n": 13,
+          "win": 3,
+          "top3": 4,
+          "top3_rate": 30.8,
+          "win_roi": 124.6,
+          "place_roi": 60.0
+        },
+        {
+          "label": "ルーラーシップ",
+          "record": "0-1-0-8",
+          "n": 9,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 11.1,
+          "win_roi": 0.0,
+          "place_roi": 42.2
+        }
+      ]
+    },
+    "pedigree_bms": {
+      "title": "血統：母父 (bms)",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "サンデーサイレンス",
+          "record": "2-5-6-47",
+          "n": 60,
+          "win": 2,
+          "top3": 13,
+          "top3_rate": 21.7,
+          "win_roi": 44.0,
+          "place_roi": 137.3
+        },
+        {
+          "label": "グラスワンダー",
+          "record": "0-1-1-4",
+          "n": 6,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 33.3,
+          "win_roi": 0.0,
+          "place_roi": 135.0
+        },
+        {
+          "label": "ステイゴールド",
+          "record": "1-0-1-14",
+          "n": 16,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 12.5,
+          "win_roi": 103.8,
+          "place_roi": 63.1
+        },
+        {
+          "label": "Kingmambo",
+          "record": "3-1-0-9",
+          "n": 13,
+          "win": 3,
+          "top3": 4,
+          "top3_rate": 30.8,
+          "win_roi": 124.6,
+          "place_roi": 60.0
+        },
+        {
+          "label": "キングカメハメハ",
+          "record": "1-1-1-13",
+          "n": 16,
+          "win": 1,
+          "top3": 3,
+          "top3_rate": 18.8,
+          "win_roi": 25.6,
+          "place_roi": 45.6
+        },
+        {
+          "label": "Dansili",
+          "record": "0-0-0-5",
+          "n": 5,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0
+        },
+        {
+          "label": "ディープインパクト",
+          "record": "0-0-0-11",
+          "n": 11,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0
+        }
+      ]
+    }
+  }
+}
