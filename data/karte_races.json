@@ -1,1 +1,443 @@
-[]
+[
+  {
+    "id": "202612270611",
+    "date": "2026-12-27",
+    "course": "Nakayama",
+    "race_num": 11,
+    "name": "有馬記念",
+    "surface": "Turf",
+    "distance": 2500
+  },
+  {
+    "id": "202612260911",
+    "date": "2026-12-26",
+    "course": "Hanshin",
+    "race_num": 11,
+    "name": "阪神カップ",
+    "surface": "Turf",
+    "distance": 1400
+  },
+  {
+    "id": "202612260611",
+    "date": "2026-12-26",
+    "course": "Nakayama",
+    "race_num": 11,
+    "name": "ホープフルステークス",
+    "surface": "Turf",
+    "distance": 2000
+  },
+  {
+    "id": "202612200911",
+    "date": "2026-12-20",
+    "course": "Hanshin",
+    "race_num": 11,
+    "name": "朝日杯フューチュリティステークス",
+    "surface": "Turf",
+    "distance": 1600
+  },
+  {
+    "id": "202612190611",
+    "date": "2026-12-19",
+    "course": "Nakayama",
+    "race_num": 11,
+    "name": "ターコイズステークス",
+    "surface": "Turf",
+    "distance": 1600
+  },
+  {
+    "id": "202612130911",
+    "date": "2026-12-13",
+    "course": "Hanshin",
+    "race_num": 11,
+    "name": "阪神ジュベナイルフィリーズ",
+    "surface": "Turf",
+    "distance": 1600
+  },
+  {
+    "id": "202612130611",
+    "date": "2026-12-13",
+    "course": "Nakayama",
+    "race_num": 11,
+    "name": "カペラステークス",
+    "surface": "Dirt",
+    "distance": 1200
+  },
+  {
+    "id": "202612120909",
+    "date": "2026-12-12",
+    "course": "Hanshin",
+    "race_num": 9,
+    "name": "エリカ賞",
+    "surface": "Turf",
+    "distance": 2000
+  },
+  {
+    "id": "202612120711",
+    "date": "2026-12-12",
+    "course": "Chukyo",
+    "race_num": 11,
+    "name": "中日新聞杯",
+    "surface": "Turf",
+    "distance": 2000
+  },
+  {
+    "id": "202612120708",
+    "date": "2026-12-12",
+    "course": "Chukyo",
+    "race_num": 8,
+    "name": "つわぶき賞",
+    "surface": "Turf",
+    "distance": 1400
+  },
+  {
+    "id": "202612120609",
+    "date": "2026-12-12",
+    "course": "Nakayama",
+    "race_num": 9,
+    "name": "黒松賞",
+    "surface": "Turf",
+    "distance": 1200
+  },
+  {
+    "id": "202612060711",
+    "date": "2026-12-06",
+    "course": "Chukyo",
+    "race_num": 11,
+    "name": "チャンピオンズカップ",
+    "surface": "Dirt",
+    "distance": 1800
+  },
+  {
+    "id": "202612050911",
+    "date": "2026-12-05",
+    "course": "Hanshin",
+    "race_num": 11,
+    "name": "鳴尾記念",
+    "surface": "Turf",
+    "distance": 1800
+  },
+  {
+    "id": "202612050908",
+    "date": "2026-12-05",
+    "course": "Hanshin",
+    "race_num": 8,
+    "name": "さざんか賞",
+    "surface": "Turf",
+    "distance": 1200
+  },
+  {
+    "id": "202612050710",
+    "date": "2026-12-05",
+    "course": "Chukyo",
+    "race_num": 10,
+    "name": "中京日経賞",
+    "surface": "Dirt",
+    "distance": 1800
+  },
+  {
+    "id": "202612050709",
+    "date": "2026-12-05",
+    "course": "Chukyo",
+    "race_num": 9,
+    "name": "こうやまき賞",
+    "surface": "Turf",
+    "distance": 1600
+  },
+  {
+    "id": "202612050611",
+    "date": "2026-12-05",
+    "course": "Nakayama",
+    "race_num": 11,
+    "name": "スポーツニッポン賞ステイヤーズステークス",
+    "surface": "Dirt",
+    "distance": 3600
+  },
+  {
+    "id": "202612050609",
+    "date": "2026-12-05",
+    "course": "Nakayama",
+    "race_num": 9,
+    "name": "葉牡丹賞",
+    "surface": "Turf",
+    "distance": 2000
+  },
+  {
+    "id": "202611300509",
+    "date": "2026-11-30",
+    "course": "Tokyo",
+    "race_num": 9,
+    "name": "ベゴニア賞",
+    "surface": "Turf",
+    "distance": 1600
+  },
+  {
+    "id": "202611290812",
+    "date": "2026-11-29",
+    "course": "Kyoto",
+    "race_num": 12,
+    "name": "京阪杯",
+    "surface": "Turf",
+    "distance": 1200
+  },
+  {
+    "id": "202611290809",
+    "date": "2026-11-29",
+    "course": "Kyoto",
+    "race_num": 9,
+    "name": "白菊賞",
+    "surface": "Turf",
+    "distance": 1600
+  },
+  {
+    "id": "202611290512",
+    "date": "2026-11-29",
+    "course": "Tokyo",
+    "race_num": 12,
+    "name": "ジャパンカップ",
+    "surface": "Turf",
+    "distance": 2400
+  },
+  {
+    "id": "202611290510",
+    "date": "2026-11-29",
+    "course": "Tokyo",
+    "race_num": 10,
+    "name": "アプローズ賞",
+    "surface": "Dirt",
+    "distance": 1400
+  },
+  {
+    "id": "202611290508",
+    "date": "2026-11-29",
+    "course": "Tokyo",
+    "race_num": 8,
+    "name": "オリエンタル賞",
+    "surface": "Turf",
+    "distance": 2000
+  },
+  {
+    "id": "202611280811",
+    "date": "2026-11-28",
+    "course": "Kyoto",
+    "race_num": 11,
+    "name": "ラジオＮＩＫＫＥＩ杯京都２歳ステークス",
+    "surface": "Turf",
+    "distance": 2000
+  },
+  {
+    "id": "202611280509",
+    "date": "2026-11-28",
+    "course": "Tokyo",
+    "race_num": 9,
+    "name": "セレブレイション賞",
+    "surface": "Dirt",
+    "distance": 2100
+  },
+  {
+    "id": "202611254810",
+    "date": "2026-11-25",
+    "course": "48",
+    "race_num": 10,
+    "name": "名古屋ＣＣディアナ賞（中央交流）",
+    "surface": "Dirt",
+    "distance": 1500
+  },
+  {
+    "id": "202611254211",
+    "date": "2026-11-25",
+    "course": "42",
+    "race_num": 11,
+    "name": "浦和記念（中央交流） Ｊｐｎ２",
+    "surface": "Dirt",
+    "distance": 2000
+  },
+  {
+    "id": "202611230511",
+    "date": "2026-11-23",
+    "course": "Tokyo",
+    "race_num": 11,
+    "name": "東京スポーツ杯２歳ステークス",
+    "surface": "Turf",
+    "distance": 1800
+  },
+  {
+    "id": "202611230510",
+    "date": "2026-11-23",
+    "course": "Tokyo",
+    "race_num": 10,
+    "name": "レジェンドトレーナーカップ",
+    "surface": "Dirt",
+    "distance": 2100
+  },
+  {
+    "id": "202611230509",
+    "date": "2026-11-23",
+    "course": "Tokyo",
+    "race_num": 9,
+    "name": "レジェンドジョッキーカップ",
+    "surface": "Turf",
+    "distance": 2400
+  },
+  {
+    "id": "202611220811",
+    "date": "2026-11-22",
+    "course": "Kyoto",
+    "race_num": 11,
+    "name": "マイルチャンピオンシップ",
+    "surface": "Turf",
+    "distance": 1600
+  },
+  {
+    "id": "202611220509",
+    "date": "2026-11-22",
+    "course": "Tokyo",
+    "race_num": 9,
+    "name": "赤松賞",
+    "surface": "Turf",
+    "distance": 1600
+  },
+  {
+    "id": "202611210809",
+    "date": "2026-11-21",
+    "course": "Kyoto",
+    "race_num": 9,
+    "name": "秋明菊賞",
+    "surface": "Turf",
+    "distance": 1400
+  },
+  {
+    "id": "202611210311",
+    "date": "2026-11-21",
+    "course": "Fukushima",
+    "race_num": 11,
+    "name": "福島記念",
+    "surface": "Turf",
+    "distance": 2000
+  },
+  {
+    "id": "202611210310",
+    "date": "2026-11-21",
+    "course": "Fukushima",
+    "race_num": 10,
+    "name": "福島放送賞",
+    "surface": "Dirt",
+    "distance": 1150
+  },
+  {
+    "id": "202611150812",
+    "date": "2026-11-15",
+    "course": "Kyoto",
+    "race_num": 12,
+    "name": "ドンカスターカップ",
+    "surface": "Turf",
+    "distance": 1800
+  },
+  {
+    "id": "202611150811",
+    "date": "2026-11-15",
+    "course": "Kyoto",
+    "race_num": 11,
+    "name": "エリザベス女王杯",
+    "surface": "Turf",
+    "distance": 2200
+  },
+  {
+    "id": "202611150809",
+    "date": "2026-11-15",
+    "course": "Kyoto",
+    "race_num": 9,
+    "name": "黄菊賞",
+    "surface": "Turf",
+    "distance": 2000
+  },
+  {
+    "id": "202611150511",
+    "date": "2026-11-15",
+    "course": "Tokyo",
+    "race_num": 11,
+    "name": "オーロカップ",
+    "surface": "Turf",
+    "distance": 1400
+  },
+  {
+    "id": "202611150311",
+    "date": "2026-11-15",
+    "course": "Fukushima",
+    "race_num": 11,
+    "name": "福島民友カップ",
+    "surface": "Dirt",
+    "distance": 1700
+  },
+  {
+    "id": "202611140811",
+    "date": "2026-11-14",
+    "course": "Kyoto",
+    "race_num": 11,
+    "name": "デイリー杯２歳ステークス",
+    "surface": "Turf",
+    "distance": 1600
+  },
+  {
+    "id": "202611140511",
+    "date": "2026-11-14",
+    "course": "Tokyo",
+    "race_num": 11,
+    "name": "武蔵野ステークス",
+    "surface": "Dirt",
+    "distance": 1600
+  },
+  {
+    "id": "202611140311",
+    "date": "2026-11-14",
+    "course": "Fukushima",
+    "race_num": 11,
+    "name": "フルーツラインカップ",
+    "surface": "Dirt",
+    "distance": 1150
+  },
+  {
+    "id": "202611114805",
+    "date": "2026-11-11",
+    "course": "48",
+    "race_num": 5,
+    "name": "名古屋ＣｈＣコメット賞（中央交流）",
+    "surface": "Dirt",
+    "distance": 1500
+  },
+  {
+    "id": "202611104602",
+    "date": "2026-11-10",
+    "course": "46",
+    "race_num": 2,
+    "name": "加賀粟津賞（中央交流）",
+    "surface": "Dirt",
+    "distance": 1500
+  },
+  {
+    "id": "202611080811",
+    "date": "2026-11-08",
+    "course": "Kyoto",
+    "race_num": 11,
+    "name": "みやこステークス",
+    "surface": "Dirt",
+    "distance": 1800
+  },
+  {
+    "id": "202611080511",
+    "date": "2026-11-08",
+    "course": "Tokyo",
+    "race_num": 11,
+    "name": "アルゼンチン共和国杯",
+    "surface": "Turf",
+    "distance": 2500
+  },
+  {
+    "id": "202611070511",
+    "date": "2026-11-07",
+    "course": "Tokyo",
+    "race_num": 11,
+    "name": "京王杯２歳ステークス",
+    "surface": "Turf",
+    "distance": 1400
+  }
+]
