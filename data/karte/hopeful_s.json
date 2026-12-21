@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2016〜2025",
-  "updated_at": "2026-12-21 22:37",
+  "updated_at": "2026-12-21 22:41",
   "highlights": {
     "buy": [
       {
@@ -53,19 +53,19 @@
         "place_roi": 235.0
       },
       {
-        "section": "① カテゴリー＆ストレス（前走格 × 前走着順）",
-        "label": "OP/L × 7着~",
-        "record": "0-0-1-5",
-        "n": 6,
+        "section": "② 距離適性＆根幹・非根幹（延長 / 同距離 / 短縮）",
+        "label": "延長(400m~)",
+        "record": "0-1-1-5",
+        "n": 7,
         "win": 0,
-        "top3": 1,
-        "top3_rate": 16.7,
+        "top3": 2,
+        "top3_rate": 28.6,
         "win_roi": 0.0,
-        "place_roi": 225.0
+        "place_roi": 225.7
       },
       {
-        "section": "血統：父 (sire)",
-        "label": "キズナ",
+        "section": "① カテゴリー＆ストレス（前走格 × 前走着順）",
+        "label": "OP/L × 7着~",
         "record": "0-0-1-5",
         "n": 6,
         "win": 0,
@@ -213,8 +213,39 @@
     "2_distance_konkan": {
       "title": "② 距離適性＆根幹・非根幹（延長 / 同距離 / 短縮）",
       "status": "ok",
-      "note": "対象距離 2000m（根幹）",
-      "rows": []
+      "note": "対象距離 2000m（根幹）｜laps_json から前走距離を復元",
+      "rows": [
+        {
+          "label": "延長(400m~)",
+          "record": "0-1-1-5",
+          "n": 7,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 28.6,
+          "win_roi": 0.0,
+          "place_roi": 225.7
+        },
+        {
+          "label": "同距離",
+          "record": "3-7-6-72",
+          "n": 88,
+          "win": 3,
+          "top3": 16,
+          "top3_rate": 18.2,
+          "win_roi": 29.0,
+          "place_roi": 101.4
+        },
+        {
+          "label": "延長(100-300m)",
+          "record": "7-2-3-43",
+          "n": 55,
+          "win": 7,
+          "top3": 12,
+          "top3_rate": 21.8,
+          "win_roi": 190.0,
+          "place_roi": 52.0
+        }
+      ]
     },
     "3_lap_profile": {
       "title": "③ ラップ適性（5F＋3F二段判定）",
@@ -282,7 +313,7 @@
     "5_waku_style": {
       "title": "⑤ 枠順 × 脚質 × バイアス",
       "status": "ok",
-      "note": "枠番（JRA標準8枠を4区分）× 4角位置のクロス集計",
+      "note": "単体脚質（4角位置）を表示中 ※過去10年の枠番・馬番はDuckDB未収録のため取込待ち",
       "rows": [
         {
           "label": "逃",

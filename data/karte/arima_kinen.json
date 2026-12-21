@@ -5,7 +5,7 @@
   "is_non_konkan": true,
   "sample_races": 10,
   "years": "2016〜2025",
-  "updated_at": "2026-12-21 22:37",
+  "updated_at": "2026-12-21 22:41",
   "highlights": {
     "buy": [
       {
@@ -224,8 +224,39 @@
     "2_distance_konkan": {
       "title": "② 距離適性＆根幹・非根幹（延長 / 同距離 / 短縮）",
       "status": "ok",
-      "note": "対象距離 2500m（非根幹）",
-      "rows": []
+      "note": "対象距離 2500m（非根幹）｜laps_json から前走距離を復元",
+      "rows": [
+        {
+          "label": "短縮(400m~)",
+          "record": "2-2-2-18",
+          "n": 24,
+          "win": 2,
+          "top3": 6,
+          "top3_rate": 25.0,
+          "win_roi": 47.9,
+          "place_roi": 64.2
+        },
+        {
+          "label": "延長(100-300m)",
+          "record": "4-5-7-69",
+          "n": 85,
+          "win": 4,
+          "top3": 16,
+          "top3_rate": 18.8,
+          "win_roi": 29.1,
+          "place_roi": 61.1
+        },
+        {
+          "label": "延長(400m~)",
+          "record": "4-3-1-32",
+          "n": 40,
+          "win": 4,
+          "top3": 8,
+          "top3_rate": 20.0,
+          "win_roi": 26.8,
+          "place_roi": 40.8
+        }
+      ]
     },
     "3_lap_profile": {
       "title": "③ ラップ適性（5F＋3F二段判定）",
@@ -333,7 +364,7 @@
     "5_waku_style": {
       "title": "⑤ 枠順 × 脚質 × バイアス",
       "status": "ok",
-      "note": "枠番（JRA標準8枠を4区分）× 4角位置のクロス集計",
+      "note": "単体脚質（4角位置）を表示中 ※過去10年の枠番・馬番はDuckDB未収録のため取込待ち",
       "rows": [
         {
           "label": "先",
