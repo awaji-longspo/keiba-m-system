@@ -565,6 +565,11 @@
     "nige": [],
     "senko": [
       {
+        "horse_num": 2,
+        "horse_name": "サクシードシチー",
+        "bracket_num": 2
+      },
+      {
         "horse_num": 7,
         "horse_name": "ブレイヴモナーク",
         "bracket_num": 5
@@ -580,11 +585,6 @@
         "horse_num": 1,
         "horse_name": "カクシンゴールド",
         "bracket_num": 1
-      },
-      {
-        "horse_num": 2,
-        "horse_name": "サクシードシチー",
-        "bracket_num": 2
       },
       {
         "horse_num": 3,
@@ -644,7 +644,9 @@
       "horse_num": 2,
       "horse_name": "サクシードシチー",
       "type_label": "前に行く",
-      "score_delta": 3.5
+      "score_delta": 3.5,
+      "comment": "+3.5pt",
+      "reason": "+3.5pt"
     }
   ],
   "has_pick": false

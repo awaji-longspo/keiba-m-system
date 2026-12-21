@@ -600,19 +600,25 @@
       "horse_num": 2,
       "horse_name": "イチザハッピー",
       "type_label": "先行激化の逃げ馬",
-      "score_delta": -5.0
+      "score_delta": -5.0,
+      "comment": "-5pt",
+      "reason": "-5pt"
     },
     {
       "horse_num": 5,
       "horse_name": "スノーノート",
       "type_label": "先行激化の逃げ馬",
-      "score_delta": -5.0
+      "score_delta": -5.0,
+      "comment": "-5pt",
+      "reason": "-5pt"
     },
     {
       "horse_num": 14,
       "horse_name": "ダノンマローネ",
       "type_label": "先行激化の逃げ馬",
-      "score_delta": -5.0
+      "score_delta": -5.0,
+      "comment": "-5pt",
+      "reason": "-5pt"
     }
   ]
 }

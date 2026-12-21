@@ -690,6 +690,11 @@
         "bracket_num": 2
       },
       {
+        "horse_num": 6,
+        "horse_name": "アイアムアヒーロー",
+        "bracket_num": 3
+      },
+      {
         "horse_num": 10,
         "horse_name": "ウィズマスタング",
         "bracket_num": 5
@@ -722,11 +727,6 @@
         "bracket_num": 1
       },
       {
-        "horse_num": 6,
-        "horse_name": "アイアムアヒーロー",
-        "bracket_num": 3
-      },
-      {
         "horse_num": 9,
         "horse_name": "ギルトエッジ",
         "bracket_num": 5
@@ -738,7 +738,9 @@
       "horse_num": 6,
       "horse_name": "アイアムアヒーロー",
       "type_label": "前に行く",
-      "score_delta": 3.5
+      "score_delta": 3.5,
+      "comment": "+3.5pt",
+      "reason": "+3.5pt"
     }
   ],
   "has_pick": true

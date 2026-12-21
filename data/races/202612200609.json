@@ -704,7 +704,13 @@
   "pace_reason": "隊列: 逃0/先7/差8/追3",
   "pressure_score": 4.72,
   "formation": {
-    "nige": [],
+    "nige": [
+      {
+        "horse_num": 1,
+        "horse_name": "ブラックルビー",
+        "bracket_num": 1
+      }
+    ],
     "senko": [
       {
         "horse_num": 3,
@@ -744,11 +750,6 @@
     ],
     "sashi": [
       {
-        "horse_num": 1,
-        "horse_name": "ブラックルビー",
-        "bracket_num": 1
-      },
-      {
         "horse_num": 2,
         "horse_name": "グレイトクラウン",
         "bracket_num": 1
@@ -761,6 +762,11 @@
       {
         "horse_num": 5,
         "horse_name": "オモイヲノセテ",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "レッセパッセ",
         "bracket_num": 3
       },
       {
@@ -786,11 +792,6 @@
     ],
     "oikomi": [
       {
-        "horse_num": 6,
-        "horse_name": "レッセパッセ",
-        "bracket_num": 3
-      },
-      {
         "horse_num": 8,
         "horse_name": "ラブリーリディア",
         "bracket_num": 4
@@ -807,19 +808,25 @@
       "horse_num": 1,
       "horse_name": "ブラックルビー",
       "type_label": "前走逃げられず(逃げれば巻返す)",
-      "score_delta": 5.5
+      "score_delta": 5.5,
+      "comment": "+5.5pt",
+      "reason": "+5.5pt"
     },
     {
       "horse_num": 3,
       "horse_name": "サラスヴァティー",
       "type_label": "前に行く",
-      "score_delta": 3.5
+      "score_delta": 3.5,
+      "comment": "+3.5pt",
+      "reason": "+3.5pt"
     },
     {
       "horse_num": 6,
       "horse_name": "レッセパッセ",
       "type_label": "前に行く",
-      "score_delta": 3.5
+      "score_delta": 3.5,
+      "comment": "+3.5pt",
+      "reason": "+3.5pt"
     }
   ],
   "has_pick": false

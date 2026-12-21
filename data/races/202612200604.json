@@ -498,9 +498,7 @@
         "horse_num": 1,
         "horse_name": "ディアスポラ",
         "bracket_num": 1
-      }
-    ],
-    "senko": [
+      },
       {
         "horse_num": 4,
         "horse_name": "トータルクラリティ",
@@ -510,7 +508,9 @@
         "horse_num": 5,
         "horse_name": "ダスク",
         "bracket_num": 5
-      },
+      }
+    ],
+    "senko": [
       {
         "horse_num": 6,
         "horse_name": "デルニエジョイ",
@@ -567,13 +567,17 @@
       "horse_num": 4,
       "horse_name": "トータルクラリティ",
       "type_label": "前走逃げられず(逃げれば巻返す)",
-      "score_delta": 5.5
+      "score_delta": 5.5,
+      "comment": "+5.5pt",
+      "reason": "+5.5pt"
     },
     {
       "horse_num": 5,
       "horse_name": "ダスク",
       "type_label": "前走逃げられず(逃げれば巻返す)",
-      "score_delta": 5.5
+      "score_delta": 5.5,
+      "comment": "+5.5pt",
+      "reason": "+5.5pt"
     }
   ],
   "has_pick": false

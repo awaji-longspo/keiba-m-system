@@ -669,6 +669,16 @@
         "bracket_num": 2
       },
       {
+        "horse_num": 5,
+        "horse_name": "モヴレクス",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "レッドシュテルン",
+        "bracket_num": 3
+      },
+      {
         "horse_num": 10,
         "horse_name": "トゥントゥントゥン",
         "bracket_num": 5
@@ -689,16 +699,6 @@
         "horse_num": 2,
         "horse_name": "スナークシャラク",
         "bracket_num": 1
-      },
-      {
-        "horse_num": 5,
-        "horse_name": "モヴレクス",
-        "bracket_num": 3
-      },
-      {
-        "horse_num": 6,
-        "horse_name": "レッドシュテルン",
-        "bracket_num": 3
       },
       {
         "horse_num": 8,
@@ -734,37 +734,49 @@
       "horse_num": 1,
       "horse_name": "サイン",
       "type_label": "先行激化の逃げ馬",
-      "score_delta": -5.0
+      "score_delta": -5.0,
+      "comment": "-5pt",
+      "reason": "-5pt"
     },
     {
       "horse_num": 5,
       "horse_name": "モヴレクス",
       "type_label": "前に行く",
-      "score_delta": 3.5
+      "score_delta": 3.5,
+      "comment": "+3.5pt",
+      "reason": "+3.5pt"
     },
     {
       "horse_num": 6,
       "horse_name": "レッドシュテルン",
       "type_label": "前に行く",
-      "score_delta": 3.5
+      "score_delta": 3.5,
+      "comment": "+3.5pt",
+      "reason": "+3.5pt"
     },
     {
       "horse_num": 9,
       "horse_name": "ロードスタニング",
       "type_label": "先行激化の逃げ馬",
-      "score_delta": -5.0
+      "score_delta": -5.0,
+      "comment": "-5pt",
+      "reason": "-5pt"
     },
     {
       "horse_num": 13,
       "horse_name": "フォーオール",
       "type_label": "先行激化の逃げ馬",
-      "score_delta": -5.0
+      "score_delta": -5.0,
+      "comment": "-5pt",
+      "reason": "-5pt"
     },
     {
       "horse_num": 14,
       "horse_name": "ユキノサイエンス",
       "type_label": "先行激化の逃げ馬",
-      "score_delta": -5.0
+      "score_delta": -5.0,
+      "comment": "-5pt",
+      "reason": "-5pt"
     }
   ],
   "has_pick": false

@@ -298,7 +298,13 @@
   "pace_reason": "隊列: 逃0/先2/差2/追5",
   "pressure_score": 4.33,
   "formation": {
-    "nige": [],
+    "nige": [
+      {
+        "horse_num": 9,
+        "horse_name": "メイショウナルカミ",
+        "bracket_num": 8
+      }
+    ],
     "senko": [
       {
         "horse_num": 3,
@@ -313,22 +319,17 @@
     ],
     "sashi": [
       {
-        "horse_num": 6,
-        "horse_name": "ハイディージェン",
-        "bracket_num": 6
-      },
-      {
-        "horse_num": 9,
-        "horse_name": "メイショウナルカミ",
-        "bracket_num": 8
-      }
-    ],
-    "oikomi": [
-      {
         "horse_num": 1,
         "horse_name": "ニュークレド",
         "bracket_num": 1
       },
+      {
+        "horse_num": 6,
+        "horse_name": "ハイディージェン",
+        "bracket_num": 6
+      }
+    ],
+    "oikomi": [
       {
         "horse_num": 2,
         "horse_name": "シホノペルフェット",
@@ -356,13 +357,17 @@
       "horse_num": 1,
       "horse_name": "ニュークレド",
       "type_label": "前に行く",
-      "score_delta": 3.5
+      "score_delta": 3.5,
+      "comment": "+3.5pt",
+      "reason": "+3.5pt"
     },
     {
       "horse_num": 9,
       "horse_name": "メイショウナルカミ",
       "type_label": "前走逃げられず(逃げれば巻返す)",
-      "score_delta": 5.5
+      "score_delta": 5.5,
+      "comment": "+5.5pt",
+      "reason": "+5.5pt"
     }
   ]
 }

@@ -592,19 +592,25 @@
       "horse_num": 3,
       "horse_name": "エコロシード",
       "type_label": "先行激化の逃げ馬",
-      "score_delta": -5.0
+      "score_delta": -5.0,
+      "comment": "-5pt",
+      "reason": "-5pt"
     },
     {
       "horse_num": 11,
       "horse_name": "タッカージーティー",
       "type_label": "先行激化の逃げ馬",
-      "score_delta": -5.0
+      "score_delta": -5.0,
+      "comment": "-5pt",
+      "reason": "-5pt"
     },
     {
       "horse_num": 13,
       "horse_name": "ビップムーラン",
       "type_label": "先行激化の逃げ馬",
-      "score_delta": -5.0
+      "score_delta": -5.0,
+      "comment": "-5pt",
+      "reason": "-5pt"
     }
   ]
 }

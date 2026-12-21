@@ -565,18 +565,11 @@
         "horse_num": 2,
         "horse_name": "ハルフロンティア",
         "bracket_num": 2
-      }
-    ],
-    "senko": [
+      },
       {
         "horse_num": 3,
         "horse_name": "ミッキージャンプ",
         "bracket_num": 3
-      },
-      {
-        "horse_num": 5,
-        "horse_name": "サトノアイボリー",
-        "bracket_num": 4
       },
       {
         "horse_num": 9,
@@ -587,6 +580,13 @@
         "horse_num": 11,
         "horse_name": "コリカンチャ",
         "bracket_num": 7
+      }
+    ],
+    "senko": [
+      {
+        "horse_num": 5,
+        "horse_name": "サトノアイボリー",
+        "bracket_num": 4
       },
       {
         "horse_num": 14,
@@ -644,19 +644,25 @@
       "horse_num": 3,
       "horse_name": "ミッキージャンプ",
       "type_label": "前走逃げられず(逃げれば巻返す)",
-      "score_delta": 5.5
+      "score_delta": 5.5,
+      "comment": "+5.5pt",
+      "reason": "+5.5pt"
     },
     {
       "horse_num": 9,
       "horse_name": "エリーナストーム",
       "type_label": "前走逃げられず(逃げれば巻返す)",
-      "score_delta": 5.5
+      "score_delta": 5.5,
+      "comment": "+5.5pt",
+      "reason": "+5.5pt"
     },
     {
       "horse_num": 11,
       "horse_name": "コリカンチャ",
       "type_label": "前走逃げられず(逃げれば巻返す)",
-      "score_delta": 5.5
+      "score_delta": 5.5,
+      "comment": "+5.5pt",
+      "reason": "+5.5pt"
     }
   ],
   "has_pick": true

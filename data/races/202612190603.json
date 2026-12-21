@@ -530,6 +530,11 @@
         "bracket_num": 3
       },
       {
+        "horse_num": 6,
+        "horse_name": "カペラテソーロ",
+        "bracket_num": 3
+      },
+      {
         "horse_num": 9,
         "horse_name": "ロードキャピタル",
         "bracket_num": 5
@@ -550,11 +555,6 @@
         "horse_num": 4,
         "horse_name": "コックコート",
         "bracket_num": 2
-      },
-      {
-        "horse_num": 6,
-        "horse_name": "カペラテソーロ",
-        "bracket_num": 3
       },
       {
         "horse_num": 8,
@@ -600,19 +600,25 @@
       "horse_num": 2,
       "horse_name": "サトノエスパーダ",
       "type_label": "前に行く",
-      "score_delta": 3.5
+      "score_delta": 3.5,
+      "comment": "+3.5pt",
+      "reason": "+3.5pt"
     },
     {
       "horse_num": 3,
       "horse_name": "マイネルヘルリッヒ",
       "type_label": "前に行く",
-      "score_delta": 3.5
+      "score_delta": 3.5,
+      "comment": "+3.5pt",
+      "reason": "+3.5pt"
     },
     {
       "horse_num": 6,
       "horse_name": "カペラテソーロ",
       "type_label": "前に行く",
-      "score_delta": 3.5
+      "score_delta": 3.5,
+      "comment": "+3.5pt",
+      "reason": "+3.5pt"
     }
   ]
 }

@@ -397,17 +397,17 @@
         "bracket_num": 3
       },
       {
+        "horse_num": 4,
+        "horse_name": "ケーヴァラ",
+        "bracket_num": 4
+      },
+      {
         "horse_num": 8,
         "horse_name": "ジョータルマエ",
         "bracket_num": 6
       }
     ],
     "senko": [
-      {
-        "horse_num": 4,
-        "horse_name": "ケーヴァラ",
-        "bracket_num": 4
-      },
       {
         "horse_num": 5,
         "horse_name": "タマモキャリコ",
@@ -464,7 +464,9 @@
       "horse_num": 4,
       "horse_name": "ケーヴァラ",
       "type_label": "前走逃げられず(逃げれば巻返す)",
-      "score_delta": 5.5
+      "score_delta": 5.5,
+      "comment": "+5.5pt",
+      "reason": "+5.5pt"
     }
   ]
 }

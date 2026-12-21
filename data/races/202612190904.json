@@ -453,6 +453,11 @@
         "horse_num": 13,
         "horse_name": "タガノバルコス",
         "bracket_num": 8
+      },
+      {
+        "horse_num": 14,
+        "horse_name": "トーアマリシテン",
+        "bracket_num": 8
       }
     ],
     "senko": [
@@ -460,6 +465,11 @@
         "horse_num": 1,
         "horse_name": "サマーアゲイン",
         "bracket_num": 1
+      },
+      {
+        "horse_num": 2,
+        "horse_name": "アルヴィア",
+        "bracket_num": 2
       },
       {
         "horse_num": 7,
@@ -474,13 +484,13 @@
     ],
     "sashi": [
       {
-        "horse_num": 2,
-        "horse_name": "アルヴィア",
-        "bracket_num": 2
-      },
-      {
         "horse_num": 3,
         "horse_name": "アルマーザアミール",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 4,
+        "horse_name": "ロードオールライト",
         "bracket_num": 3
       },
       {
@@ -497,19 +507,9 @@
         "horse_num": 11,
         "horse_name": "コスモゴレアドール",
         "bracket_num": 7
-      },
-      {
-        "horse_num": 14,
-        "horse_name": "トーアマリシテン",
-        "bracket_num": 8
       }
     ],
     "oikomi": [
-      {
-        "horse_num": 4,
-        "horse_name": "ロードオールライト",
-        "bracket_num": 3
-      },
       {
         "horse_num": 5,
         "horse_name": "ビーンスターク",
@@ -527,19 +527,25 @@
       "horse_num": 2,
       "horse_name": "アルヴィア",
       "type_label": "前に行く",
-      "score_delta": 3.5
+      "score_delta": 3.5,
+      "comment": "+3.5pt",
+      "reason": "+3.5pt"
     },
     {
       "horse_num": 4,
       "horse_name": "ロードオールライト",
       "type_label": "前に行く",
-      "score_delta": 3.5
+      "score_delta": 3.5,
+      "comment": "+3.5pt",
+      "reason": "+3.5pt"
     },
     {
       "horse_num": 14,
       "horse_name": "トーアマリシテン",
       "type_label": "前走逃げられず(逃げれば巻返す)",
-      "score_delta": 5.5
+      "score_delta": 5.5,
+      "comment": "+5.5pt",
+      "reason": "+5.5pt"
     }
   ]
 }

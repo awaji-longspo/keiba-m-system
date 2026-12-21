@@ -288,17 +288,18 @@
         "bracket_num": 8
       }
     ],
-    "senko": [],
+    "senko": [
+      {
+        "horse_num": 3,
+        "horse_name": "トゥザファイナル",
+        "bracket_num": 3
+      }
+    ],
     "sashi": [
       {
         "horse_num": 2,
         "horse_name": "モンビスキュイ",
         "bracket_num": 2
-      },
-      {
-        "horse_num": 3,
-        "horse_name": "トゥザファイナル",
-        "bracket_num": 3
       },
       {
         "horse_num": 4,
@@ -318,31 +319,41 @@
       "horse_num": 1,
       "horse_name": "アヴィアトーレ",
       "type_label": "先行激化の逃げ馬",
-      "score_delta": -5.0
+      "score_delta": -5.0,
+      "comment": "-5pt",
+      "reason": "-5pt"
     },
     {
       "horse_num": 3,
       "horse_name": "トゥザファイナル",
       "type_label": "前に行く",
-      "score_delta": 3.5
+      "score_delta": 3.5,
+      "comment": "+3.5pt",
+      "reason": "+3.5pt"
     },
     {
       "horse_num": 5,
       "horse_name": "レッドシーカー",
       "type_label": "先行激化の逃げ馬",
-      "score_delta": -5.0
+      "score_delta": -5.0,
+      "comment": "-5pt",
+      "reason": "-5pt"
     },
     {
       "horse_num": 7,
       "horse_name": "サトノフルーク",
       "type_label": "先行激化の逃げ馬",
-      "score_delta": -5.0
+      "score_delta": -5.0,
+      "comment": "-5pt",
+      "reason": "-5pt"
     },
     {
       "horse_num": 8,
       "horse_name": "スパリエーラ",
       "type_label": "先行激化の逃げ馬",
-      "score_delta": -5.0
+      "score_delta": -5.0,
+      "comment": "-5pt",
+      "reason": "-5pt"
     }
   ]
 }

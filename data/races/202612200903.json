@@ -727,6 +727,16 @@
     ],
     "senko": [
       {
+        "horse_num": 1,
+        "horse_name": "アシャカブラーヴ",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 2,
+        "horse_name": "トルネードサンダー",
+        "bracket_num": 1
+      },
+      {
         "horse_num": 3,
         "horse_name": "ルーメンルーナエ",
         "bracket_num": 2
@@ -753,16 +763,6 @@
       }
     ],
     "sashi": [
-      {
-        "horse_num": 1,
-        "horse_name": "アシャカブラーヴ",
-        "bracket_num": 1
-      },
-      {
-        "horse_num": 2,
-        "horse_name": "トルネードサンダー",
-        "bracket_num": 1
-      },
       {
         "horse_num": 4,
         "horse_name": "ナムラファロス",
@@ -822,13 +822,25 @@
       "horse_num": 1,
       "horse_name": "アシャカブラーヴ",
       "type_label": "前に行く",
-      "score_delta": 3.5
+      "score_delta": 3.5,
+      "comment": "+3.5pt",
+      "reason": "+3.5pt"
     },
     {
       "horse_num": 2,
       "horse_name": "トルネードサンダー",
       "type_label": "前に行く",
-      "score_delta": 3.5
+      "score_delta": 3.5,
+      "comment": "+3.5pt",
+      "reason": "+3.5pt"
+    },
+    {
+      "horse_num": 9,
+      "horse_name": "アスクゴクジョウ",
+      "type_label": "単騎楽逃げ",
+      "score_delta": 2.5,
+      "comment": "逃げ1頭単騎/+2.5pt",
+      "reason": "逃げ1頭単騎/+2.5pt"
     }
   ],
   "has_pick": false

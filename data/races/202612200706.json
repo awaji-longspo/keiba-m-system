@@ -660,6 +660,11 @@
         "bracket_num": 2
       },
       {
+        "horse_num": 7,
+        "horse_name": "ナウオアネヴァー",
+        "bracket_num": 4
+      },
+      {
         "horse_num": 16,
         "horse_name": "コスモシェルベット",
         "bracket_num": 8
@@ -675,11 +680,6 @@
         "horse_num": 5,
         "horse_name": "インシオン",
         "bracket_num": 3
-      },
-      {
-        "horse_num": 7,
-        "horse_name": "ナウオアネヴァー",
-        "bracket_num": 4
       },
       {
         "horse_num": 8,
@@ -747,7 +747,9 @@
       "horse_num": 7,
       "horse_name": "ナウオアネヴァー",
       "type_label": "前走逃げられず(逃げれば巻返す)",
-      "score_delta": 5.5
+      "score_delta": 5.5,
+      "comment": "+5.5pt",
+      "reason": "+5.5pt"
     }
   ],
   "has_pick": false

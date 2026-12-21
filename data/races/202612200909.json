@@ -494,9 +494,19 @@
         "horse_num": 5,
         "horse_name": "ニューオーリンズ",
         "bracket_num": 5
+      },
+      {
+        "horse_num": 9,
+        "horse_name": "モズカトレア",
+        "bracket_num": 7
       }
     ],
     "senko": [
+      {
+        "horse_num": 2,
+        "horse_name": "ゴールデンカイト",
+        "bracket_num": 2
+      },
       {
         "horse_num": 4,
         "horse_name": "ポートデラメール",
@@ -525,11 +535,6 @@
         "bracket_num": 1
       },
       {
-        "horse_num": 2,
-        "horse_name": "ゴールデンカイト",
-        "bracket_num": 2
-      },
-      {
         "horse_num": 3,
         "horse_name": "ナスノカンゲツ",
         "bracket_num": 3
@@ -538,11 +543,6 @@
         "horse_num": 7,
         "horse_name": "シゲルソロソロ",
         "bracket_num": 6
-      },
-      {
-        "horse_num": 9,
-        "horse_name": "モズカトレア",
-        "bracket_num": 7
       }
     ],
     "oikomi": [
@@ -563,13 +563,17 @@
       "horse_num": 2,
       "horse_name": "ゴールデンカイト",
       "type_label": "前に行く",
-      "score_delta": 3.5
+      "score_delta": 3.5,
+      "comment": "+3.5pt",
+      "reason": "+3.5pt"
     },
     {
       "horse_num": 9,
       "horse_name": "モズカトレア",
       "type_label": "前走逃げられず(逃げれば巻返す)",
-      "score_delta": 5.5
+      "score_delta": 5.5,
+      "comment": "+5.5pt",
+      "reason": "+5.5pt"
     }
   ],
   "has_pick": false

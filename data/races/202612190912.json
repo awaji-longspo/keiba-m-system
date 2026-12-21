@@ -592,5 +592,14 @@
     ],
     "oikomi": []
   },
-  "position_shocks": []
+  "position_shocks": [
+    {
+      "horse_num": 10,
+      "horse_name": "タナスーペルノーバ",
+      "type_label": "単騎楽逃げ",
+      "score_delta": 2.5,
+      "comment": "逃げ1頭単騎/+2.5pt",
+      "reason": "逃げ1頭単騎/+2.5pt"
+    }
+  ]
 }

@@ -601,31 +601,41 @@
       "horse_num": 2,
       "horse_name": "オーシンヒマワリ",
       "type_label": "先行激化の逃げ馬",
-      "score_delta": -5.0
+      "score_delta": -5.0,
+      "comment": "-5pt",
+      "reason": "-5pt"
     },
     {
       "horse_num": 4,
       "horse_name": "インワンズブラッド",
       "type_label": "先行激化の逃げ馬",
-      "score_delta": -5.0
+      "score_delta": -5.0,
+      "comment": "-5pt",
+      "reason": "-5pt"
     },
     {
       "horse_num": 5,
       "horse_name": "ジョワイエトワール",
       "type_label": "先行激化の逃げ馬",
-      "score_delta": -5.0
+      "score_delta": -5.0,
+      "comment": "-5pt",
+      "reason": "-5pt"
     },
     {
       "horse_num": 13,
       "horse_name": "フライウィズユー",
       "type_label": "先行激化の逃げ馬",
-      "score_delta": -5.0
+      "score_delta": -5.0,
+      "comment": "-5pt",
+      "reason": "-5pt"
     },
     {
       "horse_num": 14,
       "horse_name": "アレオクール",
       "type_label": "先行激化の逃げ馬",
-      "score_delta": -5.0
+      "score_delta": -5.0,
+      "comment": "-5pt",
+      "reason": "-5pt"
     }
   ]
 }

@@ -506,6 +506,11 @@
   "formation": {
     "nige": [
       {
+        "horse_num": 4,
+        "horse_name": "ムーンパッセ",
+        "bracket_num": 2
+      },
+      {
         "horse_num": 9,
         "horse_name": "ダイシンレジウス",
         "bracket_num": 5
@@ -513,6 +518,11 @@
       {
         "horse_num": 11,
         "horse_name": "ルクスラモン",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "テーオーダーウィン",
         "bracket_num": 6
       }
     ],
@@ -523,11 +533,6 @@
         "bracket_num": 1
       },
       {
-        "horse_num": 4,
-        "horse_name": "ムーンパッセ",
-        "bracket_num": 2
-      },
-      {
         "horse_num": 5,
         "horse_name": "スティルラブハー",
         "bracket_num": 3
@@ -536,11 +541,6 @@
         "horse_num": 6,
         "horse_name": "インユアスカイ",
         "bracket_num": 3
-      },
-      {
-        "horse_num": 12,
-        "horse_name": "テーオーダーウィン",
-        "bracket_num": 6
       },
       {
         "horse_num": 13,
@@ -598,25 +598,33 @@
       "horse_num": 4,
       "horse_name": "ムーンパッセ",
       "type_label": "前走逃げられず(逃げれば巻返す)",
-      "score_delta": 5.5
+      "score_delta": 5.5,
+      "comment": "+5.5pt",
+      "reason": "+5.5pt"
     },
     {
       "horse_num": 9,
       "horse_name": "ダイシンレジウス",
       "type_label": "先行激化の逃げ馬",
-      "score_delta": -3.0
+      "score_delta": -3.0,
+      "comment": "-3pt",
+      "reason": "-3pt"
     },
     {
       "horse_num": 11,
       "horse_name": "ルクスラモン",
       "type_label": "先行激化の逃げ馬",
-      "score_delta": -3.0
+      "score_delta": -3.0,
+      "comment": "-3pt",
+      "reason": "-3pt"
     },
     {
       "horse_num": 12,
       "horse_name": "テーオーダーウィン",
       "type_label": "前走逃げられず(逃げれば巻返す)",
-      "score_delta": 5.5
+      "score_delta": 5.5,
+      "comment": "+5.5pt",
+      "reason": "+5.5pt"
     }
   ]
 }

@@ -713,6 +713,16 @@
         "horse_num": 4,
         "horse_name": "マサハヤモーブ",
         "bracket_num": 2
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "エクヴァータル",
+        "bracket_num": 6
+      },
+      {
+        "horse_num": 17,
+        "horse_name": "フィンガーレイクス",
+        "bracket_num": 8
       }
     ],
     "senko": [
@@ -730,11 +740,6 @@
         "horse_num": 14,
         "horse_name": "チェファルー",
         "bracket_num": 7
-      },
-      {
-        "horse_num": 17,
-        "horse_name": "フィンガーレイクス",
-        "bracket_num": 8
       }
     ],
     "sashi": [
@@ -742,6 +747,11 @@
         "horse_num": 1,
         "horse_name": "オープンザパンドラ",
         "bracket_num": 1
+      },
+      {
+        "horse_num": 3,
+        "horse_name": "パーヴォ",
+        "bracket_num": 2
       },
       {
         "horse_num": 5,
@@ -769,11 +779,6 @@
         "bracket_num": 5
       },
       {
-        "horse_num": 11,
-        "horse_name": "エクヴァータル",
-        "bracket_num": 6
-      },
-      {
         "horse_num": 13,
         "horse_name": "ブラックシャリマー",
         "bracket_num": 7
@@ -791,11 +796,6 @@
     ],
     "oikomi": [
       {
-        "horse_num": 3,
-        "horse_name": "パーヴォ",
-        "bracket_num": 2
-      },
-      {
         "horse_num": 15,
         "horse_name": "ダイシンラー",
         "bracket_num": 7
@@ -807,19 +807,25 @@
       "horse_num": 3,
       "horse_name": "パーヴォ",
       "type_label": "前に行く",
-      "score_delta": 3.5
+      "score_delta": 3.5,
+      "comment": "+3.5pt",
+      "reason": "+3.5pt"
     },
     {
       "horse_num": 11,
       "horse_name": "エクヴァータル",
       "type_label": "前走逃げられず(逃げれば巻返す)",
-      "score_delta": 5.5
+      "score_delta": 5.5,
+      "comment": "+5.5pt",
+      "reason": "+5.5pt"
     },
     {
       "horse_num": 17,
       "horse_name": "フィンガーレイクス",
       "type_label": "前走逃げられず(逃げれば巻返す)",
-      "score_delta": 5.5
+      "score_delta": 5.5,
+      "comment": "+5.5pt",
+      "reason": "+5.5pt"
     }
   ],
   "has_pick": false

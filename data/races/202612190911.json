@@ -505,6 +505,16 @@
     ],
     "senko": [
       {
+        "horse_num": 1,
+        "horse_name": "プロトポロス",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 6,
+        "horse_name": "シュタールヴィント",
+        "bracket_num": 3
+      },
+      {
         "horse_num": 7,
         "horse_name": "フィオライア",
         "bracket_num": 4
@@ -532,19 +542,14 @@
     ],
     "sashi": [
       {
-        "horse_num": 1,
-        "horse_name": "プロトポロス",
+        "horse_num": 2,
+        "horse_name": "テーオーダヴィンチ",
         "bracket_num": 1
       },
       {
         "horse_num": 3,
         "horse_name": "ティニア",
         "bracket_num": 2
-      },
-      {
-        "horse_num": 6,
-        "horse_name": "シュタールヴィント",
-        "bracket_num": 3
       },
       {
         "horse_num": 11,
@@ -574,11 +579,6 @@
     ],
     "oikomi": [
       {
-        "horse_num": 2,
-        "horse_name": "テーオーダヴィンチ",
-        "bracket_num": 1
-      },
-      {
         "horse_num": 4,
         "horse_name": "ブーケファロス",
         "bracket_num": 2
@@ -590,19 +590,33 @@
       "horse_num": 1,
       "horse_name": "プロトポロス",
       "type_label": "前に行く",
-      "score_delta": 3.5
+      "score_delta": 3.5,
+      "comment": "+3.5pt",
+      "reason": "+3.5pt"
     },
     {
       "horse_num": 2,
       "horse_name": "テーオーダヴィンチ",
       "type_label": "前に行く",
-      "score_delta": 3.5
+      "score_delta": 3.5,
+      "comment": "+3.5pt",
+      "reason": "+3.5pt"
     },
     {
       "horse_num": 6,
       "horse_name": "シュタールヴィント",
       "type_label": "前に行く",
-      "score_delta": 3.5
+      "score_delta": 3.5,
+      "comment": "+3.5pt",
+      "reason": "+3.5pt"
+    },
+    {
+      "horse_num": 5,
+      "horse_name": "ジャスパーディビネ",
+      "type_label": "単騎楽逃げ",
+      "score_delta": 2.5,
+      "comment": "逃げ1頭単騎/+2.5pt",
+      "reason": "逃げ1頭単騎/+2.5pt"
     }
   ]
 }

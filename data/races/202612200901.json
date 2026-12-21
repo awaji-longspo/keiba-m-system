@@ -435,17 +435,17 @@
     ],
     "sashi": [
       {
+        "horse_num": 1,
+        "horse_name": "ツーエムマドンナ",
+        "bracket_num": 1
+      },
+      {
         "horse_num": 4,
         "horse_name": "ソーハッピー",
         "bracket_num": 4
       }
     ],
     "oikomi": [
-      {
-        "horse_num": 1,
-        "horse_name": "ツーエムマドンナ",
-        "bracket_num": 1
-      },
       {
         "horse_num": 2,
         "horse_name": "キャンディデイト",
@@ -473,13 +473,17 @@
       "horse_num": 1,
       "horse_name": "ツーエムマドンナ",
       "type_label": "前に行く",
-      "score_delta": 3.5
+      "score_delta": 3.5,
+      "comment": "+3.5pt",
+      "reason": "+3.5pt"
     },
     {
       "horse_num": 5,
       "horse_name": "ディアサンライズ",
       "type_label": "前走逃げられず(逃げれば巻返す)",
-      "score_delta": 5.5
+      "score_delta": 5.5,
+      "comment": "+5.5pt",
+      "reason": "+5.5pt"
     }
   ],
   "has_pick": false

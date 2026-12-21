@@ -638,6 +638,16 @@
   "formation": {
     "nige": [
       {
+        "horse_num": 5,
+        "horse_name": "キングスコール",
+        "bracket_num": 3
+      },
+      {
+        "horse_num": 12,
+        "horse_name": "シンビリーブ",
+        "bracket_num": 6
+      },
+      {
         "horse_num": 16,
         "horse_name": "サイモンシュバリエ",
         "bracket_num": 8
@@ -655,9 +665,9 @@
         "bracket_num": 2
       },
       {
-        "horse_num": 5,
-        "horse_name": "キングスコール",
-        "bracket_num": 3
+        "horse_num": 4,
+        "horse_name": "ハナウマビーチ",
+        "bracket_num": 2
       },
       {
         "horse_num": 6,
@@ -675,11 +685,6 @@
         "bracket_num": 6
       },
       {
-        "horse_num": 12,
-        "horse_name": "シンビリーブ",
-        "bracket_num": 6
-      },
-      {
         "horse_num": 13,
         "horse_name": "リアライズカミオン",
         "bracket_num": 7
@@ -691,11 +696,6 @@
       }
     ],
     "sashi": [
-      {
-        "horse_num": 4,
-        "horse_name": "ハナウマビーチ",
-        "bracket_num": 2
-      },
       {
         "horse_num": 7,
         "horse_name": "ベルウェザー",
@@ -730,19 +730,25 @@
       "horse_num": 4,
       "horse_name": "ハナウマビーチ",
       "type_label": "前に行く",
-      "score_delta": 3.5
+      "score_delta": 3.5,
+      "comment": "+3.5pt",
+      "reason": "+3.5pt"
     },
     {
       "horse_num": 5,
       "horse_name": "キングスコール",
       "type_label": "前走逃げられず(逃げれば巻返す)",
-      "score_delta": 5.5
+      "score_delta": 5.5,
+      "comment": "+5.5pt",
+      "reason": "+5.5pt"
     },
     {
       "horse_num": 12,
       "horse_name": "シンビリーブ",
       "type_label": "前走逃げられず(逃げれば巻返す)",
-      "score_delta": 5.5
+      "score_delta": 5.5,
+      "comment": "+5.5pt",
+      "reason": "+5.5pt"
     }
   ],
   "has_pick": false

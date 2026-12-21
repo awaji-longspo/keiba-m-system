@@ -619,7 +619,13 @@
   "pace_reason": "隊列: 逃0/先6/差7/追3",
   "pressure_score": 2.24,
   "formation": {
-    "nige": [],
+    "nige": [
+      {
+        "horse_num": 10,
+        "horse_name": "メイクアリープ",
+        "bracket_num": 5
+      }
+    ],
     "senko": [
       {
         "horse_num": 3,
@@ -654,6 +660,16 @@
     ],
     "sashi": [
       {
+        "horse_num": 1,
+        "horse_name": "ナイトアクアリウム",
+        "bracket_num": 1
+      },
+      {
+        "horse_num": 2,
+        "horse_name": "バトゥーキ",
+        "bracket_num": 1
+      },
+      {
         "horse_num": 4,
         "horse_name": "フェルヴェンテ",
         "bracket_num": 2
@@ -674,11 +690,6 @@
         "bracket_num": 5
       },
       {
-        "horse_num": 10,
-        "horse_name": "メイクアリープ",
-        "bracket_num": 5
-      },
-      {
         "horse_num": 11,
         "horse_name": "オウギノカナメ",
         "bracket_num": 6
@@ -691,16 +702,6 @@
     ],
     "oikomi": [
       {
-        "horse_num": 1,
-        "horse_name": "ナイトアクアリウム",
-        "bracket_num": 1
-      },
-      {
-        "horse_num": 2,
-        "horse_name": "バトゥーキ",
-        "bracket_num": 1
-      },
-      {
         "horse_num": 16,
         "horse_name": "クインズデネブ",
         "bracket_num": 8
@@ -712,19 +713,25 @@
       "horse_num": 1,
       "horse_name": "ナイトアクアリウム",
       "type_label": "前に行く",
-      "score_delta": 3.5
+      "score_delta": 3.5,
+      "comment": "+3.5pt",
+      "reason": "+3.5pt"
     },
     {
       "horse_num": 2,
       "horse_name": "バトゥーキ",
       "type_label": "前に行く",
-      "score_delta": 3.5
+      "score_delta": 3.5,
+      "comment": "+3.5pt",
+      "reason": "+3.5pt"
     },
     {
       "horse_num": 10,
       "horse_name": "メイクアリープ",
       "type_label": "前走逃げられず(逃げれば巻返す)",
-      "score_delta": 5.5
+      "score_delta": 5.5,
+      "comment": "+5.5pt",
+      "reason": "+5.5pt"
     }
   ],
   "has_pick": false

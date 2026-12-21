@@ -821,13 +821,17 @@
       "horse_num": 3,
       "horse_name": "キャッスルレイク",
       "type_label": "先行激化の逃げ馬",
-      "score_delta": -3.0
+      "score_delta": -3.0,
+      "comment": "-3pt",
+      "reason": "-3pt"
     },
     {
       "horse_num": 18,
       "horse_name": "ストップザタイム",
       "type_label": "先行激化の逃げ馬",
-      "score_delta": -3.0
+      "score_delta": -3.0,
+      "comment": "-3pt",
+      "reason": "-3pt"
     }
   ],
   "has_pick": true

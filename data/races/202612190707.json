@@ -512,18 +512,28 @@
         "horse_num": 9,
         "horse_name": "サクラパステル",
         "bracket_num": 5
+      },
+      {
+        "horse_num": 11,
+        "horse_name": "コイタマチャン",
+        "bracket_num": 6
       }
     ],
     "senko": [
+      {
+        "horse_num": 1,
+        "horse_name": "ラグナトーレ",
+        "bracket_num": 1
+      },
       {
         "horse_num": 2,
         "horse_name": "サルワールカミーズ",
         "bracket_num": 1
       },
       {
-        "horse_num": 11,
-        "horse_name": "コイタマチャン",
-        "bracket_num": 6
+        "horse_num": 3,
+        "horse_name": "エコロストーム",
+        "bracket_num": 2
       },
       {
         "horse_num": 13,
@@ -532,16 +542,6 @@
       }
     ],
     "sashi": [
-      {
-        "horse_num": 1,
-        "horse_name": "ラグナトーレ",
-        "bracket_num": 1
-      },
-      {
-        "horse_num": 3,
-        "horse_name": "エコロストーム",
-        "bracket_num": 2
-      },
       {
         "horse_num": 4,
         "horse_name": "ワイルドミュール",
@@ -595,19 +595,25 @@
       "horse_num": 1,
       "horse_name": "ラグナトーレ",
       "type_label": "前に行く",
-      "score_delta": 3.5
+      "score_delta": 3.5,
+      "comment": "+3.5pt",
+      "reason": "+3.5pt"
     },
     {
       "horse_num": 3,
       "horse_name": "エコロストーム",
       "type_label": "前に行く",
-      "score_delta": 3.5
+      "score_delta": 3.5,
+      "comment": "+3.5pt",
+      "reason": "+3.5pt"
     },
     {
       "horse_num": 11,
       "horse_name": "コイタマチャン",
       "type_label": "前走逃げられず(逃げれば巻返す)",
-      "score_delta": 5.5
+      "score_delta": 5.5,
+      "comment": "+5.5pt",
+      "reason": "+5.5pt"
     }
   ]
 }

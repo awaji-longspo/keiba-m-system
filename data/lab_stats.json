@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-18 19:15",
-  "confirmed_races": 193,
+  "updated_at": "2026-12-21 20:49",
+  "confirmed_races": 263,
   "recent_dates": [
-    "20261212",
-    "20261213"
+    "20261219",
+    "20261220"
   ],
   "go": {
     "total": {
-      "n": 65,
+      "n": 76,
       "win_rate": 9.2,
-      "top2_rate": 30.8,
-      "top3_rate": 46.2,
-      "win_roi": 72.6
+      "top2_rate": 30.3,
+      "top3_rate": 44.7,
+      "win_roi": 66.6
     },
     "recent": {
-      "n": 20,
-      "win_rate": 10.0,
-      "top2_rate": 35.0,
-      "top3_rate": 55.0,
-      "win_roi": 49.0
+      "n": 11,
+      "win_rate": 9.1,
+      "top2_rate": 27.3,
+      "top3_rate": 36.4,
+      "win_roi": 30.9
     }
   },
   "axis": {
@@ -53,76 +53,76 @@
   },
   "danger": {
     "all": {
-      "n": 33,
-      "win_rate": 21.2,
-      "top2_rate": 45.5,
-      "top3_rate": 57.6,
-      "win_roi": 65.2
+      "n": 44,
+      "win_rate": 20.5,
+      "top2_rate": 50.0,
+      "top3_rate": 59.1,
+      "win_roi": 60.5
     },
     "fav": {
-      "n": 18,
-      "win_rate": 33.3,
-      "top2_rate": 55.6,
-      "top3_rate": 66.7,
-      "win_roi": 103.3
+      "n": 25,
+      "win_rate": 32.0,
+      "top2_rate": 60.0,
+      "top3_rate": 68.0,
+      "win_roi": 94.8
     }
   },
   "m_table": [
     {
       "band": "<50",
-      "n": 736,
-      "win_rate": 5.3,
-      "top2_rate": 9.9,
-      "top3_rate": 16.0,
-      "win_roi": 47.4
+      "n": 1098,
+      "win_rate": 4.4,
+      "top2_rate": 8.7,
+      "top3_rate": 14.5,
+      "win_roi": 41.2
     },
     {
       "band": "50-59",
-      "n": 740,
-      "win_rate": 7.7,
-      "top2_rate": 16.4,
-      "top3_rate": 24.5,
-      "win_roi": 106.9
+      "n": 1222,
+      "win_rate": 7.6,
+      "top2_rate": 15.9,
+      "top3_rate": 23.8,
+      "win_roi": 94.7
     },
     {
       "band": "60-64",
-      "n": 128,
-      "win_rate": 12.5,
-      "top2_rate": 25.0,
-      "top3_rate": 36.7,
-      "win_roi": 43.4
+      "n": 205,
+      "win_rate": 12.7,
+      "top2_rate": 24.4,
+      "top3_rate": 35.6,
+      "win_roi": 56.5
     },
     {
       "band": "65-69",
-      "n": 64,
-      "win_rate": 14.1,
-      "top2_rate": 26.6,
-      "top3_rate": 35.9,
-      "win_roi": 117.3
+      "n": 120,
+      "win_rate": 10.8,
+      "top2_rate": 21.7,
+      "top3_rate": 30.0,
+      "win_roi": 73.5
     },
     {
       "band": "70-74",
-      "n": 35,
-      "win_rate": 14.3,
-      "top2_rate": 28.6,
-      "top3_rate": 37.1,
-      "win_roi": 66.9
+      "n": 56,
+      "win_rate": 16.1,
+      "top2_rate": 32.1,
+      "top3_rate": 41.1,
+      "win_roi": 69.1
     },
     {
       "band": "75-79",
-      "n": 24,
+      "n": 44,
       "win_rate": 25.0,
-      "top2_rate": 37.5,
-      "top3_rate": 45.8,
-      "win_roi": 101.7
+      "top2_rate": 31.8,
+      "top3_rate": 38.6,
+      "win_roi": 90.5
     },
     {
       "band": "80+",
-      "n": 13,
-      "win_rate": 15.4,
-      "top2_rate": 46.2,
-      "top3_rate": 69.2,
-      "win_roi": 143.8
+      "n": 27,
+      "win_rate": 14.8,
+      "top2_rate": 37.0,
+      "top3_rate": 51.9,
+      "win_roi": 249.6
     }
   ],
   "pop_order": [
@@ -136,32 +136,32 @@
       "band": "<50",
       "cells": {
         "1-3人気": {
-          "n": 85,
-          "win_rate": 29.4,
-          "top2_rate": 38.8,
-          "top3_rate": 51.8,
-          "win_roi": 129.6
+          "n": 109,
+          "win_rate": 26.6,
+          "top2_rate": 37.6,
+          "top3_rate": 50.5,
+          "win_roi": 114.6
         },
         "4-6人気": {
-          "n": 131,
-          "win_rate": 5.3,
-          "top2_rate": 16.8,
-          "top3_rate": 27.5,
-          "win_roi": 64.3
+          "n": 177,
+          "win_rate": 5.1,
+          "top2_rate": 16.4,
+          "top3_rate": 27.1,
+          "win_roi": 59.2
         },
         "7-9人気": {
-          "n": 164,
-          "win_rate": 1.8,
-          "top2_rate": 6.1,
-          "top3_rate": 11.6,
-          "win_roi": 75.1
+          "n": 235,
+          "win_rate": 2.1,
+          "top2_rate": 5.5,
+          "top3_rate": 11.1,
+          "win_roi": 71.3
         },
         "10人気~": {
-          "n": 295,
-          "win_rate": 0.3,
-          "top2_rate": 1.0,
-          "top3_rate": 3.7,
-          "win_roi": 7.7
+          "n": 516,
+          "win_rate": 0.4,
+          "top2_rate": 1.6,
+          "top3_rate": 4.3,
+          "win_roi": 8.9
         }
       }
     },
@@ -169,32 +169,32 @@
       "band": "50-59",
       "cells": {
         "1-3人気": {
-          "n": 173,
-          "win_rate": 17.9,
-          "top2_rate": 35.8,
-          "top3_rate": 45.1,
-          "win_roi": 63.4
+          "n": 281,
+          "win_rate": 17.8,
+          "top2_rate": 35.2,
+          "top3_rate": 43.8,
+          "win_roi": 62.0
         },
         "4-6人気": {
-          "n": 174,
-          "win_rate": 8.6,
-          "top2_rate": 19.5,
-          "top3_rate": 35.6,
-          "win_roi": 95.9
+          "n": 286,
+          "win_rate": 8.0,
+          "top2_rate": 18.5,
+          "top3_rate": 33.9,
+          "win_roi": 87.8
         },
         "7-9人気": {
-          "n": 153,
-          "win_rate": 3.9,
-          "top2_rate": 10.5,
-          "top3_rate": 18.3,
-          "win_roi": 150.9
+          "n": 250,
+          "win_rate": 5.2,
+          "top2_rate": 11.2,
+          "top3_rate": 18.0,
+          "win_roi": 146.6
         },
         "10人気~": {
-          "n": 193,
-          "win_rate": 1.0,
-          "top2_rate": 1.6,
-          "top3_rate": 2.6,
-          "win_roi": 145.5
+          "n": 358,
+          "win_rate": 1.1,
+          "top2_rate": 2.2,
+          "top3_rate": 5.0,
+          "win_roi": 101.3
         }
       }
     },
@@ -202,31 +202,31 @@
       "band": "60-64",
       "cells": {
         "1-3人気": {
-          "n": 54,
-          "win_rate": 27.8,
-          "top2_rate": 50.0,
-          "top3_rate": 59.3,
-          "win_roi": 88.0
+          "n": 86,
+          "win_rate": 25.6,
+          "top2_rate": 47.7,
+          "top3_rate": 58.1,
+          "win_roi": 87.4
         },
         "4-6人気": {
-          "n": 31,
-          "win_rate": 3.2,
-          "top2_rate": 3.2,
-          "top3_rate": 16.1,
-          "win_roi": 25.8
+          "n": 51,
+          "win_rate": 3.9,
+          "top2_rate": 5.9,
+          "top3_rate": 17.6,
+          "win_roi": 29.0
         },
         "7-9人気": {
-          "n": 19,
-          "win_rate": 0.0,
-          "top2_rate": 10.5,
-          "top3_rate": 21.1,
-          "win_roi": 0.0
+          "n": 36,
+          "win_rate": 5.6,
+          "top2_rate": 11.1,
+          "top3_rate": 22.2,
+          "win_roi": 71.7
         },
         "10人気~": {
-          "n": 13,
+          "n": 21,
           "win_rate": 0.0,
           "top2_rate": 0.0,
-          "top3_rate": 7.7,
+          "top3_rate": 4.8,
           "win_roi": 0.0
         }
       }
@@ -235,31 +235,31 @@
       "band": "65-69",
       "cells": {
         "1-3人気": {
-          "n": 28,
-          "win_rate": 25.0,
-          "top2_rate": 39.3,
-          "top3_rate": 46.4,
-          "win_roi": 104.6
+          "n": 49,
+          "win_rate": 22.4,
+          "top2_rate": 36.7,
+          "top3_rate": 42.9,
+          "win_roi": 86.5
         },
         "4-6人気": {
-          "n": 13,
+          "n": 30,
           "win_rate": 0.0,
-          "top2_rate": 15.4,
-          "top3_rate": 15.4,
+          "top2_rate": 10.0,
+          "top3_rate": 13.3,
           "win_roi": 0.0
         },
         "7-9人気": {
-          "n": 12,
-          "win_rate": 16.7,
-          "top2_rate": 16.7,
-          "top3_rate": 33.3,
-          "win_roi": 381.7
+          "n": 22,
+          "win_rate": 9.1,
+          "top2_rate": 9.1,
+          "top3_rate": 27.3,
+          "win_roi": 208.2
         },
         "10人気~": {
-          "n": 7,
+          "n": 15,
           "win_rate": 0.0,
-          "top2_rate": 0.0,
-          "top3_rate": 14.3,
+          "top2_rate": 6.7,
+          "top3_rate": 13.3,
           "win_roi": 0.0
         }
       }
@@ -268,31 +268,31 @@
       "band": "70-74",
       "cells": {
         "1-3人気": {
-          "n": 14,
-          "win_rate": 28.6,
-          "top2_rate": 64.3,
-          "top3_rate": 71.4,
-          "win_roi": 135.7
+          "n": 22,
+          "win_rate": 31.8,
+          "top2_rate": 68.2,
+          "top3_rate": 77.3,
+          "win_roi": 130.0
         },
         "4-6人気": {
-          "n": 8,
-          "win_rate": 0.0,
-          "top2_rate": 0.0,
-          "top3_rate": 12.5,
-          "win_roi": 0.0
+          "n": 14,
+          "win_rate": 7.1,
+          "top2_rate": 7.1,
+          "top3_rate": 14.3,
+          "win_roi": 40.7
         },
         "7-9人気": {
-          "n": 6,
+          "n": 11,
           "win_rate": 0.0,
-          "top2_rate": 0.0,
-          "top3_rate": 0.0,
+          "top2_rate": 9.1,
+          "top3_rate": 18.2,
           "win_roi": 0.0
         },
         "10人気~": {
-          "n": 4,
+          "n": 6,
           "win_rate": 0.0,
           "top2_rate": 0.0,
-          "top3_rate": 25.0,
+          "top3_rate": 16.7,
           "win_roi": 0.0
         }
       }
@@ -301,28 +301,28 @@
       "band": "75-79",
       "cells": {
         "1-3人気": {
-          "n": 12,
-          "win_rate": 50.0,
-          "top2_rate": 58.3,
-          "top3_rate": 75.0,
-          "win_roi": 203.3
+          "n": 21,
+          "win_rate": 52.4,
+          "top2_rate": 57.1,
+          "top3_rate": 66.7,
+          "win_roi": 189.5
         },
         "4-6人気": {
-          "n": 5,
+          "n": 9,
           "win_rate": 0.0,
-          "top2_rate": 20.0,
-          "top3_rate": 20.0,
+          "top2_rate": 11.1,
+          "top3_rate": 11.1,
           "win_roi": 0.0
         },
         "7-9人気": {
-          "n": 3,
+          "n": 6,
           "win_rate": 0.0,
           "top2_rate": 0.0,
-          "top3_rate": 0.0,
+          "top3_rate": 16.7,
           "win_roi": 0.0
         },
         "10人気~": {
-          "n": 0,
+          "n": 4,
           "win_rate": 0.0,
           "top2_rate": 0.0,
           "top3_rate": 0.0,
@@ -334,31 +334,31 @@
       "band": "80+",
       "cells": {
         "1-3人気": {
-          "n": 7,
-          "win_rate": 14.3,
-          "top2_rate": 57.1,
-          "top3_rate": 71.4,
-          "win_roi": 34.3
+          "n": 13,
+          "win_rate": 7.7,
+          "top2_rate": 38.5,
+          "top3_rate": 53.8,
+          "win_roi": 18.5
         },
         "4-6人気": {
-          "n": 4,
+          "n": 6,
           "win_rate": 0.0,
-          "top2_rate": 25.0,
-          "top3_rate": 50.0,
+          "top2_rate": 16.7,
+          "top3_rate": 33.3,
           "win_roi": 0.0
         },
         "7-9人気": {
-          "n": 0,
-          "win_rate": 0.0,
-          "top2_rate": 0.0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0
+          "n": 5,
+          "win_rate": 40.0,
+          "top2_rate": 40.0,
+          "top3_rate": 40.0,
+          "win_roi": 974.0
         },
         "10人気~": {
-          "n": 0,
+          "n": 1,
           "win_rate": 0.0,
-          "top2_rate": 0.0,
-          "top3_rate": 0.0,
+          "top2_rate": 100.0,
+          "top3_rate": 100.0,
           "win_roi": 0.0
         }
       }
@@ -366,11 +366,11 @@
   ],
   "by_surface_m60": {
     "その他": {
-      "n": 264,
-      "win_rate": 14.4,
-      "top2_rate": 28.0,
-      "top3_rate": 39.0,
-      "win_roi": 74.7
+      "n": 452,
+      "win_rate": 13.9,
+      "top2_rate": 26.1,
+      "top3_rate": 36.1,
+      "win_roi": 77.4
     }
   },
   "highlights": []
