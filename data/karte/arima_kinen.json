@@ -5,7 +5,7 @@
   "is_non_konkan": true,
   "sample_races": 10,
   "years": "2016〜2025",
-  "updated_at": "2026-12-21 22:34",
+  "updated_at": "2026-12-21 22:37",
   "highlights": {
     "buy": [
       {
@@ -222,9 +222,9 @@
       ]
     },
     "2_distance_konkan": {
-      "title": "② 距離適性＆根幹・非根幹",
-      "status": "meta",
-      "note": "対象距離 2500m（非根幹）※延長/短縮クロスは距離マスター結合後に自動反映",
+      "title": "② 距離適性＆根幹・非根幹（延長 / 同距離 / 短縮）",
+      "status": "ok",
+      "note": "対象距離 2500m（非根幹）",
       "rows": []
     },
     "3_lap_profile": {
@@ -332,8 +332,8 @@
     },
     "5_waku_style": {
       "title": "⑤ 枠順 × 脚質 × バイアス",
-      "status": "meta",
-      "note": "単体脚質（4角位置）を先行出力。※枠番別クロスは馬番マスター結合後に自動反映",
+      "status": "ok",
+      "note": "枠番（JRA標準8枠を4区分）× 4角位置のクロス集計",
       "rows": [
         {
           "label": "先",
