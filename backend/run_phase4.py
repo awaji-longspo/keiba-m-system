@@ -303,6 +303,38 @@ def run_prediction(target_date=None, target_race_id=None, stage="eve", as_of_dat
                 m_plus += 8.0
                 matched.append((93.3, f"後方脚余し×差し展開利(4角{int(r['c4'])}番手)[ROI:93%]"))
                 if 93.3 > best_roi: best_roi = 93.3
+        # --- [連携] race_context_analyzer (展開図マスター) の position_shocks / score_delta を m_plus に直結 ---
+        if "_ctx_shock_map" not in globals():
+            _ctx_shock_map = {}
+            try:
+                import sys as _sys
+                from pathlib import Path as _Path
+                _b_dir = str(_Path(__file__).resolve().parent)
+                if _b_dir not in _sys.path:
+                    _sys.path.insert(0, _b_dir)
+                from src.features.race_context_analyzer import estimate_race_pace as _arc
+                for _rid_c in set(str(_x) for _x in _slow_rids_df) | set(_race_pace_map.keys()):
+                    try:
+                        _ctx_res = _arc(con, _rid_c)
+                        for _ps in (_ctx_res.get("position_shocks") or []):
+                            _hn = int(_ps.get("horse_num") or 0)
+                            _sd = float(_ps.get("score_delta") or 0.0)
+                            _lbl = str(_ps.get("type_label") or "")
+                            if _hn > 0 and _sd != 0.0:
+                                _ctx_shock_map[(_rid_c, _hn)] = (_sd, _lbl)
+                    except Exception:
+                        pass
+            except Exception:
+                pass
+        _cur_hn_c = int(r.get("horse_num") or 0)
+        _shock_hit = _ctx_shock_map.get((_cur_rid, _cur_hn_c))
+        if _shock_hit:
+            _s_delta, _s_lbl = _shock_hit
+            m_plus += _s_delta
+            matched.append((100.0 if _s_delta > 0 else 40.0, f"展開ショック:{_s_lbl}({_s_delta:+.1f})"))
+            if _s_delta > 0 and 100.0 > best_roi:
+                best_roi = 100.0
+
         if cnt >= 1 and r["dist_diff"] >= 200:
             _dist_now = int(r["dist"] or 0)
             _ddiff = int(r["dist_diff"])
