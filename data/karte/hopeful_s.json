@@ -1,0 +1,604 @@
+{
+  "key": "hopeful_s",
+  "race_name": "ホープフルステークス",
+  "distance": 2000,
+  "is_non_konkan": false,
+  "sample_races": 10,
+  "years": "2016〜2025",
+  "updated_at": "2026-12-21 22:12",
+  "highlights": {
+    "buy": [
+      {
+        "section": "④ 経験リンク（個別重賞）",
+        "label": "ラジオＮＩＫＫＥＩ杯京都２歳ステークス(G3) 連対経験",
+        "n": 8,
+        "win": 1,
+        "top3": 5,
+        "top3_rate": 62.5,
+        "win_roi": 52.5
+      },
+      {
+        "section": "④ 経験リンク（個別重賞）",
+        "label": "東京スポーツ杯２歳ステークス(G3) 連対経験",
+        "n": 7,
+        "win": 3,
+        "top3": 4,
+        "top3_rate": 57.1,
+        "win_roi": 84.3
+      },
+      {
+        "section": "⑥ 人気帯 × 馬齢（クロス）",
+        "label": "1-3人気 × 2歳",
+        "n": 29,
+        "win": 8,
+        "top3": 15,
+        "top3_rate": 51.7,
+        "win_roi": 67.6
+      },
+      {
+        "section": "血統：父 (sire)",
+        "label": "キングカメハメハ",
+        "n": 4,
+        "win": 1,
+        "top3": 2,
+        "top3_rate": 50.0,
+        "win_roi": 37.5
+      },
+      {
+        "section": "血統：父 (sire)",
+        "label": "ディープインパクト",
+        "n": 10,
+        "win": 2,
+        "top3": 4,
+        "top3_rate": 40.0,
+        "win_roi": 51.0
+      },
+      {
+        "section": "① カテゴリー＆ストレス（前走格 × 前走着順）",
+        "label": "G2 × 1-3着",
+        "n": 5,
+        "win": 1,
+        "top3": 2,
+        "top3_rate": 40.0,
+        "win_roi": 36.0
+      }
+    ],
+    "fade": [
+      {
+        "section": "⑧ ローテ推移（前々走格 → 前走格）",
+        "label": "OP/L→OP/L",
+        "n": 9,
+        "win": 0,
+        "top3": 0,
+        "top3_rate": 0.0,
+        "win_roi": 0.0
+      },
+      {
+        "section": "⑦ 脚質別推移（前々走 → 前走）",
+        "label": "先→逃",
+        "n": 7,
+        "win": 0,
+        "top3": 0,
+        "top3_rate": 0.0,
+        "win_roi": 0.0
+      },
+      {
+        "section": "① カテゴリー＆ストレス（前走格 × 前走着順）",
+        "label": "OP/L × 4-6着",
+        "n": 6,
+        "win": 0,
+        "top3": 0,
+        "top3_rate": 0.0,
+        "win_roi": 0.0
+      },
+      {
+        "section": "⑤ 枠順 × 脚質 × バイアス",
+        "label": "追",
+        "n": 55,
+        "win": 1,
+        "top3": 2,
+        "top3_rate": 3.6,
+        "win_roi": 5.6
+      },
+      {
+        "section": "⑥ 人気帯 × 馬齢（クロス）",
+        "label": "10人気~ × 2歳",
+        "n": 65,
+        "win": 1,
+        "top3": 3,
+        "top3_rate": 4.6,
+        "win_roi": 139.4
+      }
+    ]
+  },
+  "sections": {
+    "1_category_stress": {
+      "title": "① カテゴリー＆ストレス（前走格 × 前走着順）",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "G2 × 1-3着",
+          "n": 5,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 40.0,
+          "win_roi": 36.0
+        },
+        {
+          "label": "G3 × 1-3着",
+          "n": 26,
+          "win": 3,
+          "top3": 8,
+          "top3_rate": 30.8,
+          "win_roi": 31.9
+        },
+        {
+          "label": "G2 × 4-6着",
+          "n": 4,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 25.0,
+          "win_roi": 2265.0
+        },
+        {
+          "label": "OP/L × 1-3着",
+          "n": 39,
+          "win": 2,
+          "top3": 8,
+          "top3_rate": 20.5,
+          "win_roi": 8.5
+        },
+        {
+          "label": "条件/他 × 1-3着",
+          "n": 59,
+          "win": 3,
+          "top3": 10,
+          "top3_rate": 16.9,
+          "win_roi": 44.1
+        },
+        {
+          "label": "OP/L × 7着~",
+          "n": 6,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 16.7,
+          "win_roi": 0.0
+        },
+        {
+          "label": "OP/L × 4-6着",
+          "n": 6,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0
+        }
+      ]
+    },
+    "2_distance_konkan": {
+      "title": "② 距離適性＆根幹・非根幹",
+      "status": "meta",
+      "note": "対象距離 2000m（根幹）※延長/短縮クロスは距離マスター結合後に自動反映",
+      "rows": []
+    },
+    "3_lap_profile": {
+      "title": "③ ラップ適性（5F＋3F二段判定）",
+      "status": "ok",
+      "summary": {
+        "wave": "後傾ロンスパ型",
+        "front_5f": 60.95,
+        "back_5f": 60.28,
+        "diff_5f": -0.67,
+        "front_3f": 36.18,
+        "back_3f": 36.01,
+        "diff_3f": -0.17
+      },
+      "rows": []
+    },
+    "4_experience_link": {
+      "title": "④ 経験リンク（個別重賞の連対実績 ＋ 同競馬場連対）",
+      "status": "ok",
+      "note": "該当する個別重賞リンクがない場合は『特筆リンクなし』",
+      "linked_races": [
+        {
+          "label": "ラジオＮＩＫＫＥＩ杯京都２歳ステークス(G3) 連対経験",
+          "n": 8,
+          "win": 1,
+          "top3": 5,
+          "top3_rate": 62.5,
+          "win_roi": 52.5
+        },
+        {
+          "label": "東京スポーツ杯２歳ステークス(G3) 連対経験",
+          "n": 7,
+          "win": 3,
+          "top3": 4,
+          "top3_rate": 57.1,
+          "win_roi": 84.3
+        }
+      ],
+      "rows": [
+        {
+          "label": "なし",
+          "n": 125,
+          "win": 9,
+          "top3": 27,
+          "top3_rate": 21.6,
+          "win_roi": 102.8
+        },
+        {
+          "label": "あり",
+          "n": 27,
+          "win": 1,
+          "top3": 3,
+          "top3_rate": 11.1,
+          "win_roi": 5.6
+        }
+      ]
+    },
+    "5_waku_style": {
+      "title": "⑤ 枠順 × 脚質 × バイアス",
+      "status": "meta",
+      "note": "単体脚質（4角位置）を先行出力。※枠番別クロスは馬番マスター結合後に自動反映",
+      "rows": [
+        {
+          "label": "先",
+          "n": 44,
+          "win": 6,
+          "top3": 14,
+          "top3_rate": 31.8,
+          "win_roi": 230.5
+        },
+        {
+          "label": "差",
+          "n": 44,
+          "win": 3,
+          "top3": 12,
+          "top3_rate": 27.3,
+          "win_roi": 58.0
+        },
+        {
+          "label": "逃",
+          "n": 9,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 22.2,
+          "win_roi": 0.0
+        },
+        {
+          "label": "追",
+          "n": 55,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 3.6,
+          "win_roi": 5.6
+        }
+      ]
+    },
+    "6_pop_age": {
+      "title": "⑥ 人気帯 × 馬齢（クロス）",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "1-3人気 × 2歳",
+          "n": 29,
+          "win": 8,
+          "top3": 15,
+          "top3_rate": 51.7,
+          "win_roi": 67.6
+        },
+        {
+          "label": "7-9人気 × 2歳",
+          "n": 29,
+          "win": 1,
+          "top3": 6,
+          "top3_rate": 20.7,
+          "win_roi": 68.3
+        },
+        {
+          "label": "4-6人気 × 2歳",
+          "n": 29,
+          "win": 0,
+          "top3": 6,
+          "top3_rate": 20.7,
+          "win_roi": 0.0
+        },
+        {
+          "label": "10人気~ × 2歳",
+          "n": 65,
+          "win": 1,
+          "top3": 3,
+          "top3_rate": 4.6,
+          "win_roi": 139.4
+        }
+      ]
+    },
+    "7_style_transition": {
+      "title": "⑦ 脚質別推移（前々走 → 前走）",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "差→先",
+          "n": 19,
+          "win": 3,
+          "top3": 6,
+          "top3_rate": 31.6,
+          "win_roi": 54.7
+        },
+        {
+          "label": "先→差",
+          "n": 29,
+          "win": 1,
+          "top3": 9,
+          "top3_rate": 31.0,
+          "win_roi": 6.9
+        },
+        {
+          "label": "先→先",
+          "n": 27,
+          "win": 3,
+          "top3": 6,
+          "top3_rate": 22.2,
+          "win_roi": 21.1
+        },
+        {
+          "label": "不明→逃",
+          "n": 5,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 20.0,
+          "win_roi": 396.0
+        },
+        {
+          "label": "逃→先",
+          "n": 11,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 18.2,
+          "win_roi": 823.6
+        },
+        {
+          "label": "不明→差",
+          "n": 6,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 16.7,
+          "win_roi": 0.0
+        },
+        {
+          "label": "不明→先",
+          "n": 7,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 14.3,
+          "win_roi": 0.0
+        },
+        {
+          "label": "差→差",
+          "n": 18,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 11.1,
+          "win_roi": 0.0
+        },
+        {
+          "label": "先→逃",
+          "n": 7,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0
+        }
+      ]
+    },
+    "8_rote_transition": {
+      "title": "⑧ ローテ推移（前々走格 → 前走格）",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "条件/他→G2",
+          "n": 9,
+          "win": 2,
+          "top3": 3,
+          "top3_rate": 33.3,
+          "win_roi": 1026.7
+        },
+        {
+          "label": "条件/他→OP/L",
+          "n": 33,
+          "win": 2,
+          "top3": 8,
+          "top3_rate": 24.2,
+          "win_roi": 10.0
+        },
+        {
+          "label": "OP/L→G3",
+          "n": 10,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 20.0,
+          "win_roi": 42.0
+        },
+        {
+          "label": "条件/他→G3",
+          "n": 20,
+          "win": 2,
+          "top3": 4,
+          "top3_rate": 20.0,
+          "win_roi": 20.5
+        },
+        {
+          "label": "条件/他→条件/他",
+          "n": 38,
+          "win": 2,
+          "top3": 7,
+          "top3_rate": 18.4,
+          "win_roi": 16.3
+        },
+        {
+          "label": "初/不明→条件/他",
+          "n": 18,
+          "win": 1,
+          "top3": 3,
+          "top3_rate": 16.7,
+          "win_roi": 110.0
+        },
+        {
+          "label": "G3→OP/L",
+          "n": 9,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 11.1,
+          "win_roi": 0.0
+        },
+        {
+          "label": "OP/L→OP/L",
+          "n": 9,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0
+        }
+      ]
+    },
+    "pedigree_sire": {
+      "title": "血統：父 (sire)",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "キングカメハメハ",
+          "n": 4,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 50.0,
+          "win_roi": 37.5
+        },
+        {
+          "label": "ディープインパクト",
+          "n": 10,
+          "win": 2,
+          "top3": 4,
+          "top3_rate": 40.0,
+          "win_roi": 51.0
+        },
+        {
+          "label": "エピファネイア",
+          "n": 5,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 40.0,
+          "win_roi": 0.0
+        },
+        {
+          "label": "ジャスタウェイ",
+          "n": 6,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 33.3,
+          "win_roi": 35.0
+        },
+        {
+          "label": "ハーツクライ",
+          "n": 8,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 25.0,
+          "win_roi": 52.5
+        },
+        {
+          "label": "キタサンブラック",
+          "n": 4,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 25.0,
+          "win_roi": 45.0
+        },
+        {
+          "label": "ハービンジャー",
+          "n": 4,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 25.0,
+          "win_roi": 0.0
+        },
+        {
+          "label": "ルーラーシップ",
+          "n": 4,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 25.0,
+          "win_roi": 0.0
+        }
+      ]
+    },
+    "pedigree_bms": {
+      "title": "血統：母父 (bms)",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "Kingmambo",
+          "n": 5,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 40.0,
+          "win_roi": 30.0
+        },
+        {
+          "label": "ハーツクライ",
+          "n": 8,
+          "win": 2,
+          "top3": 3,
+          "top3_rate": 37.5,
+          "win_roi": 65.0
+        },
+        {
+          "label": "サンデーサイレンス",
+          "n": 28,
+          "win": 3,
+          "top3": 8,
+          "top3_rate": 28.6,
+          "win_roi": 33.2
+        },
+        {
+          "label": "Dansili",
+          "n": 4,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 25.0,
+          "win_roi": 0.0
+        },
+        {
+          "label": "シンボリクリスエス",
+          "n": 4,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 25.0,
+          "win_roi": 0.0
+        },
+        {
+          "label": "キングカメハメハ",
+          "n": 14,
+          "win": 2,
+          "top3": 3,
+          "top3_rate": 21.4,
+          "win_roi": 660.0
+        },
+        {
+          "label": "ステイゴールド",
+          "n": 6,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 16.7,
+          "win_roi": 0.0
+        },
+        {
+          "label": "ディープインパクト",
+          "n": 12,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 8.3,
+          "win_roi": 0.0
+        }
+      ]
+    }
+  }
+}

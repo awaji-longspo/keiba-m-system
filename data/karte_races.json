@@ -1,1 +1,35 @@
-[{"race_id": "202612270611", "date": "2026-12-27", "post_time": "15:30", "course": "Nakayama", "race_num": 11, "name": "有馬記念", "class": "有馬記念", "surface": "Turf", "distance": 1600}, {"race_id": "202612260911", "date": "2026-12-26", "post_time": "15:30", "course": "Hanshin", "race_num": 11, "name": "阪神カップ", "class": "阪神カップ", "surface": "Turf", "distance": 1600}, {"race_id": "202612260611", "date": "2026-12-26", "post_time": "15:30", "course": "Nakayama", "race_num": 11, "name": "ホープフルステークス", "class": "ホープフルステークス", "surface": "Turf", "distance": 1600}]
+[
+  {
+    "race_id": "202612270611",
+    "date": "2026-12-27",
+    "post_time": "15:30",
+    "course": "Nakayama",
+    "race_num": 11,
+    "name": "有馬記念",
+    "class": "有馬記念",
+    "surface": "Turf",
+    "distance": 2500
+  },
+  {
+    "race_id": "202612260911",
+    "date": "2026-12-26",
+    "post_time": "15:30",
+    "course": "Hanshin",
+    "race_num": 11,
+    "name": "阪神カップ",
+    "class": "阪神カップ",
+    "surface": "Turf",
+    "distance": 1400
+  },
+  {
+    "race_id": "202612260611",
+    "date": "2026-12-26",
+    "post_time": "15:30",
+    "course": "Nakayama",
+    "race_num": 11,
+    "name": "ホープフルステークス",
+    "class": "ホープフルステークス",
+    "surface": "Turf",
+    "distance": 2000
+  }
+]
