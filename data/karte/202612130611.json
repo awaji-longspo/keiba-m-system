@@ -862,7 +862,11 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ミッキーアイル",
+      "sire_line": "-",
+      "bms": "クロフネ",
+      "bms_line": "-"
     },
     {
       "horse_num": 2,
@@ -897,7 +901,11 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "モーリス",
+      "sire_line": "-",
+      "bms": "タイキシャトル",
+      "bms_line": "-"
     },
     {
       "horse_num": 3,
@@ -932,7 +940,11 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "Frosted",
+      "sire_line": "-",
+      "bms": "Eskendereya",
+      "bms_line": "-"
     },
     {
       "horse_num": 4,
@@ -996,7 +1008,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ミスターメロディ",
+      "sire_line": "-",
+      "bms": "アグネスタキオン",
+      "bms_line": "-"
     },
     {
       "horse_num": 5,
@@ -1031,7 +1047,11 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "アポロキングダム",
+      "sire_line": "-",
+      "bms": "スペシャルウィーク",
+      "bms_line": "-"
     },
     {
       "horse_num": 6,
@@ -1081,7 +1101,11 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ダノンレジェンド",
+      "sire_line": "-",
+      "bms": "ジョーカプチーノ",
+      "bms_line": "-"
     },
     {
       "horse_num": 7,
@@ -1131,7 +1155,11 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "シゲルカガ",
+      "sire_line": "-",
+      "bms": "Birdstone",
+      "bms_line": "-"
     },
     {
       "horse_num": 8,
@@ -1166,7 +1194,11 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "フォーウィールドライブ",
+      "sire_line": "-",
+      "bms": "ヤマニンセラフィム",
+      "bms_line": "-"
     },
     {
       "horse_num": 9,
@@ -1231,7 +1263,11 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "マインドユアビスケッツ",
+      "sire_line": "-",
+      "bms": "ステイゴールド",
+      "bms_line": "-"
     },
     {
       "horse_num": 10,
@@ -1282,7 +1318,11 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "Tiz the Law",
+      "sire_line": "-",
+      "bms": "First Samurai",
+      "bms_line": "-"
     },
     {
       "horse_num": 11,
@@ -1332,7 +1372,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "Shalaa",
+      "sire_line": "-",
+      "bms": "Canford Cliffs",
+      "bms_line": "-"
     },
     {
       "horse_num": 12,
@@ -1367,7 +1411,11 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "フリオーソ",
+      "sire_line": "-",
+      "bms": "スペシャルウィーク",
+      "bms_line": "-"
     },
     {
       "horse_num": 13,
@@ -1418,7 +1466,11 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "サトノダイヤモンド",
+      "sire_line": "-",
+      "bms": "シニスターミニスター",
+      "bms_line": "-"
     },
     {
       "horse_num": 14,
@@ -1453,7 +1505,11 @@
       "stress_notes": [
         "3歳超フレッシュ(通算4戦)・古馬撃破期待値特大"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "スマートファルコン",
+      "sire_line": "-",
+      "bms": "パイロ",
+      "bms_line": "-"
     },
     {
       "horse_num": 15,
@@ -1517,7 +1573,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "モズアスコット",
+      "sire_line": "-",
+      "bms": "アグネスデジタル",
+      "bms_line": "-"
     },
     {
       "horse_num": 16,
@@ -1552,7 +1612,11 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "アジアエクスプレス",
+      "sire_line": "-",
+      "bms": "キングヘイロー",
+      "bms_line": "-"
     }
   ]
 }

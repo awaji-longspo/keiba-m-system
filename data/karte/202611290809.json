@@ -827,7 +827,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "シスキン",
+      "sire_line": "-",
+      "bms": "シンボリクリスエス",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     },
     {
       "horse_num": 2,
@@ -875,7 +881,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ダノンスマッシュ",
+      "sire_line": "-",
+      "bms": "ヴィクトワールピサ",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     },
     {
       "horse_num": 3,
@@ -923,7 +935,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "キズナ",
+      "sire_line": "-",
+      "bms": "シンボリクリスエス",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     },
     {
       "horse_num": 4,
@@ -956,7 +974,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "モーリス",
+      "sire_line": "-",
+      "bms": "ステイゴールド",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     },
     {
       "horse_num": 5,
@@ -1004,7 +1028,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "シルバーステート",
+      "sire_line": "-",
+      "bms": "エンパイアメーカー",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     },
     {
       "horse_num": 6,
@@ -1066,7 +1096,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "シャンハイボビー",
+      "sire_line": "-",
+      "bms": "シニスターミニスター",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     },
     {
       "horse_num": 7,
@@ -1128,7 +1164,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "エフフォーリア",
+      "sire_line": "-",
+      "bms": "キングカメハメハ",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     },
     {
       "horse_num": 8,
@@ -1176,7 +1218,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "オルフェーヴル",
+      "sire_line": "-",
+      "bms": "Nyquist",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     }
   ]
 }

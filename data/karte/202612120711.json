@@ -870,7 +870,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ジャスタウェイ",
+      "sire_line": "-",
+      "bms": "Coronado's Quest",
+      "bms_line": "-"
     },
     {
       "horse_num": 2,
@@ -920,7 +924,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "リアルスティール",
+      "sire_line": "-",
+      "bms": "Global Hunter",
+      "bms_line": "-"
     },
     {
       "horse_num": 3,
@@ -955,7 +963,11 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "ハービンジャー",
+      "sire_line": "-",
+      "bms": "サンデーサイレンス",
+      "bms_line": "-"
     },
     {
       "horse_num": 4,
@@ -1005,7 +1017,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ハービンジャー",
+      "sire_line": "-",
+      "bms": "マンハッタンカフェ",
+      "bms_line": "-"
     },
     {
       "horse_num": 5,
@@ -1055,7 +1071,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "キタサンブラック",
+      "sire_line": "-",
+      "bms": "Ready's Image",
+      "bms_line": "-"
     },
     {
       "horse_num": 6,
@@ -1105,7 +1125,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ルーラーシップ",
+      "sire_line": "-",
+      "bms": "マンハッタンカフェ",
+      "bms_line": "-"
     },
     {
       "horse_num": 7,
@@ -1155,7 +1179,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "サートゥルナーリア",
+      "sire_line": "-",
+      "bms": "シンボリクリスエス",
+      "bms_line": "-"
     },
     {
       "horse_num": 8,
@@ -1206,7 +1234,11 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "オルフェーヴル",
+      "sire_line": "-",
+      "bms": "シンボリクリスエス",
+      "bms_line": "-"
     },
     {
       "horse_num": 9,
@@ -1270,7 +1302,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ドゥラメンテ",
+      "sire_line": "-",
+      "bms": "Frankel",
+      "bms_line": "-"
     },
     {
       "horse_num": 10,
@@ -1320,7 +1356,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "キングカメハメハ",
+      "sire_line": "-",
+      "bms": "Dubawi",
+      "bms_line": "-"
     },
     {
       "horse_num": 11,
@@ -1384,7 +1424,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "デクラレーションオブウォー",
+      "sire_line": "-",
+      "bms": "Footstepsinthesand",
+      "bms_line": "-"
     },
     {
       "horse_num": 12,
@@ -1436,7 +1480,11 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "シスキン",
+      "sire_line": "-",
+      "bms": "ハーツクライ",
+      "bms_line": "-"
     },
     {
       "horse_num": 13,
@@ -1471,7 +1519,11 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "ハーツクライ",
+      "sire_line": "-",
+      "bms": "ブライアンズタイム",
+      "bms_line": "-"
     },
     {
       "horse_num": 14,
@@ -1506,7 +1558,11 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "リアルスティール",
+      "sire_line": "-",
+      "bms": "Danehill Dancer",
+      "bms_line": "-"
     },
     {
       "horse_num": 15,
@@ -1541,7 +1597,11 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "Frankel",
+      "sire_line": "-",
+      "bms": "Monsun",
+      "bms_line": "-"
     },
     {
       "horse_num": 16,
@@ -1605,7 +1665,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "リアルスティール",
+      "sire_line": "-",
+      "bms": "エンパイアメーカー",
+      "bms_line": "-"
     },
     {
       "horse_num": 17,
@@ -1640,7 +1704,11 @@
       "stress_notes": [
         "3歳鮮度・斤量アドバンテージ(通算7戦)"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "エピファネイア",
+      "sire_line": "-",
+      "bms": "キングカメハメハ",
+      "bms_line": "-"
     },
     {
       "horse_num": 18,
@@ -1690,7 +1758,11 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "キズナ",
+      "sire_line": "-",
+      "bms": "Burning Roma",
+      "bms_line": "-"
     }
   ]
 }

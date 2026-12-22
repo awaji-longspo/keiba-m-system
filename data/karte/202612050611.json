@@ -847,7 +847,11 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "ゴールドシップ",
+      "sire_line": "-",
+      "bms": "タニノギムレット",
+      "bms_line": "-"
     },
     {
       "horse_num": 2,
@@ -897,7 +901,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "トーセンジョーダン",
+      "sire_line": "-",
+      "bms": "サンデーサイレンス",
+      "bms_line": "-"
     },
     {
       "horse_num": 3,
@@ -948,7 +956,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "バゴ",
+      "sire_line": "-",
+      "bms": "ディープインパクト",
+      "bms_line": "-"
     },
     {
       "horse_num": 4,
@@ -998,7 +1010,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ゴールドシップ",
+      "sire_line": "-",
+      "bms": "Linamix",
+      "bms_line": "-"
     },
     {
       "horse_num": 5,
@@ -1048,7 +1064,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "シュヴァルグラン",
+      "sire_line": "-",
+      "bms": "Starspangledbanner",
+      "bms_line": "-"
     },
     {
       "horse_num": 6,
@@ -1112,7 +1132,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ゴールドシップ",
+      "sire_line": "-",
+      "bms": "コンデュイット",
+      "bms_line": "-"
     },
     {
       "horse_num": 7,
@@ -1162,7 +1186,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ゴールドシップ",
+      "sire_line": "-",
+      "bms": "パイロ",
+      "bms_line": "-"
     },
     {
       "horse_num": 8,
@@ -1197,7 +1225,11 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "ハーツクライ",
+      "sire_line": "-",
+      "bms": "Dynaformer",
+      "bms_line": "-"
     },
     {
       "horse_num": 9,
@@ -1232,7 +1264,11 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "ハービンジャー",
+      "sire_line": "-",
+      "bms": "キングカメハメハ",
+      "bms_line": "-"
     },
     {
       "horse_num": 10,
@@ -1282,7 +1318,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ドゥラメンテ",
+      "sire_line": "-",
+      "bms": "Elusive City",
+      "bms_line": "-"
     },
     {
       "horse_num": 11,
@@ -1317,7 +1357,11 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "キズナ",
+      "sire_line": "-",
+      "bms": "Myboycharlie",
+      "bms_line": "-"
     },
     {
       "horse_num": 12,
@@ -1367,7 +1411,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ゴールドシップ",
+      "sire_line": "-",
+      "bms": "Kendargent",
+      "bms_line": "-"
     },
     {
       "horse_num": 13,
@@ -1418,7 +1466,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ルーラーシップ",
+      "sire_line": "-",
+      "bms": "ステイゴールド",
+      "bms_line": "-"
     },
     {
       "horse_num": 14,
@@ -1482,7 +1534,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "キズナ",
+      "sire_line": "-",
+      "bms": "Zensational",
+      "bms_line": "-"
     },
     {
       "horse_num": 15,
@@ -1560,7 +1616,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ゴールドシップ",
+      "sire_line": "-",
+      "bms": "ソングオブウインド",
+      "bms_line": "-"
     }
   ]
 }

@@ -839,7 +839,13 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "エピファネイア",
+      "sire_line": "-",
+      "bms": "ディープインパクト",
+      "bms_line": "-",
+      "sex_age": "牡3",
+      "age": 3
     },
     {
       "horse_num": 2,
@@ -887,7 +893,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ダンカーク",
+      "sire_line": "-",
+      "bms": "マンハッタンカフェ",
+      "bms_line": "-",
+      "sex_age": "牝5",
+      "age": 5
     },
     {
       "horse_num": 3,
@@ -935,7 +947,13 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "キズナ",
+      "sire_line": "-",
+      "bms": "Medaglia d'Oro",
+      "bms_line": "-",
+      "sex_age": "牡3",
+      "age": 3
     },
     {
       "horse_num": 4,
@@ -1012,7 +1030,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ゴールドシップ",
+      "sire_line": "-",
+      "bms": "マツリダゴッホ",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 5,
@@ -1060,7 +1084,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "サートゥルナーリア",
+      "sire_line": "-",
+      "bms": "ディープインパクト",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 6,
@@ -1108,7 +1138,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ゴールドシップ",
+      "sire_line": "-",
+      "bms": "アイルハヴアナザー",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     },
     {
       "horse_num": 7,
@@ -1141,7 +1177,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "ダノンバラード",
+      "sire_line": "-",
+      "bms": "ナカヤマフェスタ",
+      "bms_line": "-",
+      "sex_age": "牡3",
+      "age": 3
     },
     {
       "horse_num": 8,
@@ -1217,7 +1259,13 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "トーセンラー",
+      "sire_line": "-",
+      "bms": "ヴィクトワールピサ",
+      "bms_line": "-",
+      "sex_age": "牝4",
+      "age": 4
     },
     {
       "horse_num": 9,
@@ -1279,7 +1327,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "エピファネイア",
+      "sire_line": "-",
+      "bms": "ディープインパクト",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 10,
@@ -1327,7 +1381,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ドゥラメンテ",
+      "sire_line": "-",
+      "bms": "Scat Daddy",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 11,
@@ -1389,7 +1449,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ロードカナロア",
+      "sire_line": "-",
+      "bms": "Ghostzapper",
+      "bms_line": "-",
+      "sex_age": "牡3",
+      "age": 3
     },
     {
       "horse_num": 12,
@@ -1451,7 +1517,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ホークビル",
+      "sire_line": "-",
+      "bms": "エイシンフラッシュ",
+      "bms_line": "-",
+      "sex_age": "牡3",
+      "age": 3
     },
     {
       "horse_num": 13,
@@ -1513,7 +1585,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "リアルスティール",
+      "sire_line": "-",
+      "bms": "メイショウサムソン",
+      "bms_line": "-",
+      "sex_age": "牝4",
+      "age": 4
     }
   ]
 }

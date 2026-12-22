@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 3,
   "years": "2024〜2026",
-  "updated_at": "2026-12-22 19:34",
+  "updated_at": "2026-12-23 07:06",
   "briefing": {
     "check_points": [
       "【勝ち馬】1-3人気 × 4歳（単回0.0% / 3-1-1-0）",
@@ -1581,26 +1581,7 @@
       "title": "血統：母父 (bms)",
       "point": "底力・時計対応力を支える母父の傾向。",
       "status": "ok",
-      "rows": [
-        {
-          "label": "Old Trieste",
-          "record": "1-0-2-1",
-          "n": 4,
-          "win": 1,
-          "top3": 3,
-          "top3_rate": 75.0,
-          "win_roi": 0.0,
-          "place_roi": 82.5,
-          "examples": [
-            "ライオットガール(3人1着)",
-            "レッツゴーローズ(7人10着)"
-          ],
-          "examples_danger": [
-            "レッツゴーローズ(7人10着)",
-            "ライオットガール(3人1着)"
-          ]
-        }
-      ]
+      "rows": []
     }
   }
 }

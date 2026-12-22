@@ -897,7 +897,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "Frankel",
+      "sire_line": "-",
+      "bms": "Docksider",
+      "bms_line": "-",
+      "sex_age": "牡6",
+      "age": 6
     },
     {
       "horse_num": 2,
@@ -945,7 +951,13 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ファインニードル",
+      "sire_line": "-",
+      "bms": "キングカメハメハ",
+      "bms_line": "-",
+      "sex_age": "牡3",
+      "age": 3
     },
     {
       "horse_num": 3,
@@ -993,7 +1005,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "アメリカンペイトリオット",
+      "sire_line": "-",
+      "bms": "アドマイヤムーン",
+      "bms_line": "-",
+      "sex_age": "牡6",
+      "age": 6
     },
     {
       "horse_num": 4,
@@ -1042,7 +1060,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ロードカナロア",
+      "sire_line": "-",
+      "bms": "Hinchinbrook",
+      "bms_line": "-",
+      "sex_age": "牡3",
+      "age": 3
     },
     {
       "horse_num": 5,
@@ -1090,7 +1114,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ダノンバラード",
+      "sire_line": "-",
+      "bms": "マツリダゴッホ",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 6,
@@ -1123,7 +1153,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "ロードカナロア",
+      "sire_line": "-",
+      "bms": "マイネルラヴ",
+      "bms_line": "-",
+      "sex_age": "牡9",
+      "age": 9
     },
     {
       "horse_num": 7,
@@ -1156,7 +1192,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "ビッグアーサー",
+      "sire_line": "-",
+      "bms": "ディープインパクト",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 8,
@@ -1189,7 +1231,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "シルバーステート",
+      "sire_line": "-",
+      "bms": "メイショウボーラー",
+      "bms_line": "-",
+      "sex_age": "牝5",
+      "age": 5
     },
     {
       "horse_num": 9,
@@ -1237,7 +1285,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "デクラレーションオブウォー",
+      "sire_line": "-",
+      "bms": "ブラックタイド",
+      "bms_line": "-",
+      "sex_age": "牡6",
+      "age": 6
     },
     {
       "horse_num": 10,
@@ -1270,7 +1324,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "イスラボニータ",
+      "sire_line": "-",
+      "bms": "ハーツクライ",
+      "bms_line": "-",
+      "sex_age": "牝6",
+      "age": 6
     },
     {
       "horse_num": 11,
@@ -1303,7 +1363,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "モーリス",
+      "sire_line": "-",
+      "bms": "ディープインパクト",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 12,
@@ -1336,7 +1402,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "スクリーンヒーロー",
+      "sire_line": "-",
+      "bms": "ロージズインメイ",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 13,
@@ -1369,7 +1441,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "Saxon Warrior",
+      "sire_line": "-",
+      "bms": "Catcher In The Rye",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 14,
@@ -1402,7 +1480,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "ロジユニヴァース",
+      "sire_line": "-",
+      "bms": "ハーツクライ",
+      "bms_line": "-",
+      "sex_age": "牡3",
+      "age": 3
     },
     {
       "horse_num": 15,
@@ -1450,7 +1534,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "モズアスコット",
+      "sire_line": "-",
+      "bms": "フレンチデピュティ",
+      "bms_line": "-",
+      "sex_age": "牡3",
+      "age": 3
     },
     {
       "horse_num": 16,
@@ -1498,7 +1588,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "オルフェーヴル",
+      "sire_line": "-",
+      "bms": "Invincible Spirit",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 17,
@@ -1546,7 +1642,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ミスターメロディ",
+      "sire_line": "-",
+      "bms": "ディープインパクト",
+      "bms_line": "-",
+      "sex_age": "牡3",
+      "age": 3
     },
     {
       "horse_num": 18,
@@ -1579,7 +1681,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "グレーターロンドン",
+      "sire_line": "-",
+      "bms": "ブライアンズタイム",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     }
   ]
 }

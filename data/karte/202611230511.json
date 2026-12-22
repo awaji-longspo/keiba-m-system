@@ -837,7 +837,13 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "サートゥルナーリア",
+      "sire_line": "-",
+      "bms": "All American",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 2,
@@ -885,7 +891,13 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "シルバーステート",
+      "sire_line": "-",
+      "bms": "ウォーエンブレム",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 3,
@@ -918,7 +930,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "トーセンレーヴ",
+      "sire_line": "-",
+      "bms": "ダイワメジャー",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 4,
@@ -966,7 +984,13 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "エピファネイア",
+      "sire_line": "-",
+      "bms": "ディープインパクト",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 5,
@@ -1014,7 +1038,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "エフフォーリア",
+      "sire_line": "-",
+      "bms": "マンハッタンカフェ",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 6,
@@ -1047,7 +1077,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "サリオス",
+      "sire_line": "-",
+      "bms": "ゼンノロブロイ",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 7,
@@ -1095,7 +1131,13 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "コントレイル",
+      "sire_line": "-",
+      "bms": "ロードカナロア",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 8,
@@ -1143,7 +1185,13 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "リオンディーズ",
+      "sire_line": "-",
+      "bms": "ディープインパクト",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 9,
@@ -1191,7 +1239,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ルーラーシップ",
+      "sire_line": "-",
+      "bms": "ハービンジャー",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 10,
@@ -1224,7 +1278,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "Flightline",
+      "sire_line": "-",
+      "bms": "Full Mast",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 11,
@@ -1272,7 +1332,13 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "キズナ",
+      "sire_line": "-",
+      "bms": "シンボリクリスエス",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 12,
@@ -1320,7 +1386,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "キズナ",
+      "sire_line": "-",
+      "bms": "マンハッタンカフェ",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     }
   ]
 }

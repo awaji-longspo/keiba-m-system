@@ -913,7 +913,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ハービンジャー",
+      "sire_line": "-",
+      "bms": "キングカメハメハ",
+      "bms_line": "-",
+      "sex_age": "牝5",
+      "age": 5
     },
     {
       "horse_num": 2,
@@ -946,7 +952,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "サートゥルナーリア",
+      "sire_line": "-",
+      "bms": "ゼンノロブロイ",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 3,
@@ -979,7 +991,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "キタサンブラック",
+      "sire_line": "-",
+      "bms": "Medaglia d'Oro",
+      "bms_line": "-",
+      "sex_age": "セ4",
+      "age": 4
     },
     {
       "horse_num": 4,
@@ -1027,7 +1045,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "サートゥルナーリア",
+      "sire_line": "-",
+      "bms": "ジャングルポケット",
+      "bms_line": "-",
+      "sex_age": "牝4",
+      "age": 4
     },
     {
       "horse_num": 5,
@@ -1089,7 +1113,13 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ディープインパクト",
+      "sire_line": "-",
+      "bms": "Ghostzapper",
+      "bms_line": "-",
+      "sex_age": "セ7",
+      "age": 7
     },
     {
       "horse_num": 6,
@@ -1137,7 +1167,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ロジャーバローズ",
+      "sire_line": "-",
+      "bms": "タートルボウル",
+      "bms_line": "-",
+      "sex_age": "牝4",
+      "age": 4
     },
     {
       "horse_num": 7,
@@ -1170,7 +1206,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "キズナ",
+      "sire_line": "-",
+      "bms": "キングカメハメハ",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 8,
@@ -1232,7 +1274,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ジャスタウェイ",
+      "sire_line": "-",
+      "bms": "アドマイヤムーン",
+      "bms_line": "-",
+      "sex_age": "牡6",
+      "age": 6
     },
     {
       "horse_num": 9,
@@ -1280,7 +1328,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ブリックスアンドモルタル",
+      "sire_line": "-",
+      "bms": "ディープインパクト",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 10,
@@ -1328,7 +1382,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "スワーヴリチャード",
+      "sire_line": "-",
+      "bms": "キングカメハメハ",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 11,
@@ -1376,7 +1436,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "Frankel",
+      "sire_line": "-",
+      "bms": "Smart Strike",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 12,
@@ -1438,7 +1504,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ウインブライト",
+      "sire_line": "-",
+      "bms": "アドマイヤムーン",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 13,
@@ -1486,7 +1558,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "リーチザクラウン",
+      "sire_line": "-",
+      "bms": "ウォーエンブレム",
+      "bms_line": "-",
+      "sex_age": "牝5",
+      "age": 5
     },
     {
       "horse_num": 14,
@@ -1534,7 +1612,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "スワーヴリチャード",
+      "sire_line": "-",
+      "bms": "シンボリクリスエス",
+      "bms_line": "-",
+      "sex_age": "セ5",
+      "age": 5
     },
     {
       "horse_num": 15,
@@ -1582,7 +1666,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "スクリーンヒーロー",
+      "sire_line": "-",
+      "bms": "Shamardal",
+      "bms_line": "-",
+      "sex_age": "牡6",
+      "age": 6
     },
     {
       "horse_num": 16,
@@ -1615,7 +1705,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "モーリス",
+      "sire_line": "-",
+      "bms": "スペシャルウィーク",
+      "bms_line": "-",
+      "sex_age": "牡6",
+      "age": 6
     }
   ]
 }

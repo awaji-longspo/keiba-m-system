@@ -877,7 +877,11 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "マインドユアビスケッツ",
+      "sire_line": "-",
+      "bms": "ルーラーシップ",
+      "bms_line": "-"
     },
     {
       "horse_num": 2,
@@ -927,7 +931,11 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ルーラーシップ",
+      "sire_line": "-",
+      "bms": "ハービンジャー",
+      "bms_line": "-"
     },
     {
       "horse_num": 3,
@@ -977,7 +985,11 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ハーツクライ",
+      "sire_line": "-",
+      "bms": "Street Cry",
+      "bms_line": "-"
     },
     {
       "horse_num": 4,
@@ -1028,7 +1040,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ロジャーバローズ",
+      "sire_line": "-",
+      "bms": "アグネスデジタル",
+      "bms_line": "-"
     },
     {
       "horse_num": 5,
@@ -1093,7 +1109,11 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "スワーヴリチャード",
+      "sire_line": "-",
+      "bms": "Shamardal",
+      "bms_line": "-"
     },
     {
       "horse_num": 6,
@@ -1143,7 +1163,11 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ロードカナロア",
+      "sire_line": "-",
+      "bms": "マンハッタンカフェ",
+      "bms_line": "-"
     },
     {
       "horse_num": 7,
@@ -1193,7 +1217,11 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ロードカナロア",
+      "sire_line": "-",
+      "bms": "サクラバクシンオー",
+      "bms_line": "-"
     },
     {
       "horse_num": 8,
@@ -1243,7 +1271,11 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "リオンディーズ",
+      "sire_line": "-",
+      "bms": "ディープインパクト",
+      "bms_line": "-"
     },
     {
       "horse_num": 9,
@@ -1293,7 +1325,11 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ロードカナロア",
+      "sire_line": "-",
+      "bms": "サンデーサイレンス",
+      "bms_line": "-"
     },
     {
       "horse_num": 10,
@@ -1343,7 +1379,11 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "キタサンブラック",
+      "sire_line": "-",
+      "bms": "チチカステナンゴ",
+      "bms_line": "-"
     },
     {
       "horse_num": 11,
@@ -1393,7 +1433,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ドゥラメンテ",
+      "sire_line": "-",
+      "bms": "Concorde's Tune",
+      "bms_line": "-"
     },
     {
       "horse_num": 12,
@@ -1443,7 +1487,11 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ヴィクトワールピサ",
+      "sire_line": "-",
+      "bms": "Kendargent",
+      "bms_line": "-"
     },
     {
       "horse_num": 13,
@@ -1478,7 +1526,11 @@
       "stress_notes": [
         "3歳鮮度・斤量アドバンテージ(通算7戦)"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "モーリス",
+      "sire_line": "-",
+      "bms": "ディープインパクト",
+      "bms_line": "-"
     },
     {
       "horse_num": 14,
@@ -1513,7 +1565,11 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "ロードカナロア",
+      "sire_line": "-",
+      "bms": "ハーツクライ",
+      "bms_line": "-"
     },
     {
       "horse_num": 15,
@@ -1563,7 +1619,11 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "キズナ",
+      "sire_line": "-",
+      "bms": "Star Dabbler",
+      "bms_line": "-"
     },
     {
       "horse_num": 16,
@@ -1598,7 +1658,11 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "ザファクター",
+      "sire_line": "-",
+      "bms": "ステイゴールド",
+      "bms_line": "-"
     },
     {
       "horse_num": 17,
@@ -1633,7 +1697,11 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "ブリックスアンドモルタル",
+      "sire_line": "-",
+      "bms": "ディープインパクト",
+      "bms_line": "-"
     },
     {
       "horse_num": 18,
@@ -1683,7 +1751,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ハーツクライ",
+      "sire_line": "-",
+      "bms": "Lomitas",
+      "bms_line": "-"
     }
   ]
 }

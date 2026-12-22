@@ -845,7 +845,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "ロードカナロア",
+      "sire_line": "-",
+      "bms": "Scat Daddy",
+      "bms_line": "-",
+      "sex_age": "セ5",
+      "age": 5
     },
     {
       "horse_num": 2,
@@ -907,7 +913,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "モーニン",
+      "sire_line": "-",
+      "bms": "フレンチデピュティ",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 3,
@@ -970,7 +982,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "Munnings",
+      "sire_line": "-",
+      "bms": "Big Brown",
+      "bms_line": "-",
+      "sex_age": "牡3",
+      "age": 3
     },
     {
       "horse_num": 4,
@@ -1018,7 +1036,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "Into Mischief",
+      "sire_line": "-",
+      "bms": "More Than Ready",
+      "bms_line": "-",
+      "sex_age": "牡3",
+      "age": 3
     },
     {
       "horse_num": 5,
@@ -1066,7 +1090,13 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "キズナ",
+      "sire_line": "-",
+      "bms": "Smart Strike",
+      "bms_line": "-",
+      "sex_age": "牝5",
+      "age": 5
     },
     {
       "horse_num": 6,
@@ -1114,7 +1144,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ニューイヤーズデイ",
+      "sire_line": "-",
+      "bms": "ハーツクライ",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     },
     {
       "horse_num": 7,
@@ -1162,7 +1198,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "モズアスコット",
+      "sire_line": "-",
+      "bms": "タートルボウル",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 8,
@@ -1210,7 +1252,13 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ミスチヴィアスアレックス",
+      "sire_line": "-",
+      "bms": "ハービンジャー",
+      "bms_line": "-",
+      "sex_age": "牡3",
+      "age": 3
     },
     {
       "horse_num": 9,
@@ -1258,7 +1306,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "リアルスティール",
+      "sire_line": "-",
+      "bms": "タイキシャトル",
+      "bms_line": "-",
+      "sex_age": "牡3",
+      "age": 3
     },
     {
       "horse_num": 10,
@@ -1306,7 +1360,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "フォーウィールドライブ",
+      "sire_line": "-",
+      "bms": "エイシンフラッシュ",
+      "bms_line": "-",
+      "sex_age": "牝3",
+      "age": 3
     },
     {
       "horse_num": 11,
@@ -1368,7 +1428,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "Practical Joke",
+      "sire_line": "-",
+      "bms": "Scat Daddy",
+      "bms_line": "-",
+      "sex_age": "セ3",
+      "age": 3
     },
     {
       "horse_num": 12,
@@ -1416,7 +1482,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ディーマジェスティ",
+      "sire_line": "-",
+      "bms": "ゴールドアリュール",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 13,
@@ -1492,7 +1564,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "バンブーエール",
+      "sire_line": "-",
+      "bms": "ゴールドアリュール",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 14,
@@ -1540,7 +1618,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ロードカナロア",
+      "sire_line": "-",
+      "bms": "ネオユニヴァース",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 15,
@@ -1616,7 +1700,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "タリスマニック",
+      "sire_line": "-",
+      "bms": "タイムパラドックス",
+      "bms_line": "-",
+      "sex_age": "牡3",
+      "age": 3
     },
     {
       "horse_num": 16,
@@ -1678,7 +1768,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "マクフィ",
+      "sire_line": "-",
+      "bms": "サウスヴィグラス",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     }
   ]
 }

@@ -868,7 +868,11 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "マクフィ",
+      "sire_line": "-",
+      "bms": "エンパイアメーカー",
+      "bms_line": "-"
     },
     {
       "horse_num": 2,
@@ -918,7 +922,11 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "アジアエクスプレス",
+      "sire_line": "-",
+      "bms": "アグネスタキオン",
+      "bms_line": "-"
     },
     {
       "horse_num": 3,
@@ -953,7 +961,11 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "サンダースノー",
+      "sire_line": "-",
+      "bms": "エンパイアメーカー",
+      "bms_line": "-"
     },
     {
       "horse_num": 4,
@@ -988,7 +1000,11 @@
       "stress_notes": [
         "3歳超フレッシュ(通算5戦)・古馬撃破期待値特大"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "パイロ",
+      "sire_line": "-",
+      "bms": "ハードスパン",
+      "bms_line": "-"
     },
     {
       "horse_num": 5,
@@ -1023,7 +1039,11 @@
       "stress_notes": [
         "3歳キャリア過多(通算9戦)・消耗懸念"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "ルヴァンスレーヴ",
+      "sire_line": "-",
+      "bms": "クロフネ",
+      "bms_line": "-"
     },
     {
       "horse_num": 6,
@@ -1087,7 +1107,11 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ドレフォン",
+      "sire_line": "-",
+      "bms": "アサクサキングス",
+      "bms_line": "-"
     },
     {
       "horse_num": 7,
@@ -1151,7 +1175,11 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "マジェスティックウォリアー",
+      "sire_line": "-",
+      "bms": "ゴールドアリュール",
+      "bms_line": "-"
     },
     {
       "horse_num": 8,
@@ -1186,7 +1214,11 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "ヘニーヒューズ",
+      "sire_line": "-",
+      "bms": "フジキセキ",
+      "bms_line": "-"
     },
     {
       "horse_num": 9,
@@ -1236,7 +1268,11 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "イスラボニータ",
+      "sire_line": "-",
+      "bms": "キングカメハメハ",
+      "bms_line": "-"
     },
     {
       "horse_num": 10,
@@ -1286,7 +1322,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "リオンディーズ",
+      "sire_line": "-",
+      "bms": "ブライアンズタイム",
+      "bms_line": "-"
     },
     {
       "horse_num": 11,
@@ -1321,7 +1361,11 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "ドレフォン",
+      "sire_line": "-",
+      "bms": "スペシャルウィーク",
+      "bms_line": "-"
     },
     {
       "horse_num": 12,
@@ -1356,7 +1400,11 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "キタサンブラック",
+      "sire_line": "-",
+      "bms": "Uncle Mo",
+      "bms_line": "-"
     },
     {
       "horse_num": 13,
@@ -1391,7 +1439,11 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "キズナ",
+      "sire_line": "-",
+      "bms": "Smoke Glacken",
+      "bms_line": "-"
     },
     {
       "horse_num": 14,
@@ -1455,7 +1507,11 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "キズナ",
+      "sire_line": "-",
+      "bms": "キングカメハメハ",
+      "bms_line": "-"
     },
     {
       "horse_num": 15,
@@ -1520,7 +1576,11 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ルヴァンスレーヴ",
+      "sire_line": "-",
+      "bms": "ヨハネスブルグ",
+      "bms_line": "-"
     },
     {
       "horse_num": 16,
@@ -1570,7 +1630,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "レイデオロ",
+      "sire_line": "-",
+      "bms": "エンパイアメーカー",
+      "bms_line": "-"
     }
   ]
 }

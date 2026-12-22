@@ -854,7 +854,11 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "シスキン",
+      "sire_line": "-",
+      "bms": "ダイワメジャー",
+      "bms_line": "-"
     },
     {
       "horse_num": 2,
@@ -920,7 +924,11 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "エフフォーリア",
+      "sire_line": "-",
+      "bms": "ダイワメジャー",
+      "bms_line": "-"
     },
     {
       "horse_num": 3,
@@ -986,7 +994,11 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ロジャーバローズ",
+      "sire_line": "-",
+      "bms": "クロフネ",
+      "bms_line": "-"
     },
     {
       "horse_num": 4,
@@ -1051,7 +1063,11 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "エフフォーリア",
+      "sire_line": "-",
+      "bms": "キンシャサノキセキ",
+      "bms_line": "-"
     },
     {
       "horse_num": 5,
@@ -1102,7 +1118,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "キタサンブラック",
+      "sire_line": "-",
+      "bms": "クロフネ",
+      "bms_line": "-"
     },
     {
       "horse_num": 6,
@@ -1153,7 +1173,11 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "グレーターロンドン",
+      "sire_line": "-",
+      "bms": "キングカメハメハ",
+      "bms_line": "-"
     },
     {
       "horse_num": 7,
@@ -1188,7 +1212,11 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "Too Darn Hot",
+      "sire_line": "-",
+      "bms": "Raven's Pass",
+      "bms_line": "-"
     },
     {
       "horse_num": 8,
@@ -1240,7 +1268,11 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "サリオス",
+      "sire_line": "-",
+      "bms": "キングカメハメハ",
+      "bms_line": "-"
     },
     {
       "horse_num": 9,
@@ -1305,7 +1337,11 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "モーリス",
+      "sire_line": "-",
+      "bms": "ディープインパクト",
+      "bms_line": "-"
     },
     {
       "horse_num": 10,
@@ -1369,7 +1405,11 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ダノンスマッシュ",
+      "sire_line": "-",
+      "bms": "ヴィクトワールピサ",
+      "bms_line": "-"
     },
     {
       "horse_num": 11,
@@ -1421,7 +1461,11 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ドレフォン",
+      "sire_line": "-",
+      "bms": "ディープインパクト",
+      "bms_line": "-"
     },
     {
       "horse_num": 12,
@@ -1472,7 +1516,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "リオンディーズ",
+      "sire_line": "-",
+      "bms": "ディープインパクト",
+      "bms_line": "-"
     },
     {
       "horse_num": 13,
@@ -1525,7 +1573,11 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "タワーオブロンドン",
+      "sire_line": "-",
+      "bms": "ハーツクライ",
+      "bms_line": "-"
     },
     {
       "horse_num": 14,
@@ -1560,7 +1612,11 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "ウインブライト",
+      "sire_line": "-",
+      "bms": "ロージズインメイ",
+      "bms_line": "-"
     },
     {
       "horse_num": 15,
@@ -1612,7 +1668,11 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "リアルインパクト",
+      "sire_line": "-",
+      "bms": "Frankel",
+      "bms_line": "-"
     },
     {
       "horse_num": 16,
@@ -1665,7 +1725,11 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "エピファネイア",
+      "sire_line": "-",
+      "bms": "ゼンノロブロイ",
+      "bms_line": "-"
     },
     {
       "horse_num": 17,
@@ -1732,7 +1796,11 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "コントレイル",
+      "sire_line": "-",
+      "bms": "Street Cry",
+      "bms_line": "-"
     },
     {
       "horse_num": 18,
@@ -1782,7 +1850,11 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "キタサンブラック",
+      "sire_line": "-",
+      "bms": "Declaration of War",
+      "bms_line": "-"
     }
   ]
 }

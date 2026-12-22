@@ -838,7 +838,7 @@
       "bracket_num": 1,
       "horse_id": "2024103936",
       "horse_name": "ニシノフランケン",
-      "sex_age": "",
+      "sex_age": "牡2",
       "jockey": "",
       "trainer": "",
       "jockey_rhythm": "データ少",
@@ -897,14 +897,19 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "タニノフランケル",
+      "sire_line": "-",
+      "bms": "エピファネイア",
+      "bms_line": "-",
+      "age": 2
     },
     {
       "horse_num": 2,
       "bracket_num": 1,
       "horse_id": "2024107032",
       "horse_name": "ブルージェイ",
-      "sex_age": "",
+      "sex_age": "牡2",
       "jockey": "",
       "trainer": "",
       "jockey_rhythm": "データ少",
@@ -950,14 +955,19 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "シスキン",
+      "sire_line": "-",
+      "bms": "ネオユニヴァース",
+      "bms_line": "-",
+      "age": 2
     },
     {
       "horse_num": 3,
       "bracket_num": 2,
       "horse_id": "2024106204",
       "horse_name": "レゾルーティオ",
-      "sex_age": "",
+      "sex_age": "牡2",
       "jockey": "",
       "trainer": "",
       "jockey_rhythm": "データ少",
@@ -985,14 +995,19 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "サトノクラウン",
+      "sire_line": "-",
+      "bms": "ダイワメジャー",
+      "bms_line": "-",
+      "age": 2
     },
     {
       "horse_num": 4,
       "bracket_num": 2,
       "horse_id": "2024102281",
       "horse_name": "サトノハクマイ",
-      "sex_age": "",
+      "sex_age": "牡2",
       "jockey": "",
       "trainer": "",
       "jockey_rhythm": "データ少",
@@ -1037,14 +1052,19 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "シルバーステート",
+      "sire_line": "-",
+      "bms": "Pivotal",
+      "bms_line": "-",
+      "age": 2
     },
     {
       "horse_num": 5,
       "bracket_num": 3,
       "horse_id": "2024106633",
       "horse_name": "ブレイクソロ",
-      "sex_age": "",
+      "sex_age": "牡2",
       "jockey": "",
       "trainer": "",
       "jockey_rhythm": "データ少",
@@ -1103,14 +1123,19 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "コントレイル",
+      "sire_line": "-",
+      "bms": "Dubawi",
+      "bms_line": "-",
+      "age": 2
     },
     {
       "horse_num": 6,
       "bracket_num": 3,
       "horse_id": "2024100445",
       "horse_name": "ロンドンガーズ",
-      "sex_age": "",
+      "sex_age": "牡2",
       "jockey": "",
       "trainer": "",
       "jockey_rhythm": "データ少",
@@ -1169,14 +1194,19 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "グレーターロンドン",
+      "sire_line": "-",
+      "bms": "Stroll",
+      "bms_line": "-",
+      "age": 2
     },
     {
       "horse_num": 7,
       "bracket_num": 4,
       "horse_id": "2024103816",
       "horse_name": "ティフォシ",
-      "sex_age": "",
+      "sex_age": "牡2",
       "jockey": "",
       "trainer": "",
       "jockey_rhythm": "データ少",
@@ -1220,14 +1250,19 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "サリオス",
+      "sire_line": "-",
+      "bms": "ゼンノロブロイ",
+      "bms_line": "-",
+      "age": 2
     },
     {
       "horse_num": 8,
       "bracket_num": 4,
       "horse_id": "2024104442",
       "horse_name": "イッペイ",
-      "sex_age": "",
+      "sex_age": "牡2",
       "jockey": "",
       "trainer": "",
       "jockey_rhythm": "データ少",
@@ -1287,14 +1322,19 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "エフフォーリア",
+      "sire_line": "-",
+      "bms": "Unusual Heat",
+      "bms_line": "-",
+      "age": 2
     },
     {
       "horse_num": 9,
       "bracket_num": 5,
       "horse_id": "2024105815",
       "horse_name": "カレンハウ",
-      "sex_age": "",
+      "sex_age": "牡2",
       "jockey": "",
       "trainer": "",
       "jockey_rhythm": "データ少",
@@ -1353,14 +1393,19 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "サングレーザー",
+      "sire_line": "-",
+      "bms": "ロードカナロア",
+      "bms_line": "-",
+      "age": 2
     },
     {
       "horse_num": 10,
       "bracket_num": 5,
       "horse_id": "2024104696",
       "horse_name": "トウシンマジック",
-      "sex_age": "",
+      "sex_age": "牡2",
       "jockey": "",
       "trainer": "",
       "jockey_rhythm": "データ少",
@@ -1388,14 +1433,19 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "モズアスコット",
+      "sire_line": "-",
+      "bms": "エンパイアメーカー",
+      "bms_line": "-",
+      "age": 2
     },
     {
       "horse_num": 11,
       "bracket_num": 6,
       "horse_id": "2024101722",
       "horse_name": "ブラッドバローズ",
-      "sex_age": "",
+      "sex_age": "牡2",
       "jockey": "",
       "trainer": "",
       "jockey_rhythm": "データ少",
@@ -1456,14 +1506,19 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "サートゥルナーリア",
+      "sire_line": "-",
+      "bms": "ディープインパクト",
+      "bms_line": "-",
+      "age": 2
     },
     {
       "horse_num": 12,
       "bracket_num": 6,
       "horse_id": "2024107034",
       "horse_name": "ラスゲアード",
-      "sex_age": "",
+      "sex_age": "牡2",
       "jockey": "",
       "trainer": "",
       "jockey_rhythm": "データ少",
@@ -1508,14 +1563,19 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ポエティックフレア",
+      "sire_line": "-",
+      "bms": "トワイニング",
+      "bms_line": "-",
+      "age": 2
     },
     {
       "horse_num": 13,
       "bracket_num": 7,
       "horse_id": "2024103911",
       "horse_name": "シェフザーデ",
-      "sex_age": "",
+      "sex_age": "牡2",
       "jockey": "",
       "trainer": "",
       "jockey_rhythm": "データ少",
@@ -1574,14 +1634,19 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "シルバーステート",
+      "sire_line": "-",
+      "bms": "キングヘイロー",
+      "bms_line": "-",
+      "age": 2
     },
     {
       "horse_num": 14,
       "bracket_num": 7,
       "horse_id": "2024105790",
       "horse_name": "ボーデコール",
-      "sex_age": "",
+      "sex_age": "牡2",
       "jockey": "",
       "trainer": "",
       "jockey_rhythm": "データ少",
@@ -1626,14 +1691,19 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "イスラボニータ",
+      "sire_line": "-",
+      "bms": "ディープインパクト",
+      "bms_line": "-",
+      "age": 2
     },
     {
       "horse_num": 15,
       "bracket_num": 7,
       "horse_id": "2024108265",
       "horse_name": "ホウキフジ",
-      "sex_age": "",
+      "sex_age": "牡2",
       "jockey": "",
       "trainer": "",
       "jockey_rhythm": "データ少",
@@ -1694,14 +1764,19 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "Baaeed",
+      "sire_line": "-",
+      "bms": "Medaglia d'Oro",
+      "bms_line": "-",
+      "age": 2
     },
     {
       "horse_num": 16,
       "bracket_num": 8,
       "horse_id": "2024105908",
       "horse_name": "レッドレヴェリー",
-      "sex_age": "",
+      "sex_age": "牡2",
       "jockey": "",
       "trainer": "",
       "jockey_rhythm": "データ少",
@@ -1772,14 +1847,19 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "オルフェーヴル",
+      "sire_line": "-",
+      "bms": "キャプテントゥーレ",
+      "bms_line": "-",
+      "age": 2
     },
     {
       "horse_num": 17,
       "bracket_num": 8,
       "horse_id": "2024106687",
       "horse_name": "レッチュベルク",
-      "sex_age": "",
+      "sex_age": "牡2",
       "jockey": "",
       "trainer": "",
       "jockey_rhythm": "データ少",
@@ -1807,14 +1887,19 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "インディチャンプ",
+      "sire_line": "-",
+      "bms": "Galileo",
+      "bms_line": "-",
+      "age": 2
     },
     {
       "horse_num": 18,
       "bracket_num": 8,
       "horse_id": "2024101334",
       "horse_name": "ディープリメンバー",
-      "sex_age": "",
+      "sex_age": "牡2",
       "jockey": "",
       "trainer": "",
       "jockey_rhythm": "データ少",
@@ -1874,7 +1959,12 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ダノンキングリー",
+      "sire_line": "-",
+      "bms": "ノヴェリスト",
+      "bms_line": "-",
+      "age": 2
     }
   ]
 }
