@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 1,
   "years": "1999〜1999",
-  "updated_at": "2026-12-23 07:06",
+  "updated_at": "2026-12-23 07:30",
   "briefing": {
     "check_points": [
       "【危険】初/不明 × 不明（複勝率25.0% / 複回27.5%）"
@@ -285,6 +285,32 @@
       "title": "① カテゴリー＆ストレス（前走格 × 前走着順）",
       "point": "格上挑戦か同格か、前走大敗からの巻き返しが可能かを見る。",
       "status": "ok",
+      "summary_rows": [
+        {
+          "label": "初/不明",
+          "record": "1-1-1-9",
+          "n": 12,
+          "win": 1,
+          "top3": 3,
+          "top3_rate": 25.0,
+          "win_roi": 0.0,
+          "place_roi": 27.5,
+          "examples": [
+            "タイキヘラクレス(1人1着)",
+            "マイシーズン(2人2着)",
+            "アドマイヤマンボ(3人3着)",
+            "ゴルデンコーク(4人4着)",
+            "ボナンザーローマン(7人5着)"
+          ],
+          "examples_danger": [
+            "ゴルデンコーク(4人4着)",
+            "アドマイヤゴールド(5人10着)",
+            "セブンブリッジ(6人12着)",
+            "ボナンザーローマン(7人5着)",
+            "コンコルド(8人9着)"
+          ]
+        }
+      ],
       "rows": [
         {
           "label": "初/不明 × 不明",
@@ -318,7 +344,8 @@
       "status": "ok",
       "note": "対象距離 0m（根幹）｜前走4角（1/2〜4/5〜9/10以降）クロス付き",
       "rows": [],
-      "summary_rows": []
+      "summary_rows": [],
+      "detail_summary_rows": []
     },
     "3_lap_profile": {
       "title": "③ ラップ適性（5F＋3F二段判定）",
@@ -369,8 +396,174 @@
     },
     "6_pop_age": {
       "title": "⑥ 人気帯 × 馬齢（クロス）",
-      "point": "人気馬の信頼度と、穴が食い込みやすい馬齢帯の答え合わせ。",
+      "point": "1〜9人気と10人気～の着順内訳・回収率と、馬齢帯の答え合わせ。",
       "status": "ok",
+      "summary_rows": [
+        {
+          "label": "1人気",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "タイキヘラクレス(1人1着)"
+          ],
+          "examples_danger": [
+            "タイキヘラクレス(1人1着)"
+          ]
+        },
+        {
+          "label": "2人気",
+          "record": "0-1-0-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "マイシーズン(2人2着)"
+          ],
+          "examples_danger": [
+            "マイシーズン(2人2着)"
+          ]
+        },
+        {
+          "label": "3人気",
+          "record": "0-0-1-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "アドマイヤマンボ(3人3着)"
+          ],
+          "examples_danger": [
+            "アドマイヤマンボ(3人3着)"
+          ]
+        },
+        {
+          "label": "10人気～",
+          "record": "0-0-0-3",
+          "n": 3,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "シャンハイロード(12人6着)",
+            "ヒルノマインド(11人7着)",
+            "センゲントウショウ(10人11着)"
+          ],
+          "examples_danger": [
+            "センゲントウショウ(10人11着)",
+            "ヒルノマインド(11人7着)",
+            "シャンハイロード(12人6着)"
+          ]
+        },
+        {
+          "label": "4人気",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ゴルデンコーク(4人4着)"
+          ],
+          "examples_danger": [
+            "ゴルデンコーク(4人4着)"
+          ]
+        },
+        {
+          "label": "5人気",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "アドマイヤゴールド(5人10着)"
+          ],
+          "examples_danger": [
+            "アドマイヤゴールド(5人10着)"
+          ]
+        },
+        {
+          "label": "6人気",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "セブンブリッジ(6人12着)"
+          ],
+          "examples_danger": [
+            "セブンブリッジ(6人12着)"
+          ]
+        },
+        {
+          "label": "7人気",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ボナンザーローマン(7人5着)"
+          ],
+          "examples_danger": [
+            "ボナンザーローマン(7人5着)"
+          ]
+        },
+        {
+          "label": "8人気",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "コンコルド(8人9着)"
+          ],
+          "examples_danger": [
+            "コンコルド(8人9着)"
+          ]
+        },
+        {
+          "label": "9人気",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "イッコーオー(9人8着)"
+          ],
+          "examples_danger": [
+            "イッコーオー(9人8着)"
+          ]
+        }
+      ],
       "rows": []
     },
     "7_style_transition": {
