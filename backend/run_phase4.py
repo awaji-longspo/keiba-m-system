@@ -396,16 +396,31 @@ def run_prediction(target_date=None, target_race_id=None, stage="eve", as_of_dat
             cat_notes.append("3歳古馬OP・重賞初挑戦ストレス")
 
         wt = int(r["cur_weight"])
-        if wt > 0 and ((wt >= 480 and -10 <= wdiff <= -2) or (wt < 460 and 2 <= wdiff <= 10) or (460 <= wt < 480 and -4 <= wdiff <= 6)):
+        _ew_res = {"grade": "N", "mult": 1.0, "is_reject": False, "tag": "", "best_weight": 0}
+        try:
+            from features.race_context_analyzer import evaluate_horse_weight as _eval_hw
+            _ew_res = _eval_hw(con, str(r["race_id"]), int(r["hnum"]), str(r["horse_id"]))
+        except Exception:
+            pass
+
+        _ew_g = _ew_res.get("grade", "N")
+        if _ew_g == "S":
+            m_plus += 6.0
+        elif _ew_g == "A":
+            m_plus += 3.0
+        elif _ew_g == "N" and wt > 0 and ((wt >= 480 and -10 <= wdiff <= -2) or (wt < 460 and 2 <= wdiff <= 10) or (460 <= wt < 480 and -4 <= wdiff <= 6)):
             m_plus += 3.0
 
         m_minus, s_notes = cat_minus, list(cat_notes)
         if cnt >= 1 and r["finish_pos"] <= 2 and r["diff_3f"] <= 0.1 and r["c3"] <= 3:
             m_minus += 7.0; s_notes.append("前走激走消耗")
-        if pwdiff <= -10 and wdiff <= -6:
-            m_minus += 10.0; s_notes.append(f"連続馬体減({pwdiff:+d}→{wdiff:+d}kg)")
-        elif wdiff <= -12:
-            m_minus += 8.0; s_notes.append(f"大幅馬体減({wdiff:+d}kg)")
+        if _ew_g == "D":
+            m_minus += 10.0; s_notes.append(_ew_res.get("tag") or f"馬体警告({wdiff:+d}kg)")
+        elif _ew_g == "N":
+            if pwdiff <= -10 and wdiff <= -6:
+                m_minus += 10.0; s_notes.append(f"連続馬体減({pwdiff:+d}→{wdiff:+d}kg)")
+            elif wdiff <= -12:
+                m_minus += 8.0; s_notes.append(f"大幅馬体減({wdiff:+d}kg)")
         if int(r["is_danger_next"]) == 1:
             m_minus += 12.0; s_notes.append("⚠️前走人気完敗")
 
