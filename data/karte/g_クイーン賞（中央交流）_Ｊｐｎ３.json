@@ -5,12 +5,20 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-21 22:51",
+  "updated_at": "2026-12-22 18:58",
+  "briefing": {
+    "check_points": [
+      "【勝ち馬】逃 × 1番手（単回0.0% / 5-3-2-0）",
+      "【相手】G1 × 1-3着（複回94.3% / 複勝率85.7%）",
+      "【危険】追→差（複勝率0.0% / 複回0.0%）"
+    ]
+  },
   "highlights": {
-    "buy": [
+    "win": [
       {
-        "section": "⑤ 枠順 × 脚質 × バイアス",
-        "label": "逃",
+        "section": "⑤ 枠順 × 脚質 × 4角位置取り",
+        "tier": "win",
+        "label": "逃 × 1番手",
         "record": "5-3-2-0",
         "n": 10,
         "win": 5,
@@ -21,17 +29,43 @@
       },
       {
         "section": "⑥ 人気帯 × 馬齢（クロス）",
-        "label": "1-3人気 × 6歳+",
-        "record": "1-4-0-0",
-        "n": 5,
-        "win": 1,
+        "tier": "win",
+        "label": "1-3人気 × 5歳",
+        "record": "4-0-1-4",
+        "n": 9,
+        "win": 4,
         "top3": 5,
-        "top3_rate": 100.0,
+        "top3_rate": 55.6,
         "win_roi": 0.0,
-        "place_roi": 110.0
+        "place_roi": 61.1
+      },
+      {
+        "section": "⑦ 脚質別推移（前々走 → 前走）",
+        "tier": "win",
+        "label": "逃→逃",
+        "record": "4-0-1-2",
+        "n": 7,
+        "win": 4,
+        "top3": 5,
+        "top3_rate": 71.4,
+        "win_roi": 0.0,
+        "place_roi": 78.6
+      },
+      {
+        "section": "血統：母父 (bms)",
+        "tier": "win",
+        "label": "サンデーサイレンス",
+        "record": "4-4-1-7",
+        "n": 16,
+        "win": 4,
+        "top3": 9,
+        "top3_rate": 56.2,
+        "win_roi": 0.0,
+        "place_roi": 61.9
       },
       {
         "section": "④ 経験リンク（個別重賞）",
+        "tier": "win",
         "label": "ＪＢＣＬクラシック（中央交流） Ｊｐｎ１(G1) 連対経験",
         "record": "2-3-0-1",
         "n": 6,
@@ -43,6 +77,7 @@
       },
       {
         "section": "④ 経験リンク（個別重賞）",
+        "tier": "win",
         "label": "マリーンＣ（中央交流） Ｊｐｎ３(G3) 連対経験",
         "record": "2-1-3-2",
         "n": 8,
@@ -53,9 +88,84 @@
         "place_roi": 82.5
       }
     ],
-    "fade": [
+    "partner": [
+      {
+        "section": "① カテゴリー＆ストレス（前走格 × 前走着順）",
+        "tier": "partner",
+        "label": "G1 × 1-3着",
+        "record": "1-2-3-1",
+        "n": 7,
+        "win": 1,
+        "top3": 6,
+        "top3_rate": 85.7,
+        "win_roi": 0.0,
+        "place_roi": 94.3
+      },
+      {
+        "section": "⑥ 人気帯 × 馬齢（クロス）",
+        "tier": "partner",
+        "label": "1-3人気 × 3歳",
+        "record": "1-2-2-1",
+        "n": 6,
+        "win": 1,
+        "top3": 5,
+        "top3_rate": 83.3,
+        "win_roi": 0.0,
+        "place_roi": 91.7
+      },
       {
         "section": "⑦ 脚質別推移（前々走 → 前走）",
+        "tier": "partner",
+        "label": "逃→先",
+        "record": "0-3-1-3",
+        "n": 7,
+        "win": 0,
+        "top3": 4,
+        "top3_rate": 57.1,
+        "win_roi": 0.0,
+        "place_roi": 62.9
+      },
+      {
+        "section": "血統：父 (sire)",
+        "tier": "partner",
+        "label": "キズナ",
+        "record": "1-2-1-3",
+        "n": 7,
+        "win": 1,
+        "top3": 4,
+        "top3_rate": 57.1,
+        "win_roi": 0.0,
+        "place_roi": 62.9
+      },
+      {
+        "section": "⑤ 枠順 × 脚質 × 4角位置取り",
+        "tier": "partner",
+        "label": "先 × 2〜4番手",
+        "record": "5-6-4-14",
+        "n": 29,
+        "win": 5,
+        "top3": 15,
+        "top3_rate": 51.7,
+        "win_roi": 0.0,
+        "place_roi": 56.9
+      },
+      {
+        "section": "血統：母父 (bms)",
+        "tier": "partner",
+        "label": "ディープインパクト",
+        "record": "1-2-1-4",
+        "n": 8,
+        "win": 1,
+        "top3": 4,
+        "top3_rate": 50.0,
+        "win_roi": 0.0,
+        "place_roi": 55.0
+      }
+    ],
+    "danger": [
+      {
+        "section": "⑦ 脚質別推移（前々走 → 前走）",
+        "tier": "danger",
         "label": "追→差",
         "record": "0-0-0-13",
         "n": 13,
@@ -67,6 +177,7 @@
       },
       {
         "section": "⑥ 人気帯 × 馬齢（クロス）",
+        "tier": "danger",
         "label": "10人気~ × 5歳",
         "record": "0-0-0-9",
         "n": 9,
@@ -78,6 +189,7 @@
       },
       {
         "section": "⑥ 人気帯 × 馬齢（クロス）",
+        "tier": "danger",
         "label": "10人気~ × 3歳",
         "record": "0-0-0-7",
         "n": 7,
@@ -89,6 +201,7 @@
       },
       {
         "section": "⑥ 人気帯 × 馬齢（クロス）",
+        "tier": "danger",
         "label": "10人気~ × 4歳",
         "record": "0-0-0-7",
         "n": 7,
@@ -99,8 +212,9 @@
         "place_roi": 0.0
       },
       {
-        "section": "⑤ 枠順 × 脚質 × バイアス",
-        "label": "追",
+        "section": "⑤ 枠順 × 脚質 × 4角位置取り",
+        "tier": "danger",
+        "label": "追 × 10番手以降",
         "record": "0-0-1-26",
         "n": 27,
         "win": 0,
@@ -108,12 +222,173 @@
         "top3_rate": 3.7,
         "win_roi": 0.0,
         "place_roi": 4.1
+      },
+      {
+        "section": "① カテゴリー＆ストレス（前走格 × 前走着順）",
+        "tier": "danger",
+        "label": "OP/L × 7着~",
+        "record": "0-1-0-14",
+        "n": 15,
+        "win": 0,
+        "top3": 1,
+        "top3_rate": 6.7,
+        "win_roi": 0.0,
+        "place_roi": 7.3
+      }
+    ],
+    "buy": [
+      {
+        "section": "⑤ 枠順 × 脚質 × 4角位置取り",
+        "tier": "win",
+        "label": "逃 × 1番手",
+        "record": "5-3-2-0",
+        "n": 10,
+        "win": 5,
+        "top3": 10,
+        "top3_rate": 100.0,
+        "win_roi": 0.0,
+        "place_roi": 110.0
+      },
+      {
+        "section": "⑥ 人気帯 × 馬齢（クロス）",
+        "tier": "win",
+        "label": "1-3人気 × 5歳",
+        "record": "4-0-1-4",
+        "n": 9,
+        "win": 4,
+        "top3": 5,
+        "top3_rate": 55.6,
+        "win_roi": 0.0,
+        "place_roi": 61.1
+      },
+      {
+        "section": "⑦ 脚質別推移（前々走 → 前走）",
+        "tier": "win",
+        "label": "逃→逃",
+        "record": "4-0-1-2",
+        "n": 7,
+        "win": 4,
+        "top3": 5,
+        "top3_rate": 71.4,
+        "win_roi": 0.0,
+        "place_roi": 78.6
+      },
+      {
+        "section": "① カテゴリー＆ストレス（前走格 × 前走着順）",
+        "tier": "partner",
+        "label": "G1 × 1-3着",
+        "record": "1-2-3-1",
+        "n": 7,
+        "win": 1,
+        "top3": 6,
+        "top3_rate": 85.7,
+        "win_roi": 0.0,
+        "place_roi": 94.3
+      },
+      {
+        "section": "⑥ 人気帯 × 馬齢（クロス）",
+        "tier": "partner",
+        "label": "1-3人気 × 3歳",
+        "record": "1-2-2-1",
+        "n": 6,
+        "win": 1,
+        "top3": 5,
+        "top3_rate": 83.3,
+        "win_roi": 0.0,
+        "place_roi": 91.7
+      },
+      {
+        "section": "⑦ 脚質別推移（前々走 → 前走）",
+        "tier": "partner",
+        "label": "逃→先",
+        "record": "0-3-1-3",
+        "n": 7,
+        "win": 0,
+        "top3": 4,
+        "top3_rate": 57.1,
+        "win_roi": 0.0,
+        "place_roi": 62.9
+      }
+    ],
+    "fade": [
+      {
+        "section": "⑦ 脚質別推移（前々走 → 前走）",
+        "tier": "danger",
+        "label": "追→差",
+        "record": "0-0-0-13",
+        "n": 13,
+        "win": 0,
+        "top3": 0,
+        "top3_rate": 0.0,
+        "win_roi": 0.0,
+        "place_roi": 0.0
+      },
+      {
+        "section": "⑥ 人気帯 × 馬齢（クロス）",
+        "tier": "danger",
+        "label": "10人気~ × 5歳",
+        "record": "0-0-0-9",
+        "n": 9,
+        "win": 0,
+        "top3": 0,
+        "top3_rate": 0.0,
+        "win_roi": 0.0,
+        "place_roi": 0.0
+      },
+      {
+        "section": "⑥ 人気帯 × 馬齢（クロス）",
+        "tier": "danger",
+        "label": "10人気~ × 3歳",
+        "record": "0-0-0-7",
+        "n": 7,
+        "win": 0,
+        "top3": 0,
+        "top3_rate": 0.0,
+        "win_roi": 0.0,
+        "place_roi": 0.0
+      },
+      {
+        "section": "⑥ 人気帯 × 馬齢（クロス）",
+        "tier": "danger",
+        "label": "10人気~ × 4歳",
+        "record": "0-0-0-7",
+        "n": 7,
+        "win": 0,
+        "top3": 0,
+        "top3_rate": 0.0,
+        "win_roi": 0.0,
+        "place_roi": 0.0
+      },
+      {
+        "section": "⑤ 枠順 × 脚質 × 4角位置取り",
+        "tier": "danger",
+        "label": "追 × 10番手以降",
+        "record": "0-0-1-26",
+        "n": 27,
+        "win": 0,
+        "top3": 1,
+        "top3_rate": 3.7,
+        "win_roi": 0.0,
+        "place_roi": 4.1
+      },
+      {
+        "section": "① カテゴリー＆ストレス（前走格 × 前走着順）",
+        "tier": "danger",
+        "label": "OP/L × 7着~",
+        "record": "0-1-0-14",
+        "n": 15,
+        "win": 0,
+        "top3": 1,
+        "top3_rate": 6.7,
+        "win_roi": 0.0,
+        "place_roi": 7.3
       }
     ]
   },
   "sections": {
     "1_category_stress": {
       "title": "① カテゴリー＆ストレス（前走格 × 前走着順）",
+      "point": "格上挑戦か同格か、前走大敗からの巻き返しが可能かを見る。",
       "status": "ok",
       "rows": [
         {
@@ -229,21 +504,25 @@
       ]
     },
     "2_distance_konkan": {
-      "title": "② 距離適性＆根幹・非根幹（延長 / 同距離 / 短縮）",
+      "title": "② 距離適性＆根幹・非根幹（延長/同距離/短縮 × 前走4角位置）",
+      "point": "距離変更と前走の勝負どころ（4角位置）の相性を確認する。",
       "status": "ok",
-      "note": "対象距離 0m（根幹）｜laps_json から前走距離を復元",
-      "rows": []
+      "note": "対象距離 0m（根幹）｜前走4角（1/2〜4/5〜9/10以降）クロス付き",
+      "rows": [],
+      "summary_rows": []
     },
     "3_lap_profile": {
       "title": "③ ラップ適性（5F＋3F二段判定）",
+      "point": "前後半のバランスから持続力戦か瞬発力戦か、レースの性格を掴む。",
       "status": "ok",
       "summary": {},
       "rows": []
     },
     "4_experience_link": {
-      "title": "④ 経験リンク（個別重賞の連対実績 ＋ 同競馬場連対）",
+      "title": "④ 経験リンク（個別重賞の連対実績 ＋ 同競馬場経験 あり/なし）",
+      "point": "コース特有の坂・コーナー適性が問われる舞台か判定する。",
       "status": "ok",
-      "note": "該当する個別重賞リンクがない場合は『特筆リンクなし』",
+      "note": "同競馬場での連対経験の有無と個別重賞リンクを表示",
       "linked_races": [
         {
           "label": "ＪＢＣＬクラシック（中央交流） Ｊｐｎ１(G1) 連対経験",
@@ -308,7 +587,7 @@
       ],
       "rows": [
         {
-          "label": "あり",
+          "label": "同競馬場経験 あり",
           "record": "2-5-4-21",
           "n": 32,
           "win": 2,
@@ -318,7 +597,7 @@
           "place_roi": 37.8
         },
         {
-          "label": "なし",
+          "label": "同競馬場経験 なし",
           "record": "8-5-6-63",
           "n": 82,
           "win": 8,
@@ -330,12 +609,13 @@
       ]
     },
     "5_waku_style": {
-      "title": "⑤ 枠順 × 脚質 × バイアス",
+      "title": "⑤ 枠順 × 脚質 × 4角位置取り",
+      "point": "実戦で4角どの位置にいれば勝負になるかの勝ちパターンを特定する。",
       "status": "ok",
-      "note": "単体脚質（4角位置）を表示中 ※過去10年の枠番・馬番はDuckDB未収録のため取込待ち",
+      "note": "脚質 × 4角位置取りを表示中 ※過去10年の枠番はDuckDB未収録のため取込待ち",
       "rows": [
         {
-          "label": "逃",
+          "label": "逃 × 1番手",
           "record": "5-3-2-0",
           "n": 10,
           "win": 5,
@@ -345,7 +625,7 @@
           "place_roi": 110.0
         },
         {
-          "label": "先",
+          "label": "先 × 2〜4番手",
           "record": "5-6-4-14",
           "n": 29,
           "win": 5,
@@ -355,7 +635,7 @@
           "place_roi": 56.9
         },
         {
-          "label": "差",
+          "label": "差 × 5〜9番手",
           "record": "0-1-3-44",
           "n": 48,
           "win": 0,
@@ -365,7 +645,7 @@
           "place_roi": 9.2
         },
         {
-          "label": "追",
+          "label": "追 × 10番手以降",
           "record": "0-0-1-26",
           "n": 27,
           "win": 0,
@@ -378,6 +658,7 @@
     },
     "6_pop_age": {
       "title": "⑥ 人気帯 × 馬齢（クロス）",
+      "point": "人気馬の信頼度と、穴が食い込みやすい馬齢帯の答え合わせ。",
       "status": "ok",
       "rows": [
         {
@@ -504,6 +785,7 @@
     },
     "7_style_transition": {
       "title": "⑦ 脚質別推移（前々走 → 前走）",
+      "point": "位置取りの変化（先行化・控えて差し化）のローテ傾向を把握。",
       "status": "ok",
       "rows": [
         {
@@ -609,7 +891,8 @@
       ]
     },
     "8_rote_p1": {
-      "title": "⑧-1 ローテ：前走レース名（勝利数上位5 / 下位5隠し）",
+      "title": "⑧-1 ローテ：前走（新馬・未勝利・条件戦集約／勝利数上位5）",
+      "point": "条件戦をクラス単位に集約して母数を確保。王道ステップを特定。",
       "status": "ok",
       "rows": [
         {
@@ -717,7 +1000,8 @@
       ]
     },
     "8_rote_p2": {
-      "title": "⑧-2 ローテ：前々走レース名（勝利数上位5 / 下位5隠し）",
+      "title": "⑧-2 ローテ：前々走（クラス集約／勝利数上位5）",
+      "point": "2走前にどの格・レースを使っていた馬が勝ち切るか確認。",
       "status": "ok",
       "rows": [
         {
@@ -825,7 +1109,8 @@
       ]
     },
     "8_rote_cross": {
-      "title": "⑧-3 ローテ：前々走 × 前走クロス（勝利数上位5 / 下位5隠し）",
+      "title": "⑧-3 ローテ：前々走 × 前走クロス（勝利数上位5）",
+      "point": "王道の2戦ローテ（ステップの組み合わせ）を一覧化。",
       "status": "ok",
       "rows": [
         {
@@ -934,6 +1219,7 @@
     },
     "9_kinryo_sex": {
       "title": "⑨ 斤量（斤量帯 × 牡馬牝馬 × 前走比増減）",
+      "point": "ハンデ・別定の負荷や性別差による有利不利を確認。",
       "status": "ok",
       "note": "性別（牡/牝/セ）を表示中 ※過去10年の斤量データはDuckDB未収録のため取込待ち",
       "rows": [
@@ -951,6 +1237,7 @@
     },
     "10_age_sex": {
       "title": "⑩ 馬齢 × 牡馬牝馬（クロス）",
+      "point": "年齢の勢いか古馬の経験値か、性別とのクロスで見極める。",
       "status": "ok",
       "rows": [
         {
@@ -997,6 +1284,7 @@
     },
     "pedigree_sire": {
       "title": "血統：父 (sire)",
+      "point": "コース・距離に強い種牡馬ラインを確認。",
       "status": "ok",
       "rows": [
         {
@@ -1053,6 +1341,7 @@
     },
     "pedigree_bms": {
       "title": "血統：母父 (bms)",
+      "point": "底力・時計対応力を支える母父の傾向。",
       "status": "ok",
       "rows": [
         {
