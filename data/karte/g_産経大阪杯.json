@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 1,
   "years": "2016〜2016",
-  "updated_at": "2026-12-23 07:32",
+  "updated_at": "2026-12-23 20:55",
   "briefing": {
     "check_points": [
       "【勝ち馬】延長(100-300m) × 5〜9番手（単回97.5% / 1-0-0-3）",
@@ -478,6 +478,22 @@
           "examples_danger": [
             "タッチングスピーチ(6人9着)"
           ]
+        },
+        {
+          "label": "短縮(400m~) × 5〜9番手",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "アクションスター(10人8着)"
+          ],
+          "examples_danger": [
+            "アクションスター(10人8着)"
+          ]
         }
       ],
       "summary_rows": [
@@ -507,18 +523,20 @@
         },
         {
           "label": "短縮",
-          "record": "0-0-0-1",
-          "n": 1,
+          "record": "0-0-0-2",
+          "n": 2,
           "win": 0,
           "top3": 0,
           "top3_rate": 0.0,
           "win_roi": 0.0,
           "place_roi": 0.0,
           "examples": [
+            "アクションスター(10人8着)",
             "タッチングスピーチ(6人9着)"
           ],
           "examples_danger": [
-            "タッチングスピーチ(6人9着)"
+            "タッチングスピーチ(6人9着)",
+            "アクションスター(10人8着)"
           ]
         }
       ],
@@ -575,6 +593,22 @@
           ],
           "examples_danger": [
             "タッチングスピーチ(6人9着)"
+          ]
+        },
+        {
+          "label": "短縮(400m~)",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "アクションスター(10人8着)"
+          ],
+          "examples_danger": [
+            "アクションスター(10人8着)"
           ]
         }
       ]
@@ -1195,6 +1229,12 @@
           ]
         }
       ]
+    },
+    "11_weight_dist": {
+      "title": "⑪ 馬体重分布（20kgレンジ・8区分）",
+      "point": "〜399kgから520kg〜まで8区分での好走傾向・回収率を確認。",
+      "status": "ok",
+      "rows": []
     },
     "pedigree_sire": {
       "title": "血統：父 (sire)",

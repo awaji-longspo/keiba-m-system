@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 07:27",
+  "updated_at": "2026-12-23 20:49",
   "briefing": {
     "check_points": [
       "【勝ち馬】ディープインパクト（単回152.2% / 3-0-3-3）",
@@ -1615,7 +1615,18 @@
       "point": "コース特有の坂・コーナー適性が問われる舞台か判定する。",
       "status": "ok",
       "note": "同競馬場での連対経験の有無と個別重賞リンクを表示",
-      "linked_races": [],
+      "linked_races": [
+        {
+          "label": "新潟２歳ステークス(G3) 連対経験",
+          "record": "1-0-1-1",
+          "n": 3,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 66.7,
+          "win_roi": 80.0,
+          "place_roi": 83.3
+        }
+      ],
       "rows": [
         {
           "label": "同競馬場経験 なし",
@@ -2407,6 +2418,94 @@
             "ホウオウアマゾン(2人2着)",
             "ブラッドバローズ(3人1着)"
           ]
+        },
+        {
+          "label": "スポーツ報知杯中京２歳ステークス",
+          "record": "1-0-0-2",
+          "n": 3,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 33.3,
+          "win_roi": 60.0,
+          "place_roi": 36.7,
+          "examples": [
+            "アドマイヤマーズ(1人1着)",
+            "マイネルフラップ(9人8着)",
+            "アサケエース(10人11着)"
+          ],
+          "examples_danger": [
+            "マイネルフラップ(9人8着)",
+            "アサケエース(10人11着)",
+            "アドマイヤマーズ(1人1着)"
+          ]
+        },
+        {
+          "label": "Tokyo 5R",
+          "record": "1-0-0-1",
+          "n": 2,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 130.0,
+          "place_roi": 60.0,
+          "examples": [
+            "アドマイヤクワッズ(1人1着)",
+            "ビゾンテノブファロ(8人4着)"
+          ],
+          "examples_danger": [
+            "ビゾンテノブファロ(8人4着)",
+            "アドマイヤクワッズ(1人1着)"
+          ]
+        },
+        {
+          "label": "Chukyo 3R",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 130.0,
+          "place_roi": 100.0,
+          "examples": [
+            "レッドベルオーブ(1人1着)"
+          ],
+          "examples_danger": [
+            "レッドベルオーブ(1人1着)"
+          ]
+        },
+        {
+          "label": "Nakayama 2R",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 590.0,
+          "place_roi": 180.0,
+          "examples": [
+            "オールパルフェ(3人1着)"
+          ],
+          "examples_danger": [
+            "オールパルフェ(3人1着)"
+          ]
+        },
+        {
+          "label": "もみじステークス",
+          "record": "0-0-2-0",
+          "n": 2,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 1956.8,
+          "examples": [
+            "リュウトウコヤク(11人3着)",
+            "カワキタレブリー(7人3着)"
+          ],
+          "examples_danger": [
+            "カワキタレブリー(7人3着)",
+            "リュウトウコヤク(11人3着)"
+          ]
         }
       ],
       "hidden_rows": [
@@ -2506,6 +2605,92 @@
           "examples_danger": [
             "サクセッション(2人6着)",
             "プルパレイ(3人4着)"
+          ]
+        },
+        {
+          "label": "中京２歳ステークス",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "マイケルバローズ(8人5着)",
+            "キャンディード(3人8着)"
+          ],
+          "examples_danger": [
+            "キャンディード(3人8着)",
+            "マイケルバローズ(8人5着)"
+          ]
+        },
+        {
+          "label": "函館２歳ステークス",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "エイシンディード(6人4着)",
+            "スズカカナロア(7人7着)"
+          ],
+          "examples_danger": [
+            "エイシンディード(6人4着)",
+            "スズカカナロア(7人7着)"
+          ]
+        },
+        {
+          "label": "芙蓉ステークス",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ドグマ(5人6着)",
+            "レオンティウス(8人11着)"
+          ],
+          "examples_danger": [
+            "ドグマ(5人6着)",
+            "レオンティウス(8人11着)"
+          ]
+        },
+        {
+          "label": "Chukyo 2R",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ブレイクアウェイ(5人10着)"
+          ],
+          "examples_danger": [
+            "ブレイクアウェイ(5人10着)"
+          ]
+        },
+        {
+          "label": "Fukushima 2R",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "スーサンコルティナ(10人7着)"
+          ],
+          "examples_danger": [
+            "スーサンコルティナ(10人7着)"
           ]
         }
       ]
@@ -2620,6 +2805,98 @@
             "フォーサイドナイン(7人7着)",
             "ランフォーヴァウ(1人1着)"
           ]
+        },
+        {
+          "label": "Chukyo 1R",
+          "record": "0-0-1-3",
+          "n": 4,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 25.0,
+          "win_roi": 0.0,
+          "place_roi": 57.5,
+          "examples": [
+            "ハッピーアワー(5人3着)",
+            "マイネルフラップ(9人8着)",
+            "エミサキホコル(9人10着)",
+            "アサケエース(10人11着)"
+          ],
+          "examples_danger": [
+            "マイネルフラップ(9人8着)",
+            "エミサキホコル(9人10着)",
+            "アサケエース(10人11着)",
+            "ハッピーアワー(5人3着)"
+          ]
+        },
+        {
+          "label": "Hanshin 2R",
+          "record": "0-0-1-2",
+          "n": 3,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 33.3,
+          "win_roi": 0.0,
+          "place_roi": 43.3,
+          "examples": [
+            "スーパーホープ(4人3着)",
+            "アジャストザルート(8人7着)",
+            "コルテジア(9人8着)"
+          ],
+          "examples_danger": [
+            "アジャストザルート(8人7着)",
+            "コルテジア(9人8着)",
+            "スーパーホープ(4人3着)"
+          ]
+        },
+        {
+          "label": "Hanshin 1R",
+          "record": "0-1-0-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 55.0,
+          "examples": [
+            "ホウオウアマゾン(2人2着)",
+            "ナムラエイハブ(5人4着)"
+          ],
+          "examples_danger": [
+            "ナムラエイハブ(5人4着)",
+            "ホウオウアマゾン(2人2着)"
+          ]
+        },
+        {
+          "label": "Chukyo 6R",
+          "record": "0-0-1-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 130.0,
+          "examples": [
+            "ペールエール(1人3着)"
+          ],
+          "examples_danger": [
+            "ペールエール(1人3着)"
+          ]
+        },
+        {
+          "label": "Hanshin 3R",
+          "record": "0-0-1-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 910.0,
+          "examples": [
+            "ナムラフッカー(10人3着)"
+          ],
+          "examples_danger": [
+            "ナムラフッカー(10人3着)"
+          ]
         }
       ],
       "hidden_rows": [
@@ -2714,6 +2991,86 @@
             "エイヨーアメジスト(6人4着)",
             "テイエムチュララン(11人11着)"
           ]
+        },
+        {
+          "label": "Chukyo 4R",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "マイケルバローズ(8人5着)"
+          ],
+          "examples_danger": [
+            "マイケルバローズ(8人5着)"
+          ]
+        },
+        {
+          "label": "Fukushima 3R",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "レオンティウス(8人11着)"
+          ],
+          "examples_danger": [
+            "レオンティウス(8人11着)"
+          ]
+        },
+        {
+          "label": "Fukushima 6R",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "デイドリームビーチ(10人9着)"
+          ],
+          "examples_danger": [
+            "デイドリームビーチ(10人9着)"
+          ]
+        },
+        {
+          "label": "Hakodate 5R",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "スズカカナロア(7人7着)"
+          ],
+          "examples_danger": [
+            "スズカカナロア(7人7着)"
+          ]
+        },
+        {
+          "label": "Hanshin 6R",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ドナウデルタ(3人5着)"
+          ],
+          "examples_danger": [
+            "ドナウデルタ(3人5着)"
+          ]
         }
       ]
     },
@@ -2805,6 +3162,88 @@
           "examples_danger": [
             "レッドベルオーブ(1人1着)"
           ]
+        },
+        {
+          "label": "Tokyo 5R → Nakayama 2R",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 590.0,
+          "place_roi": 180.0,
+          "examples": [
+            "オールパルフェ(3人1着)"
+          ],
+          "examples_danger": [
+            "オールパルフェ(3人1着)"
+          ]
+        },
+        {
+          "label": "Hanshin 2R → Kyoto 2R",
+          "record": "0-0-1-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 65.0,
+          "examples": [
+            "スーパーホープ(4人3着)",
+            "コルテジア(9人8着)"
+          ],
+          "examples_danger": [
+            "コルテジア(9人8着)",
+            "スーパーホープ(4人3着)"
+          ]
+        },
+        {
+          "label": "Chukyo 1R → すずらん賞",
+          "record": "0-0-1-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 230.0,
+          "examples": [
+            "ハッピーアワー(5人3着)"
+          ],
+          "examples_danger": [
+            "ハッピーアワー(5人3着)"
+          ]
+        },
+        {
+          "label": "Chukyo 5R → Kyoto 3R",
+          "record": "0-1-0-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 190.0,
+          "examples": [
+            "ドラゴンブースト(3人2着)"
+          ],
+          "examples_danger": [
+            "ドラゴンブースト(3人2着)"
+          ]
+        },
+        {
+          "label": "Chukyo 6R → 新潟２歳ステークス",
+          "record": "0-0-1-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 130.0,
+          "examples": [
+            "ペールエール(1人3着)"
+          ],
+          "examples_danger": [
+            "ペールエール(1人3着)"
+          ]
         }
       ],
       "hidden_rows": [
@@ -2894,6 +3333,86 @@
           ],
           "examples_danger": [
             "エミサキホコル(9人10着)"
+          ]
+        },
+        {
+          "label": "Chukyo 3R → Fukushima 2R",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "スーサンコルティナ(10人7着)"
+          ],
+          "examples_danger": [
+            "スーサンコルティナ(10人7着)"
+          ]
+        },
+        {
+          "label": "Chukyo 3R → 紫菊賞",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ショウナンアレクサ(6人6着)"
+          ],
+          "examples_danger": [
+            "ショウナンアレクサ(6人6着)"
+          ]
+        },
+        {
+          "label": "Chukyo 4R → 中京２歳ステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "マイケルバローズ(8人5着)"
+          ],
+          "examples_danger": [
+            "マイケルバローズ(8人5着)"
+          ]
+        },
+        {
+          "label": "Chukyo 5R → サウジアラビアロイヤルカップ",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ウナギノボリ(6人7着)"
+          ],
+          "examples_danger": [
+            "ウナギノボリ(6人7着)"
+          ]
+        },
+        {
+          "label": "Fukushima 3R → 芙蓉ステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "レオンティウス(8人11着)"
+          ],
+          "examples_danger": [
+            "レオンティウス(8人11着)"
           ]
         }
       ]
@@ -3008,6 +3527,12 @@
           ]
         }
       ]
+    },
+    "11_weight_dist": {
+      "title": "⑪ 馬体重分布（20kgレンジ・8区分）",
+      "point": "〜399kgから520kg〜まで8区分での好走傾向・回収率を確認。",
+      "status": "ok",
+      "rows": []
     },
     "pedigree_sire": {
       "title": "血統：父 (sire)",

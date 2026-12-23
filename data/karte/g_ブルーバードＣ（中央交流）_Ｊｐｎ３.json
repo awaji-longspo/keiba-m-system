@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 3,
   "years": "2024〜2026",
-  "updated_at": "2026-12-23 07:27",
+  "updated_at": "2026-12-23 20:49",
   "briefing": {
     "check_points": [
       "【勝ち馬】1-3人気 × 3歳（単回0.0% / 3-2-2-2）",
@@ -1394,6 +1394,90 @@
             "ウルトラノホシ(5人4着)",
             "ウィルオレオール(5人3着)"
           ]
+        },
+        {
+          "label": "Nakayama 7R",
+          "record": "0-0-1-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "チャーリー(2人3着)"
+          ],
+          "examples_danger": [
+            "チャーリー(2人3着)"
+          ]
+        },
+        {
+          "label": "もちの木賞",
+          "record": "0-1-0-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "クァンタムウェーブ(1人2着)"
+          ],
+          "examples_danger": [
+            "クァンタムウェーブ(1人2着)"
+          ]
+        },
+        {
+          "label": "寒椿賞",
+          "record": "0-1-0-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "カタリテ(3人2着)"
+          ],
+          "examples_danger": [
+            "カタリテ(3人2着)"
+          ]
+        },
+        {
+          "label": "セラフィナイト賞",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "アップタウン(9人6着)",
+            "ウォークアップ(6人8着)"
+          ],
+          "examples_danger": [
+            "ウォークアップ(6人8着)",
+            "アップタウン(9人6着)"
+          ]
+        },
+        {
+          "label": "チバテレ盃（中央認定）",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ソレナ(9人5着)",
+            "バハマフレイバー(6人9着)"
+          ],
+          "examples_danger": [
+            "バハマフレイバー(6人9着)",
+            "ソレナ(9人5着)"
+          ]
         }
       ],
       "hidden_rows": [
@@ -1483,6 +1567,86 @@
           ],
           "examples_danger": [
             "ヘルメスギャング(5人7着)"
+          ]
+        },
+        {
+          "label": "アタックＣｈ（中央認定）",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "バリウィール(7人6着)"
+          ],
+          "examples_danger": [
+            "バリウィール(7人6着)"
+          ]
+        },
+        {
+          "label": "クラーベセクレタ・メモリアル（中央認定）",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "リヴェルベロ(8人7着)"
+          ],
+          "examples_danger": [
+            "リヴェルベロ(8人7着)"
+          ]
+        },
+        {
+          "label": "サラ系２歳 二",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ホワイトジェイド(12人11着)"
+          ],
+          "examples_danger": [
+            "ホワイトジェイド(12人11着)"
+          ]
+        },
+        {
+          "label": "ニューイヤーＣ",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ストゥディア(13人12着)"
+          ],
+          "examples_danger": [
+            "ストゥディア(13人12着)"
+          ]
+        },
+        {
+          "label": "兵庫ジュニアＧＰ（中央交流） Ｊｐｎ２",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "カプセル(7人8着)"
+          ],
+          "examples_danger": [
+            "カプセル(7人8着)"
           ]
         }
       ]
@@ -1579,6 +1743,86 @@
           "examples_danger": [
             "クァンタムウェーブ(1人2着)"
           ]
+        },
+        {
+          "label": "Kyoto 6R",
+          "record": "0-1-0-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "カタリテ(3人2着)"
+          ],
+          "examples_danger": [
+            "カタリテ(3人2着)"
+          ]
+        },
+        {
+          "label": "なでしこ賞",
+          "record": "0-1-0-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "エコロガイア(4人2着)"
+          ],
+          "examples_danger": [
+            "エコロガイア(4人2着)"
+          ]
+        },
+        {
+          "label": "エリカ賞",
+          "record": "0-0-1-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "バロンドール(1人3着)"
+          ],
+          "examples_danger": [
+            "バロンドール(1人3着)"
+          ]
+        },
+        {
+          "label": "Nakayama 2R",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ヘルメスギャング(5人7着)"
+          ],
+          "examples_danger": [
+            "ヘルメスギャング(5人7着)"
+          ]
+        },
+        {
+          "label": "ひいらぎ賞",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ゴールデンコマンチ(10人10着)"
+          ],
+          "examples_danger": [
+            "ゴールデンコマンチ(10人10着)"
+          ]
         }
       ],
       "hidden_rows": [
@@ -1660,6 +1904,86 @@
           ],
           "examples_danger": [
             "ウルトラノホシ(5人4着)"
+          ]
+        },
+        {
+          "label": "シーサイドアイドル特別（中央認定）",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ソレナ(9人5着)"
+          ],
+          "examples_danger": [
+            "ソレナ(9人5着)"
+          ]
+        },
+        {
+          "label": "ジュニアスプリント",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "アップタウン(9人6着)"
+          ],
+          "examples_danger": [
+            "アップタウン(9人6着)"
+          ]
+        },
+        {
+          "label": "ブリーダーズゴールドジュニアＣ（中央認定",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ブラックバトラー(3人6着)"
+          ],
+          "examples_danger": [
+            "ブラックバトラー(3人6着)"
+          ]
+        },
+        {
+          "label": "プルザトリガー・メモリアル（中央認定）",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "リヴェルベロ(8人7着)"
+          ],
+          "examples_danger": [
+            "リヴェルベロ(8人7着)"
+          ]
+        },
+        {
+          "label": "ルーキーズサマーＣ",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ウォークアップ(6人8着)"
+          ],
+          "examples_danger": [
+            "ウォークアップ(6人8着)"
           ]
         }
       ]
@@ -1748,6 +2072,86 @@
           "examples_danger": [
             "カタリテ(3人2着)"
           ]
+        },
+        {
+          "label": "なでしこ賞 → Hanshin 6R",
+          "record": "0-1-0-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "エコロガイア(4人2着)"
+          ],
+          "examples_danger": [
+            "エコロガイア(4人2着)"
+          ]
+        },
+        {
+          "label": "もちの木賞 → Nakayama 7R",
+          "record": "0-0-1-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "チャーリー(2人3着)"
+          ],
+          "examples_danger": [
+            "チャーリー(2人3着)"
+          ]
+        },
+        {
+          "label": "エリカ賞 → Hanshin 6R",
+          "record": "0-0-1-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "バロンドール(1人3着)"
+          ],
+          "examples_danger": [
+            "バロンドール(1人3着)"
+          ]
+        },
+        {
+          "label": "平和賞 → 全日本２歳優駿（中央交流） Ｊｐｎ１",
+          "record": "0-0-1-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "ウィルオレオール(5人3着)"
+          ],
+          "examples_danger": [
+            "ウィルオレオール(5人3着)"
+          ]
+        },
+        {
+          "label": "Nakayama 2R → Kyoto 4R",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ヘルメスギャング(5人7着)"
+          ],
+          "examples_danger": [
+            "ヘルメスギャング(5人7着)"
+          ]
         }
       ],
       "hidden_rows": [
@@ -1829,6 +2233,86 @@
           ],
           "examples_danger": [
             "ウルトラノホシ(5人4着)"
+          ]
+        },
+        {
+          "label": "シーサイドアイドル特別（中央認定） → チバテレ盃（中央認定）",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ソレナ(9人5着)"
+          ],
+          "examples_danger": [
+            "ソレナ(9人5着)"
+          ]
+        },
+        {
+          "label": "ジュニアスプリント → セラフィナイト賞",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "アップタウン(9人6着)"
+          ],
+          "examples_danger": [
+            "アップタウン(9人6着)"
+          ]
+        },
+        {
+          "label": "ブリーダーズゴールドジュニアＣ（中央認定 → ＪＢＣ２歳優駿（中央交流） Ｊｐｎ３",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ブラックバトラー(3人6着)"
+          ],
+          "examples_danger": [
+            "ブラックバトラー(3人6着)"
+          ]
+        },
+        {
+          "label": "プルザトリガー・メモリアル（中央認定） → クラーベセクレタ・メモリアル（中央認定）",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "リヴェルベロ(8人7着)"
+          ],
+          "examples_danger": [
+            "リヴェルベロ(8人7着)"
+          ]
+        },
+        {
+          "label": "ルーキーズサマーＣ → セラフィナイト賞",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ウォークアップ(6人8着)"
+          ],
+          "examples_danger": [
+            "ウォークアップ(6人8着)"
           ]
         }
       ]
@@ -1955,6 +2439,12 @@
           ]
         }
       ]
+    },
+    "11_weight_dist": {
+      "title": "⑪ 馬体重分布（20kgレンジ・8区分）",
+      "point": "〜399kgから520kg〜まで8区分での好走傾向・回収率を確認。",
+      "status": "ok",
+      "rows": []
     },
     "pedigree_sire": {
       "title": "血統：父 (sire)",
