@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:26",
+  "updated_at": "2026-12-23 22:51",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑤ 枠順 × 脚質 × 4角位置取り: 逃 × 1番手（単回0.0% / 5-4-3-2）",
@@ -2832,6 +2832,26 @@
           ]
         },
         {
+          "label": "未勝利",
+          "record": "0-0-0-3",
+          "n": 3,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "アポロテネシー(5人5着)",
+            "アサクサポイント(7人8着)",
+            "ケルンコンサート(10人10着)"
+          ],
+          "examples_danger": [
+            "アポロテネシー(5人5着)",
+            "アサクサポイント(7人8着)",
+            "ケルンコンサート(10人10着)"
+          ]
+        },
+        {
           "label": "オータムＣ",
           "record": "0-0-0-2",
           "n": 2,
@@ -2886,54 +2906,6 @@
           ]
         },
         {
-          "label": "Fukushima 4R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "ケルンコンサート(10人10着)"
-          ],
-          "examples_danger": [
-            "ケルンコンサート(10人10着)"
-          ]
-        },
-        {
-          "label": "Niigata 4R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "アサクサポイント(7人8着)"
-          ],
-          "examples_danger": [
-            "アサクサポイント(7人8着)"
-          ]
-        },
-        {
-          "label": "Tokyo 12R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "アポロテネシー(5人5着)"
-          ],
-          "examples_danger": [
-            "アポロテネシー(5人5着)"
-          ]
-        },
-        {
           "label": "さきたま杯（中央交流） Ｊｐｎ２",
           "record": "0-0-0-1",
           "n": 1,
@@ -2963,6 +2935,38 @@
           ],
           "examples_danger": [
             "ゴールドギア(11人10着)"
+          ]
+        },
+        {
+          "label": "アクアマリンスター賞（中央交流）",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サクラビクトワール(12人11着)"
+          ],
+          "examples_danger": [
+            "サクラビクトワール(12人11着)"
+          ]
+        },
+        {
+          "label": "オッズパーク杯 Ａ４",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "オニジオオタニ(9人7着)"
+          ],
+          "examples_danger": [
+            "オニジオオタニ(9人7着)"
           ]
         }
       ]
@@ -3169,54 +3173,6 @@
           ]
         },
         {
-          "label": "Fukushima 4R → 日野特別",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "ケルンコンサート(10人10着)"
-          ],
-          "examples_danger": [
-            "ケルンコンサート(10人10着)"
-          ]
-        },
-        {
-          "label": "Niigata 4R → オグリキャップ記念",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "アサクサポイント(7人8着)"
-          ],
-          "examples_danger": [
-            "アサクサポイント(7人8着)"
-          ]
-        },
-        {
-          "label": "Tokyo 12R → 晩秋ステークス",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "アポロテネシー(5人5着)"
-          ],
-          "examples_danger": [
-            "アポロテネシー(5人5着)"
-          ]
-        },
-        {
           "label": "さきたま杯（中央交流） Ｊｐｎ２ → 名港盃",
           "record": "0-0-0-1",
           "n": 1,
@@ -3310,6 +3266,54 @@
           ],
           "examples_danger": [
             "コウエイワンマン(8人10着)"
+          ]
+        },
+        {
+          "label": "オータムＣ → 北國王冠",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "アンタンスルフレ(8人12着)"
+          ],
+          "examples_danger": [
+            "アンタンスルフレ(8人12着)"
+          ]
+        },
+        {
+          "label": "オータムＣ → ＪＢＣクラシック（中央交流） Ｊｐｎ１",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "トランスナショナル(11人8着)"
+          ],
+          "examples_danger": [
+            "トランスナショナル(11人8着)"
+          ]
+        },
+        {
+          "label": "サルビアＣ → ロジータ記念",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "マテリアルガール(7人12着)"
+          ],
+          "examples_danger": [
+            "マテリアルガール(7人12着)"
           ]
         }
       ]

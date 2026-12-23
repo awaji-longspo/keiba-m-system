@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 1,
   "years": "2018〜2018",
-  "updated_at": "2026-12-23 22:30",
+  "updated_at": "2026-12-23 22:54",
   "briefing": {
     "check_points": [
       "【勝ち馬】血統：母父 (bms): サンデーサイレンス（単回0.0% / 1-0-1-2）",
@@ -927,22 +927,6 @@
           ]
         },
         {
-          "label": "Chukyo 6R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "モズオトコマエ(7人7着)"
-          ],
-          "examples_danger": [
-            "モズオトコマエ(7人7着)"
-          ]
-        },
-        {
           "label": "ジャパンＤダービー（中央交流） Ｊｐｎ１",
           "record": "0-0-0-1",
           "n": 1,
@@ -1004,6 +988,22 @@
           ],
           "examples_danger": [
             "ドリームズライン(11人8着)"
+          ]
+        },
+        {
+          "label": "新馬",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "モズオトコマエ(7人7着)"
+          ],
+          "examples_danger": [
+            "モズオトコマエ(7人7着)"
           ]
         },
         {
@@ -1043,22 +1043,6 @@
           ]
         },
         {
-          "label": "Chukyo 6R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "モズオトコマエ(7人7着)"
-          ],
-          "examples_danger": [
-            "モズオトコマエ(7人7着)"
-          ]
-        },
-        {
           "label": "ジャパンＤダービー（中央交流） Ｊｐｎ１",
           "record": "0-0-0-1",
           "n": 1,
@@ -1120,6 +1104,22 @@
           ],
           "examples_danger": [
             "ドリームズライン(11人8着)"
+          ]
+        },
+        {
+          "label": "新馬",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "モズオトコマエ(7人7着)"
+          ],
+          "examples_danger": [
+            "モズオトコマエ(7人7着)"
           ]
         },
         {
@@ -1242,22 +1242,6 @@
           ]
         },
         {
-          "label": "Chukyo 6R → モーリス・プレミアム Ａ３",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "モズオトコマエ(7人7着)"
-          ],
-          "examples_danger": [
-            "モズオトコマエ(7人7着)"
-          ]
-        },
-        {
           "label": "ジャパンＤダービー（中央交流） Ｊｐｎ１ → レパードステークス",
           "record": "0-0-0-1",
           "n": 1,
@@ -1351,27 +1335,27 @@
           ],
           "examples_danger": [
             "ドリームズライン(11人8着)"
+          ]
+        },
+        {
+          "label": "新馬 → モーリス・プレミアム Ａ３",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "モズオトコマエ(7人7着)"
+          ],
+          "examples_danger": [
+            "モズオトコマエ(7人7着)"
           ]
         }
       ],
       "hidden_rows": [
         {
-          "label": "Chukyo 6R → モーリス・プレミアム Ａ３",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "モズオトコマエ(7人7着)"
-          ],
-          "examples_danger": [
-            "モズオトコマエ(7人7着)"
-          ]
-        },
-        {
           "label": "ジャパンＤダービー（中央交流） Ｊｐｎ１ → レパードステークス",
           "record": "0-0-0-1",
           "n": 1,
@@ -1465,6 +1449,22 @@
           ],
           "examples_danger": [
             "ドリームズライン(11人8着)"
+          ]
+        },
+        {
+          "label": "新馬 → モーリス・プレミアム Ａ３",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "モズオトコマエ(7人7着)"
+          ],
+          "examples_danger": [
+            "モズオトコマエ(7人7着)"
           ]
         },
         {

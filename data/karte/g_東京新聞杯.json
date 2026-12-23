@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2018〜2026",
-  "updated_at": "2026-12-23 22:29",
+  "updated_at": "2026-12-23 22:53",
   "briefing": {
     "check_points": [
       "【勝ち馬】血統：父 (sire): ネオユニヴァース（単回845.0% / 1-0-0-3）",
@@ -3257,18 +3257,20 @@
           ]
         },
         {
-          "label": "Nakayama 12R",
-          "record": "1-0-0-0",
-          "n": 1,
+          "label": "未勝利",
+          "record": "1-0-0-1",
+          "n": 2,
           "win": 1,
           "top3": 1,
-          "top3_rate": 100.0,
-          "win_roi": 1160.0,
-          "place_roi": 380.0,
+          "top3_rate": 50.0,
+          "win_roi": 580.0,
+          "place_roi": 190.0,
           "examples": [
-            "カラテ(5人1着)"
+            "カラテ(5人1着)",
+            "オールナット(5人9着)"
           ],
           "examples_danger": [
+            "オールナット(5人9着)",
             "カラテ(5人1着)"
           ]
         },
@@ -3628,22 +3630,6 @@
           ]
         },
         {
-          "label": "Nakayama 12R → 若潮ステークス",
-          "record": "1-0-0-0",
-          "n": 1,
-          "win": 1,
-          "top3": 1,
-          "top3_rate": 100.0,
-          "win_roi": 1160.0,
-          "place_roi": 380.0,
-          "examples": [
-            "カラテ(5人1着)"
-          ],
-          "examples_danger": [
-            "カラテ(5人1着)"
-          ]
-        },
-        {
           "label": "ペルセウスステークス → スポーツニッポン賞京都金杯",
           "record": "1-0-0-0",
           "n": 1,
@@ -3673,6 +3659,22 @@
           ],
           "examples_danger": [
             "インディチャンプ(1人1着)"
+          ]
+        },
+        {
+          "label": "未勝利 → 若潮ステークス",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 1160.0,
+          "place_roi": 380.0,
+          "examples": [
+            "カラテ(5人1着)"
+          ],
+          "examples_danger": [
+            "カラテ(5人1着)"
           ]
         },
         {

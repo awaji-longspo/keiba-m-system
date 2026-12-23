@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:20",
+  "updated_at": "2026-12-23 22:42",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑤ 枠順 × 脚質 × 4角位置取り: 逃 × 1番手（単回0.0% / 7-0-2-1）",
@@ -1201,8 +1201,8 @@
           "examples": [
             "サクセスエナジー(2人1着)",
             "ゴールドクイーン(2人1着)",
-            "ウィルソンテソーロ(2人1着)",
             "サンライズホーク(2人1着)",
+            "ウィルソンテソーロ(2人1着)",
             "ダノンフィーゴ(1人1着)"
           ],
           "examples_danger": [
@@ -2423,22 +2423,6 @@
           ]
         },
         {
-          "label": "Hanshin 4R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "ハディア(9人12着)"
-          ],
-          "examples_danger": [
-            "ハディア(9人12着)"
-          ]
-        },
-        {
           "label": "さきたま杯（中央交流） Ｊｐｎ２",
           "record": "0-0-0-1",
           "n": 1,
@@ -2468,6 +2452,22 @@
           ],
           "examples_danger": [
             "アオイスイセイ(8人12着)"
+          ]
+        },
+        {
+          "label": "カペラステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ラプタス(6人9着)"
+          ],
+          "examples_danger": [
+            "ラプタス(6人9着)"
           ]
         }
       ]
@@ -2806,22 +2806,6 @@
           ]
         },
         {
-          "label": "Fukushima 4R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "ハディア(9人12着)"
-          ],
-          "examples_danger": [
-            "ハディア(9人12着)"
-          ]
-        },
-        {
           "label": "おおいぬ座特別 Ｂ１",
           "record": "0-0-0-1",
           "n": 1,
@@ -2835,6 +2819,22 @@
           ],
           "examples_danger": [
             "メルト(9人8着)"
+          ]
+        },
+        {
+          "label": "かしわ記念（中央交流） Ｊｐｎ１",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "シャマル(3人4着)"
+          ],
+          "examples_danger": [
+            "シャマル(3人4着)"
           ]
         }
       ]
@@ -3069,22 +3069,6 @@
           ]
         },
         {
-          "label": "Fukushima 4R → Hanshin 4R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "ハディア(9人12着)"
-          ],
-          "examples_danger": [
-            "ハディア(9人12着)"
-          ]
-        },
-        {
           "label": "おおいぬ座特別 Ｂ１ → 梅見月杯",
           "record": "0-0-0-1",
           "n": 1,
@@ -3178,6 +3162,22 @@
           ],
           "examples_danger": [
             "メモリージルバ(11人8着)"
+          ]
+        },
+        {
+          "label": "ウポポイオータムスプリント → 道営スプリント",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ストリーム(10人9着)"
+          ],
+          "examples_danger": [
+            "ストリーム(10人9着)"
           ]
         }
       ]

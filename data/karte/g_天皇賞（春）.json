@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:27",
+  "updated_at": "2026-12-23 22:52",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑥ 人気帯 × 馬齢（クロス）: 1-3人気 × 5歳（単回140.0% / 4-1-1-5）",
@@ -2932,6 +2932,24 @@
           ]
         },
         {
+          "label": "未勝利",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ケイアイサンデラ(14人12着)",
+            "リミットバスター(14人13着)"
+          ],
+          "examples_danger": [
+            "ケイアイサンデラ(14人12着)",
+            "リミットバスター(14人13着)"
+          ]
+        },
+        {
           "label": "金鯱賞",
           "record": "0-0-0-2",
           "n": 2,
@@ -2947,38 +2965,6 @@
           "examples_danger": [
             "ドゥレッツァ(2人15着)",
             "ディープモンスター(9人14着)"
-          ]
-        },
-        {
-          "label": "Hanshin 8R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "リミットバスター(14人13着)"
-          ],
-          "examples_danger": [
-            "リミットバスター(14人13着)"
-          ]
-        },
-        {
-          "label": "Kokura 4R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "ケイアイサンデラ(14人12着)"
-          ],
-          "examples_danger": [
-            "ケイアイサンデラ(14人12着)"
           ]
         },
         {
@@ -3027,6 +3013,22 @@
           ],
           "examples_danger": [
             "ゴースト(14人12着)"
+          ]
+        },
+        {
+          "label": "京都大賞典",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "シルヴァンシャー(9人14着)"
+          ],
+          "examples_danger": [
+            "シルヴァンシャー(9人14着)"
           ]
         }
       ]

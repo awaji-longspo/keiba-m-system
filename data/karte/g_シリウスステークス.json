@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:22",
+  "updated_at": "2026-12-23 22:45",
   "briefing": {
     "check_points": [
       "【勝ち馬】血統：父 (sire): ゴールドアリュール（単回742.0% / 1-1-0-8）",
@@ -3375,22 +3375,6 @@
           ]
         },
         {
-          "label": "Tokyo 6R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "マッスルビーチ(2人9着)"
-          ],
-          "examples_danger": [
-            "マッスルビーチ(2人9着)"
-          ]
-        },
-        {
           "label": "エンプレス杯（中央交流） Ｊｐｎ２",
           "record": "0-0-0-1",
           "n": 1,
@@ -3436,6 +3420,22 @@
           ],
           "examples_danger": [
             "マスクゾロ(1人7着)"
+          ]
+        },
+        {
+          "label": "スパーキングＬＣ（中央交流） Ｊｐｎ３",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "タイニーダンサー(14人16着)"
+          ],
+          "examples_danger": [
+            "タイニーダンサー(14人16着)"
           ]
         }
       ]

@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2016〜2025",
-  "updated_at": "2026-12-23 22:26",
+  "updated_at": "2026-12-23 22:51",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑤ 枠順 × 脚質 × 4角位置取り: 逃 × 1番手（単回0.0% / 5-2-1-3）",
@@ -2862,22 +2862,6 @@
           ]
         },
         {
-          "label": "Nakayama 8R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "ナスノアオバ(9人8着)"
-          ],
-          "examples_danger": [
-            "ナスノアオバ(9人8着)"
-          ]
-        },
-        {
           "label": "かえで特別 Ａ２",
           "record": "0-0-0-1",
           "n": 1,
@@ -2907,6 +2891,22 @@
           ],
           "examples_danger": [
             "エスタシオン(10人9着)"
+          ]
+        },
+        {
+          "label": "まんさく特別 Ａ２",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ブランニュー(9人7着)"
+          ],
+          "examples_danger": [
+            "ブランニュー(9人7着)"
           ]
         }
       ]
@@ -3165,22 +3165,6 @@
           ]
         },
         {
-          "label": "Nakayama 8R → 磨墨特別 Ｂ１",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "ナスノアオバ(9人8着)"
-          ],
-          "examples_danger": [
-            "ナスノアオバ(9人8着)"
-          ]
-        },
-        {
           "label": "かえで特別 Ａ２ → 東海ゴールドＣ",
           "record": "0-0-0-1",
           "n": 1,
@@ -3258,6 +3242,22 @@
           ],
           "examples_danger": [
             "ブランニュー(9人7着)"
+          ]
+        },
+        {
+          "label": "アルデバランステークス → 仁川ステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "テルペリオン(3人5着)"
+          ],
+          "examples_danger": [
+            "テルペリオン(3人5着)"
           ]
         }
       ]

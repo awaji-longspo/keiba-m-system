@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:26",
+  "updated_at": "2026-12-23 22:50",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑤ 枠順 × 脚質 × 4角位置取り: 逃 × 1番手（単回0.0% / 10-0-0-0）",
@@ -2503,22 +2503,6 @@
           ]
         },
         {
-          "label": "Tokyo 8R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "ララエフォール(8人7着)"
-          ],
-          "examples_danger": [
-            "ララエフォール(8人7着)"
-          ]
-        },
-        {
           "label": "しめ縄特別 Ａ３",
           "record": "0-0-0-1",
           "n": 1,
@@ -2532,6 +2516,22 @@
           ],
           "examples_danger": [
             "サバンナロード(12人9着)"
+          ]
+        },
+        {
+          "label": "はがくれ大賞典",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "キョウワカイザー(6人5着)"
+          ],
+          "examples_danger": [
+            "キョウワカイザー(6人5着)"
           ]
         }
       ]
@@ -2814,66 +2814,38 @@
           ]
         },
         {
-          "label": "Fukushima 4R",
-          "record": "0-0-0-1",
-          "n": 1,
+          "label": "新馬",
+          "record": "0-0-0-2",
+          "n": 2,
           "win": 0,
           "top3": 0,
           "top3_rate": 0.0,
           "win_roi": 0.0,
           "place_roi": 0.0,
           "examples": [
-            "タガノファジョーロ(8人6着)"
-          ],
-          "examples_danger": [
-            "タガノファジョーロ(8人6着)"
-          ]
-        },
-        {
-          "label": "Fukushima 6R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "ウノピアットブリオ(6人7着)"
-          ],
-          "examples_danger": [
-            "ウノピアットブリオ(6人7着)"
-          ]
-        },
-        {
-          "label": "Nakayama 6R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
+            "ウノピアットブリオ(6人7着)",
             "マイネルモーディグ(11人10着)"
           ],
           "examples_danger": [
+            "ウノピアットブリオ(6人7着)",
             "マイネルモーディグ(11人10着)"
           ]
         },
         {
-          "label": "Tokyo 12R",
-          "record": "0-0-0-1",
-          "n": 1,
+          "label": "未勝利",
+          "record": "0-0-0-2",
+          "n": 2,
           "win": 0,
           "top3": 0,
           "top3_rate": 0.0,
           "win_roi": 0.0,
           "place_roi": 0.0,
           "examples": [
+            "タガノファジョーロ(8人6着)",
             "ララエフォール(8人7着)"
           ],
           "examples_danger": [
+            "タガノファジョーロ(8人6着)",
             "ララエフォール(8人7着)"
           ]
         },
@@ -2923,6 +2895,38 @@
           ],
           "examples_danger": [
             "エイシンビジョン(12人12着)"
+          ]
+        },
+        {
+          "label": "オーガスト特選 Ｃ１",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "デリッツァリモーネ(8人7着)"
+          ],
+          "examples_danger": [
+            "デリッツァリモーネ(8人7着)"
+          ]
+        },
+        {
+          "label": "カノープスステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ライトウォーリア(3人5着)"
+          ],
+          "examples_danger": [
+            "ライトウォーリア(3人5着)"
           ]
         }
       ]
@@ -3155,70 +3159,6 @@
           ]
         },
         {
-          "label": "Fukushima 4R → 牛若丸ジャンプステークス",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "タガノファジョーロ(8人6着)"
-          ],
-          "examples_danger": [
-            "タガノファジョーロ(8人6着)"
-          ]
-        },
-        {
-          "label": "Fukushima 6R → 入梅特選 Ｃ２",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "ウノピアットブリオ(6人7着)"
-          ],
-          "examples_danger": [
-            "ウノピアットブリオ(6人7着)"
-          ]
-        },
-        {
-          "label": "Nakayama 6R → 向春賞 Ｂ",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "マイネルモーディグ(11人10着)"
-          ],
-          "examples_danger": [
-            "マイネルモーディグ(11人10着)"
-          ]
-        },
-        {
-          "label": "Tokyo 12R → Tokyo 8R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "ララエフォール(8人7着)"
-          ],
-          "examples_danger": [
-            "ララエフォール(8人7着)"
-          ]
-        },
-        {
           "label": "すずらん賞 → チャンピオンズカップ",
           "record": "0-0-0-1",
           "n": 1,
@@ -3264,6 +3204,70 @@
           ],
           "examples_danger": [
             "エイシンビジョン(12人12着)"
+          ]
+        },
+        {
+          "label": "アハルテケステークス → ジュライステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ウインユニファイド(4人5着)"
+          ],
+          "examples_danger": [
+            "ウインユニファイド(4人5着)"
+          ]
+        },
+        {
+          "label": "アハルテケステークス → 兵庫ゴールドＴ（中央交流） Ｊｐｎ３",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "スマハマ(6人9着)"
+          ],
+          "examples_danger": [
+            "スマハマ(6人9着)"
+          ]
+        },
+        {
+          "label": "オーガスト特選 Ｃ１ → 小倉日経オープン",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "デリッツァリモーネ(8人7着)"
+          ],
+          "examples_danger": [
+            "デリッツァリモーネ(8人7着)"
+          ]
+        },
+        {
+          "label": "カノープスステークス → 名古屋ＧＰ（中央交流） Ｊｐｎ２",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ライトウォーリア(3人5着)"
+          ],
+          "examples_danger": [
+            "ライトウォーリア(3人5着)"
           ]
         }
       ]

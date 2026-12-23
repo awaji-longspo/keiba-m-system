@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:25",
+  "updated_at": "2026-12-23 22:50",
   "briefing": {
     "check_points": [
       "【勝ち馬】血統：父 (sire): ハービンジャー（単回2267.5% / 1-1-0-2）",
@@ -3629,22 +3629,6 @@
           ]
         },
         {
-          "label": "Kokura 1R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "メイショウブレゲ(17人15着)"
-          ],
-          "examples_danger": [
-            "メイショウブレゲ(17人15着)"
-          ]
-        },
-        {
           "label": "せきれい賞",
           "record": "0-0-0-1",
           "n": 1,
@@ -3674,6 +3658,22 @@
           ],
           "examples_danger": [
             "ヒュミドール(7人10着)"
+          ]
+        },
+        {
+          "label": "サンシャインステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "パリンジェネシス(10人10着)"
+          ],
+          "examples_danger": [
+            "パリンジェネシス(10人10着)"
           ]
         }
       ]
@@ -3998,22 +3998,6 @@
           ]
         },
         {
-          "label": "Kokura 1R → Niigata 1R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "メイショウブレゲ(17人15着)"
-          ],
-          "examples_danger": [
-            "メイショウブレゲ(17人15着)"
-          ]
-        },
-        {
           "label": "せきれい賞 → ＯＲＯＣ",
           "record": "0-0-0-1",
           "n": 1,
@@ -4043,6 +4027,22 @@
           ],
           "examples_danger": [
             "ヒュミドール(7人10着)"
+          ]
+        },
+        {
+          "label": "サンシャインステークス → 目黒記念",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "パリンジェネシス(10人10着)"
+          ],
+          "examples_danger": [
+            "パリンジェネシス(10人10着)"
           ]
         }
       ]

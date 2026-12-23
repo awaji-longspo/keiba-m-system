@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2018〜2026",
-  "updated_at": "2026-12-23 22:31",
+  "updated_at": "2026-12-23 22:56",
   "briefing": {
     "check_points": [
       "【勝ち馬】血統：父 (sire): ステイゴールド（単回558.3% / 1-0-2-3）",
@@ -3587,22 +3587,6 @@
           ]
         },
         {
-          "label": "Hanshin 8R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "ペプチドオーキッド(10人12着)"
-          ],
-          "examples_danger": [
-            "ペプチドオーキッド(10人12着)"
-          ]
-        },
-        {
           "label": "アンドロメダステークス",
           "record": "0-0-0-1",
           "n": 1,
@@ -3616,6 +3600,22 @@
           ],
           "examples_danger": [
             "プラチナムバレット(9人9着)"
+          ]
+        },
+        {
+          "label": "エルムステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ドゥラエレーデ(9人14着)"
+          ],
+          "examples_danger": [
+            "ドゥラエレーデ(9人14着)"
           ]
         }
       ]
@@ -3946,22 +3946,6 @@
           ]
         },
         {
-          "label": "Hanshin 8R → 寒狭川特別",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "ペプチドオーキッド(10人12着)"
-          ],
-          "examples_danger": [
-            "ペプチドオーキッド(10人12着)"
-          ]
-        },
-        {
           "label": "アンドロメダステークス → メイステークス",
           "record": "0-0-0-1",
           "n": 1,
@@ -3975,6 +3959,22 @@
           ],
           "examples_danger": [
             "プラチナムバレット(9人9着)"
+          ]
+        },
+        {
+          "label": "エルムステークス → みやこステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ドゥラエレーデ(9人14着)"
+          ],
+          "examples_danger": [
+            "ドゥラエレーデ(9人14着)"
           ]
         }
       ]

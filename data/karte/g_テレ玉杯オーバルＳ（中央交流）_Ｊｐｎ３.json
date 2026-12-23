@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2016〜2025",
-  "updated_at": "2026-12-23 22:23",
+  "updated_at": "2026-12-23 22:46",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑤ 枠順 × 脚質 × 4角位置取り: 逃 × 1番手（単回0.0% / 7-2-0-1）",
@@ -2441,22 +2441,6 @@
           ]
         },
         {
-          "label": "Fukushima 4R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "ダウラギリ(8人9着)"
-          ],
-          "examples_danger": [
-            "ダウラギリ(8人9着)"
-          ]
-        },
-        {
           "label": "しらさぎ賞",
           "record": "0-0-0-1",
           "n": 1,
@@ -2470,6 +2454,22 @@
           ],
           "examples_danger": [
             "ダノンレジーナ(7人9着)"
+          ]
+        },
+        {
+          "label": "アハルテケステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "イーグルノワール(6人4着)"
+          ],
+          "examples_danger": [
+            "イーグルノワール(6人4着)"
           ]
         }
       ]
@@ -2788,35 +2788,21 @@
           ]
         },
         {
-          "label": "Fukushima 4R",
-          "record": "0-0-0-1",
-          "n": 1,
+          "label": "未勝利",
+          "record": "0-0-0-2",
+          "n": 2,
           "win": 0,
           "top3": 0,
           "top3_rate": 0.0,
           "win_roi": 0.0,
           "place_roi": 0.0,
           "examples": [
+            "ダウラギリ(8人9着)",
             "アドマイヤロイヤル(11人10着)"
           ],
           "examples_danger": [
+            "ダウラギリ(8人9着)",
             "アドマイヤロイヤル(11人10着)"
-          ]
-        },
-        {
-          "label": "Niigata 4R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "ダウラギリ(8人9着)"
-          ],
-          "examples_danger": [
-            "ダウラギリ(8人9着)"
           ]
         },
         {
@@ -2849,6 +2835,22 @@
           ],
           "examples_danger": [
             "ナラ(7人8着)"
+          ]
+        },
+        {
+          "label": "アフター５スター賞",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "デュアルスウォード(12人12着)"
+          ],
+          "examples_danger": [
+            "デュアルスウォード(12人12着)"
           ]
         }
       ]
@@ -3075,38 +3077,6 @@
           ]
         },
         {
-          "label": "Fukushima 4R → 大日本プロレスＣＡ１Ａ２",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "アドマイヤロイヤル(11人10着)"
-          ],
-          "examples_danger": [
-            "アドマイヤロイヤル(11人10着)"
-          ]
-        },
-        {
-          "label": "Niigata 4R → Fukushima 4R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "ダウラギリ(8人9着)"
-          ],
-          "examples_danger": [
-            "ダウラギリ(8人9着)"
-          ]
-        },
-        {
           "label": "かきつばた記念（中央交流） Ｊｐｎ３ → さきたま杯（中央交流） Ｊｐｎ２",
           "record": "0-0-0-1",
           "n": 1,
@@ -3184,6 +3154,38 @@
           ],
           "examples_danger": [
             "プレシャスエース(6人4着)"
+          ]
+        },
+        {
+          "label": "さきたま杯（中央交流） Ｊｐｎ２ → 浦和スプリントオープン",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ハイランドピーク(10人5着)"
+          ],
+          "examples_danger": [
+            "ハイランドピーク(10人5着)"
+          ]
+        },
+        {
+          "label": "しらさぎ賞 → プラチナＣ",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ツーシャドー(12人10着)"
+          ],
+          "examples_danger": [
+            "ツーシャドー(12人10着)"
           ]
         }
       ]

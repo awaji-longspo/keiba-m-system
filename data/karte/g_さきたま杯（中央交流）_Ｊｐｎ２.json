@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 8,
   "years": "2016〜2023",
-  "updated_at": "2026-12-23 22:20",
+  "updated_at": "2026-12-23 22:42",
   "briefing": {
     "check_points": [
       "【勝ち馬】① カテゴリー＆ストレス（前走格 × 前走着順）: G3 × 1-3着（単回0.0% / 4-2-1-5）",
@@ -2245,22 +2245,6 @@
           ]
         },
         {
-          "label": "Hanshin 4R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "カーティスバローズ(8人9着)"
-          ],
-          "examples_danger": [
-            "カーティスバローズ(8人9着)"
-          ]
-        },
-        {
           "label": "しらさぎ賞",
           "record": "0-0-0-1",
           "n": 1,
@@ -2322,6 +2306,22 @@
           ],
           "examples_danger": [
             "キタノイットウセイ(11人12着)"
+          ]
+        },
+        {
+          "label": "カペラステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ゴールドクイーン(4人8着)"
+          ],
+          "examples_danger": [
+            "ゴールドクイーン(4人8着)"
           ]
         }
       ]
@@ -2588,22 +2588,6 @@
           ]
         },
         {
-          "label": "Tokyo 4R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "カーティスバローズ(8人9着)"
-          ],
-          "examples_danger": [
-            "カーティスバローズ(8人9着)"
-          ]
-        },
-        {
           "label": "すばるステークス",
           "record": "0-0-0-1",
           "n": 1,
@@ -2697,6 +2681,22 @@
           ],
           "examples_danger": [
             "キタノイットウセイ(11人12着)"
+          ]
+        },
+        {
+          "label": "スポニチ卯月杯 Ａ１",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ヴァーゲンザイル(12人11着)"
+          ],
+          "examples_danger": [
+            "ヴァーゲンザイル(12人11着)"
           ]
         }
       ]
@@ -2919,22 +2919,6 @@
           ]
         },
         {
-          "label": "Tokyo 4R → Hanshin 4R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "カーティスバローズ(8人9着)"
-          ],
-          "examples_danger": [
-            "カーティスバローズ(8人9着)"
-          ]
-        },
-        {
           "label": "すばるステークス → 大和ステークス",
           "record": "0-0-0-1",
           "n": 1,
@@ -3044,6 +3028,22 @@
           ],
           "examples_danger": [
             "ヴァーゲンザイル(12人11着)"
+          ]
+        },
+        {
+          "label": "ティアラＣ Ａ２ → しらさぎ賞",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ニシノラピート(5人9着)"
+          ],
+          "examples_danger": [
+            "ニシノラピート(5人9着)"
           ]
         }
       ]

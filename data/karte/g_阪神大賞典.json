@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:31",
+  "updated_at": "2026-12-23 22:56",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑥ 人気帯 × 馬齢（クロス）: 1-3人気 × 5歳（単回263.3% / 4-1-1-0）",
@@ -2894,22 +2894,6 @@
           ]
         },
         {
-          "label": "Kokura 7R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "ムイトオブリガード(5人8着)"
-          ],
-          "examples_danger": [
-            "ムイトオブリガード(5人8着)"
-          ]
-        },
-        {
           "label": "ウインター争覇",
           "record": "0-0-0-1",
           "n": 1,
@@ -3003,6 +2987,22 @@
           ],
           "examples_danger": [
             "サイモンラムセス(11人11着)"
+          ]
+        },
+        {
+          "label": "天皇賞（春）",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "シルヴァーソニック(4人11着)"
+          ],
+          "examples_danger": [
+            "シルヴァーソニック(4人11着)"
           ]
         }
       ]
@@ -3287,6 +3287,24 @@
           ]
         },
         {
+          "label": "未勝利",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "レッドバンデ(3人7着)",
+            "ムイトオブリガード(5人8着)"
+          ],
+          "examples_danger": [
+            "レッドバンデ(3人7着)",
+            "ムイトオブリガード(5人8着)"
+          ]
+        },
+        {
           "label": "江坂特別",
           "record": "0-0-0-2",
           "n": 2,
@@ -3302,38 +3320,6 @@
           "examples_danger": [
             "マカオンドール(2人4着)",
             "メロディーレーン(10人5着)"
-          ]
-        },
-        {
-          "label": "Kyoto 8R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "ムイトオブリガード(5人8着)"
-          ],
-          "examples_danger": [
-            "ムイトオブリガード(5人8着)"
-          ]
-        },
-        {
-          "label": "Nakayama 7R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "レッドバンデ(3人7着)"
-          ],
-          "examples_danger": [
-            "レッドバンデ(3人7着)"
           ]
         },
         {
@@ -3398,6 +3384,22 @@
           ],
           "examples_danger": [
             "サンアップルトン(10人11着)"
+          ]
+        },
+        {
+          "label": "丹頂ステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サンライズソレイユ(8人6着)"
+          ],
+          "examples_danger": [
+            "サンライズソレイユ(8人6着)"
           ]
         }
       ]
@@ -3724,38 +3726,6 @@
           ]
         },
         {
-          "label": "Kyoto 8R → Kokura 7R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "ムイトオブリガード(5人8着)"
-          ],
-          "examples_danger": [
-            "ムイトオブリガード(5人8着)"
-          ]
-        },
-        {
-          "label": "Nakayama 7R → 箱根特別",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "レッドバンデ(3人7着)"
-          ],
-          "examples_danger": [
-            "レッドバンデ(3人7着)"
-          ]
-        },
-        {
           "label": "アメリカジョッキークラブカップ → 仁川ステークス",
           "record": "0-0-0-1",
           "n": 1,
@@ -3769,6 +3739,38 @@
           ],
           "examples_danger": [
             "ショウナンバシット(11人10着)"
+          ]
+        },
+        {
+          "label": "アルゼンチン共和国杯 → ジャパンカップ",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ムイトオブリガード(6人4着)"
+          ],
+          "examples_danger": [
+            "ムイトオブリガード(6人4着)"
+          ]
+        },
+        {
+          "label": "アルゼンチン共和国杯 → 万葉ステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "プリュムドール(7人4着)"
+          ],
+          "examples_danger": [
+            "プリュムドール(7人4着)"
           ]
         }
       ]

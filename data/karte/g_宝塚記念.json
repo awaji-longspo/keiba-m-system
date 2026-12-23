@@ -5,7 +5,7 @@
   "is_non_konkan": true,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:27",
+  "updated_at": "2026-12-23 22:52",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑥ 人気帯 × 馬齢（クロス）: 7-9人気 × 4歳（単回190.0% / 1-1-0-4）",
@@ -3493,22 +3493,6 @@
           ]
         },
         {
-          "label": "Kyoto 8R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "サイモンラムセス(14人16着)"
-          ],
-          "examples_danger": [
-            "サイモンラムセス(14人16着)"
-          ]
-        },
-        {
           "label": "アルゼンチン共和国杯",
           "record": "0-0-0-1",
           "n": 1,
@@ -3538,6 +3522,22 @@
           ],
           "examples_danger": [
             "ヤマニンサンパ(13人9着)"
+          ]
+        },
+        {
+          "label": "グレイトフルステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ミクニインスパイア(9人12着)"
+          ],
+          "examples_danger": [
+            "ミクニインスパイア(9人12着)"
           ]
         }
       ]

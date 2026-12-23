@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 9,
   "years": "2016〜2024",
-  "updated_at": "2026-12-23 22:27",
+  "updated_at": "2026-12-23 22:52",
   "briefing": {
     "check_points": [
       "【勝ち馬】血統：父 (sire): ディープインパクト（単回835.0% / 1-0-0-3）",
@@ -2962,22 +2962,6 @@
           ]
         },
         {
-          "label": "Nakayama 12R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "スタークニナガ(16人14着)"
-          ],
-          "examples_danger": [
-            "スタークニナガ(16人14着)"
-          ]
-        },
-        {
           "label": "カペラステークス",
           "record": "0-0-0-1",
           "n": 1,
@@ -3023,6 +3007,22 @@
           ],
           "examples_danger": [
             "マテンロウオリオン(10人8着)"
+          ]
+        },
+        {
+          "label": "ターコイズステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "リエノテソーロ(7人10着)"
+          ],
+          "examples_danger": [
+            "リエノテソーロ(7人10着)"
           ]
         }
       ]
