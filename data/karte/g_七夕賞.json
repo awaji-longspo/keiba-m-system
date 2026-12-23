@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:49",
+  "updated_at": "2026-12-23 23:10",
   "briefing": {
     "check_points": [
       "【勝ち馬】② 距離適性＆根幹・非根幹（延長/同距離/短縮 × 前走4角位置）: 延長(400m~) × 5〜9番手（単回2520.0% / 1-0-0-3）",
@@ -1875,6 +1875,26 @@
           "top3_rate": 33.3,
           "win_roi": 0.0,
           "place_roi": 143.3
+        },
+        {
+          "label": "エプソムカップ(G3) 連対経験",
+          "record": "0-1-0-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 70.0
+        },
+        {
+          "label": "目黒記念(G2) 連対経験",
+          "record": "0-1-0-2",
+          "n": 3,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 33.3,
+          "win_roi": 0.0,
+          "place_roi": 50.0
         }
       ],
       "rows": [

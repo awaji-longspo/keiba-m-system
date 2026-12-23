@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2016〜2026",
-  "updated_at": "2026-12-23 22:56",
+  "updated_at": "2026-12-23 23:17",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑤ 枠順 × 脚質 × 4角位置取り: 逃 × 1番手（単回0.0% / 3-2-1-5）",
@@ -1266,6 +1266,26 @@
           "top3_rate": 57.1,
           "win_roi": 0.0,
           "place_roi": 62.9
+        },
+        {
+          "label": "根岸ステークス(G3) 連対経験",
+          "record": "1-2-1-4",
+          "n": 8,
+          "win": 1,
+          "top3": 4,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 55.0
+        },
+        {
+          "label": "黒船賞（中央交流） Ｊｐｎ３(G3) 連対経験",
+          "record": "3-0-1-11",
+          "n": 15,
+          "win": 3,
+          "top3": 4,
+          "top3_rate": 26.7,
+          "win_roi": 0.0,
+          "place_roi": 29.3
         }
       ],
       "rows": [

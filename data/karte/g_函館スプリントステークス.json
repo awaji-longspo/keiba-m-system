@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:51",
+  "updated_at": "2026-12-23 23:12",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑤ 枠順 × 脚質 × 4角位置取り: 逃 × 1番手（単回377.0% / 4-1-0-5）",
@@ -1719,6 +1719,26 @@
           "top3_rate": 33.3,
           "win_roi": 270.0,
           "place_roi": 90.0
+        },
+        {
+          "label": "高松宮記念(G1) 連対経験",
+          "record": "1-0-0-2",
+          "n": 3,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 33.3,
+          "win_roi": 196.7,
+          "place_roi": 76.7
+        },
+        {
+          "label": "小倉２歳ステークス(G3) 連対経験",
+          "record": "1-0-0-1",
+          "n": 2,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 105.0,
+          "place_roi": 75.0
         }
       ],
       "rows": [

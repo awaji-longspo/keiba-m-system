@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2018〜2026",
-  "updated_at": "2026-12-23 22:46",
+  "updated_at": "2026-12-23 23:08",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑥ 人気帯 × 馬齢（クロス）: 1-3人気 × 3歳（単回168.8% / 4-0-0-4）",
@@ -1889,6 +1889,26 @@
           "top3_rate": 33.3,
           "win_roi": 60.0,
           "place_roi": 38.3
+        },
+        {
+          "label": "京都新聞杯(G2) 連対経験",
+          "record": "0-0-1-4",
+          "n": 5,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 20.0,
+          "win_roi": 0.0,
+          "place_roi": 86.0
+        },
+        {
+          "label": "農林水産省賞典 新潟記念(G3) 連対経験",
+          "record": "0-1-0-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 55.0
         }
       ],
       "rows": [

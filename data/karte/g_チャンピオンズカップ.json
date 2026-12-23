@@ -5,7 +5,7 @@
   "is_non_konkan": true,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:46",
+  "updated_at": "2026-12-23 23:09",
   "briefing": {
     "check_points": [
       "【勝ち馬】血統：母父 (bms): Kingmambo（単回272.0% / 4-1-0-5）",
@@ -1651,6 +1651,26 @@
           "top3_rate": 33.3,
           "win_roi": 145.0,
           "place_roi": 99.2
+        },
+        {
+          "label": "ダイオライト記念（中央交流） Ｊｐｎ２(G2) 連対経験",
+          "record": "1-1-1-10",
+          "n": 13,
+          "win": 1,
+          "top3": 3,
+          "top3_rate": 23.1,
+          "win_roi": 102.3,
+          "place_roi": 124.6
+        },
+        {
+          "label": "ホープフルステークス(G1) 連対経験",
+          "record": "0-0-2-2",
+          "n": 4,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 362.5
         }
       ],
       "rows": [

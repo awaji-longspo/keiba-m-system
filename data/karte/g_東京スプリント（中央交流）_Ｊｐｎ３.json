@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:53",
+  "updated_at": "2026-12-23 23:14",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑤ 枠順 × 脚質 × 4角位置取り: 先 × 2〜4番手（単回0.0% / 6-4-2-18）",
@@ -1196,6 +1196,26 @@
           "top3_rate": 33.3,
           "win_roi": 0.0,
           "place_roi": 36.7
+        },
+        {
+          "label": "さきたま杯（中央交流） Ｊｐｎ２(G2) 連対経験",
+          "record": "1-0-0-2",
+          "n": 3,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 33.3,
+          "win_roi": 0.0,
+          "place_roi": 36.7
+        },
+        {
+          "label": "根岸ステークス(G3) 連対経験",
+          "record": "0-1-0-3",
+          "n": 4,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 25.0,
+          "win_roi": 0.0,
+          "place_roi": 27.5
         }
       ],
       "rows": [

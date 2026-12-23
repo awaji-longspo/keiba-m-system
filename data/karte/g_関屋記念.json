@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:55",
+  "updated_at": "2026-12-23 23:16",
   "briefing": {
     "check_points": [
       "【勝ち馬】② 距離適性＆根幹・非根幹（延長/同距離/短縮 × 前走4角位置）: 短縮(400m~) × 2〜4番手（単回242.0% / 1-0-0-4）",
@@ -1871,6 +1871,26 @@
           "top3_rate": 16.7,
           "win_roi": 125.0,
           "place_roi": 41.7
+        },
+        {
+          "label": "京成杯オータムハンデキャップ(G3) 連対経験",
+          "record": "1-1-0-5",
+          "n": 7,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 28.6,
+          "win_roi": 54.3,
+          "place_roi": 94.3
+        },
+        {
+          "label": "ホープフルステークス(G1) 連対経験",
+          "record": "0-0-1-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 80.0
         }
       ],
       "rows": [

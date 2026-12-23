@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2016〜2025",
-  "updated_at": "2026-12-23 22:53",
+  "updated_at": "2026-12-23 23:14",
   "briefing": {
     "check_points": [
       "【勝ち馬】① カテゴリー＆ストレス（前走格 × 前走着順）: G1 × 1-3着（単回0.0% / 4-5-2-6）",
@@ -1184,6 +1184,26 @@
           "top3_rate": 50.0,
           "win_roi": 0.0,
           "place_roi": 55.0
+        },
+        {
+          "label": "アンタレスステークス(G3) 連対経験",
+          "record": "0-2-2-4",
+          "n": 8,
+          "win": 0,
+          "top3": 4,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 55.0
+        },
+        {
+          "label": "みやこステークス(G3) 連対経験",
+          "record": "1-1-2-5",
+          "n": 9,
+          "win": 1,
+          "top3": 4,
+          "top3_rate": 44.4,
+          "win_roi": 0.0,
+          "place_roi": 48.9
         }
       ],
       "rows": [

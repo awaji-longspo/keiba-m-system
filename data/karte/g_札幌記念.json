@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:53",
+  "updated_at": "2026-12-23 23:14",
   "briefing": {
     "check_points": [
       "【勝ち馬】血統：父 (sire): モーリス（単回382.0% / 2-0-0-3）",
@@ -1793,16 +1793,6 @@
           "place_roi": 170.0
         },
         {
-          "label": "大阪杯(G1) 連対経験",
-          "record": "0-1-2-3",
-          "n": 6,
-          "win": 0,
-          "top3": 3,
-          "top3_rate": 50.0,
-          "win_roi": 0.0,
-          "place_roi": 115.0
-        },
-        {
           "label": "優駿牝馬(G1) 連対経験",
           "record": "0-1-2-3",
           "n": 6,
@@ -1811,6 +1801,56 @@
           "top3_rate": 50.0,
           "win_roi": 0.0,
           "place_roi": 108.3
+        },
+        {
+          "label": "マイルチャンピオンシップ(G1) 連対経験",
+          "record": "0-1-1-1",
+          "n": 3,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 66.7,
+          "win_roi": 0.0,
+          "place_roi": 193.3
+        },
+        {
+          "label": "有馬記念(G1) 連対経験",
+          "record": "1-0-0-1",
+          "n": 2,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 235.0,
+          "place_roi": 85.0
+        },
+        {
+          "label": "桜花賞(G1) 連対経験",
+          "record": "1-0-1-2",
+          "n": 4,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 50.0,
+          "win_roi": 95.0,
+          "place_roi": 65.0
+        },
+        {
+          "label": "天皇賞（春）(G1) 連対経験",
+          "record": "0-0-1-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 60.0
+        },
+        {
+          "label": "大阪杯(G1) 連対経験",
+          "record": "0-1-2-3",
+          "n": 6,
+          "win": 0,
+          "top3": 3,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 115.0
         },
         {
           "label": "金鯱賞(G2) 連対経験",
@@ -1861,26 +1901,6 @@
           "top3_rate": 28.6,
           "win_roi": 0.0,
           "place_roi": 305.7
-        },
-        {
-          "label": "ホープフルステークス(G1) 連対経験",
-          "record": "1-1-0-3",
-          "n": 5,
-          "win": 1,
-          "top3": 2,
-          "top3_rate": 40.0,
-          "win_roi": 512.0,
-          "place_roi": 266.0
-        },
-        {
-          "label": "マイルチャンピオンシップ(G1) 連対経験",
-          "record": "0-1-1-1",
-          "n": 3,
-          "win": 0,
-          "top3": 2,
-          "top3_rate": 66.7,
-          "win_roi": 0.0,
-          "place_roi": 193.3
         }
       ],
       "rows": [

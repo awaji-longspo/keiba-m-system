@@ -5,7 +5,7 @@
   "is_non_konkan": true,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:50",
+  "updated_at": "2026-12-23 23:11",
   "briefing": {
     "check_points": [
       "【勝ち馬】④ 経験リンク（個別重賞）: スプリンターズステークス(G1) 連対経験（単回182.9% / 3-2-0-2）",
@@ -1729,6 +1729,26 @@
           "top3_rate": 28.6,
           "win_roi": 114.3,
           "place_roi": 50.0
+        },
+        {
+          "label": "フジテレビ賞スプリングステークス(G2) 連対経験",
+          "record": "0-1-0-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0
+        },
+        {
+          "label": "ＣＢＣ賞(G3) 連対経験",
+          "record": "1-0-0-3",
+          "n": 4,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 25.0,
+          "win_roi": 125.0,
+          "place_roi": 55.0
         }
       ],
       "rows": [

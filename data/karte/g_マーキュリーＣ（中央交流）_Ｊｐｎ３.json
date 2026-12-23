@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:48",
+  "updated_at": "2026-12-23 23:10",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑤ 枠順 × 脚質 × 4角位置取り: 先 × 2〜4番手（単回0.0% / 6-5-7-11）",
@@ -1242,6 +1242,26 @@
           "top3_rate": 40.0,
           "win_roi": 0.0,
           "place_roi": 44.0
+        },
+        {
+          "label": "全日本２歳優駿（中央交流） Ｊｐｎ１(G1) 連対経験",
+          "record": "0-1-1-3",
+          "n": 5,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 40.0,
+          "win_roi": 0.0,
+          "place_roi": 44.0
+        },
+        {
+          "label": "プロキオンステークス(G3) 連対経験",
+          "record": "1-0-0-1",
+          "n": 2,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 55.0
         }
       ],
       "rows": [

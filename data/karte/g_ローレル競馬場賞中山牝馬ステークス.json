@@ -5,7 +5,7 @@
   "is_non_konkan": true,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:49",
+  "updated_at": "2026-12-23 23:10",
   "briefing": {
     "check_points": [
       "【勝ち馬】血統：父 (sire): オルフェーヴル（単回1082.2% / 1-0-1-7）",
@@ -1829,6 +1829,26 @@
           "top3_rate": 20.0,
           "win_roi": 164.0,
           "place_roi": 56.0
+        },
+        {
+          "label": "福島牝馬ステークス(G3) 連対経験",
+          "record": "1-1-1-11",
+          "n": 14,
+          "win": 1,
+          "top3": 3,
+          "top3_rate": 21.4,
+          "win_roi": 75.0,
+          "place_roi": 57.1
+        },
+        {
+          "label": "ダービー卿チャレンジトロフィー(G3) 連対経験",
+          "record": "0-1-0-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 75.0
         }
       ],
       "rows": [

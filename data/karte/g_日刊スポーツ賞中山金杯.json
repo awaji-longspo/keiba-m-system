@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:53",
+  "updated_at": "2026-12-23 23:13",
   "briefing": {
     "check_points": [
       "【勝ち馬】② 距離適性＆根幹・非根幹（延長/同距離/短縮 × 前走4角位置）: 延長(400m~) × 5〜9番手（単回488.8% / 3-0-0-5）",
@@ -1899,6 +1899,26 @@
           "top3_rate": 25.0,
           "win_roi": 53.8,
           "place_roi": 42.5
+        },
+        {
+          "label": "ローレル競馬場賞中山牝馬ステークス(G3) 連対経験",
+          "record": "0-1-0-3",
+          "n": 4,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 25.0,
+          "win_roi": 0.0,
+          "place_roi": 90.0
+        },
+        {
+          "label": "目黒記念(G2) 連対経験",
+          "record": "0-0-1-2",
+          "n": 3,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 33.3,
+          "win_roi": 0.0,
+          "place_roi": 46.7
         }
       ],
       "rows": [

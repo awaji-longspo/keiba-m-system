@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2016〜2025",
-  "updated_at": "2026-12-23 22:51",
+  "updated_at": "2026-12-23 23:11",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑤ 枠順 × 脚質 × 4角位置取り: 逃 × 1番手（単回0.0% / 4-2-2-2）",
@@ -1184,6 +1184,26 @@
           "top3_rate": 66.7,
           "win_roi": 0.0,
           "place_roi": 73.3
+        },
+        {
+          "label": "東京盃（中央交流） Ｊｐｎ２(G2) 連対経験",
+          "record": "0-1-1-2",
+          "n": 4,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 55.0
+        },
+        {
+          "label": "東京スプリント（中央交流） Ｊｐｎ３(G3) 連対経験",
+          "record": "0-2-0-2",
+          "n": 4,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 55.0
         }
       ],
       "rows": [

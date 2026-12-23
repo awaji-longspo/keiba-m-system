@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:45",
+  "updated_at": "2026-12-23 23:08",
   "briefing": {
     "check_points": [
       "【勝ち馬】血統：父 (sire): ファインニードル（単回2298.0% / 2-0-0-3）",
@@ -1707,6 +1707,26 @@
           "top3_rate": 28.6,
           "win_roi": 28.6,
           "place_roi": 50.0
+        },
+        {
+          "label": "ＮＨＫマイルカップ(G1) 連対経験",
+          "record": "0-0-1-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 95.0
+        },
+        {
+          "label": "阪急杯(G3) 連対経験",
+          "record": "0-1-0-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 65.0
         }
       ],
       "rows": [

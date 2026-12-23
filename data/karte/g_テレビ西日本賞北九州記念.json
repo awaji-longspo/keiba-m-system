@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:46",
+  "updated_at": "2026-12-23 23:09",
   "briefing": {
     "check_points": [
       "【勝ち馬】血統：母父 (bms): キングカメハメハ（単回912.8% / 1-3-1-13）",
@@ -1629,6 +1629,26 @@
           "top3_rate": 50.0,
           "win_roi": 0.0,
           "place_roi": 215.0
+        },
+        {
+          "label": "夕刊フジ賞オーシャンステークス(G3) 連対経験",
+          "record": "0-1-1-5",
+          "n": 7,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 28.6,
+          "win_roi": 0.0,
+          "place_roi": 60.0
+        },
+        {
+          "label": "函館２歳ステークス(G3) 連対経験",
+          "record": "0-1-0-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 85.0
         }
       ],
       "rows": [

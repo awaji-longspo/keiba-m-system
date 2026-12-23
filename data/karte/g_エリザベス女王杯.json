@@ -5,7 +5,7 @@
   "is_non_konkan": true,
   "sample_races": 10,
   "years": "2018〜2026",
-  "updated_at": "2026-12-23 22:43",
+  "updated_at": "2026-12-23 23:07",
   "briefing": {
     "check_points": [
       "【勝ち馬】血統：父 (sire): キズナ（単回721.1% / 1-2-0-6）",
@@ -1779,6 +1779,36 @@
       "note": "同競馬場での連対経験の有無と個別重賞リンクを表示",
       "linked_races": [
         {
+          "label": "桜花賞(G1) 連対経験",
+          "record": "3-0-0-3",
+          "n": 6,
+          "win": 3,
+          "top3": 3,
+          "top3_rate": 50.0,
+          "win_roi": 223.3,
+          "place_roi": 85.0
+        },
+        {
+          "label": "秋華賞(G1) 連対経験",
+          "record": "2-0-0-8",
+          "n": 10,
+          "win": 2,
+          "top3": 2,
+          "top3_rate": 20.0,
+          "win_roi": 142.0,
+          "place_roi": 51.0
+        },
+        {
+          "label": "優駿牝馬(G1) 連対経験",
+          "record": "1-2-4-10",
+          "n": 17,
+          "win": 1,
+          "top3": 7,
+          "top3_rate": 41.2,
+          "win_roi": 55.9,
+          "place_roi": 91.8
+        },
+        {
           "label": "アイルランドトロフィー府中牝馬ステークス(G2) 連対経験",
           "record": "1-4-0-7",
           "n": 12,
@@ -1827,16 +1857,6 @@
           "top3_rate": 37.5,
           "win_roi": 130.0,
           "place_roi": 103.8
-        },
-        {
-          "label": "桜花賞(G1) 連対経験",
-          "record": "3-0-0-3",
-          "n": 6,
-          "win": 3,
-          "top3": 3,
-          "top3_rate": 50.0,
-          "win_roi": 223.3,
-          "place_roi": 85.0
         },
         {
           "label": "阪神ジュベナイルフィリーズ(G1) 連対経験",

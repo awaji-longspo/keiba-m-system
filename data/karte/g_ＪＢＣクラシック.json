@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 1,
   "years": "2018〜2018",
-  "updated_at": "2026-12-23 22:56",
+  "updated_at": "2026-12-23 23:17",
   "briefing": {
     "check_points": [
       "【勝ち馬】④ 経験リンク（個別重賞）: 名古屋大賞典（中央交流） Ｊｐｎ３(G3) 連対経験（単回210.0% / 1-0-1-0）",
@@ -652,6 +652,16 @@
           "top3_rate": 25.0,
           "win_roi": 105.0,
           "place_roi": 37.5
+        },
+        {
+          "label": "平安ステークス(G3) 連対経験",
+          "record": "0-0-1-2",
+          "n": 3,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 33.3,
+          "win_roi": 0.0,
+          "place_roi": 43.3
         }
       ],
       "rows": [

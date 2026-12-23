@@ -5,7 +5,7 @@
   "is_non_konkan": true,
   "sample_races": 9,
   "years": "2016〜2024",
-  "updated_at": "2026-12-23 22:50",
+  "updated_at": "2026-12-23 23:11",
   "briefing": {
     "check_points": [
       "【勝ち馬】血統：父 (sire): マンハッタンカフェ（単回1022.5% / 2-1-0-1）",
@@ -1853,6 +1853,16 @@
           "top3_rate": 50.0,
           "win_roi": 0.0,
           "place_roi": 65.0
+        },
+        {
+          "label": "小倉２歳ステークス(G3) 連対経験",
+          "record": "0-1-0-3",
+          "n": 4,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 25.0,
+          "win_roi": 0.0,
+          "place_roi": 32.5
         }
       ],
       "rows": [

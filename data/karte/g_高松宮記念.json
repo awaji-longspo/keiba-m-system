@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:56",
+  "updated_at": "2026-12-23 23:16",
   "briefing": {
     "check_points": [
       "【勝ち馬】血統：父 (sire): Speightstown（単回807.5% / 1-0-0-3）",
@@ -1503,6 +1503,36 @@
       "note": "同競馬場での連対経験の有無と個別重賞リンクを表示",
       "linked_races": [
         {
+          "label": "桜花賞(G1) 連対経験",
+          "record": "0-2-0-3",
+          "n": 5,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 40.0,
+          "win_roi": 0.0,
+          "place_roi": 70.0
+        },
+        {
+          "label": "安田記念(G1) 連対経験",
+          "record": "0-0-1-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 95.0
+        },
+        {
+          "label": "マイルチャンピオンシップ(G1) 連対経験",
+          "record": "0-0-1-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 95.0
+        },
+        {
           "label": "シルクロードステークス(G3) 連対経験",
           "record": "4-4-0-22",
           "n": 30,
@@ -1591,16 +1621,6 @@
           "top3_rate": 66.7,
           "win_roi": 0.0,
           "place_roi": 133.3
-        },
-        {
-          "label": "ＣＢＣ賞(G3) 連対経験",
-          "record": "1-0-1-11",
-          "n": 13,
-          "win": 1,
-          "top3": 2,
-          "top3_rate": 15.4,
-          "win_roi": 248.5,
-          "place_roi": 63.1
         }
       ],
       "rows": [

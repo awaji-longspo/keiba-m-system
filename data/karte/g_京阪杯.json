@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:50",
+  "updated_at": "2026-12-23 23:11",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑥ 人気帯 × 馬齢（クロス）: 7-9人気 × 6歳+（単回972.0% / 2-0-0-3）",
@@ -1763,6 +1763,26 @@
           "top3_rate": 33.3,
           "win_roi": 0.0,
           "place_roi": 123.3
+        },
+        {
+          "label": "アイビスサマーダッシュ(G3) 連対経験",
+          "record": "1-0-0-9",
+          "n": 10,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 10.0,
+          "win_roi": 369.0,
+          "place_roi": 116.0
+        },
+        {
+          "label": "ダービー卿チャレンジトロフィー(G3) 連対経験",
+          "record": "1-0-0-1",
+          "n": 2,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 285.0,
+          "place_roi": 115.0
         }
       ],
       "rows": [

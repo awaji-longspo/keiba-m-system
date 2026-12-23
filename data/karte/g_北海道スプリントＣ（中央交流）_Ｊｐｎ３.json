@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:51",
+  "updated_at": "2026-12-23 23:12",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑥ 人気帯 × 馬齢（クロス）: 1-3人気 × 6歳+（単回0.0% / 5-6-3-3）",
@@ -1220,6 +1220,26 @@
           "top3_rate": 50.0,
           "win_roi": 0.0,
           "place_roi": 55.0
+        },
+        {
+          "label": "エーデルワイス賞（中央交流） Ｊｐｎ３(G3) 連対経験",
+          "record": "0-0-1-2",
+          "n": 3,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 33.3,
+          "win_roi": 0.0,
+          "place_roi": 36.7
+        },
+        {
+          "label": "兵庫ジュニアＧＰ（中央交流） Ｊｐｎ２(G2) 連対経験",
+          "record": "0-0-1-2",
+          "n": 3,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 33.3,
+          "win_roi": 0.0,
+          "place_roi": 36.7
         }
       ],
       "rows": [

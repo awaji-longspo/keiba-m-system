@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:45",
+  "updated_at": "2026-12-23 23:08",
   "briefing": {
     "check_points": [
       "【勝ち馬】血統：父 (sire): スクリーンヒーロー（単回1000.0% / 1-0-0-4）",
@@ -1527,6 +1527,26 @@
       "note": "同競馬場での連対経験の有無と個別重賞リンクを表示",
       "linked_races": [
         {
+          "label": "安田記念(G1) 連対経験",
+          "record": "1-1-0-0",
+          "n": 2,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 100.0,
+          "win_roi": 110.0,
+          "place_roi": 265.0
+        },
+        {
+          "label": "桜花賞(G1) 連対経験",
+          "record": "1-1-0-1",
+          "n": 3,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 66.7,
+          "win_roi": 73.3,
+          "place_roi": 100.0
+        },
+        {
           "label": "シルクロードステークス(G3) 連対経験",
           "record": "2-1-6-14",
           "n": 23,
@@ -1617,14 +1637,14 @@
           "place_roi": 130.0
         },
         {
-          "label": "安田記念(G1) 連対経験",
-          "record": "1-1-0-0",
-          "n": 2,
+          "label": "アイビスサマーダッシュ(G3) 連対経験",
+          "record": "1-1-0-12",
+          "n": 14,
           "win": 1,
           "top3": 2,
-          "top3_rate": 100.0,
-          "win_roi": 110.0,
-          "place_roi": 265.0
+          "top3_rate": 14.3,
+          "win_roi": 175.0,
+          "place_roi": 94.3
         }
       ],
       "rows": [

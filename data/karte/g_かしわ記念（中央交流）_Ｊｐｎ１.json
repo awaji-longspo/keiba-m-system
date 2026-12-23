@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:42",
+  "updated_at": "2026-12-23 23:06",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑥ 人気帯 × 馬齢（クロス）: 1-3人気 × 6歳+（単回0.0% / 5-0-4-8）",
@@ -1212,6 +1212,26 @@
           "top3_rate": 83.3,
           "win_roi": 0.0,
           "place_roi": 91.7
+        },
+        {
+          "label": "根岸ステークス(G3) 連対経験",
+          "record": "0-0-5-10",
+          "n": 15,
+          "win": 0,
+          "top3": 5,
+          "top3_rate": 33.3,
+          "win_roi": 0.0,
+          "place_roi": 36.7
+        },
+        {
+          "label": "日本ＴＶ盃（中央交流） Ｊｐｎ２(G2) 連対経験",
+          "record": "0-2-2-3",
+          "n": 7,
+          "win": 0,
+          "top3": 4,
+          "top3_rate": 57.1,
+          "win_roi": 0.0,
+          "place_roi": 62.9
         }
       ],
       "rows": [

@@ -5,7 +5,7 @@
   "is_non_konkan": true,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:55",
+  "updated_at": "2026-12-23 23:16",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑦ 脚質別推移（前々走 → 前走）: 先→追（単回682.5% / 2-0-0-6）",
@@ -1781,6 +1781,26 @@
           "top3_rate": 20.0,
           "win_roi": 0.0,
           "place_roi": 110.0
+        },
+        {
+          "label": "京成杯オータムハンデキャップ(G3) 連対経験",
+          "record": "0-0-1-2",
+          "n": 3,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 33.3,
+          "win_roi": 0.0,
+          "place_roi": 100.0
+        },
+        {
+          "label": "葵ステークス(G3) 連対経験",
+          "record": "1-0-0-1",
+          "n": 2,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 170.0,
+          "place_roi": 80.0
         }
       ],
       "rows": [

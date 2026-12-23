@@ -5,7 +5,7 @@
   "is_non_konkan": true,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:50",
+  "updated_at": "2026-12-23 23:11",
   "briefing": {
     "check_points": [
       "【勝ち馬】① カテゴリー＆ストレス（前走格 × 前走着順）: G2 × 4-6着（単回666.7% / 2-1-0-6）",
@@ -1797,6 +1797,66 @@
       "note": "同競馬場での連対経験の有無と個別重賞リンクを表示",
       "linked_races": [
         {
+          "label": "ジャパンカップ(G1) 連対経験",
+          "record": "0-1-1-0",
+          "n": 2,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0
+        },
+        {
+          "label": "菊花賞(G1) 連対経験",
+          "record": "1-1-0-2",
+          "n": 4,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 50.0,
+          "win_roi": 262.5,
+          "place_roi": 72.5
+        },
+        {
+          "label": "東京優駿(G1) 連対経験",
+          "record": "1-0-3-3",
+          "n": 7,
+          "win": 1,
+          "top3": 4,
+          "top3_rate": 57.1,
+          "win_roi": 35.7,
+          "place_roi": 75.7
+        },
+        {
+          "label": "皐月賞(G1) 連対経験",
+          "record": "0-1-2-2",
+          "n": 5,
+          "win": 0,
+          "top3": 3,
+          "top3_rate": 60.0,
+          "win_roi": 0.0,
+          "place_roi": 92.0
+        },
+        {
+          "label": "秋華賞(G1) 連対経験",
+          "record": "1-1-0-2",
+          "n": 4,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 50.0,
+          "win_roi": 67.5,
+          "place_roi": 57.5
+        },
+        {
+          "label": "優駿牝馬(G1) 連対経験",
+          "record": "1-1-0-3",
+          "n": 5,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 40.0,
+          "win_roi": 36.0,
+          "place_roi": 44.0
+        },
+        {
           "label": "京都新聞杯(G2) 連対経験",
           "record": "1-2-1-1",
           "n": 5,
@@ -1855,46 +1915,6 @@
           "top3_rate": 28.6,
           "win_roi": 0.0,
           "place_roi": 162.9
-        },
-        {
-          "label": "中日新聞杯(G3) 連対経験",
-          "record": "1-1-0-7",
-          "n": 9,
-          "win": 1,
-          "top3": 2,
-          "top3_rate": 22.2,
-          "win_roi": 572.2,
-          "place_roi": 141.1
-        },
-        {
-          "label": "鳴尾記念(G3) 連対経験",
-          "record": "2-0-0-2",
-          "n": 4,
-          "win": 2,
-          "top3": 2,
-          "top3_rate": 50.0,
-          "win_roi": 282.5,
-          "place_roi": 115.0
-        },
-        {
-          "label": "ジャパンカップ(G1) 連対経験",
-          "record": "0-1-1-0",
-          "n": 2,
-          "win": 0,
-          "top3": 2,
-          "top3_rate": 100.0,
-          "win_roi": 0.0,
-          "place_roi": 110.0
-        },
-        {
-          "label": "テレビ東京杯青葉賞(G2) 連対経験",
-          "record": "1-0-1-2",
-          "n": 4,
-          "win": 1,
-          "top3": 2,
-          "top3_rate": 50.0,
-          "win_roi": 100.0,
-          "place_roi": 92.5
         }
       ],
       "rows": [

@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:55",
+  "updated_at": "2026-12-23 23:16",
   "briefing": {
     "check_points": [
       "【勝ち馬】① カテゴリー＆ストレス（前走格 × 前走着順）: OP/L × 4-6着（単回742.5% / 2-0-0-6）",
@@ -1816,6 +1816,26 @@
           "top3": 1,
           "top3_rate": 25.0,
           "win_roi": 125.0,
+          "place_roi": 42.5
+        },
+        {
+          "label": "鳴尾記念(G3) 連対経験",
+          "record": "2-0-1-4",
+          "n": 7,
+          "win": 2,
+          "top3": 3,
+          "top3_rate": 42.9,
+          "win_roi": 84.3,
+          "place_roi": 58.6
+        },
+        {
+          "label": "京都新聞杯(G2) 連対経験",
+          "record": "0-1-0-3",
+          "n": 4,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 25.0,
+          "win_roi": 0.0,
           "place_roi": 42.5
         }
       ],

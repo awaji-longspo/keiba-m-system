@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:53",
+  "updated_at": "2026-12-23 23:14",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑦ 脚質別推移（前々走 → 前走）: 先→差（単回0.0% / 4-3-1-11）",
@@ -1190,6 +1190,26 @@
           "top3_rate": 66.7,
           "win_roi": 0.0,
           "place_roi": 73.3
+        },
+        {
+          "label": "ＪＢＣスプリント（中央交流） Ｊｐｎ１(G1) 連対経験",
+          "record": "1-2-1-3",
+          "n": 7,
+          "win": 1,
+          "top3": 4,
+          "top3_rate": 57.1,
+          "win_roi": 0.0,
+          "place_roi": 62.9
+        },
+        {
+          "label": "テレ玉杯オーバルＳ（中央交流） Ｊｐｎ３(G3) 連対経験",
+          "record": "1-1-1-1",
+          "n": 4,
+          "win": 1,
+          "top3": 3,
+          "top3_rate": 75.0,
+          "win_roi": 0.0,
+          "place_roi": 82.5
         }
       ],
       "rows": [

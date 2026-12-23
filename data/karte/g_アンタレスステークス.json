@@ -5,7 +5,7 @@
   "is_non_konkan": true,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-23 22:43",
+  "updated_at": "2026-12-23 23:07",
   "briefing": {
     "check_points": [
       "【勝ち馬】血統：母父 (bms): Flower Alley（単回244.0% / 1-1-0-3）",
@@ -1781,6 +1781,26 @@
           "top3_rate": 16.7,
           "win_roi": 62.8,
           "place_roi": 31.7
+        },
+        {
+          "label": "白山大賞典（中央交流） Ｊｐｎ３ ＯＰ(G3) 連対経験",
+          "record": "0-1-0-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 80.0
+        },
+        {
+          "label": "マーキュリーＣ（中央交流） Ｊｐｎ３(G3) 連対経験",
+          "record": "0-1-0-3",
+          "n": 4,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 25.0,
+          "win_roi": 0.0,
+          "place_roi": 55.0
         }
       ],
       "rows": [
