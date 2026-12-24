@@ -5,7 +5,7 @@
   "is_non_konkan": true,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-24 06:33",
+  "updated_at": "2026-12-24 11:47",
   "briefing": {
     "check_points": [
       "【勝ち馬】血統：母父 (bms): Kingmambo（単回272.0% / 4-1-0-5）",
@@ -4128,13 +4128,13 @@
       "hidden_rows": [
         {
           "label": "520kg〜",
-          "record": "10-10-10-120",
-          "n": 150,
+          "record": "10-10-10-119",
+          "n": 149,
           "win": 10,
           "top3": 30,
-          "top3_rate": 20.0,
-          "win_roi": 39.3,
-          "place_roi": 83.5,
+          "top3_rate": 20.1,
+          "win_roi": 39.6,
+          "place_roi": 84.0,
           "examples": [
             "ゴールドドリーム(8人1着)",
             "チュウワウィザード(4人1着)",
@@ -4148,6 +4148,22 @@
             "ナルカミ(1人13着)",
             "カフェファラオ(2人6着)",
             "セラフィックコール(2人10着)"
+          ]
+        },
+        {
+          "label": "460-479kg",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ヘリオス(16人14着)"
+          ],
+          "examples_danger": [
+            "ヘリオス(16人14着)"
           ]
         },
         {

@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 4,
   "years": "2016〜2019",
-  "updated_at": "2026-12-24 06:37",
+  "updated_at": "2026-12-24 11:50",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑤ 枠順 × 脚質 × 4角位置取り: 逃 × 1番手（単回0.0% / 3-1-1-0）",
@@ -2619,14 +2619,30 @@
       "rows": [],
       "hidden_rows": [
         {
-          "label": "520kg〜",
-          "record": "4-4-4-37",
-          "n": 49,
-          "win": 4,
-          "top3": 12,
-          "top3_rate": 24.5,
+          "label": "460-479kg",
+          "record": "0-0-1-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
           "win_roi": 0.0,
-          "place_roi": 26.9,
+          "place_roi": 110.0,
+          "examples": [
+            "スウィフトハート(5人3着)"
+          ],
+          "examples_danger": [
+            "スウィフトハート(5人3着)"
+          ]
+        },
+        {
+          "label": "520kg〜",
+          "record": "4-4-3-37",
+          "n": 48,
+          "win": 4,
+          "top3": 11,
+          "top3_rate": 22.9,
+          "win_roi": 0.0,
+          "place_roi": 25.2,
           "examples": [
             "キメラヴェリテ(6人1着)",
             "イグナシオドーロ(6人1着)",

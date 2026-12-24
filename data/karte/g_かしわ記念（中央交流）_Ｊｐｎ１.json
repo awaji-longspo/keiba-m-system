@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-24 06:31",
+  "updated_at": "2026-12-24 11:45",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑥ 人気帯 × 馬齢（クロス）: 1-3人気 × 6歳+（単回0.0% / 5-0-4-8）",
@@ -3505,13 +3505,13 @@
       "hidden_rows": [
         {
           "label": "520kg〜",
-          "record": "10-10-10-84",
-          "n": 114,
+          "record": "10-10-10-81",
+          "n": 111,
           "win": 10,
           "top3": 30,
-          "top3_rate": 26.3,
+          "top3_rate": 27.0,
           "win_roi": 0.0,
-          "place_roi": 28.9,
+          "place_roi": 29.7,
           "examples": [
             "ワイドファラオ(6人1着)",
             "シャマル(6人1着)",
@@ -3525,6 +3525,54 @@
             "キングズソード(1人4着)",
             "カフェファラオ(1人5着)",
             "モズアスコット(1人6着)"
+          ]
+        },
+        {
+          "label": "460-479kg",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "マイネルヘルツアス(14人11着)"
+          ],
+          "examples_danger": [
+            "マイネルヘルツアス(14人11着)"
+          ]
+        },
+        {
+          "label": "480-499kg",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ミッキーヘネシー(8人8着)"
+          ],
+          "examples_danger": [
+            "ミッキーヘネシー(8人8着)"
+          ]
+        },
+        {
+          "label": "〜399kg",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ハナウタマジリ(11人11着)"
+          ],
+          "examples_danger": [
+            "ハナウタマジリ(11人11着)"
           ]
         }
       ]
