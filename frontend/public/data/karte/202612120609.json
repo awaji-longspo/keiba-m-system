@@ -699,7 +699,13 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "タワーオブロンドン",
+      "sire_line": "-",
+      "bms": "オルフェーヴル",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     },
     {
       "horse_num": 0,
@@ -761,7 +767,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ショウナンバッハ",
+      "sire_line": "-",
+      "bms": "ダイワメジャー",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 0,
@@ -809,7 +821,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "サリオス",
+      "sire_line": "-",
+      "bms": "Dubawi",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 0,
@@ -871,7 +889,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "サリオス",
+      "sire_line": "-",
+      "bms": "フレンチデピュティ",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 0,
@@ -919,7 +943,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "シスキン",
+      "sire_line": "-",
+      "bms": "ディープブリランテ",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     },
     {
       "horse_num": 0,
@@ -981,7 +1011,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ダノンバラード",
+      "sire_line": "-",
+      "bms": "マツリダゴッホ",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     },
     {
       "horse_num": 0,
@@ -1029,7 +1065,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ダノンスマッシュ",
+      "sire_line": "-",
+      "bms": "エンパイアメーカー",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 0,
@@ -1091,7 +1133,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ベンバトル",
+      "sire_line": "-",
+      "bms": "マツリダゴッホ",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     },
     {
       "horse_num": 0,
@@ -1154,7 +1202,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ロジユニヴァース",
+      "sire_line": "-",
+      "bms": "エピファネイア",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     },
     {
       "horse_num": 0,
@@ -1187,7 +1241,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "カリフォルニアクローム",
+      "sire_line": "-",
+      "bms": "タイキシャトル",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     }
   ]
 }

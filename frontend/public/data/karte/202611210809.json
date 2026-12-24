@@ -806,7 +806,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "カラヴァッジオ",
+      "sire_line": "-",
+      "bms": "ルーラーシップ",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     },
     {
       "horse_num": 2,
@@ -868,7 +874,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "アルアイン",
+      "sire_line": "-",
+      "bms": "グラスワンダー",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 3,
@@ -916,7 +928,13 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "シルバーステート",
+      "sire_line": "-",
+      "bms": "Oasis Dream",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     },
     {
       "horse_num": 4,
@@ -949,7 +967,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "エピファネイア",
+      "sire_line": "-",
+      "bms": "キングカメハメハ",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     },
     {
       "horse_num": 5,
@@ -997,7 +1021,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ミスチヴィアスアレックス",
+      "sire_line": "-",
+      "bms": "メイショウボーラー",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     },
     {
       "horse_num": 6,
@@ -1059,7 +1089,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "Nashville",
+      "sire_line": "-",
+      "bms": "Caleb's Posse",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     },
     {
       "horse_num": 7,
@@ -1107,7 +1143,13 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "サングレーザー",
+      "sire_line": "-",
+      "bms": "ロードカナロア",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 8,
@@ -1169,7 +1211,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "タワーオブロンドン",
+      "sire_line": "-",
+      "bms": "アドマイヤムーン",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     }
   ]
 }

@@ -767,7 +767,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "ルヴァンスレーヴ",
+      "sire_line": "-",
+      "bms": "ワイルドラッシュ",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 2,
@@ -815,7 +821,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "マジェスティックウォリアー",
+      "sire_line": "-",
+      "bms": "ゴールドアリュール",
+      "bms_line": "-",
+      "sex_age": "牝5",
+      "age": 5
     },
     {
       "horse_num": 3,
@@ -877,7 +889,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "シニスターミニスター",
+      "sire_line": "-",
+      "bms": "ゴールドアリュール",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     },
     {
       "horse_num": 4,
@@ -910,7 +928,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "グレーターロンドン",
+      "sire_line": "-",
+      "bms": "アグネスデジタル",
+      "bms_line": "-",
+      "sex_age": "牡3",
+      "age": 3
     },
     {
       "horse_num": 5,
@@ -959,7 +983,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "マクフィ",
+      "sire_line": "-",
+      "bms": "エンパイアメーカー",
+      "bms_line": "-",
+      "sex_age": "牡7",
+      "age": 7
     },
     {
       "horse_num": 6,
@@ -1007,7 +1037,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "モーリス",
+      "sire_line": "-",
+      "bms": "Redoute's Choice",
+      "bms_line": "-",
+      "sex_age": "牡6",
+      "age": 6
     },
     {
       "horse_num": 7,
@@ -1055,7 +1091,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "マインドユアビスケッツ",
+      "sire_line": "-",
+      "bms": "ハービンジャー",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     },
     {
       "horse_num": 8,
@@ -1088,7 +1130,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "ドレフォン",
+      "sire_line": "-",
+      "bms": "サウスヴィグラス",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 9,
@@ -1136,7 +1184,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "マジェスティックウォリアー",
+      "sire_line": "-",
+      "bms": "ゴールドアリュール",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     },
     {
       "horse_num": 10,
@@ -1169,7 +1223,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "レイデオロ",
+      "sire_line": "-",
+      "bms": "エンパイアメーカー",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     },
     {
       "horse_num": 11,
@@ -1202,7 +1262,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "リオンディーズ",
+      "sire_line": "-",
+      "bms": "ブライアンズタイム",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     },
     {
       "horse_num": 12,
@@ -1250,7 +1316,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "アジアエクスプレス",
+      "sire_line": "-",
+      "bms": "アグネスデジタル",
+      "bms_line": "-",
+      "sex_age": "牡6",
+      "age": 6
     },
     {
       "horse_num": 13,
@@ -1298,7 +1370,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ロードカナロア",
+      "sire_line": "-",
+      "bms": "マンハッタンカフェ",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     },
     {
       "horse_num": 14,
@@ -1360,7 +1438,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "リアルスティール",
+      "sire_line": "-",
+      "bms": "Sightseeing",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     },
     {
       "horse_num": 15,
@@ -1408,7 +1492,13 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "オルフェーヴル",
+      "sire_line": "-",
+      "bms": "Candy Ride",
+      "bms_line": "-",
+      "sex_age": "牡3",
+      "age": 3
     },
     {
       "horse_num": 16,
@@ -1441,7 +1531,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "マクフィ",
+      "sire_line": "-",
+      "bms": "ゼンノロブロイ",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     }
   ]
 }

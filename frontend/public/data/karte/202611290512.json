@@ -866,7 +866,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ルーラーシップ",
+      "sire_line": "-",
+      "bms": "ステイゴールド",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     },
     {
       "horse_num": 2,
@@ -928,7 +934,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "アルアイン",
+      "sire_line": "-",
+      "bms": "Southern Image",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     },
     {
       "horse_num": 3,
@@ -961,7 +973,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "ゴールドシップ",
+      "sire_line": "-",
+      "bms": "フレンチデピュティ",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     },
     {
       "horse_num": 4,
@@ -1010,7 +1028,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "キタサンブラック",
+      "sire_line": "-",
+      "bms": "Cape Cross",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 5,
@@ -1058,7 +1082,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ハーツクライ",
+      "sire_line": "-",
+      "bms": "Sri Pekan",
+      "bms_line": "-",
+      "sex_age": "牡6",
+      "age": 6
     },
     {
       "horse_num": 6,
@@ -1107,7 +1137,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ドゥラメンテ",
+      "sire_line": "-",
+      "bms": "ディープインパクト",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 7,
@@ -1155,7 +1191,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ドゥラメンテ",
+      "sire_line": "-",
+      "bms": "ハーツクライ",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 8,
@@ -1188,7 +1230,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "Night of Thunder&nbsp;(愛)",
+      "sire_line": "-",
+      "bms": "Dansili&nbsp;(英)",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     },
     {
       "horse_num": 9,
@@ -1221,7 +1269,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "Gleneagles",
+      "sire_line": "-",
+      "bms": "Sinndar",
+      "bms_line": "-",
+      "sex_age": "セ5",
+      "age": 5
     },
     {
       "horse_num": 10,
@@ -1254,7 +1308,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "Frankel&nbsp;(英)",
+      "sire_line": "-",
+      "bms": "Dansili&nbsp;(英)",
+      "bms_line": "-",
+      "sex_age": "牝4",
+      "age": 4
     },
     {
       "horse_num": 11,
@@ -1302,7 +1362,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "キタサンブラック",
+      "sire_line": "-",
+      "bms": "フレンチデピュティ",
+      "bms_line": "-",
+      "sex_age": "牡6",
+      "age": 6
     },
     {
       "horse_num": 12,
@@ -1335,7 +1401,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "Ya Primo&nbsp;(智)",
+      "sire_line": "-",
+      "bms": "シーキングザダイヤ",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 13,
@@ -1368,7 +1440,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "スワーヴリチャード",
+      "sire_line": "-",
+      "bms": "ハービンジャー",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     },
     {
       "horse_num": 14,
@@ -1430,7 +1508,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ヤマカツエース",
+      "sire_line": "-",
+      "bms": "ハーツクライ",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     },
     {
       "horse_num": 15,
@@ -1463,7 +1547,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "レイデオロ",
+      "sire_line": "-",
+      "bms": "ゼンノロブロイ",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 16,
@@ -1512,7 +1602,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "エピファネイア",
+      "sire_line": "-",
+      "bms": "Congrats",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     },
     {
       "horse_num": 17,
@@ -1545,7 +1641,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "Adlerflug",
+      "sire_line": "-",
+      "bms": "Shamardal",
+      "bms_line": "-",
+      "sex_age": "セ6",
+      "age": 6
     },
     {
       "horse_num": 18,
@@ -1578,7 +1680,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "Awtaad&nbsp;(英)",
+      "sire_line": "-",
+      "bms": "Areion&nbsp;(独)",
+      "bms_line": "-",
+      "sex_age": "セ6",
+      "age": 6
     }
   ]
 }

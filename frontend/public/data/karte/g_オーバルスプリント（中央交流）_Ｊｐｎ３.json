@@ -5,11 +5,11 @@
   "is_non_konkan": false,
   "sample_races": 1,
   "years": "2026〜2026",
-  "updated_at": "2026-12-22 19:32",
+  "updated_at": "2026-12-24 18:21",
   "briefing": {
     "check_points": [
-      "【相手】同競馬場経験 なし（複回41.2% / 複勝率37.5%）",
-      "【危険】牡（複勝率25.0% / 複回27.5%）"
+      "【相手】④ 経験リンク（個別重賞の連対実績 ＋ 同競馬場経験 あり/なし）: 同競馬場経験 なし（複回41.2% / 複勝率37.5%）",
+      "【危険】⑨ 斤量（斤量帯 × 牡馬牝馬 × 前走比増減）: 牡（複勝率25.0% / 複回27.5%）"
     ]
   },
   "highlights": {
@@ -184,6 +184,68 @@
       "title": "① カテゴリー＆ストレス（前走格 × 前走着順）",
       "point": "格上挑戦か同格か、前走大敗からの巻き返しが可能かを見る。",
       "status": "ok",
+      "summary_rows": [
+        {
+          "label": "G3",
+          "record": "1-1-1-2",
+          "n": 5,
+          "win": 1,
+          "top3": 3,
+          "top3_rate": 60.0,
+          "win_roi": 0.0,
+          "place_roi": 66.0,
+          "examples": [
+            "タガノミスト(1人1着)",
+            "インユアパレス(3人2着)",
+            "ケイズレーヴ(8人3着)",
+            "ダノンフィーゴ(2人4着)",
+            "ハッピーマン(5人5着)"
+          ],
+          "examples_danger": [
+            "ダノンフィーゴ(2人4着)",
+            "ハッピーマン(5人5着)",
+            "タガノミスト(1人1着)",
+            "インユアパレス(3人2着)",
+            "ケイズレーヴ(8人3着)"
+          ]
+        },
+        {
+          "label": "G1",
+          "record": "0-0-0-3",
+          "n": 3,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "イグザルト(4人6着)",
+            "アウストロ(6人7着)",
+            "ジョージテソーロ(7人8着)"
+          ],
+          "examples_danger": [
+            "イグザルト(4人6着)",
+            "アウストロ(6人7着)",
+            "ジョージテソーロ(7人8着)"
+          ]
+        },
+        {
+          "label": "OP/L",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "カールスバート(9人9着)"
+          ],
+          "examples_danger": [
+            "カールスバート(9人9着)"
+          ]
+        }
+      ],
       "rows": []
     },
     "2_distance_konkan": {
@@ -192,7 +254,8 @@
       "status": "ok",
       "note": "対象距離 0m（根幹）｜前走4角（1/2〜4/5〜9/10以降）クロス付き",
       "rows": [],
-      "summary_rows": []
+      "summary_rows": [],
+      "detail_summary_rows": []
     },
     "3_lap_profile": {
       "title": "③ ラップ適性（5F＋3F二段判定）",
@@ -304,8 +367,154 @@
     },
     "6_pop_age": {
       "title": "⑥ 人気帯 × 馬齢（クロス）",
-      "point": "人気馬の信頼度と、穴が食い込みやすい馬齢帯の答え合わせ。",
+      "point": "1〜9人気と10人気～の着順内訳・回収率と、馬齢帯の答え合わせ。",
       "status": "ok",
+      "summary_rows": [
+        {
+          "label": "1人気",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "タガノミスト(1人1着)"
+          ],
+          "examples_danger": [
+            "タガノミスト(1人1着)"
+          ]
+        },
+        {
+          "label": "3人気",
+          "record": "0-1-0-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "インユアパレス(3人2着)"
+          ],
+          "examples_danger": [
+            "インユアパレス(3人2着)"
+          ]
+        },
+        {
+          "label": "8人気",
+          "record": "0-0-1-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "ケイズレーヴ(8人3着)"
+          ],
+          "examples_danger": [
+            "ケイズレーヴ(8人3着)"
+          ]
+        },
+        {
+          "label": "2人気",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ダノンフィーゴ(2人4着)"
+          ],
+          "examples_danger": [
+            "ダノンフィーゴ(2人4着)"
+          ]
+        },
+        {
+          "label": "4人気",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "イグザルト(4人6着)"
+          ],
+          "examples_danger": [
+            "イグザルト(4人6着)"
+          ]
+        },
+        {
+          "label": "5人気",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ハッピーマン(5人5着)"
+          ],
+          "examples_danger": [
+            "ハッピーマン(5人5着)"
+          ]
+        },
+        {
+          "label": "6人気",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "アウストロ(6人7着)"
+          ],
+          "examples_danger": [
+            "アウストロ(6人7着)"
+          ]
+        },
+        {
+          "label": "7人気",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ジョージテソーロ(7人8着)"
+          ],
+          "examples_danger": [
+            "ジョージテソーロ(7人8着)"
+          ]
+        },
+        {
+          "label": "9人気",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "カールスバート(9人9着)"
+          ],
+          "examples_danger": [
+            "カールスバート(9人9着)"
+          ]
+        }
+      ],
       "rows": []
     },
     "7_style_transition": {
@@ -404,6 +613,22 @@
           "examples_danger": [
             "カールスバート(9人9着)"
           ]
+        },
+        {
+          "label": "東海ステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ダノンフィーゴ(2人4着)"
+          ],
+          "examples_danger": [
+            "ダノンフィーゴ(2人4着)"
+          ]
         }
       ],
       "hidden_rows": [
@@ -491,6 +716,22 @@
           ],
           "examples_danger": [
             "ケイズレーヴ(8人3着)"
+          ]
+        },
+        {
+          "label": "スパーキングＬＣ（中央交流） Ｊｐｎ３",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "タガノミスト(1人1着)"
+          ],
+          "examples_danger": [
+            "タガノミスト(1人1着)"
           ]
         }
       ]
@@ -581,6 +822,54 @@
           "examples_danger": [
             "アウストロ(6人7着)"
           ]
+        },
+        {
+          "label": "プラチナＣ",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "カールスバート(9人9着)"
+          ],
+          "examples_danger": [
+            "カールスバート(9人9着)"
+          ]
+        },
+        {
+          "label": "東京スプリント（中央交流） Ｊｐｎ３",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "イグザルト(4人6着)"
+          ],
+          "examples_danger": [
+            "イグザルト(4人6着)"
+          ]
+        },
+        {
+          "label": "黒船賞（中央交流） Ｊｐｎ３",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ダノンフィーゴ(2人4着)"
+          ],
+          "examples_danger": [
+            "ダノンフィーゴ(2人4着)"
+          ]
         }
       ],
       "hidden_rows": [
@@ -662,6 +951,56 @@
           ],
           "examples_danger": [
             "ダノンフィーゴ(2人4着)"
+          ]
+        },
+        {
+          "label": "東海ステークス",
+          "record": "0-1-0-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 55.0,
+          "examples": [
+            "インユアパレス(3人2着)",
+            "ハッピーマン(5人5着)"
+          ],
+          "examples_danger": [
+            "ハッピーマン(5人5着)",
+            "インユアパレス(3人2着)"
+          ]
+        },
+        {
+          "label": "農林水産省賞典 小倉記念",
+          "record": "0-0-1-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "ケイズレーヴ(8人3着)"
+          ],
+          "examples_danger": [
+            "ケイズレーヴ(8人3着)"
+          ]
+        },
+        {
+          "label": "栗東ステークス",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "タガノミスト(1人1着)"
+          ],
+          "examples_danger": [
+            "タガノミスト(1人1着)"
           ]
         }
       ]
@@ -752,6 +1091,54 @@
           "examples_danger": [
             "アウストロ(6人7着)"
           ]
+        },
+        {
+          "label": "プラチナＣ → トパーズ賞",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "カールスバート(9人9着)"
+          ],
+          "examples_danger": [
+            "カールスバート(9人9着)"
+          ]
+        },
+        {
+          "label": "東京スプリント（中央交流） Ｊｐｎ３ → さきたま杯（中央交流） Ｊｐｎ１",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "イグザルト(4人6着)"
+          ],
+          "examples_danger": [
+            "イグザルト(4人6着)"
+          ]
+        },
+        {
+          "label": "黒船賞（中央交流） Ｊｐｎ３ → 東海ステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ダノンフィーゴ(2人4着)"
+          ],
+          "examples_danger": [
+            "ダノンフィーゴ(2人4着)"
+          ]
         }
       ],
       "hidden_rows": [
@@ -833,6 +1220,56 @@
           ],
           "examples_danger": [
             "ダノンフィーゴ(2人4着)"
+          ]
+        },
+        {
+          "label": "東海ステークス → サマーＣｈ（中央交流） Ｊｐｎ３",
+          "record": "0-1-0-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 55.0,
+          "examples": [
+            "インユアパレス(3人2着)",
+            "ハッピーマン(5人5着)"
+          ],
+          "examples_danger": [
+            "ハッピーマン(5人5着)",
+            "インユアパレス(3人2着)"
+          ]
+        },
+        {
+          "label": "農林水産省賞典 小倉記念 → 中京記念",
+          "record": "0-0-1-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "ケイズレーヴ(8人3着)"
+          ],
+          "examples_danger": [
+            "ケイズレーヴ(8人3着)"
+          ]
+        },
+        {
+          "label": "栗東ステークス → スパーキングＬＣ（中央交流） Ｊｐｎ３",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "タガノミスト(1人1着)"
+          ],
+          "examples_danger": [
+            "タガノミスト(1人1着)"
           ]
         }
       ]
@@ -931,6 +1368,13 @@
           ]
         }
       ]
+    },
+    "11_weight_dist": {
+      "title": "⑪ 馬体重分布（20kgレンジ・8区分）",
+      "point": "〜399kgから520kg〜まで8区分での好走傾向・回収率を確認。（展開で前走馬体重を表示）",
+      "status": "ok",
+      "rows": [],
+      "hidden_rows": []
     },
     "pedigree_sire": {
       "title": "血統：父 (sire)",

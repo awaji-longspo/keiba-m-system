@@ -177,7 +177,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "デクラレーションオブウォー",
+      "sire_line": "-",
+      "bms": "ハーツクライ",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     },
     {
       "horse_num": 0,
@@ -239,7 +245,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ダノンスマッシュ",
+      "sire_line": "-",
+      "bms": "ディープインパクト",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     },
     {
       "horse_num": 0,
@@ -287,7 +299,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ダノンスマッシュ",
+      "sire_line": "-",
+      "bms": "ダイワメジャー",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     },
     {
       "horse_num": 0,
@@ -335,7 +353,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ミッキーアイル",
+      "sire_line": "-",
+      "bms": "ルーラーシップ",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     },
     {
       "horse_num": 0,
@@ -383,7 +407,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "モーリス",
+      "sire_line": "-",
+      "bms": "ステイゴールド",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     },
     {
       "horse_num": 0,
@@ -431,7 +461,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "シスキン",
+      "sire_line": "-",
+      "bms": "ハーツクライ",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     },
     {
       "horse_num": 0,
@@ -479,7 +515,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "Saxon Warrior",
+      "sire_line": "-",
+      "bms": "Starspangledbanner",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     }
   ]
 }

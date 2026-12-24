@@ -861,7 +861,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "フィレンツェファイア",
+      "sire_line": "-",
+      "bms": "スクリーンヒーロー",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 2,
@@ -909,7 +915,13 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "エフフォーリア",
+      "sire_line": "-",
+      "bms": "ディープインパクト",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 3,
@@ -942,7 +954,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "サリオス",
+      "sire_line": "-",
+      "bms": "オルフェーヴル",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 4,
@@ -1004,7 +1022,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "リオンディーズ",
+      "sire_line": "-",
+      "bms": "タイキシャトル",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 5,
@@ -1052,7 +1076,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "レッドベルジュール",
+      "sire_line": "-",
+      "bms": "デザートキング",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 6,
@@ -1114,7 +1144,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "Flightline",
+      "sire_line": "-",
+      "bms": "Hard Spun",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 7,
@@ -1204,7 +1240,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "サトノクラウン",
+      "sire_line": "-",
+      "bms": "クロフネ",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 8,
@@ -1252,7 +1294,13 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "コントレイル",
+      "sire_line": "-",
+      "bms": "Dubawi",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 9,
@@ -1285,7 +1333,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "リオンディーズ",
+      "sire_line": "-",
+      "bms": "アグネスタキオン",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 10,
@@ -1318,7 +1372,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "モズアスコット",
+      "sire_line": "-",
+      "bms": "スペシャルウィーク",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 11,
@@ -1351,7 +1411,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "キズナ",
+      "sire_line": "-",
+      "bms": "Dubawi",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 12,
@@ -1399,7 +1465,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "リアルスティール",
+      "sire_line": "-",
+      "bms": "ハービンジャー",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     },
     {
       "horse_num": 13,
@@ -1448,7 +1520,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ハービンジャー",
+      "sire_line": "-",
+      "bms": "ゼンノロブロイ",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     }
   ]
 }

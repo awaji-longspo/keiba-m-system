@@ -845,7 +845,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "Caravaggio",
+      "sire_line": "-",
+      "bms": "Sea The Stars",
+      "bms_line": "-",
+      "sex_age": "セ3",
+      "age": 3
     },
     {
       "horse_num": 2,
@@ -878,7 +884,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "アドマイヤマーズ",
+      "sire_line": "-",
+      "bms": "クロフネ",
+      "bms_line": "-",
+      "sex_age": "牝4",
+      "age": 4
     },
     {
       "horse_num": 3,
@@ -926,7 +938,13 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "スクリーンヒーロー",
+      "sire_line": "-",
+      "bms": "エンパイアメーカー",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 4,
@@ -959,7 +977,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "キズナ",
+      "sire_line": "-",
+      "bms": "Twirling Candy",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     },
     {
       "horse_num": 5,
@@ -1007,7 +1031,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "モーリス",
+      "sire_line": "-",
+      "bms": "ハーツクライ",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 6,
@@ -1040,7 +1070,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "サトノダイヤモンド",
+      "sire_line": "-",
+      "bms": "ストーミングホーム",
+      "bms_line": "-",
+      "sex_age": "牝4",
+      "age": 4
     },
     {
       "horse_num": 7,
@@ -1073,7 +1109,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "キタサンブラック",
+      "sire_line": "-",
+      "bms": "キングカメハメハ",
+      "bms_line": "-",
+      "sex_age": "牝6",
+      "age": 6
     },
     {
       "horse_num": 8,
@@ -1106,7 +1148,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "サートゥルナーリア",
+      "sire_line": "-",
+      "bms": "スニッツェル",
+      "bms_line": "-",
+      "sex_age": "牡3",
+      "age": 3
     },
     {
       "horse_num": 9,
@@ -1154,7 +1202,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "キズナ",
+      "sire_line": "-",
+      "bms": "シンボリクリスエス",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     },
     {
       "horse_num": 10,
@@ -1202,7 +1256,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ドレフォン",
+      "sire_line": "-",
+      "bms": "ヴィクトワールピサ",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     },
     {
       "horse_num": 11,
@@ -1235,7 +1295,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "キタサンブラック",
+      "sire_line": "-",
+      "bms": "クロフネ",
+      "bms_line": "-",
+      "sex_age": "牡7",
+      "age": 7
     },
     {
       "horse_num": 12,
@@ -1284,7 +1350,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ロードカナロア",
+      "sire_line": "-",
+      "bms": "ゼンノロブロイ",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     },
     {
       "horse_num": 13,
@@ -1346,7 +1418,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ダノンプレミアム",
+      "sire_line": "-",
+      "bms": "ジャングルポケット",
+      "bms_line": "-",
+      "sex_age": "牡3",
+      "age": 3
     },
     {
       "horse_num": 14,
@@ -1394,7 +1472,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "ドレフォン",
+      "sire_line": "-",
+      "bms": "ダイワメジャー",
+      "bms_line": "-",
+      "sex_age": "牝3",
+      "age": 3
     },
     {
       "horse_num": 15,
@@ -1427,7 +1511,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "ダイワメジャー",
+      "sire_line": "-",
+      "bms": "Candy Ride",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     },
     {
       "horse_num": 16,
@@ -1476,7 +1566,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "サトノダイヤモンド",
+      "sire_line": "-",
+      "bms": "ローレルゲレイロ",
+      "bms_line": "-",
+      "sex_age": "牡6",
+      "age": 6
     },
     {
       "horse_num": 17,
@@ -1524,7 +1620,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "Iffraaj",
+      "sire_line": "-",
+      "bms": "Dubawi",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     },
     {
       "horse_num": 18,
@@ -1572,7 +1674,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "Farhh",
+      "sire_line": "-",
+      "bms": "Kingmambo",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     }
   ]
 }

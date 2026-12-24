@@ -5,11 +5,11 @@
   "is_non_konkan": false,
   "sample_races": 1,
   "years": "2023〜2023",
-  "updated_at": "2026-12-22 19:34",
+  "updated_at": "2026-12-24 18:26",
   "briefing": {
     "check_points": [
-      "【相手】同競馬場経験 なし（複回41.2% / 複勝率37.5%）",
-      "【危険】牡（複勝率22.2% / 複回24.4%）"
+      "【相手】④ 経験リンク（個別重賞の連対実績 ＋ 同競馬場経験 あり/なし）: 同競馬場経験 なし（複回41.2% / 複勝率37.5%）",
+      "【危険】⑨ 斤量（斤量帯 × 牡馬牝馬 × 前走比増減）: 牡（複勝率22.2% / 複回24.4%）"
     ]
   },
   "highlights": {
@@ -236,6 +236,68 @@
       "title": "① カテゴリー＆ストレス（前走格 × 前走着順）",
       "point": "格上挑戦か同格か、前走大敗からの巻き返しが可能かを見る。",
       "status": "ok",
+      "summary_rows": [
+        {
+          "label": "条件/他",
+          "record": "0-1-1-1",
+          "n": 3,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 66.7,
+          "win_roi": 0.0,
+          "place_roi": 73.3,
+          "examples": [
+            "キリンジ(4人2着)",
+            "メイショウオーロラ(2人3着)",
+            "ネバーエバー(9人10着)"
+          ],
+          "examples_danger": [
+            "ネバーエバー(9人10着)",
+            "メイショウオーロラ(2人3着)",
+            "キリンジ(4人2着)"
+          ]
+        },
+        {
+          "label": "OP/L",
+          "record": "1-0-0-7",
+          "n": 8,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 12.5,
+          "win_roi": 0.0,
+          "place_roi": 13.8,
+          "examples": [
+            "ミトノオー(1人1着)",
+            "ベラジオソノダラブ(6人5着)",
+            "ブエラフェルテ(8人6着)",
+            "マルカラピッド(5人7着)",
+            "ビキニボーイ(7人8着)"
+          ],
+          "examples_danger": [
+            "マルカラピッド(5人7着)",
+            "ベラジオソノダラブ(6人5着)",
+            "ビキニボーイ(7人8着)",
+            "ブエラフェルテ(8人6着)",
+            "ウィンチップ(10人12着)"
+          ]
+        },
+        {
+          "label": "G2",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サンライズジーク(3人4着)"
+          ],
+          "examples_danger": [
+            "サンライズジーク(3人4着)"
+          ]
+        }
+      ],
       "rows": []
     },
     "2_distance_konkan": {
@@ -244,7 +306,8 @@
       "status": "ok",
       "note": "対象距離 0m（根幹）｜前走4角（1/2〜4/5〜9/10以降）クロス付き",
       "rows": [],
-      "summary_rows": []
+      "summary_rows": [],
+      "detail_summary_rows": []
     },
     "3_lap_profile": {
       "title": "③ ラップ適性（5F＋3F二段判定）",
@@ -382,8 +445,174 @@
     },
     "6_pop_age": {
       "title": "⑥ 人気帯 × 馬齢（クロス）",
-      "point": "人気馬の信頼度と、穴が食い込みやすい馬齢帯の答え合わせ。",
+      "point": "1〜9人気と10人気～の着順内訳・回収率と、馬齢帯の答え合わせ。",
       "status": "ok",
+      "summary_rows": [
+        {
+          "label": "1人気",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "ミトノオー(1人1着)"
+          ],
+          "examples_danger": [
+            "ミトノオー(1人1着)"
+          ]
+        },
+        {
+          "label": "2人気",
+          "record": "0-0-1-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "メイショウオーロラ(2人3着)"
+          ],
+          "examples_danger": [
+            "メイショウオーロラ(2人3着)"
+          ]
+        },
+        {
+          "label": "4人気",
+          "record": "0-1-0-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "キリンジ(4人2着)"
+          ],
+          "examples_danger": [
+            "キリンジ(4人2着)"
+          ]
+        },
+        {
+          "label": "10人気～",
+          "record": "0-0-0-3",
+          "n": 3,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サインポール(11人9着)",
+            "ミコフランシスカ(12人11着)",
+            "ウィンチップ(10人12着)"
+          ],
+          "examples_danger": [
+            "ウィンチップ(10人12着)",
+            "サインポール(11人9着)",
+            "ミコフランシスカ(12人11着)"
+          ]
+        },
+        {
+          "label": "3人気",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サンライズジーク(3人4着)"
+          ],
+          "examples_danger": [
+            "サンライズジーク(3人4着)"
+          ]
+        },
+        {
+          "label": "5人気",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "マルカラピッド(5人7着)"
+          ],
+          "examples_danger": [
+            "マルカラピッド(5人7着)"
+          ]
+        },
+        {
+          "label": "6人気",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ベラジオソノダラブ(6人5着)"
+          ],
+          "examples_danger": [
+            "ベラジオソノダラブ(6人5着)"
+          ]
+        },
+        {
+          "label": "7人気",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ビキニボーイ(7人8着)"
+          ],
+          "examples_danger": [
+            "ビキニボーイ(7人8着)"
+          ]
+        },
+        {
+          "label": "8人気",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ブエラフェルテ(8人6着)"
+          ],
+          "examples_danger": [
+            "ブエラフェルテ(8人6着)"
+          ]
+        },
+        {
+          "label": "9人気",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ネバーエバー(9人10着)"
+          ],
+          "examples_danger": [
+            "ネバーエバー(9人10着)"
+          ]
+        }
+      ],
       "rows": []
     },
     "7_style_transition": {
@@ -414,34 +643,20 @@
           ]
         },
         {
-          "label": "Hanshin 5R",
-          "record": "0-0-1-0",
-          "n": 1,
+          "label": "新馬",
+          "record": "0-1-1-0",
+          "n": 2,
           "win": 0,
-          "top3": 1,
+          "top3": 2,
           "top3_rate": 100.0,
           "win_roi": 0.0,
           "place_roi": 110.0,
           "examples": [
+            "キリンジ(4人2着)",
             "メイショウオーロラ(2人3着)"
           ],
           "examples_danger": [
-            "メイショウオーロラ(2人3着)"
-          ]
-        },
-        {
-          "label": "Hanshin 6R",
-          "record": "0-1-0-0",
-          "n": 1,
-          "win": 0,
-          "top3": 1,
-          "top3_rate": 100.0,
-          "win_roi": 0.0,
-          "place_roi": 110.0,
-          "examples": [
-            "キリンジ(4人2着)"
-          ],
-          "examples_danger": [
+            "メイショウオーロラ(2人3着)",
             "キリンジ(4人2着)"
           ]
         },
@@ -479,6 +694,86 @@
           ],
           "examples_danger": [
             "サンライズジーク(3人4着)"
+          ]
+        },
+        {
+          "label": "兵庫ユースＣ",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ブエラフェルテ(8人6着)"
+          ],
+          "examples_danger": [
+            "ブエラフェルテ(8人6着)"
+          ]
+        },
+        {
+          "label": "寒椿スプリント",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ミコフランシスカ(12人11着)"
+          ],
+          "examples_danger": [
+            "ミコフランシスカ(12人11着)"
+          ]
+        },
+        {
+          "label": "昇竜ステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "マルカラピッド(5人7着)"
+          ],
+          "examples_danger": [
+            "マルカラピッド(5人7着)"
+          ]
+        },
+        {
+          "label": "金剛山特別（中央交流）",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ウィンチップ(10人12着)"
+          ],
+          "examples_danger": [
+            "ウィンチップ(10人12着)"
+          ]
+        },
+        {
+          "label": "２歳２００万円以下",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ネバーエバー(9人10着)"
+          ],
+          "examples_danger": [
+            "ネバーエバー(9人10着)"
           ]
         }
       ],
@@ -566,6 +861,72 @@
           "examples_danger": [
             "マルカラピッド(5人7着)"
           ]
+        },
+        {
+          "label": "金剛山特別（中央交流）",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ウィンチップ(10人12着)"
+          ],
+          "examples_danger": [
+            "ウィンチップ(10人12着)"
+          ]
+        },
+        {
+          "label": "２歳２００万円以下",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ネバーエバー(9人10着)"
+          ],
+          "examples_danger": [
+            "ネバーエバー(9人10着)"
+          ]
+        },
+        {
+          "label": "新馬",
+          "record": "0-1-1-0",
+          "n": 2,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "キリンジ(4人2着)",
+            "メイショウオーロラ(2人3着)"
+          ],
+          "examples_danger": [
+            "メイショウオーロラ(2人3着)",
+            "キリンジ(4人2着)"
+          ]
+        },
+        {
+          "label": "伏竜ステークス",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "ミトノオー(1人1着)"
+          ],
+          "examples_danger": [
+            "ミトノオー(1人1着)"
+          ]
         }
       ]
     },
@@ -591,85 +952,23 @@
           ]
         },
         {
-          "label": "Chukyo 1R",
-          "record": "0-0-1-0",
-          "n": 1,
+          "label": "未勝利",
+          "record": "0-1-1-1",
+          "n": 3,
           "win": 0,
-          "top3": 1,
-          "top3_rate": 100.0,
+          "top3": 2,
+          "top3_rate": 66.7,
           "win_roi": 0.0,
-          "place_roi": 110.0,
+          "place_roi": 73.3,
           "examples": [
-            "メイショウオーロラ(2人3着)"
+            "キリンジ(4人2着)",
+            "メイショウオーロラ(2人3着)",
+            "サンライズジーク(3人4着)"
           ],
           "examples_danger": [
-            "メイショウオーロラ(2人3着)"
-          ]
-        },
-        {
-          "label": "Hanshin 2R",
-          "record": "0-1-0-0",
-          "n": 1,
-          "win": 0,
-          "top3": 1,
-          "top3_rate": 100.0,
-          "win_roi": 0.0,
-          "place_roi": 110.0,
-          "examples": [
+            "サンライズジーク(3人4着)",
+            "メイショウオーロラ(2人3着)",
             "キリンジ(4人2着)"
-          ],
-          "examples_danger": [
-            "キリンジ(4人2着)"
-          ]
-        },
-        {
-          "label": "Tokyo 7R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "サンライズジーク(3人4着)"
-          ],
-          "examples_danger": [
-            "サンライズジーク(3人4着)"
-          ]
-        },
-        {
-          "label": "ゆきやなぎ賞",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "サインポール(11人9着)"
-          ],
-          "examples_danger": [
-            "サインポール(11人9着)"
-          ]
-        }
-      ],
-      "hidden_rows": [
-        {
-          "label": "Tokyo 7R",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "サンライズジーク(3人4着)"
-          ],
-          "examples_danger": [
-            "サンライズジーク(3人4着)"
           ]
         },
         {
@@ -735,6 +1034,204 @@
           "examples_danger": [
             "ベラジオソノダラブ(6人5着)"
           ]
+        },
+        {
+          "label": "書写山特別（中央交流）",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ウィンチップ(10人12着)"
+          ],
+          "examples_danger": [
+            "ウィンチップ(10人12着)"
+          ]
+        },
+        {
+          "label": "若駒スプリント",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ミコフランシスカ(12人11着)"
+          ],
+          "examples_danger": [
+            "ミコフランシスカ(12人11着)"
+          ]
+        },
+        {
+          "label": "３歳Ａ",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ビキニボーイ(7人8着)"
+          ],
+          "examples_danger": [
+            "ビキニボーイ(7人8着)"
+          ]
+        }
+      ],
+      "hidden_rows": [
+        {
+          "label": "ゆきやなぎ賞",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サインポール(11人9着)"
+          ],
+          "examples_danger": [
+            "サインポール(11人9着)"
+          ]
+        },
+        {
+          "label": "アッパートライ（中央認定）",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ブエラフェルテ(8人6着)"
+          ],
+          "examples_danger": [
+            "ブエラフェルテ(8人6着)"
+          ]
+        },
+        {
+          "label": "全日本２歳優駿（中央交流） Ｊｐｎ１",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "マルカラピッド(5人7着)"
+          ],
+          "examples_danger": [
+            "マルカラピッド(5人7着)"
+          ]
+        },
+        {
+          "label": "兵庫ユースＣ",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ベラジオソノダラブ(6人5着)"
+          ],
+          "examples_danger": [
+            "ベラジオソノダラブ(6人5着)"
+          ]
+        },
+        {
+          "label": "書写山特別（中央交流）",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ウィンチップ(10人12着)"
+          ],
+          "examples_danger": [
+            "ウィンチップ(10人12着)"
+          ]
+        },
+        {
+          "label": "若駒スプリント",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ミコフランシスカ(12人11着)"
+          ],
+          "examples_danger": [
+            "ミコフランシスカ(12人11着)"
+          ]
+        },
+        {
+          "label": "３歳Ａ",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ビキニボーイ(7人8着)"
+          ],
+          "examples_danger": [
+            "ビキニボーイ(7人8着)"
+          ]
+        },
+        {
+          "label": "未勝利",
+          "record": "0-1-1-1",
+          "n": 3,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 66.7,
+          "win_roi": 0.0,
+          "place_roi": 73.3,
+          "examples": [
+            "キリンジ(4人2着)",
+            "メイショウオーロラ(2人3着)",
+            "サンライズジーク(3人4着)"
+          ],
+          "examples_danger": [
+            "サンライズジーク(3人4着)",
+            "メイショウオーロラ(2人3着)",
+            "キリンジ(4人2着)"
+          ]
+        },
+        {
+          "label": "黒竹賞",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "ミトノオー(1人1着)"
+          ],
+          "examples_danger": [
+            "ミトノオー(1人1着)"
+          ]
         }
       ]
     },
@@ -760,85 +1257,21 @@
           ]
         },
         {
-          "label": "Chukyo 1R → Hanshin 5R",
-          "record": "0-0-1-0",
-          "n": 1,
+          "label": "未勝利 → 新馬",
+          "record": "0-1-1-0",
+          "n": 2,
           "win": 0,
-          "top3": 1,
+          "top3": 2,
           "top3_rate": 100.0,
           "win_roi": 0.0,
           "place_roi": 110.0,
           "examples": [
+            "キリンジ(4人2着)",
             "メイショウオーロラ(2人3着)"
           ],
           "examples_danger": [
-            "メイショウオーロラ(2人3着)"
-          ]
-        },
-        {
-          "label": "Hanshin 2R → Hanshin 6R",
-          "record": "0-1-0-0",
-          "n": 1,
-          "win": 0,
-          "top3": 1,
-          "top3_rate": 100.0,
-          "win_roi": 0.0,
-          "place_roi": 110.0,
-          "examples": [
+            "メイショウオーロラ(2人3着)",
             "キリンジ(4人2着)"
-          ],
-          "examples_danger": [
-            "キリンジ(4人2着)"
-          ]
-        },
-        {
-          "label": "Tokyo 7R → ニュージーランドトロフィー",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "サンライズジーク(3人4着)"
-          ],
-          "examples_danger": [
-            "サンライズジーク(3人4着)"
-          ]
-        },
-        {
-          "label": "ゆきやなぎ賞 → 菊水賞",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "サインポール(11人9着)"
-          ],
-          "examples_danger": [
-            "サインポール(11人9着)"
-          ]
-        }
-      ],
-      "hidden_rows": [
-        {
-          "label": "Tokyo 7R → ニュージーランドトロフィー",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "サンライズジーク(3人4着)"
-          ],
-          "examples_danger": [
-            "サンライズジーク(3人4着)"
           ]
         },
         {
@@ -903,6 +1336,234 @@
           ],
           "examples_danger": [
             "ベラジオソノダラブ(6人5着)"
+          ]
+        },
+        {
+          "label": "書写山特別（中央交流） → 金剛山特別（中央交流）",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ウィンチップ(10人12着)"
+          ],
+          "examples_danger": [
+            "ウィンチップ(10人12着)"
+          ]
+        },
+        {
+          "label": "未勝利 → ニュージーランドトロフィー",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サンライズジーク(3人4着)"
+          ],
+          "examples_danger": [
+            "サンライズジーク(3人4着)"
+          ]
+        },
+        {
+          "label": "若駒スプリント → 寒椿スプリント",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ミコフランシスカ(12人11着)"
+          ],
+          "examples_danger": [
+            "ミコフランシスカ(12人11着)"
+          ]
+        },
+        {
+          "label": "３歳Ａ → 菊水賞",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ビキニボーイ(7人8着)"
+          ],
+          "examples_danger": [
+            "ビキニボーイ(7人8着)"
+          ]
+        }
+      ],
+      "hidden_rows": [
+        {
+          "label": "ゆきやなぎ賞 → 菊水賞",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サインポール(11人9着)"
+          ],
+          "examples_danger": [
+            "サインポール(11人9着)"
+          ]
+        },
+        {
+          "label": "アッパートライ（中央認定） → 兵庫ユースＣ",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ブエラフェルテ(8人6着)"
+          ],
+          "examples_danger": [
+            "ブエラフェルテ(8人6着)"
+          ]
+        },
+        {
+          "label": "全日本２歳優駿（中央交流） Ｊｐｎ１ → 昇竜ステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "マルカラピッド(5人7着)"
+          ],
+          "examples_danger": [
+            "マルカラピッド(5人7着)"
+          ]
+        },
+        {
+          "label": "兵庫ユースＣ → 菊水賞",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ベラジオソノダラブ(6人5着)"
+          ],
+          "examples_danger": [
+            "ベラジオソノダラブ(6人5着)"
+          ]
+        },
+        {
+          "label": "書写山特別（中央交流） → 金剛山特別（中央交流）",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ウィンチップ(10人12着)"
+          ],
+          "examples_danger": [
+            "ウィンチップ(10人12着)"
+          ]
+        },
+        {
+          "label": "未勝利 → ニュージーランドトロフィー",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サンライズジーク(3人4着)"
+          ],
+          "examples_danger": [
+            "サンライズジーク(3人4着)"
+          ]
+        },
+        {
+          "label": "若駒スプリント → 寒椿スプリント",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ミコフランシスカ(12人11着)"
+          ],
+          "examples_danger": [
+            "ミコフランシスカ(12人11着)"
+          ]
+        },
+        {
+          "label": "３歳Ａ → 菊水賞",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ビキニボーイ(7人8着)"
+          ],
+          "examples_danger": [
+            "ビキニボーイ(7人8着)"
+          ]
+        },
+        {
+          "label": "未勝利 → 新馬",
+          "record": "0-1-1-0",
+          "n": 2,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "キリンジ(4人2着)",
+            "メイショウオーロラ(2人3着)"
+          ],
+          "examples_danger": [
+            "メイショウオーロラ(2人3着)",
+            "キリンジ(4人2着)"
+          ]
+        },
+        {
+          "label": "黒竹賞 → 伏竜ステークス",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "ミトノオー(1人1着)"
+          ],
+          "examples_danger": [
+            "ミトノオー(1人1着)"
           ]
         }
       ]
@@ -1009,6 +1670,13 @@
           ]
         }
       ]
+    },
+    "11_weight_dist": {
+      "title": "⑪ 馬体重分布（20kgレンジ・8区分）",
+      "point": "〜399kgから520kg〜まで8区分での好走傾向・回収率を確認。（展開で前走馬体重を表示）",
+      "status": "ok",
+      "rows": [],
+      "hidden_rows": []
     },
     "pedigree_sire": {
       "title": "血統：父 (sire)",

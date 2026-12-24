@@ -552,7 +552,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ノヴェリスト",
+      "sire_line": "-",
+      "bms": "アグネスタキオン",
+      "bms_line": "-",
+      "sex_age": "セ5",
+      "age": 5
     },
     {
       "horse_num": 2,
@@ -600,7 +606,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "エピファネイア",
+      "sire_line": "-",
+      "bms": "ロードカナロア",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 3,
@@ -648,7 +660,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "レイデオロ",
+      "sire_line": "-",
+      "bms": "ダイワメジャー",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     },
     {
       "horse_num": 4,
@@ -696,7 +714,13 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "サートゥルナーリア",
+      "sire_line": "-",
+      "bms": "シンボリクリスエス",
+      "bms_line": "-",
+      "sex_age": "牡3",
+      "age": 3
     },
     {
       "horse_num": 5,
@@ -744,7 +768,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "レイデオロ",
+      "sire_line": "-",
+      "bms": "メジロベイリー",
+      "bms_line": "-",
+      "sex_age": "牡3",
+      "age": 3
     },
     {
       "horse_num": 6,
@@ -806,7 +836,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ブリックスアンドモルタル",
+      "sire_line": "-",
+      "bms": "オルフェーヴル",
+      "bms_line": "-",
+      "sex_age": "牝4",
+      "age": 4
     },
     {
       "horse_num": 7,
@@ -854,7 +890,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ブリックスアンドモルタル",
+      "sire_line": "-",
+      "bms": "ハーツクライ",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 8,
@@ -902,7 +944,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "サトノアラジン",
+      "sire_line": "-",
+      "bms": "ルーラーシップ",
+      "bms_line": "-",
+      "sex_age": "牝3",
+      "age": 3
     },
     {
       "horse_num": 9,
@@ -950,7 +998,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ルーラーシップ",
+      "sire_line": "-",
+      "bms": "サムライハート",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 10,
@@ -998,7 +1052,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ドゥラメンテ",
+      "sire_line": "-",
+      "bms": "Danehill Dancer",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     },
     {
       "horse_num": 11,
@@ -1031,7 +1091,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "キタサンブラック",
+      "sire_line": "-",
+      "bms": "Galileo",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     },
     {
       "horse_num": 12,
@@ -1093,7 +1159,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ビーチパトロール",
+      "sire_line": "-",
+      "bms": "ジャングルポケット",
+      "bms_line": "-",
+      "sex_age": "牝3",
+      "age": 3
     }
   ]
 }

@@ -363,7 +363,13 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "カリフォルニアクローム",
+      "sire_line": "-",
+      "bms": "ハーツクライ",
+      "bms_line": "-",
+      "sex_age": "牝4",
+      "age": 4
     },
     {
       "horse_num": 2,
@@ -411,7 +417,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "シャンハイボビー",
+      "sire_line": "-",
+      "bms": "デヒア",
+      "bms_line": "-",
+      "sex_age": "牝6",
+      "age": 6
     },
     {
       "horse_num": 3,
@@ -459,7 +471,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "フリオーソ",
+      "sire_line": "-",
+      "bms": "クロフネ",
+      "bms_line": "-",
+      "sex_age": "牝5",
+      "age": 5
     },
     {
       "horse_num": 4,
@@ -507,7 +525,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "モーリス",
+      "sire_line": "-",
+      "bms": "ディープインパクト",
+      "bms_line": "-",
+      "sex_age": "牝3",
+      "age": 3
     },
     {
       "horse_num": 5,
@@ -555,7 +579,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "サトノクラウン",
+      "sire_line": "-",
+      "bms": "フレンチデピュティ",
+      "bms_line": "-",
+      "sex_age": "牝4",
+      "age": 4
     },
     {
       "horse_num": 6,
@@ -617,7 +647,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ルヴァンスレーヴ",
+      "sire_line": "-",
+      "bms": "クロフネ",
+      "bms_line": "-",
+      "sex_age": "牝4",
+      "age": 4
     },
     {
       "horse_num": 7,
@@ -650,7 +686,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "クリソベリル",
+      "sire_line": "-",
+      "bms": "ヘニーヒューズ",
+      "bms_line": "-",
+      "sex_age": "牝3",
+      "age": 3
     },
     {
       "horse_num": 8,
@@ -698,7 +740,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ベンバトル",
+      "sire_line": "-",
+      "bms": "ハーツクライ",
+      "bms_line": "-",
+      "sex_age": "牝3",
+      "age": 3
     },
     {
       "horse_num": 9,
@@ -746,7 +794,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "フィエールマン",
+      "sire_line": "-",
+      "bms": "クロフネ",
+      "bms_line": "-",
+      "sex_age": "牝4",
+      "age": 4
     },
     {
       "horse_num": 10,
@@ -794,7 +848,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ルーラーシップ",
+      "sire_line": "-",
+      "bms": "ホワイトマズル",
+      "bms_line": "-",
+      "sex_age": "牝4",
+      "age": 4
     },
     {
       "horse_num": 11,
@@ -842,7 +902,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ミッキーグローリー",
+      "sire_line": "-",
+      "bms": "Giant's Causeway",
+      "bms_line": "-",
+      "sex_age": "牝5",
+      "age": 5
     },
     {
       "horse_num": 12,
@@ -890,7 +956,13 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "タリスマニック",
+      "sire_line": "-",
+      "bms": "アルデバラン２",
+      "bms_line": "-",
+      "sex_age": "牝3",
+      "age": 3
     },
     {
       "horse_num": 13,
@@ -938,7 +1010,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ゴールドドリーム",
+      "sire_line": "-",
+      "bms": "コマンズ",
+      "bms_line": "-",
+      "sex_age": "牝4",
+      "age": 4
     },
     {
       "horse_num": 14,
@@ -1000,7 +1078,13 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ルヴァンスレーヴ",
+      "sire_line": "-",
+      "bms": "キングカメハメハ",
+      "bms_line": "-",
+      "sex_age": "牝3",
+      "age": 3
     },
     {
       "horse_num": 15,
@@ -1033,7 +1117,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "ロードカナロア",
+      "sire_line": "-",
+      "bms": "アグネスタキオン",
+      "bms_line": "-",
+      "sex_age": "牝4",
+      "age": 4
     },
     {
       "horse_num": 16,
@@ -1081,7 +1171,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ナダル",
+      "sire_line": "-",
+      "bms": "ドリームジャーニー",
+      "bms_line": "-",
+      "sex_age": "牝4",
+      "age": 4
     }
   ]
 }

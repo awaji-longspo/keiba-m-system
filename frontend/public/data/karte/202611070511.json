@@ -828,7 +828,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "サリオス",
+      "sire_line": "-",
+      "bms": "エピファネイア",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     },
     {
       "horse_num": 2,
@@ -861,7 +867,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "Blue Point",
+      "sire_line": "-",
+      "bms": "Kodiac",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 3,
@@ -909,7 +921,13 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "アドマイヤマーズ",
+      "sire_line": "-",
+      "bms": "ノヴェリスト",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 4,
@@ -942,7 +960,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "ファインニードル",
+      "sire_line": "-",
+      "bms": "ダイワメジャー",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 5,
@@ -990,7 +1014,13 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 1
         }
-      ]
+      ],
+      "sire": "カラヴァッジオ",
+      "sire_line": "-",
+      "bms": "モーリス",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 6,
@@ -1038,7 +1068,13 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "Kodiac",
+      "sire_line": "-",
+      "bms": "Dark Angel",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 7,
@@ -1087,7 +1123,13 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "シルバーステート",
+      "sire_line": "-",
+      "bms": "キンシャサノキセキ",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 8,
@@ -1135,7 +1177,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ビッグアーサー",
+      "sire_line": "-",
+      "bms": "Kingman",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 9,
@@ -1168,7 +1216,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "シスキン",
+      "sire_line": "-",
+      "bms": "ネオユニヴァース",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 10,
@@ -1216,7 +1270,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "グレーターロンドン",
+      "sire_line": "-",
+      "bms": "Stroll",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     }
   ]
 }

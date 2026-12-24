@@ -796,7 +796,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "キズナ",
+      "sire_line": "-",
+      "bms": "エンパイアメーカー",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     },
     {
       "horse_num": 2,
@@ -844,7 +850,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "Liam's Map",
+      "sire_line": "-",
+      "bms": "Street Sense",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     },
     {
       "horse_num": 3,
@@ -906,7 +918,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "インカンテーション",
+      "sire_line": "-",
+      "bms": "カジノドライヴ",
+      "bms_line": "-",
+      "sex_age": "牡3",
+      "age": 3
     },
     {
       "horse_num": 4,
@@ -954,7 +972,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "アジアエクスプレス",
+      "sire_line": "-",
+      "bms": "エンパイアメーカー",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 5,
@@ -1002,7 +1026,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ドゥラメンテ",
+      "sire_line": "-",
+      "bms": "Giant's Causeway",
+      "bms_line": "-",
+      "sex_age": "セ7",
+      "age": 7
     },
     {
       "horse_num": 6,
@@ -1064,7 +1094,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "アドマイヤマーズ",
+      "sire_line": "-",
+      "bms": "Medaglia d'Oro",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 7,
@@ -1112,7 +1148,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "サンダースノー",
+      "sire_line": "-",
+      "bms": "ゴールドアリュール",
+      "bms_line": "-",
+      "sex_age": "牡3",
+      "age": 3
     },
     {
       "horse_num": 8,
@@ -1160,7 +1202,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "アジアエクスプレス",
+      "sire_line": "-",
+      "bms": "Medicean",
+      "bms_line": "-",
+      "sex_age": "セ6",
+      "age": 6
     },
     {
       "horse_num": 9,
@@ -1208,7 +1256,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "Constitution",
+      "sire_line": "-",
+      "bms": "Colonel John",
+      "bms_line": "-",
+      "sex_age": "牡5",
+      "age": 5
     },
     {
       "horse_num": 10,
@@ -1241,7 +1295,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "ジョーカプチーノ",
+      "sire_line": "-",
+      "bms": "サンダーガルチ",
+      "bms_line": "-",
+      "sex_age": "牡7",
+      "age": 7
     },
     {
       "horse_num": 11,
@@ -1289,7 +1349,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "リアルスティール",
+      "sire_line": "-",
+      "bms": "ワークフォース",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 12,
@@ -1322,7 +1388,13 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sire": "エピファネイア",
+      "sire_line": "-",
+      "bms": "ネオユニヴァース",
+      "bms_line": "-",
+      "sex_age": "セ4",
+      "age": 4
     },
     {
       "horse_num": 13,
@@ -1370,7 +1442,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ホッコータルマエ",
+      "sire_line": "-",
+      "bms": "ダイワメジャー",
+      "bms_line": "-",
+      "sex_age": "セ6",
+      "age": 6
     },
     {
       "horse_num": 14,
@@ -1418,7 +1496,13 @@
           "lap_type": "後傾瞬発",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ジャスタウェイ",
+      "sire_line": "-",
+      "bms": "Dansili",
+      "bms_line": "-",
+      "sex_age": "牡4",
+      "age": 4
     },
     {
       "horse_num": 15,
@@ -1480,7 +1564,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "マジェスティックウォリアー",
+      "sire_line": "-",
+      "bms": "ハーツクライ",
+      "bms_line": "-",
+      "sex_age": "セ4",
+      "age": 4
     },
     {
       "horse_num": 16,
@@ -1528,7 +1618,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ルーラーシップ",
+      "sire_line": "-",
+      "bms": "チチカステナンゴ",
+      "bms_line": "-",
+      "sex_age": "セ6",
+      "age": 6
     }
   ]
 }

@@ -424,7 +424,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "サトノクラウン",
+      "sire_line": "-",
+      "bms": "エピファネイア",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 2,
@@ -472,7 +478,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "カラヴァッジオ",
+      "sire_line": "-",
+      "bms": "ルーラーシップ",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     },
     {
       "horse_num": 3,
@@ -535,7 +547,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ウォータービルド",
+      "sire_line": "-",
+      "bms": "ハービンジャー",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 4,
@@ -568,7 +586,9 @@
       "stress_notes": [
         "標準ローテ・大きな反動なし"
       ],
-      "past_runs": []
+      "past_runs": [],
+      "sex_age": "牝2",
+      "age": 2
     },
     {
       "horse_num": 5,
@@ -616,7 +636,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "タリスマニック",
+      "sire_line": "-",
+      "bms": "サウスヴィグラス",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     },
     {
       "horse_num": 6,
@@ -678,7 +704,13 @@
           "lap_type": "前傾消耗",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ビッグアーサー",
+      "sire_line": "-",
+      "bms": "ディープインパクト",
+      "bms_line": "-",
+      "sex_age": "牡2",
+      "age": 2
     },
     {
       "horse_num": 7,
@@ -726,7 +758,13 @@
           "lap_type": "一貫持続",
           "is_2win_plus": 0
         }
-      ]
+      ],
+      "sire": "ホットロッドチャーリー",
+      "sire_line": "-",
+      "bms": "ティンバーカントリー",
+      "bms_line": "-",
+      "sex_age": "牝2",
+      "age": 2
     }
   ]
 }
