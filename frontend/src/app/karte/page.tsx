@@ -620,7 +620,7 @@ export default function SpecialKartePage() {
         >
           {[...raceList].sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")) || String(b.race_id || "").localeCompare(String(a.race_id || ""))).map((r) => (
             <option key={r.race_id} value={r.race_id}>
-              {r.date} {r.course}{r.race_num}R {shortenRaceName(r.name)} ({r.surface}{r.distance}m)
+              {r.date} {(r as any).venue || r.course}{r.race_num}R {shortenRaceName((r as any).race_name || r.name)} ({r.surface === 'Turf' ? '芝' : r.surface === 'Dirt' ? 'ダ' : r.surface}{r.distance ? `${r.distance}m` : ''})
             </option>
           ))}
         </select>
