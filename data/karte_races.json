@@ -6,7 +6,10 @@
     "race_num": 11,
     "race_name": "有馬記念",
     "grade": "",
-    "course": "Nakayama"
+    "course": "Nakayama",
+    "distance": 2500,
+    "surface": "Turf",
+    "course_label": "中山11R"
   },
   {
     "race_id": "202612260911",
@@ -15,7 +18,10 @@
     "race_num": 11,
     "race_name": "阪神カップ",
     "grade": "",
-    "course": "Hanshin"
+    "course": "Hanshin",
+    "distance": 1400,
+    "surface": "Turf",
+    "course_label": "阪神11R"
   },
   {
     "race_id": "202612260611",
@@ -24,7 +30,10 @@
     "race_num": 11,
     "race_name": "ホープフルステークス",
     "grade": "",
-    "course": "Nakayama"
+    "course": "Nakayama",
+    "distance": 2000,
+    "surface": "Turf",
+    "course_label": "中山11R"
   },
   {
     "race_id": "202612200911",
@@ -32,8 +41,11 @@
     "venue": "阪神",
     "race_num": 11,
     "race_name": "朝日杯フューチュリティステークス",
-    "grade": "",
-    "course": "Hanshin"
+    "grade": "A",
+    "course": "Hanshin",
+    "distance": 1600,
+    "surface": "Turf",
+    "course_label": "阪神11R"
   },
   {
     "race_id": "202612190611",
@@ -41,8 +53,11 @@
     "venue": "中山",
     "race_num": 11,
     "race_name": "ターコイズステークス",
-    "grade": "",
-    "course": "Nakayama"
+    "grade": "C",
+    "course": "Nakayama",
+    "distance": 1600,
+    "surface": "Turf",
+    "course_label": "中山11R"
   },
   {
     "race_id": "202612130911",
@@ -50,8 +65,11 @@
     "venue": "阪神",
     "race_num": 11,
     "race_name": "阪神ジュベナイルフィリーズ",
-    "grade": "",
-    "course": "Hanshin"
+    "grade": "A",
+    "course": "Hanshin",
+    "distance": 1600,
+    "surface": "Turf",
+    "course_label": "阪神11R"
   },
   {
     "race_id": "202612130611",
@@ -59,8 +77,11 @@
     "venue": "中山",
     "race_num": 11,
     "race_name": "カペラステークス",
-    "grade": "",
-    "course": "Nakayama"
+    "grade": "C",
+    "course": "Nakayama",
+    "distance": 1200,
+    "surface": "Dirt",
+    "course_label": "中山11R"
   },
   {
     "race_id": "202612120909",
@@ -68,8 +89,11 @@
     "venue": "阪神",
     "race_num": 9,
     "race_name": "エリカ賞",
-    "grade": "",
-    "course": "Hanshin"
+    "grade": "E",
+    "course": "Hanshin",
+    "distance": 2000,
+    "surface": "Turf",
+    "course_label": "阪神9R"
   },
   {
     "race_id": "202612120711",
@@ -77,8 +101,11 @@
     "venue": "中京",
     "race_num": 11,
     "race_name": "中日新聞杯",
-    "grade": "",
-    "course": "Chukyo"
+    "grade": "C",
+    "course": "Chukyo",
+    "distance": 2000,
+    "surface": "Turf",
+    "course_label": "中京11R"
   },
   {
     "race_id": "202612120708",
@@ -86,8 +113,11 @@
     "venue": "中京",
     "race_num": 8,
     "race_name": "つわぶき賞",
-    "grade": "",
-    "course": "Chukyo"
+    "grade": "E",
+    "course": "Chukyo",
+    "distance": 1400,
+    "surface": "Turf",
+    "course_label": "中京8R"
   },
   {
     "race_id": "202612120609",
@@ -95,8 +125,11 @@
     "venue": "中山",
     "race_num": 9,
     "race_name": "黒松賞",
-    "grade": "",
-    "course": "Nakayama"
+    "grade": "E",
+    "course": "Nakayama",
+    "distance": 1200,
+    "surface": "Turf",
+    "course_label": "中山9R"
   },
   {
     "race_id": "202612060711",
@@ -104,8 +137,11 @@
     "venue": "中京",
     "race_num": 11,
     "race_name": "チャンピオンズカップ",
-    "grade": "",
-    "course": "Chukyo"
+    "grade": "A",
+    "course": "Chukyo",
+    "distance": 1800,
+    "surface": "Dirt",
+    "course_label": "中京11R"
   },
   {
     "race_id": "202612050911",
@@ -113,8 +149,11 @@
     "venue": "阪神",
     "race_num": 11,
     "race_name": "鳴尾記念",
-    "grade": "",
-    "course": "Hanshin"
+    "grade": "C",
+    "course": "Hanshin",
+    "distance": 1800,
+    "surface": "Turf",
+    "course_label": "阪神11R"
   },
   {
     "race_id": "202612050908",
@@ -122,8 +161,11 @@
     "venue": "阪神",
     "race_num": 8,
     "race_name": "さざんか賞",
-    "grade": "",
-    "course": "Hanshin"
+    "grade": "E",
+    "course": "Hanshin",
+    "distance": 1200,
+    "surface": "Turf",
+    "course_label": "阪神8R"
   },
   {
     "race_id": "202612050710",
@@ -131,8 +173,11 @@
     "venue": "中京",
     "race_num": 10,
     "race_name": "中京日経賞",
-    "grade": "",
-    "course": "Chukyo"
+    "grade": "E",
+    "course": "Chukyo",
+    "distance": 1800,
+    "surface": "Dirt",
+    "course_label": "中京10R"
   },
   {
     "race_id": "202612050709",
@@ -140,8 +185,11 @@
     "venue": "中京",
     "race_num": 9,
     "race_name": "こうやまき賞",
-    "grade": "",
-    "course": "Chukyo"
+    "grade": "E",
+    "course": "Chukyo",
+    "distance": 1600,
+    "surface": "Turf",
+    "course_label": "中京9R"
   },
   {
     "race_id": "202612050611",
@@ -149,8 +197,11 @@
     "venue": "中山",
     "race_num": 11,
     "race_name": "スポーツニッポン賞ステイヤーズステークス",
-    "grade": "",
-    "course": "Nakayama"
+    "grade": "B",
+    "course": "Nakayama",
+    "distance": 3600,
+    "surface": "Dirt",
+    "course_label": "中山11R"
   },
   {
     "race_id": "202612050609",
@@ -158,7 +209,10 @@
     "venue": "中山",
     "race_num": 9,
     "race_name": "葉牡丹賞",
-    "grade": "",
-    "course": "Nakayama"
+    "grade": "E",
+    "course": "Nakayama",
+    "distance": 2000,
+    "surface": "Turf",
+    "course_label": "中山9R"
   }
 ]
