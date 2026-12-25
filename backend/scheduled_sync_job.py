@@ -119,13 +119,60 @@ def deploy_github_pages() -> bool:
     return res.returncode == 0
 
 
-def sync_all_targets(target_dates: list[str], commit_msg: str) -> int:
+
+def _apply_confirmed_entries_to_karte(kid: str, karte_obj: dict) -> dict:
+    """race_entries (枠順確定後) と 10桁 horse_id で突合し、確定出走馬のみに絞り込み＆枠番・馬番を反映"""
+    if not isinstance(karte_obj, dict):
+        return karte_obj
+    try:
+        import duckdb
+        db_path = root_dir / "backend" / "data" / "keiba.duckdb"
+        con = duckdb.connect(str(db_path), read_only=True)
+        rows = con.execute(
+            "SELECT CAST(horse_id AS VARCHAR), bracket_num, horse_num FROM race_entries WHERE race_id = ? AND horse_num > 0",
+            [str(kid)],
+        ).fetchall()
+        con.close()
+    except Exception as e:
+        print(f"[WARN] _apply_confirmed_entries_to_karte({kid}): {e}", flush=True)
+        return karte_obj
+
+    if not rows:
+        return karte_obj
+
+    entry_map = {str(hid)[:10]: (bnum, hnum) for hid, bnum, hnum in rows if hid}
+
+    for key in ("horses", "entries", "runners"):
+        items = karte_obj.get(key)
+        if isinstance(items, list) and items:
+            filtered = []
+            for h in items:
+                if not isinstance(h, dict):
+                    filtered.append(h)
+                    continue
+                hid = str(h.get("horse_id") or h.get("horse_id_10") or "")[:10]
+                if hid and hid in entry_map:
+                    bnum, hnum = entry_map[hid]
+                    if bnum is not None:
+                        h["bracket_num"] = int(bnum)
+                    if hnum is not None:
+                        h["horse_num"] = int(hnum)
+                    filtered.append(h)
+            if filtered:
+                filtered.sort(key=lambda x: int(x.get("horse_num") or 999))
+                karte_obj[key] = filtered
+    return karte_obj
+
+def sync_all_targets(target_dates: list[str], commit_msg: str, skip_prediction: bool = False) -> int:
     """予測再計算 -> カルテJSON書き出し -> mainプッシュ -> gh-pages公開デプロイ"""
     total_races = 0
-    for dt_str in target_dates:
-        df = run_prediction(target_date=dt_str, as_of_date=dt_str)
-        if df is not None and not df.empty:
-            total_races += df["race_id"].nunique()
+    if skip_prediction:
+        print("[FastSync] skip_prediction=True ??? run_prediction ????????", flush=True)
+    else:
+        for dt_str in target_dates:
+            df = run_prediction(target_date=dt_str, as_of_date=dt_str)
+            if df is not None and not df.empty:
+                total_races += df["race_id"].nunique()
 
     # 全レース一覧 (races.json / races/*.json / portfolio.json) を対象日限定で高速最新化
     print("[Export] races.json / portfolio.json / races/*.json 書き出し開始...", flush=True)
@@ -158,7 +205,7 @@ def sync_all_targets(target_dates: list[str], commit_msg: str) -> int:
         print("[WARN] list_karte_races() returned empty; preserving existing karte_races.json", flush=True)
     for kr in [x for x in karte_races if str(x.get("date", "")) >= "2026-12-01"]:
         kid = kr["race_id"]
-        (out_dir / "karte" / f"{kid}.json").write_text(json.dumps(get_race_karte(kid), ensure_ascii=False), encoding="utf-8")
+        (out_dir / "karte" / f"{kid}.json").write_text(json.dumps(_apply_confirmed_entries_to_karte(kid, get_race_karte(kid)), ensure_ascii=False), encoding="utf-8")
 
     # 追跡対象を限定して安全に main へコミット・プッシュ（巨大ファイル混入防止）
     subprocess.run(["git", "add", ".gitignore", "frontend/public/data/", "backend/run_phase4.py", "backend/scheduled_sync_job.py"], cwd=str(root_dir), check=False)
@@ -190,7 +237,80 @@ def run_eve20():
     notify_eve_card(race_count=cnt, target_date=ymd_dash)
     print(f"[{datetime.now().strftime('%Y-%m-%d %H:%M:%S')}] 前日20時ジョブ全工程完了（対象レース数: {cnt}）", flush=True)
 
+
+
+def _has_races_on(ymd_dash: str) -> bool:
+    """????? / jv_schedule / DuckDB / ?????JSON ????????"""
+    if ymd_dash in {"2026-12-26", "2026-12-27"}:
+        return True
+    try:
+        from jv_schedule import check_jra_race_day
+        ok, _ = check_jra_race_day(ymd_dash)
+        if ok:
+            return True
+    except Exception:
+        pass
+    try:
+        import duckdb
+        con = duckdb.connect(str(root_dir / "backend" / "data" / "keiba.duckdb"), read_only=True)
+        for tbl, col in [("races", "date"), ("races", "race_date"), ("predictions", "race_date")]:
+            try:
+                cnt = con.execute(
+                    f"SELECT COUNT(*) FROM {tbl} WHERE SUBSTR(CAST({col} AS VARCHAR),1,10) = ?",
+                    [ymd_dash],
+                ).fetchone()[0]
+                if int(cnt) > 0:
+                    con.close()
+                    return True
+            except Exception:
+                continue
+        con.close()
+    except Exception:
+        pass
+    ymd_num = ymd_dash.replace("-", "")
+    races_dir = root_dir / "frontend" / "public" / "data" / "races"
+    return races_dir.exists() and bool(list(races_dir.glob(f"{ymd_num}*.json")))
+
+def _run_quick_odds_sync(target_dash: str, tag: str):
+    ymd_num = target_dash.replace("-", "")
+    if not _has_races_on(target_dash):
+        print(f"[{tag}] {target_dash} は開催日ではないためスキップします", flush=True)
+        return
+    ok = fetch_realtime_safe(ymd_num)
+    if ok:
+        sync_all_targets([target_dash], f"chore({tag}): auto update live odds for {target_dash}", skip_prediction=(tag == "day-odds-5m"))
+    else:
+        print(f"[{tag}] fetch_realtime_safe({ymd_num}) が False のため反映をスキップしました", flush=True)
+
+def run_eve17():
+    tmr = datetime.now() + timedelta(days=1)
+    ymd_dash = tmr.strftime("%Y-%m-%d")
+    if not _has_races_on(ymd_dash):
+        print(f"[eve17] 翌日 {ymd_dash} は開催日ではないためスキップします", flush=True)
+        return
+    print(f"[eve17] 前日17時 出馬表作成開始（対象日: {ymd_dash}）", flush=True)
+    run_batch_import_safe()
+    fetch_realtime_safe(tmr.strftime("%Y%m%d"))
+    sync_all_targets([ymd_dash], f"chore(eve17): create race card for {ymd_dash}")
+
+def run_eve_odds_30m():
+    tmr_dash = (datetime.now() + timedelta(days=1)).strftime("%Y-%m-%d")
+    _run_quick_odds_sync(tmr_dash, "eve-odds-30m")
+
+def run_day_odds_5m():
+    today_dash = datetime.now().strftime("%Y-%m-%d")
+    _run_quick_odds_sync(today_dash, "day-odds-5m")
+
 def main():
+    if "--eve17" in sys.argv:
+        run_eve17()
+        return
+    if "--eve-odds-30m" in sys.argv:
+        run_eve_odds_30m()
+        return
+    if "--day-odds-5m" in sys.argv:
+        run_day_odds_5m()
+        return
     if "--eve20" in sys.argv:
         run_eve20()
         return
