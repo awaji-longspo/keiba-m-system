@@ -14,13 +14,19 @@ def export_json():
     (d / "karte").mkdir(parents=True, exist_ok=True)
 
     races = list_races()
-    (d / "races.json").write_text(json.dumps(races, ensure_ascii=False), encoding="utf-8")
+    if races:
+        (d / "races.json").write_text(json.dumps(races, ensure_ascii=False), encoding="utf-8")
+    else:
+        print("[WARN] list_races() returned empty; preserving existing races.json", flush=True)
     (d / "portfolio.json").write_text(json.dumps(get_portfolio(), ensure_ascii=False), encoding="utf-8")
     for r in [x for x in races if str(x.get("date", "")) >= "2026-12-01"]:
         (d / "races" / f"{r['race_id']}.json").write_text(json.dumps(get_race_detail(str(r["race_id"])), ensure_ascii=False), encoding="utf-8")
 
     karte_races = list_karte_races()
-    (d / "karte_races.json").write_text(json.dumps(karte_races, ensure_ascii=False), encoding="utf-8")
+    if karte_races:
+        (d / "karte_races.json").write_text(json.dumps(karte_races, ensure_ascii=False), encoding="utf-8")
+    else:
+        print("[WARN] list_karte_races() returned empty; preserving existing karte_races.json", flush=True)
     for kr in [x for x in karte_races if str(x.get("date", "")) >= "2026-12-01"]:
         kid = str(kr["race_id"])
         (d / "karte" / f"{kid}.json").write_text(json.dumps(get_race_karte(kid), ensure_ascii=False), encoding="utf-8")
@@ -46,7 +52,7 @@ def sync_to_netlify(rebuild=False):
     subprocess.run("git add -A", cwd=str(gh_dir), shell=True, check=True)
     if subprocess.run("git diff --cached --quiet", cwd=str(gh_dir), shell=True).returncode != 0:
         subprocess.run(f'git commit -m "sync {datetime.now():%Y-%m-%d %H:%M:%S}"', cwd=str(gh_dir), shell=True, check=True)
-        subprocess.run("git push -u origin gh-pages --force", cwd=str(gh_dir), shell=True, check=True)
+        subprocess.run("git push -u origin gh-pages", cwd=str(gh_dir), shell=True, check=True)
         print("[GitHub Pages] 最新UI＋データプッシュ完了")
     else:
         print("[GitHub Pages] 差分なし（最新状態です）")
