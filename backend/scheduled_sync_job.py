@@ -152,7 +152,10 @@ def sync_all_targets(target_dates: list[str], commit_msg: str) -> int:
     out_dir = root_dir / "frontend" / "public" / "data"
     (out_dir / "karte").mkdir(parents=True, exist_ok=True)
     karte_races = list_karte_races()
-    (out_dir / "karte_races.json").write_text(json.dumps(karte_races, ensure_ascii=False), encoding="utf-8")
+    if karte_races:
+        (out_dir / "karte_races.json").write_text(json.dumps(karte_races, ensure_ascii=False), encoding="utf-8")
+    else:
+        print("[WARN] list_karte_races() returned empty; preserving existing karte_races.json", flush=True)
     for kr in [x for x in karte_races if str(x.get("date", "")) >= "2026-12-01"]:
         kid = kr["race_id"]
         (out_dir / "karte" / f"{kid}.json").write_text(json.dumps(get_race_karte(kid), ensure_ascii=False), encoding="utf-8")
