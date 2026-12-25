@@ -1,1 +1,164 @@
-[]
+[
+  {
+    "race_id": "202612270611",
+    "date": "2026-12-27",
+    "venue": "中山",
+    "race_num": 11,
+    "race_name": "有馬記念",
+    "grade": "",
+    "course": "Nakayama"
+  },
+  {
+    "race_id": "202612260911",
+    "date": "2026-12-26",
+    "venue": "阪神",
+    "race_num": 11,
+    "race_name": "阪神カップ",
+    "grade": "",
+    "course": "Hanshin"
+  },
+  {
+    "race_id": "202612260611",
+    "date": "2026-12-26",
+    "venue": "中山",
+    "race_num": 11,
+    "race_name": "ホープフルステークス",
+    "grade": "",
+    "course": "Nakayama"
+  },
+  {
+    "race_id": "202612200911",
+    "date": "2026-12-20",
+    "venue": "阪神",
+    "race_num": 11,
+    "race_name": "朝日杯フューチュリティステークス",
+    "grade": "",
+    "course": "Hanshin"
+  },
+  {
+    "race_id": "202612190611",
+    "date": "2026-12-19",
+    "venue": "中山",
+    "race_num": 11,
+    "race_name": "ターコイズステークス",
+    "grade": "",
+    "course": "Nakayama"
+  },
+  {
+    "race_id": "202612130911",
+    "date": "2026-12-13",
+    "venue": "阪神",
+    "race_num": 11,
+    "race_name": "阪神ジュベナイルフィリーズ",
+    "grade": "",
+    "course": "Hanshin"
+  },
+  {
+    "race_id": "202612130611",
+    "date": "2026-12-13",
+    "venue": "中山",
+    "race_num": 11,
+    "race_name": "カペラステークス",
+    "grade": "",
+    "course": "Nakayama"
+  },
+  {
+    "race_id": "202612120909",
+    "date": "2026-12-12",
+    "venue": "阪神",
+    "race_num": 9,
+    "race_name": "エリカ賞",
+    "grade": "",
+    "course": "Hanshin"
+  },
+  {
+    "race_id": "202612120711",
+    "date": "2026-12-12",
+    "venue": "中京",
+    "race_num": 11,
+    "race_name": "中日新聞杯",
+    "grade": "",
+    "course": "Chukyo"
+  },
+  {
+    "race_id": "202612120708",
+    "date": "2026-12-12",
+    "venue": "中京",
+    "race_num": 8,
+    "race_name": "つわぶき賞",
+    "grade": "",
+    "course": "Chukyo"
+  },
+  {
+    "race_id": "202612120609",
+    "date": "2026-12-12",
+    "venue": "中山",
+    "race_num": 9,
+    "race_name": "黒松賞",
+    "grade": "",
+    "course": "Nakayama"
+  },
+  {
+    "race_id": "202612060711",
+    "date": "2026-12-06",
+    "venue": "中京",
+    "race_num": 11,
+    "race_name": "チャンピオンズカップ",
+    "grade": "",
+    "course": "Chukyo"
+  },
+  {
+    "race_id": "202612050911",
+    "date": "2026-12-05",
+    "venue": "阪神",
+    "race_num": 11,
+    "race_name": "鳴尾記念",
+    "grade": "",
+    "course": "Hanshin"
+  },
+  {
+    "race_id": "202612050908",
+    "date": "2026-12-05",
+    "venue": "阪神",
+    "race_num": 8,
+    "race_name": "さざんか賞",
+    "grade": "",
+    "course": "Hanshin"
+  },
+  {
+    "race_id": "202612050710",
+    "date": "2026-12-05",
+    "venue": "中京",
+    "race_num": 10,
+    "race_name": "中京日経賞",
+    "grade": "",
+    "course": "Chukyo"
+  },
+  {
+    "race_id": "202612050709",
+    "date": "2026-12-05",
+    "venue": "中京",
+    "race_num": 9,
+    "race_name": "こうやまき賞",
+    "grade": "",
+    "course": "Chukyo"
+  },
+  {
+    "race_id": "202612050611",
+    "date": "2026-12-05",
+    "venue": "中山",
+    "race_num": 11,
+    "race_name": "スポーツニッポン賞ステイヤーズステークス",
+    "grade": "",
+    "course": "Nakayama"
+  },
+  {
+    "race_id": "202612050609",
+    "date": "2026-12-05",
+    "venue": "中山",
+    "race_num": 9,
+    "race_name": "葉牡丹賞",
+    "grade": "",
+    "course": "Nakayama"
+  }
+]
