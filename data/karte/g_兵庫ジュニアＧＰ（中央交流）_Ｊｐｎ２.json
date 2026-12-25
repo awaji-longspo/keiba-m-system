@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2016〜2025",
-  "updated_at": "2026-12-25 16:17",
+  "updated_at": "2026-12-25 19:29",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑥ 人気帯 × 馬齢（クロス）: 1-3人気 × 2歳（単回0.0% / 9-6-5-9）",
@@ -3190,7 +3190,56 @@
       "point": "〜399kgから520kg〜まで8区分での好走傾向・回収率を確認。（展開で前走馬体重を表示）",
       "status": "ok",
       "rows": [],
-      "hidden_rows": []
+      "hidden_rows": [
+        {
+          "label": "420-439kg",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ローズカリス(1人5着)"
+          ],
+          "examples_danger": [
+            "ローズカリス(1人5着)"
+          ]
+        },
+        {
+          "label": "440-459kg",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ストロングボンド(8人12着)"
+          ],
+          "examples_danger": [
+            "ストロングボンド(8人12着)"
+          ]
+        },
+        {
+          "label": "500-519kg",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "エコロレーヴ(4人6着)"
+          ],
+          "examples_danger": [
+            "エコロレーヴ(4人6着)"
+          ]
+        }
+      ]
     },
     "pedigree_sire": {
       "title": "血統：父 (sire)",

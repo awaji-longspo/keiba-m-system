@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 3,
   "years": "2024〜2026",
-  "updated_at": "2026-12-25 16:16",
+  "updated_at": "2026-12-25 19:28",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑥ 人気帯 × 馬齢（クロス）: 1-3人気 × 3歳（単回0.0% / 3-2-2-2）",
@@ -2450,7 +2450,56 @@
       "point": "〜399kgから520kg〜まで8区分での好走傾向・回収率を確認。（展開で前走馬体重を表示）",
       "status": "ok",
       "rows": [],
-      "hidden_rows": []
+      "hidden_rows": [
+        {
+          "label": "520kg〜",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "ロックターミガン(2人1着)"
+          ],
+          "examples_danger": [
+            "ロックターミガン(2人1着)"
+          ]
+        },
+        {
+          "label": "460-479kg",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ハッピーマン(2人8着)"
+          ],
+          "examples_danger": [
+            "ハッピーマン(2人8着)"
+          ]
+        },
+        {
+          "label": "480-499kg",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "アメージング(4人5着)"
+          ],
+          "examples_danger": [
+            "アメージング(4人5着)"
+          ]
+        }
+      ]
     },
     "pedigree_sire": {
       "title": "血統：父 (sire)",

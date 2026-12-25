@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 3,
   "years": "2024〜2026",
-  "updated_at": "2026-12-25 16:11",
+  "updated_at": "2026-12-25 19:21",
   "briefing": {
     "check_points": [
       "【勝ち馬】① カテゴリー＆ストレス（前走格 × 前走着順）: G1 × 1-3着（単回0.0% / 3-1-1-3）",
@@ -2667,6 +2667,22 @@
           ],
           "examples_danger": [
             "ヘリオス(9人10着)"
+          ]
+        },
+        {
+          "label": "520kg〜",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サトノルフィアン(11人11着)"
+          ],
+          "examples_danger": [
+            "サトノルフィアン(11人11着)"
           ]
         }
       ]

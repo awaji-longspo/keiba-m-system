@@ -5,7 +5,7 @@
   "is_non_konkan": true,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-25 16:17",
+  "updated_at": "2026-12-25 19:29",
   "briefing": {
     "check_points": [
       "【勝ち馬】② 距離適性＆根幹・非根幹（延長/同距離/短縮 × 前走4角位置）: 短縮(100-300m) × 2〜4番手（単回158.8% / 3-1-2-11）",
@@ -3567,7 +3567,106 @@
       "point": "〜399kgから520kg〜まで8区分での好走傾向・回収率を確認。（展開で前走馬体重を表示）",
       "status": "ok",
       "rows": [],
-      "hidden_rows": []
+      "hidden_rows": [
+        {
+          "label": "480-499kg",
+          "record": "0-1-0-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 190.0,
+          "examples": [
+            "ベレシート(4人2着)"
+          ],
+          "examples_danger": [
+            "ベレシート(4人2着)"
+          ]
+        },
+        {
+          "label": "440-459kg",
+          "record": "0-0-1-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 170.0,
+          "examples": [
+            "リトルジャイアンツ(4人3着)"
+          ],
+          "examples_danger": [
+            "リトルジャイアンツ(4人3着)"
+          ]
+        },
+        {
+          "label": "500-519kg",
+          "record": "0-0-1-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 150.0,
+          "examples": [
+            "ロブチェン(3人3着)"
+          ],
+          "examples_danger": [
+            "ロブチェン(3人3着)"
+          ]
+        },
+        {
+          "label": "520kg〜",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 370.0,
+          "place_roi": 140.0,
+          "examples": [
+            "リアライズシリウス(2人1着)"
+          ],
+          "examples_danger": [
+            "リアライズシリウス(2人1着)"
+          ]
+        },
+        {
+          "label": "420-439kg",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ガリレア(8人7着)"
+          ],
+          "examples_danger": [
+            "ガリレア(8人7着)"
+          ]
+        },
+        {
+          "label": "460-479kg",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サノノグレーター(6人6着)",
+            "チョングク(9人7着)"
+          ],
+          "examples_danger": [
+            "サノノグレーター(6人6着)",
+            "チョングク(9人7着)"
+          ]
+        }
+      ]
     },
     "pedigree_sire": {
       "title": "血統：父 (sire)",

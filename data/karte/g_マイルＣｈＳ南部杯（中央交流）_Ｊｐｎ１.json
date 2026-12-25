@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-25 16:15",
+  "updated_at": "2026-12-25 19:27",
   "briefing": {
     "check_points": [
       "【勝ち馬】① カテゴリー＆ストレス（前走格 × 前走着順）: G1 × 1-3着（単回0.0% / 4-2-2-4）",
@@ -3603,6 +3603,38 @@
           ],
           "examples_danger": [
             "モズアスコット(2人2着)"
+          ]
+        },
+        {
+          "label": "500-519kg",
+          "record": "0-1-0-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "シックスペンス(5人2着)"
+          ],
+          "examples_danger": [
+            "シックスペンス(5人2着)"
+          ]
+        },
+        {
+          "label": "520kg〜",
+          "record": "0-0-1-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "ペプチドナイル(2人3着)"
+          ],
+          "examples_danger": [
+            "ペプチドナイル(2人3着)"
           ]
         }
       ]

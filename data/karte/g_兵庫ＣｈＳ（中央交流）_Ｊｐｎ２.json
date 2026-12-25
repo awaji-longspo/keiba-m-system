@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2016〜2026",
-  "updated_at": "2026-12-25 16:17",
+  "updated_at": "2026-12-25 19:29",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑥ 人気帯 × 馬齢（クロス）: 1-3人気 × 3歳（単回0.0% / 10-6-4-10）",
@@ -3132,7 +3132,7 @@
       "rows": [],
       "hidden_rows": [
         {
-          "label": "440-459kg",
+          "label": "420-439kg",
           "record": "0-0-1-0",
           "n": 1,
           "win": 0,
@@ -3141,10 +3141,60 @@
           "win_roi": 0.0,
           "place_roi": 110.0,
           "examples": [
-            "モズミギカタアガリ(6人3着)"
+            "リリーフィールド(3人3着)"
           ],
           "examples_danger": [
+            "リリーフィールド(3人3着)"
+          ]
+        },
+        {
+          "label": "460-479kg",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "サトノボヤージュ(1人1着)"
+          ],
+          "examples_danger": [
+            "サトノボヤージュ(1人1着)"
+          ]
+        },
+        {
+          "label": "440-459kg",
+          "record": "0-0-1-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 55.0,
+          "examples": [
+            "モズミギカタアガリ(6人3着)",
+            "セイノスケ(10人9着)"
+          ],
+          "examples_danger": [
+            "セイノスケ(10人9着)",
             "モズミギカタアガリ(6人3着)"
+          ]
+        },
+        {
+          "label": "520kg〜",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ヤマニンチェルキ(2人4着)"
+          ],
+          "examples_danger": [
+            "ヤマニンチェルキ(2人4着)"
           ]
         }
       ]
