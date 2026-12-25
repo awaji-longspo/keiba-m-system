@@ -1,4 +1,5 @@
-﻿import inspect, json, os, shutil, subprocess, sys
+from db_lock import duckdb_lock
+import inspect, json, os, shutil, subprocess, sys
 from datetime import datetime, timedelta
 from pathlib import Path
 
@@ -274,13 +275,21 @@ def _has_races_on(ymd_dash: str) -> bool:
 def _run_quick_odds_sync(target_dash: str, tag: str):
     ymd_num = target_dash.replace("-", "")
     if not _has_races_on(target_dash):
-        print(f"[{tag}] {target_dash} は開催日ではないためスキップします", flush=True)
+        print(f"[{tag}] {target_dash} ?????????????????", flush=True)
         return
-    ok = fetch_realtime_safe(ymd_num)
-    if ok:
-        sync_all_targets([target_dash], f"chore({tag}): auto update live odds for {target_dash}", skip_prediction=(tag == "day-odds-5m"))
-    else:
-        print(f"[{tag}] fetch_realtime_safe({ymd_num}) が False のため反映をスキップしました", flush=True)
+    try:
+        with duckdb_lock(owner=tag, timeout_sec=90, poll_sec=1.5):
+            ok = fetch_realtime_safe(ymd_num)
+            if ok:
+                sync_all_targets(
+                    [target_dash],
+                    f"chore({tag}): auto update live odds for {target_dash}",
+                    skip_prediction=(tag == "day-odds-5m"),
+                )
+            else:
+                print(f"[{tag}] fetch_realtime_safe({ymd_num}) ? False ??????????????", flush=True)
+    except TimeoutError as e:
+        print(f"[{tag}] ?????????????????????: {e}", flush=True)
 
 def run_eve17():
     tmr = datetime.now() + timedelta(days=1)
