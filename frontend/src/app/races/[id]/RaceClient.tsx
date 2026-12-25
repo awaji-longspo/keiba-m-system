@@ -1,4 +1,5 @@
 "use client";
+import { shortenRaceName } from "@/lib/raceName";
 import React, { useEffect, useState } from "react";
 import { useParams } from "next/navigation";
 import Link from "next/link";
@@ -126,7 +127,7 @@ export default function RaceDetailPage() {
           <Clock size={14} /> {race.time} ｜ {race.class}
         </div>
         <div className="flex items-center gap-3">
-          <h1 className="text-2xl font-bold text-slate-100">{race.name}</h1>
+          <h1 className="text-2xl font-bold text-slate-100">{shortenRaceName(race.name)}</h1>
           {race.is_settled && (
             <span className="text-xs px-2.5 py-1 rounded font-bold bg-amber-500/20 text-amber-300 border border-amber-500/50">
               確定
@@ -150,45 +151,84 @@ export default function RaceDetailPage() {
           </div>
         )}
 
-        {/* 位置取りショック想定馬（想定隊列の上） */}
-        {Array.isArray(race.position_shocks) && race.position_shocks.length > 0 && (
-          <div className="mt-3 pt-3 border-t border-slate-700/80 space-y-1.5">
-            <div className="text-xs font-bold text-amber-300 flex items-center gap-1.5">
-              <span>⚡ 位置取りショック想定馬 ({race.position_shocks.length}頭)</span>
+        {/* 位置取りショック想定馬（想定隊列の上：ポジ上段青／ネガ下段赤・脚質順→馬番順） */}
+        {Array.isArray(race.position_shocks) && race.position_shocks.length > 0 && (() => {
+          const styleOrder: Record<string, number> = { nige: 0, senko: 1, sashi: 2, oikomi: 3 };
+          const styleMap = new Map<number, number>();
+          (['nige', 'senko', 'sashi', 'oikomi'] as const).forEach((k) => {
+            (race.formation?.[k] ?? []).forEach((h: any) => {
+              const hn = Number(typeof h === 'number' ? h : (h?.horse_num ?? h?.umaban ?? 0));
+              if (hn) styleMap.set(hn, styleOrder[k]);
+            });
+          });
+          const sortShock = (a: any, b: any) => {
+            const sa = styleMap.get(Number(a.horse_num)) ?? 9;
+            const sb = styleMap.get(Number(b.horse_num)) ?? 9;
+            if (sa !== sb) return sa - sb;
+            return Number(a.horse_num) - Number(b.horse_num);
+          };
+          const isNegShock = (sh: any) => {
+            if (typeof sh.score_delta === 'number' && sh.score_delta < 0) return true;
+            const code = String(sh.type_code || '');
+            const label = String(sh.type_label || '');
+            return (
+              code === 'CONGESTED_NIGE' ||
+              code === 'BLOCKED_NIGE' ||
+              label.includes('先行激化') ||
+              label.includes('揉まれ') ||
+              label.includes('集中削がれ') ||
+              label.includes('反動') ||
+              label.includes('鮮度落ち')
+            );
+          };
+          const posShocks = race.position_shocks.filter((sh: any) => !isNegShock(sh)).sort(sortShock);
+          const negShocks = race.position_shocks.filter((sh: any) => isNegShock(sh)).sort(sortShock);
+
+          const renderBadge = (sh: any, isNeg: boolean) => {
+            const badgeStyle = isNeg
+              ? "border-rose-500/60 bg-rose-950/40 text-rose-200"
+              : "border-sky-500/60 bg-sky-950/40 text-sky-200";
+            const tagStyle = isNeg
+              ? "bg-rose-600/30 text-rose-200 border-rose-500/50"
+              : "bg-sky-600/30 text-sky-200 border-sky-500/50";
+            const deltaText = typeof sh.score_delta === 'number' && sh.score_delta !== 0
+              ? `${sh.score_delta > 0 ? '+' : ''}${sh.score_delta}pt`
+              : '';
+            const reasonText = (sh.reason || sh.comment || deltaText || '').trim();
+            return (
+              <div
+                key={`${sh.horse_num}_${sh.type_code || sh.type_label}`}
+                className={`px-2 py-1 rounded-lg border flex flex-wrap items-center gap-1.5 ${badgeStyle}`}
+              >
+                <span className={`px-1.5 py-0.2 rounded border text-[11px] font-bold ${tagStyle}`}>
+                  {sh.type_label}
+                </span>
+                <span className="font-bold text-white">
+                  {sh.horse_num}番 {sh.horse_name}
+                </span>
+                {reasonText && <span className="text-[11px] text-slate-300">({reasonText})</span>}
+              </div>
+            );
+          };
+
+          return (
+            <div className="mt-3 pt-3 border-t border-slate-700/80 space-y-2">
+              <div className="text-xs font-bold text-amber-300 flex items-center gap-1.5">
+                <span>⚡ 位置取りショック想定馬 ({race.position_shocks.length}頭)</span>
+              </div>
+              {posShocks.length > 0 && (
+                <div className="flex flex-wrap gap-1.5 text-xs">
+                  {posShocks.map((sh: any) => renderBadge(sh, false))}
+                </div>
+              )}
+              {negShocks.length > 0 && (
+                <div className="flex flex-wrap gap-1.5 text-xs pt-1 border-t border-slate-800/80">
+                  {negShocks.map((sh: any) => renderBadge(sh, true))}
+                </div>
+              )}
             </div>
-            <div className="flex flex-wrap gap-1.5 text-xs">
-              {race.position_shocks.map((sh: any) => {
-                const isBigMissed = sh.type_code === "MISSED_NIGE_BIG";
-                const isFront = sh.type_code === "TO_FRONT" || sh.type_code === "REBOUND_FRONT" || sh.type_code === "MISSED_NIGE" || isBigMissed;
-                const isBlocked = sh.type_code === "CONGESTED_NIGE" || sh.type_code === "BLOCKED_NIGE";
-                const badgeStyle = isFront
-                  ? "border-rose-500/60 bg-rose-950/40 text-rose-200"
-                  : isBlocked
-                  ? "border-purple-500/60 bg-purple-950/40 text-purple-200"
-                  : "border-sky-500/60 bg-sky-950/40 text-sky-200";
-                const tagStyle = isFront
-                  ? "bg-rose-600/30 text-rose-200 border-rose-500/50"
-                  : isBlocked
-                  ? "bg-purple-600/30 text-purple-200 border-purple-500/50"
-                  : "bg-sky-600/30 text-sky-200 border-sky-500/50";
-                return (
-                  <div
-                    key={`${sh.horse_num}_${sh.type_code}`}
-                    className={`px-2 py-1 rounded-lg border flex flex-wrap items-center gap-1.5 ${badgeStyle}`}
-                  >
-                    <span className={`px-1.5 py-0.2 rounded border text-[11px] font-bold ${tagStyle}`}>
-                      {sh.type_label}
-                    </span>
-                    <span className="font-bold text-white">
-                      {sh.horse_num}番 {sh.horse_name}
-                    </span>
-                    <span className="text-[11px] text-slate-300">({sh.reason})</span>
-                  </div>
-                );
-              })}
-            </div>
-          </div>
-        )}
+          );
+        })()}
 
         {/* 想定隊列バランス（重賞カルテと同構造：前 → 後ろ） */}
         {race.formation && (
@@ -251,7 +291,7 @@ export default function RaceDetailPage() {
               )}
               {race.strategy_banner.shadow_horse && race.strategy_banner.shadow_horse !== race.strategy_banner.axis_horse && (
                 <span className="font-bold text-slate-100 text-sm">
-                  連軸: <span className="text-sky-300">{race.strategy_banner.shadow_horse}</span>
+                  本命: <span className="text-sky-300">{race.strategy_banner.shadow_horse}</span>
                 </span>
               )}
             </div>
@@ -269,7 +309,7 @@ export default function RaceDetailPage() {
           </div>
           {race.strategy_banner.axis_horse && (
             <div className="pt-1.5 text-sm font-bold text-slate-100">
-              本命: <span className="text-emerald-300">{race.strategy_banner.axis_horse}</span>
+              連軸: <span className="text-emerald-300">{race.strategy_banner.axis_horse}</span>
             </div>
           )}
           {Array.isArray(race.strategy_banner.wide_picks) && race.strategy_banner.wide_picks.length > 0 && (

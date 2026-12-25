@@ -1,0 +1,1029 @@
+﻿=== 1. daemon_err.log (本日のエラーログ) ===
+warning: in the working copy of 'races/202612060907.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612060908.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612060909.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612060910.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612060911.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612060912.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120601.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120602.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120603.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120604.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120605.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120606.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120607.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120608.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120609.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120610.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120611.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120612.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120701.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120702.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120703.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120704.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120705.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120706.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120707.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120708.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120709.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120710.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120711.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120712.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120901.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120902.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120903.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120904.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120905.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120906.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120907.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120908.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120909.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120910.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120911.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612120912.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130601.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130602.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130603.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130604.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130605.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130606.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130607.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130608.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130609.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130610.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130611.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130612.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130701.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130702.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130703.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130704.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130705.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130706.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130707.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130708.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130709.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130710.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130711.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130712.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130901.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130902.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130903.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130904.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130905.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130906.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130907.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130908.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130909.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130910.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130911.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'races/202612130912.txt', LF will be replaced by CRLF the next time Git touches it
+To https://github.com/awaji-longspo/keiba-m-system.git
+   5bb0b1c6..a92787d8  gh-pages -> gh-pages
+
+=== 2. daemon_live.log (本日の稼働タイムライン・全行または末尾250行) ===
+ delete mode 100644 races/202611210808.html
+ delete mode 100644 races/202611210808.txt
+ delete mode 100644 races/202611210809.html
+ delete mode 100644 races/202611210809.txt
+ delete mode 100644 races/202611210810.html
+ delete mode 100644 races/202611210810.txt
+ delete mode 100644 races/202611210811.html
+ delete mode 100644 races/202611210811.txt
+ delete mode 100644 races/202611210812.html
+ delete mode 100644 races/202611210812.txt
+ delete mode 100644 races/202611220501.html
+ delete mode 100644 races/202611220501.txt
+ delete mode 100644 races/202611220502.html
+ delete mode 100644 races/202611220502.txt
+ delete mode 100644 races/202611220503.html
+ delete mode 100644 races/202611220503.txt
+ delete mode 100644 races/202611220504.html
+ delete mode 100644 races/202611220504.txt
+ delete mode 100644 races/202611220505.html
+ delete mode 100644 races/202611220505.txt
+ delete mode 100644 races/202611220506.html
+ delete mode 100644 races/202611220506.txt
+ delete mode 100644 races/202611220507.html
+ delete mode 100644 races/202611220507.txt
+ delete mode 100644 races/202611220508.html
+ delete mode 100644 races/202611220508.txt
+ delete mode 100644 races/202611220509.html
+ delete mode 100644 races/202611220509.txt
+ delete mode 100644 races/202611220510.html
+ delete mode 100644 races/202611220510.txt
+ delete mode 100644 races/202611220511.html
+ delete mode 100644 races/202611220511.txt
+ delete mode 100644 races/202611220512.html
+ delete mode 100644 races/202611220512.txt
+ delete mode 100644 races/202611220801.html
+ delete mode 100644 races/202611220801.txt
+ delete mode 100644 races/202611220802.html
+ delete mode 100644 races/202611220802.txt
+ delete mode 100644 races/202611220803.html
+ delete mode 100644 races/202611220803.txt
+ delete mode 100644 races/202611220804.html
+ delete mode 100644 races/202611220804.txt
+ delete mode 100644 races/202611220805.html
+ delete mode 100644 races/202611220805.txt
+ delete mode 100644 races/202611220806.html
+ delete mode 100644 races/202611220806.txt
+ delete mode 100644 races/202611220807.html
+ delete mode 100644 races/202611220807.txt
+ delete mode 100644 races/202611220808.html
+ delete mode 100644 races/202611220808.txt
+ delete mode 100644 races/202611220809.html
+ delete mode 100644 races/202611220809.txt
+ delete mode 100644 races/202611220810.html
+ delete mode 100644 races/202611220810.txt
+ delete mode 100644 races/202611220811.html
+ delete mode 100644 races/202611220811.txt
+ delete mode 100644 races/202611220812.html
+ delete mode 100644 races/202611220812.txt
+ delete mode 100644 races/202611230301.html
+ delete mode 100644 races/202611230301.txt
+ delete mode 100644 races/202611230302.html
+ delete mode 100644 races/202611230302.txt
+ delete mode 100644 races/202611230303.html
+ delete mode 100644 races/202611230303.txt
+ delete mode 100644 races/202611230304.html
+ delete mode 100644 races/202611230304.txt
+ delete mode 100644 races/202611230305.html
+ delete mode 100644 races/202611230305.txt
+ delete mode 100644 races/202611230306.html
+ delete mode 100644 races/202611230306.txt
+ delete mode 100644 races/202611230307.html
+ delete mode 100644 races/202611230307.txt
+ delete mode 100644 races/202611230308.html
+ delete mode 100644 races/202611230308.txt
+ delete mode 100644 races/202611230309.html
+ delete mode 100644 races/202611230309.txt
+ delete mode 100644 races/202611230310.html
+ delete mode 100644 races/202611230310.txt
+ delete mode 100644 races/202611230311.html
+ delete mode 100644 races/202611230311.txt
+ delete mode 100644 races/202611230312.html
+ delete mode 100644 races/202611230312.txt
+ delete mode 100644 races/202611230501.html
+ delete mode 100644 races/202611230501.txt
+ delete mode 100644 races/202611230502.html
+ delete mode 100644 races/202611230502.txt
+ delete mode 100644 races/202611230503.html
+ delete mode 100644 races/202611230503.txt
+ delete mode 100644 races/202611230504.html
+ delete mode 100644 races/202611230504.txt
+ delete mode 100644 races/202611230505.html
+ delete mode 100644 races/202611230505.txt
+ delete mode 100644 races/202611230506.html
+ delete mode 100644 races/202611230506.txt
+ delete mode 100644 races/202611230507.html
+ delete mode 100644 races/202611230507.txt
+ delete mode 100644 races/202611230508.html
+ delete mode 100644 races/202611230508.txt
+ delete mode 100644 races/202611230509.html
+ delete mode 100644 races/202611230509.txt
+ delete mode 100644 races/202611230510.html
+ delete mode 100644 races/202611230510.txt
+ delete mode 100644 races/202611230511.html
+ delete mode 100644 races/202611230511.txt
+ delete mode 100644 races/202611230512.html
+ delete mode 100644 races/202611230512.txt
+ delete mode 100644 races/202611254211.html
+ delete mode 100644 races/202611254211.txt
+ delete mode 100644 races/202611254810.html
+ delete mode 100644 races/202611254810.txt
+ delete mode 100644 races/202611280501/index.html
+ delete mode 100644 races/202611280502/index.html
+ delete mode 100644 races/202611280503/index.html
+ delete mode 100644 races/202611280504/index.html
+ delete mode 100644 races/202611280505/index.html
+ delete mode 100644 races/202611280506/index.html
+ delete mode 100644 races/202611280507/index.html
+ delete mode 100644 races/202611280508/index.html
+ delete mode 100644 races/202611280509/index.html
+ delete mode 100644 races/202611280510/index.html
+ delete mode 100644 races/202611280511/index.html
+ delete mode 100644 races/202611280512/index.html
+ delete mode 100644 races/202611280801/index.html
+ delete mode 100644 races/202611280802/index.html
+ delete mode 100644 races/202611280803/index.html
+ delete mode 100644 races/202611280804/index.html
+ delete mode 100644 races/202611280805/index.html
+ delete mode 100644 races/202611280806/index.html
+ delete mode 100644 races/202611280807/index.html
+ delete mode 100644 races/202611280808/index.html
+ delete mode 100644 races/202611280809/index.html
+ delete mode 100644 races/202611280810/index.html
+ delete mode 100644 races/202611280811/index.html
+ delete mode 100644 races/202611280812/index.html
+ delete mode 100644 races/202611290501/index.html
+ delete mode 100644 races/202611290502/index.html
+ delete mode 100644 races/202611290503/index.html
+ delete mode 100644 races/202611290504/index.html
+ delete mode 100644 races/202611290505/index.html
+ delete mode 100644 races/202611290506/index.html
+ delete mode 100644 races/202611290507/index.html
+ delete mode 100644 races/202611290508/index.html
+ delete mode 100644 races/202611290509/index.html
+ delete mode 100644 races/202611290510/index.html
+ delete mode 100644 races/202611290511/index.html
+ delete mode 100644 races/202611290512/index.html
+ delete mode 100644 races/202611290801/index.html
+ delete mode 100644 races/202611290802/index.html
+ delete mode 100644 races/202611290803/index.html
+ delete mode 100644 races/202611290804/index.html
+ delete mode 100644 races/202611290805/index.html
+ delete mode 100644 races/202611290806/index.html
+ delete mode 100644 races/202611290807/index.html
+ delete mode 100644 races/202611290808/index.html
+ delete mode 100644 races/202611290809/index.html
+ delete mode 100644 races/202611290810/index.html
+ delete mode 100644 races/202611290811/index.html
+ delete mode 100644 races/202611290812/index.html
+ delete mode 100644 races/202611300501/index.html
+ delete mode 100644 races/202611300502/index.html
+ delete mode 100644 races/202611300503/index.html
+ delete mode 100644 races/202611300504/index.html
+ delete mode 100644 races/202611300505/index.html
+ delete mode 100644 races/202611300506/index.html
+ delete mode 100644 races/202611300507/index.html
+ delete mode 100644 races/202611300508/index.html
+ delete mode 100644 races/202611300509/index.html
+ delete mode 100644 races/202611300510/index.html
+ delete mode 100644 races/202611300511/index.html
+ delete mode 100644 races/202611300512/index.html
+ delete mode 100644 races/202612050601/index.html
+ delete mode 100644 races/202612050602/index.html
+ delete mode 100644 races/202612050603/index.html
+ delete mode 100644 races/202612050604/index.html
+ delete mode 100644 races/202612050605/index.html
+ delete mode 100644 races/202612050606/index.html
+ delete mode 100644 races/202612050607/index.html
+ delete mode 100644 races/202612050608/index.html
+ delete mode 100644 races/202612050609/index.html
+ delete mode 100644 races/202612050610/index.html
+ delete mode 100644 races/202612050611/index.html
+ delete mode 100644 races/202612050612/index.html
+ delete mode 100644 races/202612050701/index.html
+ delete mode 100644 races/202612050702/index.html
+ delete mode 100644 races/202612050703/index.html
+ delete mode 100644 races/202612050704/index.html
+ delete mode 100644 races/202612050705/index.html
+ delete mode 100644 races/202612050706/index.html
+ delete mode 100644 races/202612050707/index.html
+ delete mode 100644 races/202612050708/index.html
+ delete mode 100644 races/202612050709/index.html
+ delete mode 100644 races/202612050710/index.html
+ delete mode 100644 races/202612050711/index.html
+ delete mode 100644 races/202612050712/index.html
+ delete mode 100644 races/202612050901/index.html
+ delete mode 100644 races/202612050902/index.html
+ delete mode 100644 races/202612050903/index.html
+ delete mode 100644 races/202612050904/index.html
+ delete mode 100644 races/202612050905/index.html
+ delete mode 100644 races/202612050906/index.html
+ delete mode 100644 races/202612050907/index.html
+ delete mode 100644 races/202612050908/index.html
+ delete mode 100644 races/202612050909/index.html
+ delete mode 100644 races/202612050910/index.html
+ delete mode 100644 races/202612050911/index.html
+ delete mode 100644 races/202612050912/index.html
+ delete mode 100644 races/202612060601/index.html
+ delete mode 100644 races/202612060602/index.html
+ delete mode 100644 races/202612060603/index.html
+ delete mode 100644 races/202612060604/index.html
+ delete mode 100644 races/202612060605/index.html
+ delete mode 100644 races/202612060606/index.html
+ delete mode 100644 races/202612060607/index.html
+ delete mode 100644 races/202612060608/index.html
+ delete mode 100644 races/202612060609/index.html
+ delete mode 100644 races/202612060610/index.html
+ delete mode 100644 races/202612060611/index.html
+ delete mode 100644 races/202612060612/index.html
+ delete mode 100644 races/202612060701/index.html
+ delete mode 100644 races/202612060702/index.html
+ delete mode 100644 races/202612060703/index.html
+ delete mode 100644 races/202612060704/index.html
+ delete mode 100644 races/202612060705/index.html
+ delete mode 100644 races/202612060706/index.html
+ delete mode 100644 races/202612060707/index.html
+ delete mode 100644 races/202612060708/index.html
+ delete mode 100644 races/202612060709/index.html
+ delete mode 100644 races/202612060710/index.html
+ delete mode 100644 races/202612060711/index.html
+ delete mode 100644 races/202612060712/index.html
+ delete mode 100644 races/202612060901/index.html
+ delete mode 100644 races/202612060902/index.html
+ delete mode 100644 races/202612060903/index.html
+ delete mode 100644 races/202612060904/index.html
+ delete mode 100644 races/202612060905/index.html
+ delete mode 100644 races/202612060906/index.html
+ delete mode 100644 races/202612060907/index.html
+ delete mode 100644 races/202612060908/index.html
+ delete mode 100644 races/202612060909/index.html
+ delete mode 100644 races/202612060910/index.html
+ delete mode 100644 races/202612060911/index.html
+ delete mode 100644 races/202612060912/index.html
+ delete mode 100644 races/index.html
+ delete mode 100644 races/index.txt
+ delete mode 100644 races/placeholder/index.html
+ delete mode 100644 races/placeholder/index.txt
+[Pages] gh-pages ブランチへの公開デプロイ完了！
+[22:33:34] オッズ定期更新完了 (前日30分定期: 2026-12-13)
+[OK] Backend (8000) & Frontend �ÓI�z�M (http://127.0.0.1:3000) ��N�����܂����B
+[GitHub Pages] 差分なし（最新状態です）
+
+=== 3. backend スクリプト一覧 ===
+backend\auto_daily_eve.bat (135 bytes | 11-30 18:42)
+backend\auto_daily_morning.bat (143 bytes | 11-30 18:42)
+backend\auto_weekday.bat (124 bytes | 11-27 21:32)
+backend\auto_weekend.bat (124 bytes | 11-27 21:32)
+backend\backtest_wf.py (5383 bytes | 11-27 21:30)
+backend\bt_final_combo.py (3200 bytes | 11-29 10:37)
+backend\bt_place_detail.py (3635 bytes | 11-29 10:35)
+backend\bt_sprint.py (3605 bytes | 11-29 10:44)
+backend\bt_surface.py (3584 bytes | 11-29 09:47)
+backend\bt_win_place.py (589 bytes | 11-29 10:32)
+backend\bt_win_place2.py (4292 bytes | 11-29 10:33)
+backend\calc_today_rt.py (4539 bytes | 11-28 16:37)
+backend\chk_today_filter.py (1599 bytes | 11-29 10:41)
+backend\config_netlify.json (217 bytes | 12-04 22:39)
+backend\config_notify.json (153 bytes | 11-27 21:15)
+backend\data_fetcher.py (5522 bytes | 11-22 13:53)
+backend\eval_weekend.py (8060 bytes | 11-30 18:48)
+backend\import_history10.py (10049 bytes | 12-10 08:02)
+backend\import_real_jv.py (10684 bytes | 11-27 23:19)
+backend\jv_schedule.py (1583 bytes | 11-30 18:42)
+backend\jv_worker_32bit.py (6690 bytes | 12-09 18:59)
+backend\notify_discord.py (5871 bytes | 12-06 21:40)
+backend\paper_trader.py (25021 bytes | 12-11 07:31)
+backend\paper_trader.py.bak_before_hybrid (22759 bytes | 12-06 21:40)
+backend\pipeline_runner.py (1540 bytes | 11-30 18:42)
+backend\polling_worker.py (3584 bytes | 11-22 12:32)
+backend\race_day_daemon.py (23702 bytes | 12-12 08:23)
+backend\review_today.py (2682 bytes | 11-28 16:36)
+backend\run_phase2.py (4993 bytes | 11-22 11:21)
+backend\run_phase3.py (2244 bytes | 11-22 11:24)
+backend\run_phase4.py (35833 bytes | 12-11 23:27)
+backend\run_phase4.py.bak_before_hybrid (13171 bytes | 12-05 12:19)
+backend\run_step1.py (2738 bytes | 12-02 19:13)
+backend\scheduled_sync_job.py (11744 bytes | 12-11 23:42)
+backend\seed_mock_data.py (3490 bytes | 11-22 11:18)
+backend\start_daemon.bat (108 bytes | 11-27 22:28)
+backend\sync_netlify.py (2753 bytes | 12-11 21:27)
+backend\test_api.py (1478 bytes | 11-22 12:24)
+backend\uv_err.log (89129 bytes | 11-22 18:39)
+backend\uv_out.log (1754 bytes | 11-22 18:39)
+backend\_local_web_server.py (2012 bytes | 12-07 00:08)
+backend\backend\data\keiba.duckdb (12288 bytes | 11-22 11:58)
+backend\data\jv_dump.jsonl (12090328 bytes | 12-12 08:30)
+backend\data\jv_history10.jsonl (748521565 bytes | 12-09 22:45)
+backend\data\jv_pedigree.jsonl (363014779 bytes | 12-09 06:48)
+backend\data\jv_pedigree_diff.jsonl (0 bytes | 12-10 21:13)
+backend\data\jv_rt_dump.jsonl (34848 bytes | 12-12 22:30)
+backend\data\keiba.duckdb (206581760 bytes | 12-12 22:30)
+backend\data\notified_races.json (336 bytes | 12-05 12:24)
+backend\data\rt_0b12_latest.json (381334 bytes | 12-12 16:37)
+backend\data\rt_0b15_races.json (10282743 bytes | 11-30 06:19)
+backend\models\keiba_m_model_v2.pkl (201390 bytes | 11-27 21:29)
+backend\models\keiba_m_model_v3.pkl (201412 bytes | 11-27 21:30)
+backend\src\api\karte_router.py (36376 bytes | 12-11 18:23)
+backend\src\api\main.py (24699 bytes | 12-12 07:04)
+backend\src\api\research_router.py (1345 bytes | 11-25 22:46)
+backend\src\core\backtest_runner.py (2373 bytes | 11-22 11:31)
+backend\src\core\executor.py (4390 bytes | 11-22 13:55)
+backend\src\core\jvlink_client.py (2029 bytes | 11-22 11:18)
+backend\src\core\parser.py (2742 bytes | 11-22 11:17)
+backend\src\core\schema.sql (2449 bytes | 11-22 11:17)
+backend\src\features\features_m.sql (3379 bytes | 11-22 11:21)
+backend\src\features\m_features.py (0 bytes | 11-22 11:15)
+backend\src\features\pace_formation.py (6330 bytes | 11-22 11:24)
+backend\src\features\personality_profiler.py (5597 bytes | 11-22 12:23)
+backend\src\features\race_context_analyzer.py (16012 bytes | 12-07 00:09)
+backend\src\features\weight_context_evaluator.py (3233 bytes | 11-22 12:32)
+backend\src\models\kelly.py (3078 bytes | 11-22 11:26)
+backend\src\models\model.py (3882 bytes | 11-22 12:32)
+
+=== 4. race_day_daemon.py 全文 ===
+from sync_netlify import sync_to_netlify
+from jv_schedule import check_jra_race_day
+import json
+import time
+import urllib.request
+from datetime import datetime, timedelta
+from pathlib import Path
+import duckdb
+
+from import_real_jv import import_rt_data
+from run_phase4 import run_prediction
+from paper_trader import ensure_ledger_table, evaluate_pick, place_race_bets, settle_pending_bets, _eval_weight_vector
+
+base_dir = Path(__file__).resolve().parent
+cfg_file = base_dir / "config_notify.json"
+
+
+
+def _format_discord_payload(text: str) -> str:
+    import re as _re, duckdb as _ddb
+    from paper_trader import db_path as _dbp
+    # ⑤ 括弧付き血統登録番号 (2022101234) 等をすべて除去
+    text = _re.sub(r"\s*\(\d{8,12}\)", "", text)
+    # ⑦ 「0人気」が残っていた場合、同レースまたはDBのlive_oddsから実人気順またはオッズ順で補完
+    if "0人気" in text:
+        try:
+            con = _ddb.connect(str(_dbp), read_only=True)
+            rows = con.execute("SELECT horse_num, popularity, win_odds FROM live_odds WHERE race_id LIKE '20261205%' OR race_id LIKE '20261206%'").fetchall()
+            con.close()
+            # オッズ表記から人気順を補完するフォールバック
+            def _fix_zero_pop(m):
+                od = float(m.group(1))
+                est_pop = 1 if od < 3.0 else (2 if od < 5.0 else (3 if od < 8.0 else (4 if od < 12.0 else (5 if od < 18.0 else (6 if od < 28.0 else 8)))))
+                return f"{m.group(1)}倍 ({est_pop}人気)"
+            text = _re.sub(r"(\d+\.\d+)倍\s*\(0人気\)", _fix_zero_pop, text)
+        except Exception:
+            pass
+    # ⑥ 行リスト内に「💰自動投票対象」を含む行があれば、他の候補行より最上段へ並べ替え
+    lines = text.splitlines()
+    item_idxs = [i for i, ln in enumerate(lines) if ln.strip().startswith(("・", "-", "🔥", "💰", "⏸", "1.", "2.", "3.", "4.", "5.")) and ("番" in ln or "倍" in ln)]
+    if len(item_idxs) >= 2:
+        start_i, end_i = item_idxs[0], item_idxs[-1]
+        block = lines[start_i:end_i + 1]
+        auto_lines = [ln for ln in block if "自動投票対象" in ln or "🔥 GO" in ln]
+        other_lines = [ln for ln in block if "自動投票対象" not in ln and "🔥 GO" not in ln]
+        if auto_lines and other_lines:
+            lines[start_i:end_i + 1] = auto_lines + other_lines
+            text = "\n".join(lines)
+    return text
+
+def send_discord(content: str):
+    content = _format_discord_payload(content)
+    if not cfg_file.exists():
+        print("[エラー] config_notify.json が見つかりません")
+        return
+    url = json.loads(cfg_file.read_text(encoding="utf-8-sig")).get("discord_webhook_url", "").strip()
+    if not url:
+        print("[エラー] Webhook URLが未設定です")
+        return
+
+    chunks = []
+    cur = ""
+    for line in content.split("\n"):
+        if len(cur) + len(line) + 1 > 1850:
+            chunks.append(cur)
+            cur = line
+        else:
+            cur = f"{cur}\n{line}" if cur else line
+    if cur:
+        chunks.append(cur)
+
+    for idx, ch in enumerate(chunks):
+        payload = {"username": "Mの法則 AI競馬", "content": ch}
+        req = urllib.request.Request(
+            url,
+            data=json.dumps(payload).encode("utf-8"),
+            headers={"Content-Type": "application/json", "User-Agent": "Mozilla/5.0"},
+            method="POST",
+        )
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            print(f"[Discord送信成功 ({idx+1}/{len(chunks)})] status={resp.status}")
+        time.sleep(0.5)
+
+
+def refresh_odds_only(target_date_str: str, label: str = ""):
+    try:
+        import duckdb as _ddb, run_phase4 as _rp4
+        from paper_trader import db_path as _dbp
+        _c = _ddb.connect(str(_dbp), read_only=True)
+        _distinct_ba = _c.execute(
+            "SELECT COUNT(DISTINCT base_ability) FROM predictions WHERE SUBSTR(CAST(race_date AS VARCHAR), 1, 10) = ?",
+            [target_date_str],
+        ).fetchone()[0]
+        _c.close()
+        if (_distinct_ba or 0) <= 1:
+            _rp4.run_prediction(target_date=target_date_str, stage="eve")
+    except Exception as _e:
+        print(f"[警告] 初期基礎能力自動算出スキップ: {_e}")
+    """定期オッズ＆EVサイレント更新（DBのlive_odds・predictionsを最新化）"""
+    ymd = target_date_str.replace("-", "")
+    print(f"[{datetime.now().strftime('%H:%M:%S')}] オッズ定期更新開始 ({label}: {target_date_str})")
+    try:
+        import subprocess as _sp, sys as _sys
+        _sp.run([_sys.executable, "-X", "utf8", "-c", f"import sys; sys.path.insert(0,'backend'); sys.path.insert(0,'backend/src'); import race_day_daemon as d; d.import_rt_data('{ymd}')"], timeout=20)
+    except Exception as _rt_err:
+        print(f"[警告] import_rt_data タイムアウト/スキップ ({ymd}): {_rt_err}")
+    run_prediction(target_date=target_date_str, stage="eve")
+    try:
+        from scheduled_sync_job import sync_all_targets
+        sync_all_targets([target_date_str], f"chore(auto-odds): {label} {target_date_str}")
+    except Exception as _se:
+        print(f"[警告] サイト同期エラー ({label}): {_se}", flush=True)
+    print(f"[{datetime.now().strftime('%H:%M:%S')}] オッズ定期更新完了 ({label}: {target_date_str})")
+    sync_to_netlify(rebuild=False)
+
+
+
+ROLE_LABEL = {
+    "◎ 勝負軸": "🔥 ◎ 勝負軸",
+    "〇 相手筆頭": "〇 相手筆頭",
+    "▲ 能力上位": "▲ 能力上位",
+    "△ ヒモ": "△ ヒモ",
+}
+
+def _collect_recs(race_id: str, rows: list):
+    """出馬表API・GitHub Pagesと100%同一の共通5段階評価エンジン（◎1頭・〇1頭・▲2頭・△4頭）で推奨馬を抽出"""
+    import duckdb as _ddb
+    from paper_trader import assign_five_tier_marks, db_path as _dbp
+
+    m_map = {}
+    l_map = {}
+    try:
+        _con = _ddb.connect(str(_dbp), read_only=True)
+        for hid, ms, ba in _con.execute(
+            "SELECT horse_id, COALESCE(m_score, 0), COALESCE(base_ability, 0) FROM predictions WHERE race_id = ?",
+            [str(race_id)],
+        ).fetchall():
+            m_map[str(hid)] = (float(ms or 0), float(ba or 0))
+        for hn, st, rs in _con.execute(
+            "SELECT horse_num, stake, reason FROM bet_ledger WHERE race_id = ?",
+            [str(race_id)],
+        ).fetchall():
+            l_map[int(hn)] = (int(st), str(rs or ""))
+        _con.close()
+    except Exception:
+        pass
+
+    marks = assign_five_tier_marks(str(race_id), rows, m_map=m_map, ledger_map=l_map)
+    recs = []
+    for r in rows:
+        hn = int(r.get("hnum") or r.get("horse_num") or 0)
+        info = marks.get(hn)
+        if not info or not info.get("is_target"):
+            continue
+        item = dict(r)
+        mk = info["mark"]
+        item["_role_lbl"] = ROLE_LABEL.get(mk, mk)
+        item["_mark"] = mk
+        item["_is_auto_bet"] = bool(info.get("is_auto_bet"))
+        item["_bet_stake"] = int(info.get("stake") or 0)
+        if info.get("reason"):
+            item["reason"] = info["reason"]
+        recs.append(item)
+    return recs
+
+def run_eve_2300(target_date_str: str):
+    import duckdb as _ddb
+    from paper_trader import db_path as _dbp
+    refresh_odds_only(target_date_str, "前日23:00確定")
+    con = _ddb.connect(str(_dbp), read_only=True)
+    races = con.execute("""
+        SELECT r.race_id,
+               COALESCE(MAX(p.race_label), r.race_id) AS race_label,
+               r.post_time
+        FROM races r
+        LEFT JOIN predictions p ON r.race_id = p.race_id
+        WHERE SUBSTR(CAST(r.date AS VARCHAR), 1, 10) = ?
+        GROUP BY r.race_id, r.post_time
+        ORDER BY r.post_time ASC, r.race_id ASC
+    """, [target_date_str]).fetchall()
+
+    lines_out = [f"🌙🏇 **【前日23:00全レース評価一覧】{target_date_str} Mの法則推奨序列（◎1頭・〇1頭・▲2頭・△4頭）**"]
+    picked_races = 0
+    for rid, rlabel, ptime in races:
+        rows_raw = con.execute("""
+            SELECT e.horse_num, e.horse_id, COALESCE(o.win_odds, p.live_odds, 0), COALESCE(o.popularity, 0),
+                   COALESCE(p.prob, 0), COALESCE(p.ev, 0), COALESCE(p.best_roi, 0), COALESCE(p.reason, ''),
+                   COALESCE(p.m_score, 0), COALESCE(p.base_ability, 0)
+            FROM race_entries e
+            LEFT JOIN predictions p ON e.race_id = p.race_id AND e.horse_id = p.horse_id
+            LEFT JOIN live_odds o ON e.race_id = o.race_id AND e.horse_num = o.horse_num
+            WHERE e.race_id = ?
+            ORDER BY e.horse_num ASC
+        """, [rid]).fetchall()
+        if not rows_raw:
+            continue
+        rows = [{
+            "race_id": str(rid), "hnum": int(hn), "horse_id": str(hid),
+            "live_odds": float(wod or 0), "live_pop": int(pop or 0),
+            "prob": float(prob or 0), "ev": float(ev or 0),
+            "best_roi": float(roi or 0), "reason": str(rsn or ""),
+            "m_score": float(ms or 0), "base_ability": float(ba or 0),
+        } for hn, hid, wod, pop, prob, ev, roi, rsn, ms, ba in rows_raw]
+
+        recs = _collect_recs(str(rid), rows)
+        # 23時一覧では「◎勝負軸(1頭)」と「〇相手筆頭(1頭)」＋「▲能力上位(最大2頭)」を明確表示
+        if recs:
+            picked_races += 1
+            lines_out.append(f"\n**{rlabel}** ({ptime}発走)")
+            for r in recs:
+                mk = r.get("_mark", "")
+                if mk == "△ ヒモ":
+                    continue
+                hname = _clean_horse_name(r.get("horse_id", ""))
+                od = float(r.get("live_odds") or 0)
+                pop = int(r.get("live_pop") or 0)
+                pop_s = f"{pop}人気" if pop > 0 else "人気算出中"
+                bet_s = f" 💰自動投票【複勝 {r['_bet_stake']:,}円】" if r.get("_is_auto_bet") else ""
+                rsn = r.get("reason") or "-"
+                lines_out.append(f"  ・{r['_role_lbl']}{bet_s} | {r['hnum']}番 {hname} | {od:.1f}倍({pop_s}) | {rsn}")
+    con.close()
+    if picked_races == 0:
+        lines_out.append("\n※対象レースなし")
+    send_discord("\n".join(lines_out))
+
+def run_race_checkpoint(race_id: str, target_date_str: str, stage: str):
+    ymd = target_date_str.replace("-", "")
+    try:
+        import_rt_data(ymd)
+    except Exception as _rt_e:
+        print(f'[警告] {stage} import_rt_data スキップ ({race_id}): {_rt_e}', flush=True)
+    df = run_prediction(target_race_id=race_id, stage=stage)
+    if df.empty:
+        return
+    rows = [dict(r.to_dict(), race_id=race_id) for _, r in df.iterrows()]
+    recs = _collect_recs(race_id, rows)
+    if not recs:
+        return
+    rlbl = str(rows[0].get("race_label") or race_id)
+    hdr = (
+        f"⏳ **【発走30分前 注目馬速報】{rlbl}**（Mの法則5段階序列）"
+        if stage == "30m"
+        else f"🚨 **【発走5分前 最終確定判定】{rlbl}**（当日馬体重・直前オッズ反映）"
+    )
+    placed = 0
+    if stage != "30m":
+        try:
+            placed = place_race_bets(race_id, rows)
+        except Exception as _pb_err:
+            print(f"[警告] place_race_bets エラー ({race_id}): {_pb_err}")
+    lines = [hdr]
+    for it in recs:
+        wt_val = int(it.get("cur_weight") or 0)
+        wt_diff = int(it.get("cur_wdiff") or 0)
+        wt_s = f"馬体重:{wt_val}kg({wt_diff:+d}kg) / " if wt_val > 0 else ""
+        od_val = float(it.get("live_odds") or 0)
+        pop_val = int(it.get("live_pop") or 0)
+        od_s = f"単勝**{od_val:.1f}倍({pop_val}人気)**" if od_val > 0 else "オッズ未取得"
+        bt_m = f" 💰自動投票【複勝 {it.get('_bet_stake', 0):,}円】" if (stage != "30m" and it.get("_is_auto_bet")) else ""
+        hname = _clean_horse_name(it.get("horse_id", ""))
+        lines.append(
+            f"・**{it.get('_role_lbl', '')}{bt_m} | {it.get('hnum')}番 {hname}**\n"
+            f"  {od_s} / {wt_s}EV:**{float(it.get('ev') or 0):.2f}** / 基礎:**{float(it.get('base_ability') or 50):.0f}** / 総合M:**{float(it.get('m_score') or 50):.1f}**\n"
+            f"  根拠: {it.get('reason') or '-'}"
+        )
+    if placed > 0:
+        lines.append(f"💰 **テスト運用台帳へ自動エントリー完了（計{placed}頭・サイト残高へ反映）**")
+    send_discord("\n".join(lines))
+    try:
+        from scheduled_sync_job import sync_all_targets
+        sync_all_targets([target_date_str], f'chore(checkpoint-{stage}): {race_id}')
+    except Exception as _sy_e:
+        print(f'[警告] {stage} サイト同期スキップ: {_sy_e}', flush=True)
+    sync_to_netlify(rebuild=False)
+
+def has_races_on(date_str: str) -> bool:
+    is_race, _ = check_jra_race_day(date_str)
+    return is_race
+
+
+
+def daemon_loop():
+    try:
+        send_discord("🟢 **【常駐デーモン稼働開始】** 発走30分前（馬体重・オッズ予測修正）・発走5分前（最終オッズ判断・自動投票・Discord通知）・確定精算・サイト同時更新の監視を開始しました。")
+    except Exception:
+        pass
+    print("=== Mの法則 リアルタイム監視＆テスト運用デーモン起動 ===")
+    print("スケジュール: 前日20:00〜30分間隔オッズ更新 / 前日23:00厳選予想 / 当日09:00〜5分間隔オッズ更新 / 30分前・5分前判定")
+    ensure_ledger_table()
+    notified = set()
+
+    while True:
+        now = datetime.now()
+        today_str = now.strftime("%Y-%m-%d")
+        tomorrow_str = (now + timedelta(days=1)).strftime("%Y-%m-%d")
+
+        # 【定期更新A】前日20:00〜23:59 の間、30分間隔（毎時00分・30分）で翌日分オッズ＆EVを更新
+        if now.hour >= 20 and now.minute in (0, 1, 2, 30, 31, 32):
+            slot_eve = f"odds_eve_{tomorrow_str}_{now.strftime('%H%M')}"
+            if slot_eve not in notified and has_races_on(tomorrow_str):
+                notified.add(slot_eve)
+                try:
+                    refresh_odds_only(tomorrow_str, "前日30分定期")
+                except Exception as e:
+                    print(f"[警告] 前日30分定期オッズ更新エラー: {e}")
+
+        # 【定期更新B】当日09:00〜16:35 の間、5分間隔（00, 05, 10, ..., 55分）で当日分オッズ＆EVを更新
+                    # 当日早朝 (06:00〜08:59) 30分間隔オッズ更新 (3分間ウィンドウで取りこぼし防止)
+                    if 6 <= now.hour <= 8 and now.minute in (0, 1, 2, 30, 31, 32):
+                        _em_key = f"em_{today_str}_{now.hour:02d}_{now.minute // 30}"
+                        if _em_key not in notified:
+                            notified.add(_em_key)
+                            save_notified_state(notified)
+                            refresh_odds_only(today_str, "早朝30分定期")
+
+                    # 当日 (09:00〜16:35) 5分間隔オッズ更新 (5分スロット判定で取りこぼし防止)
+                    if (9 <= now.hour <= 15 or (now.hour == 16 and now.minute <= 35)):
+                        _slot5 = (now.minute // 5) * 5
+                        _d5_key = f"d5_{today_str}_{now.hour:02d}{_slot5:02d}"
+                        if _d5_key not in notified:
+                            notified.add(_d5_key)
+                            save_notified_state(notified)
+                            refresh_odds_only(today_str, "当日5分定期")
+                except Exception as e:
+                    print(f"[警告] 当日5分定期オッズ更新エラー: {e}")
+
+        # ② 23:00 翌日厳選リスト送信
+        eve_key = f"eve_{tomorrow_str}"
+        if now.hour == 23 and now.minute < 45 and eve_key not in notified:
+            if has_races_on(tomorrow_str):
+                notified.add(eve_key)
+                try:
+                    run_eve_2300(tomorrow_str)
+                except Exception as e:
+                    print(f"[エラー] 前日23:00予想失敗: {e}")
+
+        # ③④ 当日開催レースの30分前・5分前チェック ＋ 発走15分後の自動精算
+        try:
+            con = duckdb.connect(str(base_dir / "data" / "keiba.duckdb"), read_only=True)
+            races = con.execute(
+                f"""SELECT r.race_id, COALESCE(NULLIF(r.post_time, ''), MAX(p.post_time), '') AS pt
+                    FROM races r
+                    LEFT JOIN predictions p ON r.race_id = p.race_id
+                    WHERE SUBSTR(CAST(r.date AS VARCHAR),1,10) = '{today_str}'
+                    GROUP BY r.race_id, r.post_time
+                    HAVING pt <> ''"""
+            ).fetchall()
+            con.close()
+        except Exception:
+            races = []
+
+        need_settle = False
+        for race_id, pt in races:
+            try:
+                hh, mm = map(int, pt.split(":"))
+                post_dt = now.replace(hour=hh, minute=mm, second=0, microsecond=0)
+                diff_min = (post_dt - now).total_seconds() / 60.0
+
+                k30 = f"30m_{race_id}"
+                if 25.0 <= diff_min <= 32.0 and k30 not in notified:
+                    notified.add(k30)
+                    run_race_checkpoint(race_id, today_str, "30m")
+
+                k3 = f"3m_{race_id}"
+                if 2.0 <= diff_min <= 8.5 and k3 not in notified:
+                    notified.add(k3)
+                    run_race_checkpoint(race_id, today_str, "3m")
+
+                # 発走後 12〜25分経過したら確定成績(0B12)から自動精算
+                k_settle = f"settle_{race_id}"
+                if -25.0 <= diff_min <= -12.0 and k_settle not in notified:
+                    notified.add(k_settle)
+                    need_settle = True
+            except Exception as e:
+                print(f"[警告] {race_id} チェックエラー: {e}")
+
+        if need_settle:
+            try:
+                msgs = settle_pending_bets(now.strftime("%Y%m%d"))
+                if msgs:
+                    send_discord("📊 **【テスト運用 自動精算速報】**\n" + "\n".join(msgs))
+                sync_to_netlify(rebuild=False)
+            except Exception as e:
+                print(f"[警告] 自動精算エラー: {e}")
+
+        time.sleep(15)
+
+
+if __name__ == "__main__":
+    import sys
+    ensure_ledger_table()
+    if len(sys.argv) > 1 and sys.argv[1] == "test_eve":
+        t_dt = sys.argv[2] if len(sys.argv) > 2 else (datetime.now() + timedelta(days=1)).strftime("%Y-%m-%d")
+        run_eve_2300(t_dt)
+    elif len(sys.argv) > 1 and sys.argv[1] == "test_odds":
+        t_dt = sys.argv[2] if len(sys.argv) > 2 else (datetime.now() + timedelta(days=1)).strftime("%Y-%m-%d")
+        refresh_odds_only(t_dt, "手動テスト更新")
+    elif len(sys.argv) > 1 and sys.argv[1] == "test_race":
+        rid = sys.argv[2]
+        st = sys.argv[3] if len(sys.argv) > 3 else "3m"
+        d_str = f"{rid[:4]}-{rid[4:6]}-{rid[6:8]}"
+        run_race_checkpoint(rid, d_str, st)
+    elif len(sys.argv) > 1 and sys.argv[1] == "settle":
+        msgs = settle_pending_bets(sys.argv[2] if len(sys.argv) > 2 else None)
+        print("\n".join(msgs) if msgs else "精算対象のPENDINGベットはありません。")
+    else:
+        daemon_loop()
+
+
+
+
+
+# === NIGHT_PATCH_V1_10: Discord改善(⑤⑥⑦⑧) & 5分間隔同期(⑩) & 自動復帰 ===
+import re as _re
+
+def _clean_horse_name(raw_name: str) -> str:
+    return _re.sub(r"\s*\([^)]*\)\s*$", "", str(raw_name or "")).strip()
+
+def _enrich_recs_for_discord(race_id: str, recs: list) -> list:
+    if not recs:
+        return recs
+    try:
+        import duckdb as _ddb
+        from paper_trader import db_path as _dbp, select_race_bets as _srb, calc_kelly_stake as _cks
+        con = _ddb.connect(str(_dbp), read_only=True)
+        pop_map = {}
+        for hn, pop, wodds in con.execute("SELECT horse_num, popularity, win_odds FROM live_odds WHERE race_id = ?", [str(race_id)]).fetchall():
+            pop_map[int(hn)] = (int(pop or 0), float(wodds or 0.0))
+        ledger_map = {}
+        for hn, st in con.execute("SELECT horse_num, stake FROM bet_ledger WHERE race_id = ?", [str(race_id)]).fetchall():
+            ledger_map[int(hn)] = int(st or 0)
+        bal_row = con.execute("SELECT COALESCE(SUM(profit), 0) FROM bet_ledger WHERE status IN ('WIN','LOSE')").fetchone()
+        bankroll = 100000 + int(bal_row[0] or 0) if bal_row else 100000
+        con.close()
+
+        if all(v[0] <= 0 for v in pop_map.values()) and pop_map:
+            sorted_by_odds = sorted(pop_map.items(), key=lambda kv: (kv[1][1] if kv[1][1] > 0 else 9999.0))
+            for idx, (hn, (_, wod)) in enumerate(sorted_by_odds, 1):
+                pop_map[hn] = (idx, wod)
+
+        rows = []
+        for r in recs:
+            hn = int(r.get("hnum") or r.get("horse_num") or 0)
+            pop, wod = pop_map.get(hn, (0, float(r.get("live_odds") or r.get("odds") or 0)))
+            if int(r.get("live_pop") or r.get("popularity") or 0) <= 0 and pop > 0:
+                r["live_pop"] = pop
+                r["popularity"] = pop
+            if float(r.get("live_odds") or 0) <= 0 and wod > 0:
+                r["live_odds"] = wod
+            rows.append({
+                "race_id": str(race_id),
+                "hnum": hn,
+                "horse_id": str(r.get("horse_id") or r.get("horse_name") or ""),
+                "live_odds": float(r.get("live_odds") or r.get("odds") or 0),
+                "prob": float(r.get("prob") or 0),
+                "ev": float(r.get("ev") or 0),
+                "best_roi": float(r.get("best_roi") or 0),
+                "judge": str(r.get("judge") or ""),
+                "reason": str(r.get("reason") or ""),
+            })
+
+        sel_map = {p["hnum"]: p for p in _srb(str(race_id), rows)}
+        for r in recs:
+            hn = int(r.get("hnum") or r.get("horse_num") or 0)
+            if "horse_id" in r:
+                r["horse_id"] = _clean_horse_name(r["horse_id"])
+            if "horse_name" in r:
+                r["horse_name"] = _clean_horse_name(r["horse_name"])
+            if hn in ledger_map:
+                r["_is_auto_bet"] = True
+                r["_bet_stake"] = ledger_map[hn]
+            elif hn in sel_map:
+                p = sel_map[hn]
+                st, _ = _cks(bankroll, float(r.get("live_odds") or 0), float(r.get("prob") or 0), float(r.get("ev") or 0), p["vec_score"], "中距離パターンC" in p["rule"])
+                r["_is_auto_bet"] = True
+                r["_bet_stake"] = int(st)
+            else:
+                r["_is_auto_bet"] = False
+                r["_bet_stake"] = 0
+
+        recs.sort(key=lambda x: (0 if x.get("_is_auto_bet") else 1, -int(x.get("_bet_stake") or 0), -float(x.get("ev") or 0)))
+        for idx_r, r in enumerate(recs):
+            if idx_r == 0 and r.get("_is_auto_bet"):
+                r["_mark"] = "◎勝負軸"
+            elif idx_r == 1 and (r.get("_is_auto_bet") or float(r.get("best_roi") or 0) > 100):
+                r["_mark"] = "〇相手筆頭"
+            elif idx_r < 4:
+                r["_mark"] = "▲能力上位"
+            else:
+                r["_mark"] = "△ヒモ"
+    except Exception as _ex:
+        print(f"[_enrich_recs_for_discord warn] {_ex}")
+    return recs
+
+=== 5. 中山2R・10R・11R 評価内訳・期待値・ベット額ダンプ ===
+--- JSON: 202612120602 (exists=True) ---
+  race_id: 202612120602
+  蜃ｺ襍ｰ鬆ｭ謨ｰ: 16
+    {'umaban': 6, 'horse_num': 6, 'horse_name': '繝ｩ繧ｦ繝ｳ繝峨い繝舌え繝・, 'm_score': 54.5, 'odds': 6.6, 'ev': 0.89, 'rank': 'B'}
+    {'umaban': 15, 'horse_num': 15, 'horse_name': '繝輔ぃ繧ｦ繝翫・繝・, 'm_score': 51.0, 'odds': 4.8, 'ev': 0.33, 'rank': 'B'}
+    {'umaban': 1, 'horse_num': 1, 'horse_name': '繧ｿ繧､繧ｻ繧､繧ｦ繧｣繧ｶ繝ｼ繝・, 'm_score': 50.0, 'odds': 21.1, 'ev': 1.3, 'rank': 'B'}
+    {'umaban': 4, 'horse_num': 4, 'horse_name': '繝阪・繧ｸ繝･繧ｨ繝医Ρ繝ｼ繝ｫ', 'm_score': 50.0, 'odds': 9.1, 'ev': 0.6, 'rank': 'B'}
+    {'umaban': 8, 'horse_num': 8, 'horse_name': '繝槭う繝阪Ν繝ｦ繝ｳ繝輔ぉ繝ｳ', 'm_score': 50.0, 'odds': 11.1, 'ev': 0.87, 'rank': 'B'}
+
+--- JSON: 202612120610 (exists=True) ---
+  race_id: 202612120610
+  蜃ｺ襍ｰ鬆ｭ謨ｰ: 14
+    {'umaban': 3, 'horse_num': 3, 'horse_name': '繝ｩ繧､繝ｳ繧ｸ繝ｼ繧ｯ', 'm_score': 69.0, 'odds': 7.3, 'ev': 0.33, 'rank': 'A'}
+    {'umaban': 13, 'horse_num': 13, 'horse_name': '繧ｸ繝｣繝ｼ繝ｴ繧｣繧ｹ', 'm_score': 60.0, 'odds': 41.6, 'ev': 1.52, 'rank': 'B'}
+    {'umaban': 5, 'horse_num': 5, 'horse_name': '繝｢繝ｼ繧ｲ繝ｳ繧ｻ繝ｳ', 'm_score': 53.0, 'odds': 4.5, 'ev': 0.4, 'rank': 'B'}
+    {'umaban': 14, 'horse_num': 14, 'horse_name': '繧｢繧ｷ繝｣繧ｫ繝医・', 'm_score': 51.5, 'odds': 3.1, 'ev': 0.4, 'rank': 'B'}
+    {'umaban': 1, 'horse_num': 1, 'horse_name': '繧ｯ繝ｼ繝・・繝ｫ', 'm_score': 50.0, 'odds': 47.9, 'ev': 1.84, 'rank': 'B'}
+
+--- JSON: 202612120611 (exists=True) ---
+  race_id: 202612120611
+  蜃ｺ襍ｰ鬆ｭ謨ｰ: 16
+    {'umaban': 8, 'horse_num': 8, 'horse_name': '繝上ル繝ｼ繝峨Ξ繧ｹ', 'm_score': 79.0, 'odds': 13.7, 'ev': 1.79, 'rank': 'S'}
+    {'umaban': 10, 'horse_num': 10, 'horse_name': '繧｢繧､繝峨け繝ｬ繝ｼ繧ｹ', 'm_score': 74.0, 'odds': 26.0, 'ev': 1.33, 'rank': 'S'}
+    {'umaban': 7, 'horse_num': 7, 'horse_name': '繝ｯ繧､繝峨い繝ｩ繧ｸ繝ｳ', 'm_score': 60.0, 'odds': 39.6, 'ev': 1.96, 'rank': 'B'}
+    {'umaban': 16, 'horse_num': 16, 'horse_name': '繧ｿ繧､繧ｭ繝ｩ繝輔ち繝ｼ', 'm_score': 57.5, 'odds': 91.6, 'ev': 3.68, 'rank': 'B'}
+    {'umaban': 2, 'horse_num': 2, 'horse_name': '繝医・繧｢繝ｩ繧､繝・Φ', 'm_score': 57.0, 'odds': 25.4, 'ev': 2.71, 'rank': 'B'}
+
+--- DuckDB 繝輔ぃ繧､繝ｫ荳隕ｧ --- ['backend\\backend\\data\\keiba.duckdb', 'backend\\data\\keiba.duckdb']
+DB [backend\backend\data\keiba.duckdb] tables: []
+DB [backend\data\keiba.duckdb] tables: ['backtest_runs', 'backtest_trades', 'bet_ledger', 'horse_full_results', 'horse_pedigree', 'horse_rebound_memory', 'live_odds', 'live_trade_logs', 'live_weights', 'm_features', 'm_personality_scores', 'next_race_targets', 'paper_trade_logs', 'predictions', 'race_entries', 'race_lap_details', 'race_payouts', 'race_results', 'races', 'rt_race_results', 'temp_m_features']
+  table backtest_runs: cols=['run_id', 'timestamp', 'settings', 'total_races', 'roi', 'log_loss']
+  table backtest_trades: cols=['trade_id', 'run_id', 'race_id', 'horse_id', 'expected_value', 'bet_amount', 'pnl']
+  table bet_ledger: cols=['bet_id', 'race_id', 'race_date', 'race_label', 'horse_num', 'horse_id', 'horse_name', 'odds', 'ev', 'best_roi', 'reason', 'stake', 'status', 'finish_rank', 'payout', 'profit', 'created_at', 'settled_at']
+    -> 荳ｭ螻ｱ2R/10R/11R 繝ｬ繧ｳ繝ｼ繝・(3莉ｶ):
+       {'bet_id': '202612120602_9', 'race_id': '202612120602', 'race_date': '2026-12-12', 'race_label': '12/12(蝨・ 荳ｭ螻ｱ2R 繝1800m', 'horse_num': 9, 'horse_id': '繝ｦ繧､繝弱ぎ繝ｫ繝吶せ (2024102671)', 'horse_name': '繝ｦ繧､繝弱ぎ繝ｫ繝吶せ', 'odds': 41.2, 'ev': 0.48, 'best_roi': 25.0, 'reason': '[隍・享/荳ｭ霍晞屬繝代ち繝ｼ繝ｳC+(6蝣ｴ髮・ｸｭ) / 繝吶せ繝井ｽ馴㍾邯ｭ謖・446kg(+0/蝓ｺ貅・46kg) / 世 繧ｹ繝ｭ繝ｼ / 1/4繧ｱ繝ｪ繝ｼ:0.4%] 蠕梧婿閼壻ｽ吶＠ﾃ励せ繝ｭ繝ｼ蜑ｲ蠑・蜈郁｡梧ｭｴ縺ｪ縺・[ROI:25%]', 'stake': 500, 'status': 'LOSE', 'finish_rank': 7, 'payout': 0, 'profit': -500, 'created_at': '2026-12-12 10:16:45', 'settled_at': '2026-12-12 10:47:22'}
+       {'bet_id': '202612120610_5', 'race_id': '202612120610', 'race_date': '2026-12-12', 'race_label': '12/12(蝨・ 荳ｭ螻ｱ10R 繝1200m', 'horse_num': 5, 'horse_id': '繝｢繝ｼ繧ｲ繝ｳ繧ｻ繝ｳ (2023110008)', 'horse_name': '繝｢繝ｼ繧ｲ繝ｳ繧ｻ繝ｳ', 'odds': 4.5, 'ev': 0.33, 'best_roi': 101.6, 'reason': '[隍・享/遏ｭ霍晞屬繝代ち繝ｼ繝ｳS(譛蜆ｪ蜈・蝣ｴ) / 鬥ｬ菴馴㍾:522kg(+4/蝓ｺ貅・10kg) / 研・・蟷ｳ蝮・≦繧・/ 1/4繧ｱ繝ｪ繝ｼ:0.0%] 遐よ崛繧上ｊ繧ｷ繝ｧ繝・け(闃昶・繝繝ｼ繝・400m莉･荳・', 'stake': 100, 'status': 'WIN', 'finish_rank': 1, 'payout': 180, 'profit': 80, 'created_at': '2026-12-12 14:46:00', 'settled_at': '2026-12-12 15:02:08'}
+       {'bet_id': '202612120611_3', 'race_id': '202612120611', 'race_date': '2026-12-12', 'race_label': '12/12(蝨・ 荳ｭ螻ｱ11R 闃・800m', 'horse_num': 3, 'horse_id': '繝・・繧ｪ繝ｼ繝繧ｰ繝ｩ繧ｹ (2021102246)', 'horse_name': '繝・・繧ｪ繝ｼ繝繧ｰ繝ｩ繧ｹ', 'odds': 29.4, 'ev': 2.41, 'best_roi': 114.0, 'reason': '[隍・享/荳ｭ霍晞屬繝代ち繝ｼ繝ｳC+(6蝣ｴ髮・ｸｭ) / 莨鷹､頑・縺大･ｽ鬥ｬ菴・486kg(+4/繝吶せ繝・82kg) / 研・・蟷ｳ蝮・≦繧・/ 1/4繧ｱ繝ｪ繝ｼ:2.0%] 蠕梧婿閼壻ｽ吶＠ﾃ励せ繝ｭ繝ｼ蜑ｲ蠑・蜈郁｡梧ｭｴ縺ｪ縺・[ROI:25%] / 霍晞屬遏ｭ邵ｮ繝ｭ繝ｼ繝・-400m)[ROI:114%]', 'stake': 2200, 'status': 'LOSE', 'finish_rank': 14, 'payout': 0, 'profit': -2200, 'created_at': '2026-12-12 15:22:04', 'settled_at': '2026-12-12 15:42:04'}
+  table horse_full_results: cols=['race_id', 'horse_id_10', 'horse_name', 'sex_age', 'jockey', 'finish_pos', 'finish_time', 'c1', 'c2', 'c3', 'c4', 'odds', 'popularity', 'last_3f']
+  table horse_pedigree: cols=['horse_id_10', 'sire', 'sire_line', 'bms', 'bms_line']
+  table horse_rebound_memory: cols=['horse_id', 'last_race_id', 'last_date', 'last_course', 'last_race_num', 'last_pop', 'last_odds', 'last_fin', 'last_wdiff', 'fail_type', 'unlock_condition', 'is_danger_next']
+  table live_odds: cols=['race_id', 'horse_num', 'win_odds', 'popularity', 'updated_at']
+    -> 荳ｭ螻ｱ2R/10R/11R 繝ｬ繧ｳ繝ｼ繝・(15莉ｶ):
+       {'race_id': '202612120610', 'horse_num': 1, 'win_odds': 47.9, 'popularity': 13, 'updated_at': datetime.datetime(2026, 12, 12, 16, 20, 26, 730733)}
+       {'race_id': '202612120610', 'horse_num': 2, 'win_odds': 8.1, 'popularity': 4, 'updated_at': datetime.datetime(2026, 12, 12, 16, 20, 26, 730733)}
+       {'race_id': '202612120610', 'horse_num': 3, 'win_odds': 7.3, 'popularity': 3, 'updated_at': datetime.datetime(2026, 12, 12, 16, 20, 26, 730733)}
+       {'race_id': '202612120610', 'horse_num': 4, 'win_odds': 23.9, 'popularity': 9, 'updated_at': datetime.datetime(2026, 12, 12, 16, 20, 26, 730733)}
+       {'race_id': '202612120610', 'horse_num': 5, 'win_odds': 4.5, 'popularity': 2, 'updated_at': datetime.datetime(2026, 12, 12, 16, 20, 26, 730733)}
+       {'race_id': '202612120610', 'horse_num': 6, 'win_odds': 25.8, 'popularity': 10, 'updated_at': datetime.datetime(2026, 12, 12, 16, 20, 26, 730733)}
+       {'race_id': '202612120610', 'horse_num': 7, 'win_odds': 13.4, 'popularity': 7, 'updated_at': datetime.datetime(2026, 12, 12, 16, 20, 26, 730733)}
+       {'race_id': '202612120610', 'horse_num': 8, 'win_odds': 12.7, 'popularity': 6, 'updated_at': datetime.datetime(2026, 12, 12, 16, 20, 26, 730733)}
+  table live_trade_logs: cols=['log_id', 'timestamp', 'race_id', 'horse_id', 'expected_value', 'actual_bet', 'actual_pnl', 'status']
+  table live_weights: cols=['race_id', 'horse_num', 'weight', 'weight_diff', 'updated_at']
+    -> 荳ｭ螻ｱ2R/10R/11R 繝ｬ繧ｳ繝ｼ繝・(15莉ｶ):
+       {'race_id': '202612120602', 'horse_num': 1, 'weight': 476, 'weight_diff': 6, 'updated_at': datetime.datetime(2026, 12, 12, 16, 20, 26, 730733)}
+       {'race_id': '202612120602', 'horse_num': 2, 'weight': 472, 'weight_diff': 6, 'updated_at': datetime.datetime(2026, 12, 12, 16, 20, 26, 730733)}
+       {'race_id': '202612120602', 'horse_num': 3, 'weight': 426, 'weight_diff': -2, 'updated_at': datetime.datetime(2026, 12, 12, 16, 20, 26, 730733)}
+       {'race_id': '202612120602', 'horse_num': 4, 'weight': 426, 'weight_diff': -10, 'updated_at': datetime.datetime(2026, 12, 12, 16, 20, 26, 730733)}
+       {'race_id': '202612120602', 'horse_num': 5, 'weight': 514, 'weight_diff': -2, 'updated_at': datetime.datetime(2026, 12, 12, 16, 20, 26, 730733)}
+       {'race_id': '202612120602', 'horse_num': 6, 'weight': 522, 'weight_diff': -2, 'updated_at': datetime.datetime(2026, 12, 12, 16, 20, 26, 730733)}
+       {'race_id': '202612120602', 'horse_num': 7, 'weight': 478, 'weight_diff': 0, 'updated_at': datetime.datetime(2026, 12, 12, 16, 20, 26, 730733)}
+       {'race_id': '202612120602', 'horse_num': 8, 'weight': 480, 'weight_diff': 2, 'updated_at': datetime.datetime(2026, 12, 12, 16, 20, 26, 730733)}
+  table m_features: cols=['race_id', 'horse_id', 'interval_days', 'career_runs', 'runs_in_current_prep', 'is_first_time_condition', 'prev_stress_index', 'prev_pace_burden', 'is_rebound_risk', 'unlucky_loss_score', 'dist_diff', 'is_dist_shorten', 'is_dist_lengthen', 'surface_change', 'class_diff', 'failed_frontrunner_rebound_prob', 'forward_pos_shock_prob', 'tactical_hold_shock_prob', 'crowding_prob', 'c_type_thrive_score', 's_type_suffocation_risk', 's_type_liberation_upside', 'l_type_flow_score', 's_type_front_rebound', 'c_type_shorten_stalk', 'hidden_gem_score', 'c_shortening_synergy', 's_tough_pace_synergy', 'l_open_space_synergy']
+    -> 荳ｭ螻ｱ2R/10R/11R 繝ｬ繧ｳ繝ｼ繝・(15莉ｶ):
+       {'race_id': '202612120610', 'horse_id': '繝上Ζ繝・ヮ繝・ヰ繧ｵ (2022100194)', 'interval_days': 70, 'career_runs': 2, 'runs_in_current_prep': 1, 'is_first_time_condition': None, 'prev_stress_index': 0.4615384638309479, 'prev_pace_burden': None, 'is_rebound_risk': 0, 'unlucky_loss_score': 0.0, 'dist_diff': 0, 'is_dist_shorten': 0, 'is_dist_lengthen': 0, 'surface_change': 0, 'class_diff': 0, 'failed_frontrunner_rebound_prob': None, 'forward_pos_shock_prob': None, 'tactical_hold_shock_prob': None, 'crowding_prob': None, 'c_type_thrive_score': None, 's_type_suffocation_risk': None, 's_type_liberation_upside': None, 'l_type_flow_score': None, 's_type_front_rebound': None, 'c_type_shorten_stalk': None, 'hidden_gem_score': 0.0, 'c_shortening_synergy': 0.0, 's_tough_pace_synergy': 0.0, 'l_open_space_synergy': 0.0}
+       {'race_id': '202612120611', 'horse_id': '繝ｦ繧ｭ繝弱Ο繧､繝､繝ｫ (2021104326)', 'interval_days': 0, 'career_runs': 1, 'runs_in_current_prep': 1, 'is_first_time_condition': None, 'prev_stress_index': 0.0, 'prev_pace_burden': None, 'is_rebound_risk': 0, 'unlucky_loss_score': 0.0, 'dist_diff': 0, 'is_dist_shorten': 0, 'is_dist_lengthen': 0, 'surface_change': 0, 'class_diff': 0, 'failed_frontrunner_rebound_prob': None, 'forward_pos_shock_prob': None, 'tactical_hold_shock_prob': None, 'crowding_prob': None, 'c_type_thrive_score': None, 's_type_suffocation_risk': None, 's_type_liberation_upside': None, 'l_type_flow_score': None, 's_type_front_rebound': None, 'c_type_shorten_stalk': None, 'hidden_gem_score': 0.0, 'c_shortening_synergy': 0.0, 's_tough_pace_synergy': 0.0, 'l_open_space_synergy': 0.0}
+       {'race_id': '202612120602', 'horse_id': '繧ｽ繝ｩ繝九Ρ繝ｩ繧ｨ繝・(2024101481)', 'interval_days': 14, 'career_runs': 3, 'runs_in_current_prep': 2, 'is_first_time_condition': None, 'prev_stress_index': 1.0, 'prev_pace_burden': None, 'is_rebound_risk': 0, 'unlucky_loss_score': 0.0, 'dist_diff': 200, 'is_dist_shorten': 0, 'is_dist_lengthen': 1, 'surface_change': 0, 'class_diff': 0, 'failed_frontrunner_rebound_prob': None, 'forward_pos_shock_prob': None, 'tactical_hold_shock_prob': None, 'crowding_prob': None, 'c_type_thrive_score': None, 's_type_suffocation_risk': None, 's_type_liberation_upside': None, 'l_type_flow_score': None, 's_type_front_rebound': None, 'c_type_shorten_stalk': None, 'hidden_gem_score': 0.0, 'c_shortening_synergy': 0.0, 's_tough_pace_synergy': 0.0, 'l_open_space_synergy': 0.0}
+       {'race_id': '202612120602', 'horse_id': '繧ｿ繧､繧ｻ繧､繧ｦ繧｣繧ｶ繝ｼ繝・(2024105540)', 'interval_days': 0, 'career_runs': 1, 'runs_in_current_prep': 1, 'is_first_time_condition': None, 'prev_stress_index': 0.0, 'prev_pace_burden': None, 'is_rebound_risk': 0, 'unlucky_loss_score': 0.0, 'dist_diff': 0, 'is_dist_shorten': 0, 'is_dist_lengthen': 0, 'surface_change': 0, 'class_diff': 0, 'failed_frontrunner_rebound_prob': None, 'forward_pos_shock_prob': None, 'tactical_hold_shock_prob': None, 'crowding_prob': None, 'c_type_thrive_score': None, 's_type_suffocation_risk': None, 's_type_liberation_upside': None, 'l_type_flow_score': None, 's_type_front_rebound': None, 'c_type_shorten_stalk': None, 'hidden_gem_score': 0.0, 'c_shortening_synergy': 0.0, 's_tough_pace_synergy': 0.0, 'l_open_space_synergy': 0.0}
+       {'race_id': '202612120602', 'horse_id': '繝槭う繝阪Ν繝ｦ繝ｳ繝輔ぉ繝ｳ (2024103584)', 'interval_days': 62, 'career_runs': 3, 'runs_in_current_prep': 1, 'is_first_time_condition': None, 'prev_stress_index': 0.7272727489471436, 'prev_pace_burden': None, 'is_rebound_risk': 0, 'unlucky_loss_score': 0.0, 'dist_diff': -200, 'is_dist_shorten': 1, 'is_dist_lengthen': 0, 'surface_change': 1, 'class_diff': 0, 'failed_frontrunner_rebound_prob': None, 'forward_pos_shock_prob': None, 'tactical_hold_shock_prob': None, 'crowding_prob': None, 'c_type_thrive_score': None, 's_type_suffocation_risk': None, 's_type_liberation_upside': None, 'l_type_flow_score': None, 's_type_front_rebound': None, 'c_type_shorten_stalk': None, 'hidden_gem_score': 0.0, 'c_shortening_synergy': 0.0, 's_tough_pace_synergy': 0.0, 'l_open_space_synergy': 0.0}
+       {'race_id': '202612120602', 'horse_id': '繝ｦ繧､繝弱ぎ繝ｫ繝吶せ (2024102671)', 'interval_days': 20, 'career_runs': 2, 'runs_in_current_prep': 2, 'is_first_time_condition': None, 'prev_stress_index': 1.5714285373687744, 'prev_pace_burden': None, 'is_rebound_risk': 0, 'unlucky_loss_score': 0.0, 'dist_diff': 400, 'is_dist_shorten': 0, 'is_dist_lengthen': 1, 'surface_change': 0, 'class_diff': 0, 'failed_frontrunner_rebound_prob': None, 'forward_pos_shock_prob': None, 'tactical_hold_shock_prob': None, 'crowding_prob': None, 'c_type_thrive_score': None, 's_type_suffocation_risk': None, 's_type_liberation_upside': None, 'l_type_flow_score': None, 's_type_front_rebound': None, 'c_type_shorten_stalk': None, 'hidden_gem_score': 0.0, 'c_shortening_synergy': 0.0, 's_tough_pace_synergy': 0.0, 'l_open_space_synergy': 0.0}
+       {'race_id': '202612120611', 'horse_id': '繝帙え繧ｪ繧ｦ繝繧ｵ繧ｷ (2020103947)', 'interval_days': 0, 'career_runs': 1, 'runs_in_current_prep': 1, 'is_first_time_condition': None, 'prev_stress_index': 0.0, 'prev_pace_burden': None, 'is_rebound_risk': 0, 'unlucky_loss_score': 0.0, 'dist_diff': 0, 'is_dist_shorten': 0, 'is_dist_lengthen': 0, 'surface_change': 0, 'class_diff': 0, 'failed_frontrunner_rebound_prob': None, 'forward_pos_shock_prob': None, 'tactical_hold_shock_prob': None, 'crowding_prob': None, 'c_type_thrive_score': None, 's_type_suffocation_risk': None, 's_type_liberation_upside': None, 'l_type_flow_score': None, 's_type_front_rebound': None, 'c_type_shorten_stalk': None, 'hidden_gem_score': 0.0, 'c_shortening_synergy': 0.0, 's_tough_pace_synergy': 0.0, 'l_open_space_synergy': 0.0}
+       {'race_id': '202612120610', 'horse_id': '繧｢繧ｷ繝｣繧ｫ繝医・ (2022107163)', 'interval_days': 90, 'career_runs': 2, 'runs_in_current_prep': 1, 'is_first_time_condition': None, 'prev_stress_index': 0.3333333432674408, 'prev_pace_burden': None, 'is_rebound_risk': 0, 'unlucky_loss_score': 0.0, 'dist_diff': 0, 'is_dist_shorten': 0, 'is_dist_lengthen': 0, 'surface_change': 0, 'class_diff': 0, 'failed_frontrunner_rebound_prob': None, 'forward_pos_shock_prob': None, 'tactical_hold_shock_prob': None, 'crowding_prob': None, 'c_type_thrive_score': None, 's_type_suffocation_risk': None, 's_type_liberation_upside': None, 'l_type_flow_score': None, 's_type_front_rebound': None, 'c_type_shorten_stalk': None, 'hidden_gem_score': 0.0, 'c_shortening_synergy': 0.0, 's_tough_pace_synergy': 0.0, 'l_open_space_synergy': 0.0}
+  table m_personality_scores: cols=['horse_id', 'score_c', 'score_s', 'score_l', 'score_m', 'updated_at']
+    -> 2026-12-12 繝ｬ繧ｳ繝ｼ繝・(10莉ｶ):
+       {'horse_id': '繧｢繧､繧｢繝繧｢繝偵・繝ｭ繝ｼ (2023102209)', 'score_c': 0.47999998927116394, 'score_s': 0.2879999876022339, 'score_l': 0.37599998712539673, 'score_m': 0.3840000033378601, 'updated_at': datetime.datetime(2026, 12, 12, 8, 35, 9, 422545)}
+       {'horse_id': '繧｢繧､繧｢繝繧､繧ｬ繧､繝九Δ (2024105321)', 'score_c': 0.19200000166893005, 'score_s': 0.3253333270549774, 'score_l': 0.34333333373069763, 'score_m': 0.5786666870117188, 'updated_at': datetime.datetime(2026, 12, 12, 8, 35, 9, 422545)}
+       {'horse_id': '繧｢繧､繧｢繝繧､繝√ヰ繝ｳ (2022103183)', 'score_c': 0.29600000381469727, 'score_s': 0.3199999928474426, 'score_l': 0.5040000081062317, 'score_m': 0.37599998712539673, 'updated_at': datetime.datetime(2026, 12, 12, 8, 35, 9, 422545)}
+       {'horse_id': '繧｢繧､繧｢繝繧ｳ繝ｭ繝ｳ繝悶せ (2023103601)', 'score_c': 0.5040000081062317, 'score_s': 0.4560000002384186, 'score_l': 0.2879999876022339, 'score_m': 0.3199999928474426, 'updated_at': datetime.datetime(2026, 12, 12, 8, 35, 9, 422545)}
+       {'horse_id': '繧｢繧､繧｢繝繧ｹ繧ｰ繝ｬ繝｢繝・(2024101772)', 'score_c': 0.48133334517478943, 'score_s': 0.4873333275318146, 'score_l': 0.3373333215713501, 'score_m': 0.4933333396911621, 'updated_at': datetime.datetime(2026, 12, 12, 8, 35, 9, 422545)}
+  table next_race_targets: cols=['date', 'course', 'race_num', 'horse_id', 'finish_pos', 'popularity', 'corner_flow', 'last_3f', 'weight_diff', 'reason', 'ev_score']
+  table paper_trade_logs: cols=['log_id', 'timestamp', 'race_id', 'horse_id', 'expected_value', 'virtual_bet', 'virtual_pnl']
+  table predictions: cols=['race_id', 'race_label', 'race_date', 'post_time', 'course', 'race_num', 'hnum', 'horse_id', 'live_odds', 'cur_weight', 'cur_wdiff', 'best_roi', 'prob', 'ev', 'judge', 'reason', 'base_ability', 'm_plus', 'm_minus', 'm_score', 'eval_rank', 'role_tag', 'is_dominant_fav']
+    -> 荳ｭ螻ｱ2R/10R/11R 繝ｬ繧ｳ繝ｼ繝・(15莉ｶ):
+       {'race_id': '202612120602', 'race_label': '12/12(蝨・ 荳ｭ螻ｱ2R 繝1800m', 'race_date': '2026-12-12', 'post_time': '10:25', 'course': 'Nakayama', 'race_num': 2, 'hnum': 6, 'horse_id': '繝ｩ繧ｦ繝ｳ繝峨い繝舌え繝・(2024104704)', 'live_odds': 12.2, 'cur_weight': 480.0, 'cur_wdiff': 0, 'best_roi': 112.0, 'prob': 0.0728, 'ev': 0.89, 'judge': '櫨 GO (雋ｷ縺・', 'reason': '蜈郁｡碁ｦｬ縺ｮ霍晞屬蟒ｶ髟ｷ(+200m)[ROI:112%]', 'base_ability': 44.5, 'm_plus': 10.0, 'm_minus': 0.0, 'm_score': 54.5, 'eval_rank': 1, 'role_tag': 'VALUE_AXIS', 'is_dominant_fav': 0}
+       {'race_id': '202612120602', 'race_label': '12/12(蝨・ 荳ｭ螻ｱ2R 繝1800m', 'race_date': '2026-12-12', 'post_time': '10:25', 'course': 'Nakayama', 'race_num': 2, 'hnum': 15, 'horse_id': '繝輔ぃ繧ｦ繝翫・繝・(2024105993)', 'live_odds': 4.1, 'cur_weight': 480.0, 'cur_wdiff': 0, 'best_roi': 0.0, 'prob': 0.08, 'ev': 0.33, 'judge': '竢ｸ 隕矩√ｊ', 'reason': '蝓ｺ遉手・蜉・51', 'base_ability': 51.0, 'm_plus': 0.0, 'm_minus': 0.0, 'm_score': 51.0, 'eval_rank': 2, 'role_tag': 'TRUST_AXIS', 'is_dominant_fav': 0}
+       {'race_id': '202612120602', 'race_label': '12/12(蝨・ 荳ｭ螻ｱ2R 繝1800m', 'race_date': '2026-12-12', 'post_time': '10:25', 'course': 'Nakayama', 'race_num': 2, 'hnum': 1, 'horse_id': '繧ｿ繧､繧ｻ繧､繧ｦ繧｣繧ｶ繝ｼ繝・(2024105540)', 'live_odds': 17.4, 'cur_weight': 480.0, 'cur_wdiff': 0, 'best_roi': 0.0, 'prob': 0.075, 'ev': 1.3, 'judge': '竢ｸ 隕矩√ｊ', 'reason': '蝓ｺ遉手・蜉・50', 'base_ability': 50.0, 'm_plus': 0.0, 'm_minus': 0.0, 'm_score': 50.0, 'eval_rank': 3, 'role_tag': 'HIMO', 'is_dominant_fav': 0}
+       {'race_id': '202612120602', 'race_label': '12/12(蝨・ 荳ｭ螻ｱ2R 繝1800m', 'race_date': '2026-12-12', 'post_time': '10:25', 'course': 'Nakayama', 'race_num': 2, 'hnum': 4, 'horse_id': '繝阪・繧ｸ繝･繧ｨ繝医Ρ繝ｼ繝ｫ (2024104262)', 'live_odds': 8.0, 'cur_weight': 480.0, 'cur_wdiff': 0, 'best_roi': 0.0, 'prob': 0.075, 'ev': 0.6, 'judge': '竢ｸ 隕矩√ｊ', 'reason': '蝓ｺ遉手・蜉・50', 'base_ability': 50.0, 'm_plus': 0.0, 'm_minus': 0.0, 'm_score': 50.0, 'eval_rank': 3, 'role_tag': 'HIMO', 'is_dominant_fav': 0}
+       {'race_id': '202612120602', 'race_label': '12/12(蝨・ 荳ｭ螻ｱ2R 繝1800m', 'race_date': '2026-12-12', 'post_time': '10:25', 'course': 'Nakayama', 'race_num': 2, 'hnum': 8, 'horse_id': '繝槭う繝阪Ν繝ｦ繝ｳ繝輔ぉ繝ｳ (2024103584)', 'live_odds': 11.7, 'cur_weight': 480.0, 'cur_wdiff': 0, 'best_roi': 114.0, 'prob': 0.0741, 'ev': 0.87, 'judge': '竢ｸ 隕矩√ｊ', 'reason': '霍晞屬遏ｭ邵ｮ繝ｭ繝ｼ繝・-200m)[ROI:114%]', 'base_ability': 40.0, 'm_plus': 10.0, 'm_minus': 0.0, 'm_score': 50.0, 'eval_rank': 3, 'role_tag': 'VALUE_AXIS', 'is_dominant_fav': 0}
+       {'race_id': '202612120602', 'race_label': '12/12(蝨・ 荳ｭ螻ｱ2R 繝1800m', 'race_date': '2026-12-12', 'post_time': '10:25', 'course': 'Nakayama', 'race_num': 2, 'hnum': 13, 'horse_id': '繧ｼ繝弱せ繝輔ぅ繧｢ (2024105951)', 'live_odds': 4.2, 'cur_weight': 480.0, 'cur_wdiff': 0, 'best_roi': 114.0, 'prob': 0.0741, 'ev': 0.31, 'judge': '竢ｸ 隕矩√ｊ', 'reason': '霍晞屬遏ｭ邵ｮ繝ｭ繝ｼ繝・-200m)[ROI:114%]', 'base_ability': 40.0, 'm_plus': 10.0, 'm_minus': 0.0, 'm_score': 50.0, 'eval_rank': 3, 'role_tag': 'TRUST_AXIS', 'is_dominant_fav': 0}
+       {'race_id': '202612120602', 'race_label': '12/12(蝨・ 荳ｭ螻ｱ2R 繝1800m', 'race_date': '2026-12-12', 'post_time': '10:25', 'course': 'Nakayama', 'race_num': 2, 'hnum': 14, 'horse_id': '繧ｲ繝ｼ繝繝√ぉ繝ｳ繧ｸ繝｣繝ｼ (2024105634)', 'live_odds': 165.6, 'cur_weight': 480.0, 'cur_wdiff': 0, 'best_roi': 0.0, 'prob': 0.075, 'ev': 3.75, 'judge': '竢ｸ 隕矩√ｊ', 'reason': '蝓ｺ遉手・蜉・50', 'base_ability': 50.0, 'm_plus': 0.0, 'm_minus': 0.0, 'm_score': 50.0, 'eval_rank': 3, 'role_tag': 'NONE', 'is_dominant_fav': 0}
+       {'race_id': '202612120602', 'race_label': '12/12(蝨・ 荳ｭ螻ｱ2R 繝1800m', 'race_date': '2026-12-12', 'post_time': '10:25', 'course': 'Nakayama', 'race_num': 2, 'hnum': 16, 'horse_id': '繧ｽ繝ｩ繝九Ρ繝ｩ繧ｨ繝・(2024101481)', 'live_odds': 5.9, 'cur_weight': 480.0, 'cur_wdiff': 0, 'best_roi': 0.0, 'prob': 0.075, 'ev': 0.44, 'judge': '竢ｸ 隕矩√ｊ', 'reason': '蝓ｺ遉手・蜉・50', 'base_ability': 50.0, 'm_plus': 0.0, 'm_minus': 0.0, 'm_score': 50.0, 'eval_rank': 3, 'role_tag': 'TRUST_AXIS', 'is_dominant_fav': 0}
+  table race_entries: cols=['race_id', 'horse_id', 'bracket_num', 'horse_num', 'jockey_id', 'weight']
+    -> 荳ｭ螻ｱ2R/10R/11R 繝ｬ繧ｳ繝ｼ繝・(15莉ｶ):
+       {'race_id': '202612120602', 'horse_id': '繝・ぅ繝ｫ繝・(2024100917)', 'bracket_num': 6, 'horse_num': 11, 'jockey_id': None, 'weight': 432.0}
+       {'race_id': '202612120602', 'horse_id': '繧ｽ繝ｩ繝九Ρ繝ｩ繧ｨ繝・(2024101481)', 'bracket_num': 8, 'horse_num': 16, 'jockey_id': None, 'weight': 474.0}
+       {'race_id': '202612120602', 'horse_id': '繝ｦ繧､繝弱ぎ繝ｫ繝吶せ (2024102671)', 'bracket_num': 5, 'horse_num': 9, 'jockey_id': None, 'weight': 446.0}
+       {'race_id': '202612120602', 'horse_id': '繝槭う繝阪Ν繝ｦ繝ｳ繝輔ぉ繝ｳ (2024103584)', 'bracket_num': 4, 'horse_num': 8, 'jockey_id': None, 'weight': 480.0}
+       {'race_id': '202612120602', 'horse_id': '繧ｲ繝ｼ繝繧｢繝薙Μ繝・ぅ繝ｼ (2024103817)', 'bracket_num': 4, 'horse_num': 7, 'jockey_id': None, 'weight': 478.0}
+       {'race_id': '202612120602', 'horse_id': '繧ｹ繧ｭ繧ｨ繝ｳ繝・ぅ繧｢ (2024103844)', 'bracket_num': 1, 'horse_num': 2, 'jockey_id': None, 'weight': 472.0}
+       {'race_id': '202612120602', 'horse_id': '繝九す繝弱う繝・そ繝ｳ (2024103854)', 'bracket_num': 3, 'horse_num': 5, 'jockey_id': None, 'weight': 514.0}
+       {'race_id': '202612120602', 'horse_id': '繧ｯ繝ｭ繝槭Γ (2024104165)', 'bracket_num': 2, 'horse_num': 3, 'jockey_id': None, 'weight': 426.0}
+  table race_lap_details: cols=['race_id', 'race_name', 'grade', 'jyoken', 'is_2win_plus', 'baba', 'laps_json', 'front_3f', 'front_5f', 'back_5f', 'back_3f']
+  table race_payouts: cols=['race_id', 'win_pay', 'place_pay', 'quinella_pay', 'exacta_pay', 'trio_pay', 'trifecta_pay']
+  table race_results: cols=['race_id', 'horse_id', 'finish_pos', 'finish_time', 'odds', 'popularity', 'time_diff', 'corner4_pos', 'last_3f', 'corner1_pos', 'weight_diff', 'corner3_pos']
+  table races: cols=['race_id', 'date', 'course', 'distance', 'surface', 'race_class', 'pace_index', 'pack_dispersion_score', 'post_time']
+    -> 荳ｭ螻ｱ2R/10R/11R 繝ｬ繧ｳ繝ｼ繝・(3莉ｶ):
+       {'race_id': '202612120602', 'date': datetime.date(2026, 12, 12), 'course': 'Nakayama', 'distance': 1800, 'surface': 'Dirt', 'race_class': 'Nakayama 2R', 'pace_index': None, 'pack_dispersion_score': None, 'post_time': '10:25'}
+       {'race_id': '202612120610', 'date': datetime.date(2026, 12, 12), 'course': 'Nakayama', 'distance': 1200, 'surface': 'Dirt', 'race_class': '繧｢繧ｯ繧｢繝ｩ繧､繝ｳ繧ｹ繝・・繧ｯ繧ｹ', 'pace_index': None, 'pack_dispersion_score': None, 'post_time': '14:50'}
+       {'race_id': '202612120611', 'date': datetime.date(2026, 12, 12), 'course': 'Nakayama', 'distance': 1800, 'surface': 'Turf', 'race_class': '蟶ｸ邱上せ繝・・繧ｯ繧ｹ', 'pace_index': None, 'pack_dispersion_score': None, 'post_time': '15:30'}
+  table rt_race_results: cols=['race_id', 'horse_num', 'finish_rank', 'win_payout', 'place_payout']
+    -> 荳ｭ螻ｱ2R/10R/11R 繝ｬ繧ｳ繝ｼ繝・(15莉ｶ):
+       {'race_id': '202612120602', 'horse_num': 8, 'finish_rank': 5, 'win_payout': 0, 'place_payout': 0}
+       {'race_id': '202612120602', 'horse_num': 10, 'finish_rank': 3, 'win_payout': 0, 'place_payout': 550}
+       {'race_id': '202612120602', 'horse_num': 13, 'finish_rank': 1, 'win_payout': 510, 'place_payout': 190}
+       {'race_id': '202612120602', 'horse_num': 15, 'finish_rank': 2, 'win_payout': 0, 'place_payout': 160}
+       {'race_id': '202612120602', 'horse_num': 16, 'finish_rank': 4, 'win_payout': 0, 'place_payout': 0}
+       {'race_id': '202612120602', 'horse_num': 1, 'finish_rank': 9, 'win_payout': 0, 'place_payout': 0}
+       {'race_id': '202612120602', 'horse_num': 2, 'finish_rank': 6, 'win_payout': 0, 'place_payout': 0}
+       {'race_id': '202612120602', 'horse_num': 3, 'finish_rank': 13, 'win_payout': 0, 'place_payout': 0}
+  table temp_m_features: cols=['race_id', 'horse_id', 'interval_days', 'career_runs', 'runs_in_current_prep', 'is_first_time_condition', 'prev_stress_index', 'is_rebound_risk', 'unlucky_loss_score', 'dist_diff', 'is_dist_shorten', 'is_dist_lengthen', 'surface_change', 'class_diff']
+    -> 荳ｭ螻ｱ2R/10R/11R 繝ｬ繧ｳ繝ｼ繝・(15莉ｶ):
+       {'race_id': '202612120610', 'horse_id': '繝上Ζ繝・ヮ繝・ヰ繧ｵ (2022100194)', 'interval_days': 70, 'career_runs': 2, 'runs_in_current_prep': 1, 'is_first_time_condition': 0, 'prev_stress_index': 0.4615384638309479, 'is_rebound_risk': 0, 'unlucky_loss_score': Decimal('0.0'), 'dist_diff': 0, 'is_dist_shorten': 0, 'is_dist_lengthen': 0, 'surface_change': 0, 'class_diff': 0}
+       {'race_id': '202612120611', 'horse_id': '繝ｦ繧ｭ繝弱Ο繧､繝､繝ｫ (2021104326)', 'interval_days': 0, 'career_runs': 1, 'runs_in_current_prep': 1, 'is_first_time_condition': 0, 'prev_stress_index': 0.0, 'is_rebound_risk': 0, 'unlucky_loss_score': Decimal('0.0'), 'dist_diff': 0, 'is_dist_shorten': 0, 'is_dist_lengthen': 0, 'surface_change': 0, 'class_diff': 0}
+       {'race_id': '202612120602', 'horse_id': '繧ｽ繝ｩ繝九Ρ繝ｩ繧ｨ繝・(2024101481)', 'interval_days': 14, 'career_runs': 3, 'runs_in_current_prep': 2, 'is_first_time_condition': 0, 'prev_stress_index': 1.0, 'is_rebound_risk': 0, 'unlucky_loss_score': Decimal('0.0'), 'dist_diff': 200, 'is_dist_shorten': 0, 'is_dist_lengthen': 1, 'surface_change': 0, 'class_diff': 0}
+       {'race_id': '202612120602', 'horse_id': '繧ｿ繧､繧ｻ繧､繧ｦ繧｣繧ｶ繝ｼ繝・(2024105540)', 'interval_days': 0, 'career_runs': 1, 'runs_in_current_prep': 1, 'is_first_time_condition': 0, 'prev_stress_index': 0.0, 'is_rebound_risk': 0, 'unlucky_loss_score': Decimal('0.0'), 'dist_diff': 0, 'is_dist_shorten': 0, 'is_dist_lengthen': 0, 'surface_change': 0, 'class_diff': 0}
+       {'race_id': '202612120602', 'horse_id': '繝槭う繝阪Ν繝ｦ繝ｳ繝輔ぉ繝ｳ (2024103584)', 'interval_days': 62, 'career_runs': 3, 'runs_in_current_prep': 1, 'is_first_time_condition': 0, 'prev_stress_index': 0.7272727489471436, 'is_rebound_risk': 0, 'unlucky_loss_score': Decimal('0.0'), 'dist_diff': -200, 'is_dist_shorten': 1, 'is_dist_lengthen': 0, 'surface_change': 1, 'class_diff': 0}
+       {'race_id': '202612120602', 'horse_id': '繝ｦ繧､繝弱ぎ繝ｫ繝吶せ (2024102671)', 'interval_days': 20, 'career_runs': 2, 'runs_in_current_prep': 2, 'is_first_time_condition': 0, 'prev_stress_index': 1.5714285373687744, 'is_rebound_risk': 0, 'unlucky_loss_score': Decimal('0.0'), 'dist_diff': 400, 'is_dist_shorten': 0, 'is_dist_lengthen': 1, 'surface_change': 0, 'class_diff': 0}
+       {'race_id': '202612120611', 'horse_id': '繝帙え繧ｪ繧ｦ繝繧ｵ繧ｷ (2020103947)', 'interval_days': 0, 'career_runs': 1, 'runs_in_current_prep': 1, 'is_first_time_condition': 0, 'prev_stress_index': 0.0, 'is_rebound_risk': 0, 'unlucky_loss_score': Decimal('0.0'), 'dist_diff': 0, 'is_dist_shorten': 0, 'is_dist_lengthen': 0, 'surface_change': 0, 'class_diff': 0}
+       {'race_id': '202612120610', 'horse_id': '繧｢繧ｷ繝｣繧ｫ繝医・ (2022107163)', 'interval_days': 90, 'career_runs': 2, 'runs_in_current_prep': 1, 'is_first_time_condition': 0, 'prev_stress_index': 0.3333333432674408, 'is_rebound_risk': 0, 'unlucky_loss_score': Decimal('0.0'), 'dist_diff': 0, 'is_dist_shorten': 0, 'is_dist_lengthen': 0, 'surface_change': 0, 'class_diff': 0}

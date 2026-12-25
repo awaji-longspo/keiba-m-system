@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2016〜2026",
-  "updated_at": "2026-12-24 18:32",
+  "updated_at": "2026-12-25 19:35",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑤ 枠順 × 脚質 × 4角位置取り: 逃 × 1番手（単回0.0% / 6-3-1-2）",
@@ -3379,18 +3379,36 @@
       "hidden_rows": [
         {
           "label": "480-499kg",
-          "record": "0-1-0-0",
-          "n": 1,
+          "record": "0-1-0-1",
+          "n": 2,
           "win": 0,
           "top3": 1,
-          "top3_rate": 100.0,
+          "top3_rate": 50.0,
           "win_roi": 0.0,
-          "place_roi": 110.0,
+          "place_roi": 55.0,
           "examples": [
-            "メモリアカフェ(2人2着)"
+            "メモリアカフェ(2人2着)",
+            "スカンジナビア(8人8着)"
           ],
           "examples_danger": [
+            "スカンジナビア(8人8着)",
             "メモリアカフェ(2人2着)"
+          ]
+        },
+        {
+          "label": "500-519kg",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ヘニータイフーン(8人12着)"
+          ],
+          "examples_danger": [
+            "ヘニータイフーン(8人12着)"
           ]
         }
       ]

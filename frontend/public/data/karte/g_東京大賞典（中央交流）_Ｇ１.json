@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2016〜2025",
-  "updated_at": "2026-12-24 18:29",
+  "updated_at": "2026-12-25 19:32",
   "briefing": {
     "check_points": [
       "【勝ち馬】① カテゴリー＆ストレス（前走格 × 前走着順）: G1 × 1-3着（単回0.0% / 4-5-2-6）",
@@ -3522,7 +3522,42 @@
       "point": "〜399kgから520kg〜まで8区分での好走傾向・回収率を確認。（展開で前走馬体重を表示）",
       "status": "ok",
       "rows": [],
-      "hidden_rows": []
+      "hidden_rows": [
+        {
+          "label": "480-499kg",
+          "record": "0-0-1-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "アウトレンジ(4人3着)"
+          ],
+          "examples_danger": [
+            "アウトレンジ(4人3着)"
+          ]
+        },
+        {
+          "label": "500-519kg",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ナルカミ(2人6着)",
+            "バハルダール(14人14着)"
+          ],
+          "examples_danger": [
+            "ナルカミ(2人6着)",
+            "バハルダール(14人14着)"
+          ]
+        }
+      ]
     },
     "pedigree_sire": {
       "title": "血統：父 (sire)",

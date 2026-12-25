@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 7,
   "years": "2020〜2026",
-  "updated_at": "2026-12-24 18:27",
+  "updated_at": "2026-12-25 19:30",
   "briefing": {
     "check_points": [
       "【勝ち馬】④ 経験リンク（個別重賞）: 東京スポーツ杯２歳ステークス(G3) 連対経験（単回596.7% / 1-0-1-1）",
@@ -3447,7 +3447,92 @@
       "point": "〜399kgから520kg〜まで8区分での好走傾向・回収率を確認。（展開で前走馬体重を表示）",
       "status": "ok",
       "rows": [],
-      "hidden_rows": []
+      "hidden_rows": [
+        {
+          "label": "440-459kg",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 630.0,
+          "place_roi": 140.0,
+          "examples": [
+            "バステール(3人1着)"
+          ],
+          "examples_danger": [
+            "バステール(3人1着)"
+          ]
+        },
+        {
+          "label": "480-499kg",
+          "record": "0-0-1-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 135.0,
+          "examples": [
+            "アロヒアリイ(5人3着)",
+            "ジュタ(4人10着)"
+          ],
+          "examples_danger": [
+            "ジュタ(4人10着)",
+            "アロヒアリイ(5人3着)"
+          ]
+        },
+        {
+          "label": "500-519kg",
+          "record": "0-1-0-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "ライヒスアドラー(2人2着)"
+          ],
+          "examples_danger": [
+            "ライヒスアドラー(2人2着)"
+          ]
+        },
+        {
+          "label": "400-419kg",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "マイネルゼウス(14人7着)"
+          ],
+          "examples_danger": [
+            "マイネルゼウス(14人7着)"
+          ]
+        },
+        {
+          "label": "460-479kg",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ベストシーン(12人9着)",
+            "メイショウソラリス(8人10着)"
+          ],
+          "examples_danger": [
+            "メイショウソラリス(8人10着)",
+            "ベストシーン(12人9着)"
+          ]
+        }
+      ]
     },
     "pedigree_sire": {
       "title": "血統：父 (sire)",

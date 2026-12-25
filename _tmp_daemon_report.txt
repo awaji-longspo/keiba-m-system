@@ -1,0 +1,392 @@
+=== backend/race_day_daemon.py (全466行) ===
+   8: import duckdb
+  10: from import_real_jv import import_rt_data
+  11: from run_phase4 import run_prediction
+  12: from paper_trader import ensure_ledger_table, evaluate_pick, place_race_bets, settle_pending_bets, _eval_weight_vector
+  15: cfg_file = base_dir / "config_notify.json"
+  19: def _format_discord_payload(text: str) -> str:
+  20:     import re as _re, duckdb as _ddb
+  21:     from paper_trader import db_path as _dbp
+  28:             rows = con.execute("SELECT horse_num, popularity, win_odds FROM live_odds WHERE race_id LIKE '20261205%' OR race_id LIKE '20261206%'").fetchall()
+  31:             def _fix_zero_pop(m):
+  33:                 est_pop = 1 if od < 3.0 else (2 if od < 5.0 else (3 if od < 8.0 else (4 if od < 12.0 else (5 if od < 18.0 else (6 if od < 28.0 else 8)))))
+  36:         except Exception:
+  40:     item_idxs = [i for i, ln in enumerate(lines) if ln.strip().startswith(("・", "-", "🔥", "💰", "⏸", "1.", "2.", "3.", "4.", "5.")) and ("番" in ln or "倍" in ln)]
+  51: def send_discord(content: str):
+  52:     content = _format_discord_payload(content)
+  54:         print("[エラー] config_notify.json が見つかりません")
+  56:     url = json.loads(cfg_file.read_text(encoding="utf-8-sig")).get("discord_webhook_url", "").strip()
+  58:         print("[エラー] Webhook URLが未設定です")
+  64:         if len(cur) + len(line) + 1 > 1850:
+  77:             headers={"Content-Type": "application/json", "User-Agent": "Mozilla/5.0"},
+  80:         with urllib.request.urlopen(req, timeout=15) as resp:
+  81:             print(f"[Discord送信成功 ({idx+1}/{len(chunks)})] status={resp.status}")
+  82:         time.sleep(0.5)
+  85: def refresh_odds_only(target_date_str: str, label: str = ""):
+  87:         import duckdb as _ddb, run_phase4 as _rp4
+  88:         from paper_trader import db_path as _dbp
+  96:             _rp4.run_prediction(target_date=target_date_str, stage="eve")
+  97:     except Exception as _e:
+ 104:         _sp.run([_sys.executable, "-X", "utf8", "-c", f"import sys; sys.path.insert(0,'backend'); sys.path.insert(0,'backend/src'); import race_day_daemon as d; d.import_rt_data('{ymd}')"], timeout=20)
+ 105:     except Exception as _rt_err:
+ 106:         print(f"[警告] import_rt_data タイムアウト/スキップ ({ymd}): {_rt_err}")
+ 107:     run_prediction(target_date=target_date_str, stage="eve")
+ 120: def _collect_recs(race_id: str, rows: list):
+ 121:     """出馬表API・GitHub Pagesと100%同一の共通5段階評価エンジン（◎1頭・〇1頭・▲2頭・△4頭）で推奨馬を抽出"""
+ 122:     import duckdb as _ddb
+ 123:     from paper_trader import assign_five_tier_marks, db_path as _dbp
+ 140:     except Exception:
+ 161: def run_eve_2300(target_date_str: str):
+ 162:     import duckdb as _ddb
+ 163:     from paper_trader import db_path as _dbp
+ 219:     send_discord("\n".join(lines_out))
+ 221: def run_race_checkpoint(race_id: str, target_date_str: str, stage: str):
+ 223:     import_rt_data(ymd)
+ 224:     df = run_prediction(target_race_id=race_id, stage=stage)
+ 233:         f"⏳ **【発走30分前 注目馬速報】{rlbl}**（Mの法則5段階序列）"
+ 234:         if stage == "30m"
+ 235:         else f"🚨 **【発走5分前 最終確定判定】{rlbl}**（当日馬体重・直前オッズ反映）"
+ 238:     if stage != "30m":
+ 241:         except Exception as _pb_err:
+ 251:         bt_m = f" 💰自動投票【複勝 {it.get('_bet_stake', 0):,}円】" if (stage != "30m" and it.get("_is_auto_bet")) else ""
+ 255:             f"  {od_s} / {wt_s}EV:**{float(it.get('ev') or 0):.2f}** / 基礎:**{float(it.get('base_ability') or 50):.0f}** / 総合M:**{float(it.get('m_score') or 50):.1f}**\n"
+ 260:     send_discord("\n".join(lines))
+ 263: def has_races_on(date_str: str) -> bool:
+ 269: def daemon_loop():
+ 271:     print("スケジュール: 前日20:00〜30分間隔オッズ更新 / 前日23:00厳選予想 / 当日09:00〜5分間隔オッズ更新 / 30分前・5分前判定")
+ 280:         # 【定期更新A】前日20:00〜23:59 の間、30分間隔（毎時00分・30分）で翌日分オッズ＆EVを更新
+ 281:         if now.hour >= 20 and now.minute in (0, 30):
+ 286:                     refresh_odds_only(tomorrow_str, "前日30分定期")
+ 287:                 except Exception as e:
+ 288:                     print(f"[警告] 前日30分定期オッズ更新エラー: {e}")
+ 290:         # 【定期更新B】当日09:00〜16:35 の間、5分間隔（00, 05, 10, ..., 55分）で当日分オッズ＆EVを更新
+ 291:         if (9 <= now.hour <= 15 or (now.hour == 16 and now.minute <= 35)) and (now.minute % 5 == 0):
+ 296:                     refresh_odds_only(today_str, "当日5分定期")
+ 297:                 except Exception as e:
+ 298:                     print(f"[警告] 当日5分定期オッズ更新エラー: {e}")
+ 302:         if now.hour == 23 and now.minute < 45 and eve_key not in notified:
+ 306:                     run_eve_2300(tomorrow_str)
+ 307:                 except Exception as e:
+ 310:         # ③④ 当日開催レースの30分前・5分前チェック ＋ 発走15分後の自動精算
+ 312:             con = duckdb.connect(str(base_dir / "data" / "keiba.duckdb"), read_only=True)
+ 322:         except Exception:
+ 332:                 k30 = f"30m_{race_id}"
+ 333:                 if 25.0 <= diff_min <= 32.0 and k30 not in notified:
+ 334:                     notified.add(k30)
+ 335:                     run_race_checkpoint(race_id, today_str, "30m")
+ 338:                 if 2.0 <= diff_min <= 8.5 and k3 not in notified:
+ 342:                 # 発走後 12〜25分経過したら確定成績(0B12)から自動精算
+ 344:                 if -25.0 <= diff_min <= -12.0 and k_settle not in notified:
+ 347:             except Exception as e:
+ 354:                     send_discord("📊 **【テスト運用 自動精算速報】**\n" + "\n".join(msgs))
+ 356:             except Exception as e:
+ 359:         time.sleep(15)
+ 367:         run_eve_2300(t_dt)
+ 386: # === NIGHT_PATCH_V1_10: Discord改善(⑤⑥⑦⑧) & 5分間隔同期(⑩) & 自動復帰 ===
+ 389: def _clean_horse_name(raw_name: str) -> str:
+ 392: def _enrich_recs_for_discord(race_id: str, recs: list) -> list:
+ 396:         import duckdb as _ddb
+ 397:         from paper_trader import db_path as _dbp, select_race_bets as _srb, calc_kelly_stake as _cks
+ 464:     except Exception as _ex:
+ 465:         print(f"[_enrich_recs_for_discord warn] {_ex}")
+=== backend/polling_worker.py (全84行) ===
+   1: import sys
+   2: import time
+   3: import random
+   4: import duckdb
+   5: from datetime import datetime
+   6: from pathlib import Path
+   7: 
+   8: base_dir = Path(__file__).resolve().parent
+   9: sys.path.insert(0, str(base_dir / "src"))
+  10: 
+  11: from core.executor import ExecutionEngine, Mode
+  12: from models.model import KeibaMLawModel
+  13: from models.kelly import StakingManager
+  14: from features.weight_context_evaluator import WeightContextEvaluator
+  15: from features.pace_formation import PaceFormationSimulator
+  16: 
+  17: def get_db_connection(path: str, read_only: bool = False, retries: int = 10, delay: float = 0.5):
+  18:     for i in range(retries):
+  19:         try:
+  20:             return duckdb.connect(path, read_only=read_only)
+  21:         except duckdb.IOException as e:
+  22:             if i < retries - 1:
+  23:                 time.sleep(delay)
+  24:             else:
+  25:                 raise e
+  26: 
+  27: def run_polling():
+  28:     db_path = str(base_dir / "data" / "keiba.duckdb")
+  29:     engine = ExecutionEngine(db_path)
+  30:     engine.set_mode(Mode.PAPER_TRADE) # 強制的に PAPER_TRADE モード
+  31:     
+  32:     # モデルの再学習 (最新DBを使用)
+  33:     model = KeibaMLawModel(db_path)
+  34:     try:
+  35:         model.train()
+  36:     except Exception as e:
+  37:         print(f"Skipping model training due to insufficient historical data: {e}")
+  38:         
+  39:     staking = StakingManager(initial_bankroll=100000)
+  40:     weight_eval = WeightContextEvaluator(db_path)
+  41:     pace_sim = PaceFormationSimulator(db_path)
+  42:     
+  43:     print("🚀 [PAPER_TRADE] Real-time polling worker started. Monitoring 0B11/0B41 data...")
+  44:     
+  45:     while True:
+  46:         try:
+  47:             conn = get_db_connection(db_path)
+  48:             today = datetime.now().strftime("%Y-%m-%d")
+  49:             races = conn.execute("SELECT race_id FROM races WHERE date = ? AND race_id NOT LIKE 'HIST_%'", (today,)).fetchall()
+  50:             
+  51:             for (race_id,) in races:
+  52:                 # 1. Simulate JV-Link JVRTOpen 0B41 (単複オッズ速報ポーリング)
+  53:                 entries = conn.execute("SELECT horse_id FROM race_entries WHERE race_id = ?", (race_id,)).fetchall()
+  54:                 for (hid,) in entries:
+  55:                     simulated_odds = round(random.uniform(2.5, 40.0), 1)
+  56:                     conn.execute("INSERT OR REPLACE INTO race_results (race_id, horse_id, odds) VALUES (?, ?, ?)", (race_id, hid, simulated_odds))
+  57:             conn.close()
+  58: 
+  59:             for (race_id,) in races:
+  60:                 # 2. Phase 3 & 4 Pipeline Execution
+  61:                 pace_sim.simulate(race_id)
+  62:                 df_weight = weight_eval.evaluate(race_id)
+  63:                 
+  64:                 if model.model is not None:
+  65:                     df_preds = model.predict(race_id)
+  66:                     
+  67:                     conn = get_db_connection(db_path, read_only=True)
+  68:                     df_odds = conn.execute("SELECT horse_id, odds FROM race_results WHERE race_id = ?", (race_id,)).df()
+  69:                     conn.close()
+  70:                     
+  71:                     if not df_preds.empty and not df_odds.empty:
+  72:                         df_bets = staking.calculate_bets(df_preds, df_odds, df_weight)
+  73:                         # PAPER_TRADE or SEMI_AUTO 執行
+  74:                         engine.execute_bets(race_id, df_bets, is_semi_auto=True)
+  75:             
+  76:             print(f"[{datetime.now().strftime('%H:%M:%S')}] Polled & Processed {len(races)} live races.")
+  77:             time.sleep(30) # 30秒ごとにJVRTOpenをポーリング
+  78:             
+  79:         except Exception as e:
+  80:             print(f"Error in polling worker: {e}")
+  81:             time.sleep(10)
+  82: 
+  83: if __name__ == "__main__":
+  84:     run_polling()
+=== backend/pipeline_runner.py (全37行) ===
+   1: import subprocess, sys
+   2: from datetime import datetime, timedelta
+   3: from pathlib import Path
+   4: from jv_schedule import check_jra_race_day
+   5: 
+   6: base = Path(__file__).resolve().parent
+   7: 
+   8: def run_step(title, cmd):
+   9:     print(f"\n=== {title} ===")
+  10:     res = subprocess.run(cmd, cwd=str(base))
+  11:     if res.returncode != 0:
+  12:         print(f"[WARN] {title} failed")
+  13: 
+  14: def run_race_pipeline():
+  15:     run_step("1. import_real_jv", ["py", "-3.14", "import_real_jv.py"])
+  16:     run_step("2. run_phase3", ["py", "-3.14", "run_phase3.py"])
+  17:     run_step("3. run_phase4", ["py", "-3.14", "run_phase4.py"])
+  18:     run_step("4. notify_discord", ["py", "-3.14", "notify_discord.py", "weekend"])
+  19: 
+  20: if __name__ == "__main__":
+  21:     mode = sys.argv[1] if len(sys.argv) > 1 else "weekday"
+  22:     if mode == "weekday":
+  23:         run_step("1. eval_weekend", ["py", "-3.14", "eval_weekend.py"])
+  24:         run_step("2. backtest_wf", ["py", "-3.14", "backtest_wf.py"])
+  25:         run_step("3. notify_discord", ["py", "-3.14", "notify_discord.py", "weekday"])
+  26:     elif mode == "auto_eve":
+  27:         tomorrow = (datetime.now() + timedelta(days=1)).strftime("%Y-%m-%d")
+  28:         is_race, msg = check_jra_race_day(tomorrow)
+  29:         print(f"[23:00 0B15 Check] {tomorrow}: {is_race} ({msg})")
+  30:         if is_race: run_race_pipeline()
+  31:     elif mode == "auto_morning":
+  32:         today = datetime.now().strftime("%Y-%m-%d")
+  33:         is_race, msg = check_jra_race_day(today)
+  34:         print(f"[08:30 0B15 Check] {today}: {is_race} ({msg})")
+  35:         if is_race: run_race_pipeline()
+  36:     else:
+  37:         run_race_pipeline()
+=== backend/paper_trader.py (全432行) ===
+   4: import duckdb
+  10: db_path = base_dir / 'data' / 'keiba.duckdb'
+  19: def ensure_ledger_table(con=None):
+  21:     if c: con = duckdb.connect(str(db_path))
+  25: def _eval_weight_vector(race_id, horse_num, horse_id=""):
+  32:         con = duckdb.connect(str(db_path), read_only=True)
+  40:     except Exception:
+  43: def _get_race_pace_info(race_id):
+  50:         con = duckdb.connect(str(db_path), read_only=True)
+  54:     except Exception:
+  61:         if abs(diff) >= 14 or (wt >= 500 and diff >= 10) or (wt < 440 and diff <= -8):
+  70:     except Exception:
+  73: def _get_meta(race_id, horse_id):
+  76:         con = duckdb.connect(str(db_path), read_only=True)
+  84:             pvs = con.execute('SELECT r.distance, res.finish_pos, res.popularity, r.date FROM race_results res JOIN races r ON res.race_id = r.race_id WHERE res.horse_id = ? AND res.finish_pos > 0 ORDER BY r.date DESC, res.race_id DESC LIMIT 5', [hid]).fetchall()
+  91:     except Exception: pass
+  93: def evaluate_pick(race_id, row):
+  97: def is_qualified_pick(row): return evaluate_pick(str(row.get('race_id', '')), row)[0]
+  99: def select_race_bets(race_id, rows):
+ 154: KELLY_FRACTION = 0.25
+ 155: MAX_SINGLE_CAP = 0.015
+ 156: MAX_RACE_CAP = 0.025
+ 159: def get_current_bankroll(con) -> int:
+ 163: def calc_kelly_stake(bankroll: int, win_odds: float, prob: float, ev: float, vec_score: int = 0, is_mid_c: bool = False, adj_mult: float = 1.0, rule: str = "") -> tuple[int, float]:
+ 168:     p_win = prob if prob > 0.0 else (ev / min(win_odds, 30.0) if ev > 0.0 else 0.08)
+ 169:     base_m = 1.35 if is_mid_c else (1.15 if is_graded else 1.0)
+ 171:     slope = 0.30 if (is_mid_c or is_graded) else 0.20
+ 172:     p_place = min(max(p_win * 2.7 * mult, 0.14), 0.65)
+ 173:     est_place_odds = min(max(1.15, 1.0 + (win_odds - 1.0) * slope), 8.0)
+ 183:     if is_graded and win_odds >= 15.0:
+ 184:         stake = min(stake, 500)
+ 187: def place_race_bets(race_id, rows):
+ 190:     con = duckdb.connect(str(db_path)); ensure_ledger_table(con)
+ 217: def place_paper_bet(race_id, row):
+ 219:         con = duckdb.connect(str(db_path), read_only=True)
+ 229:     except Exception: pass
+ 232: def save_all_race_results(oj_path, con):
+ 239:             if rt == "SE" and len(b) >= 365:
+ 240:                 rid = b[11:19].decode("ascii", "ignore") + b[19:21].decode("ascii", "ignore") + b[25:27].decode("ascii", "ignore")
+ 241:                 hns, rks = b[28:30].decode("ascii", "ignore").strip(), b[334:336].decode("ascii", "ignore").strip()
+ 243:             elif rt == "HR" and len(b) >= 205:
+ 244:                 rid = b[11:19].decode("ascii", "ignore") + b[19:21].decode("ascii", "ignore") + b[25:27].decode("ascii", "ignore")
+ 248:                 for i in range(5):
+ 255: def sync_results_by_date(ymd):
+ 258:     con = duckdb.connect(str(db_path)); cnt = save_all_race_results(oj, con); con.close()
+ 261: def settle_pending_bets(target_ymd=None):
+ 262:     con = duckdb.connect(str(db_path)); ensure_ledger_table(con)
+ 274:             if rt == 'SE' and len(b) >= 365:
+ 275:                 rid = b[11:19].decode('ascii','ignore') + b[19:21].decode('ascii','ignore') + b[25:27].decode('ascii','ignore')
+ 276:                 hns, rks, ods = b[28:30].decode('ascii','ignore').strip(), b[334:336].decode('ascii','ignore').strip(), b[359:363].decode('ascii','ignore').strip()
+ 278:             elif rt == 'HR' and len(b) >= 205:
+ 279:                 rid = b[11:19].decode('ascii','ignore') + b[19:21].decode('ascii','ignore') + b[25:27].decode('ascii','ignore')
+ 280:                 for i in range(5):
+ 284:     con = duckdb.connect(str(db_path)); save_all_race_results(oj, con)
+ 287:         rk, fo = rm[(rid, hn)]; uo = fo if fo > 0 else eo; lim = 3 if rn.get(rid, 12) >= 8 else (2 if rn.get(rid, 12) >= 5 else 1)
+ 289:         elif rk <= lim: mlt = 1.1 if uo <= 1.5 else max(1.1, 1.0 + (uo - 1.0) * 0.27); pay, stt = int(round((st * mlt) / 10.0) * 10), 'WIN'
+ 297: def assign_five_tier_marks(race_id: str, rows: list, m_map: dict = None, ledger_map: dict = None) -> dict:
+ 300:     出馬表API・GitHub Pages JSON・Discord通知(23時/30分前/5分前)のすべてがこの関数の結果のみを使用する。
+ 383: def _evaluate_hybrid_pick(race_id: str, row: dict):
+ 411:         if has_any_sig and 3.5 <= od <= 24.9:
+ 412:             return True, '重賞Mシグナル(全場解禁)', 1.15
+ 419:         if any(k in rs for k in EXT_MID_KEYWORDS) and 2.5 <= od <= 29.9:
+ 420:             return True, '中距離パターンC+(6場集中)', 1.30
+=== backend/notify_discord.py (全113行) ===
+   1: import json, sys, urllib.request
+   2: from pathlib import Path
+   3: import duckdb
+   4: 
+   5: base_dir = Path(__file__).resolve().parent
+   6: cfg_file = base_dir / "config_notify.json"
+   7: 
+   8: def send_discord_text(content: str):
+   9:     if not cfg_file.exists(): return
+  10:     cfg = json.loads(cfg_file.read_text(encoding="utf-8-sig"))
+  11:     url = cfg.get("discord_webhook_url", "").strip()
+  12:     if not url: return
+  13:     payload = {"username": "Mの法則 AI競馬", "content": content[:1950]}
+  14:     req = urllib.request.Request(
+  15:         url, data=json.dumps(payload).encode("utf-8"),
+  16:         headers={"Content-Type": "application/json", "User-Agent": "Mozilla/5.0"},
+  17:         method="POST"
+  18:     )
+  19:     with urllib.request.urlopen(req, timeout=15) as resp:
+  20:         print(f"[Discord送信成功] ステータス: {resp.status}")
+  21: 
+  22: def notify_weekday():
+  23:     con = duckdb.connect(str(base_dir / "data" / "keiba.duckdb"), read_only=True)
+  24:     tables = [r[0] for r in con.execute("SHOW TABLES").fetchall()]
+  25:     lines = ["📊 **【週次研究完了】Mの法則 次走解放待ち・精鋭リスト**\n"]
+  26:     if "next_race_targets" in tables:
+  27:         df = con.execute("""
+  28:             SELECT * FROM next_race_targets
+  29:             WHERE reason NOT LIKE '%④危険な実力負け%'
+  30:             ORDER BY ev_score DESC, popularity ASC LIMIT 8""").df()
+  31:         for i, (_, r) in enumerate(df.iterrows(), 1):
+  32:             w_str = f"{int(r['weight_diff']):+d}kg"
+  33:             lines.append(
+  34:                 f"**{i}. {r['course']}{int(r['race_num'])}R {r['horse_id']}** "
+  35:                 f"({int(r['finish_pos'])}着/{int(r['popularity'])}人気 / {w_str})\n"
+  36:                 f"└ {r['reason']}"
+  37:             )
+  38:         dg = con.execute("""
+  39:             SELECT * FROM next_race_targets
+  40:             WHERE reason LIKE '%④危険な実力負け%'
+  41:             ORDER BY popularity ASC LIMIT 4""").df()
+  42:         if not dg.empty:
+  43:             lines.append("\n⚠️ **【次走危険な人気馬警告（過信禁物）】**")
+  44:             for _, r in dg.iterrows():
+  45:                 lines.append(
+  46:                     f"・**{r['course']}{int(r['race_num'])}R {r['horse_id']}** "
+  47:                     f"({int(r['popularity'])}人気→{int(r['finish_pos'])}着)："
+  48:                     f"有利条件で完敗のため次走も危険"
+  49:                 )
+  50:     con.close()
+  51:     send_discord_text("\n".join(lines))
+  52: 
+  53: def notify_weekend(force_all_upcoming: bool = False):
+  54:     from datetime import datetime
+  55:     today_str = datetime.now().strftime("%Y-%m-%d")
+  56:     now_hm = datetime.now().strftime("%H:%M")
+  57:     sent_file = base_dir / "data" / "notified_races.json"
+  58:     sent = set(json.loads(sent_file.read_text(encoding="utf-8"))) if sent_file.exists() else set()
+  59:     races = json.loads(urllib.request.urlopen("http://127.0.0.1:8000/api/races", timeout=10).read().decode("utf-8"))
+  60:     today_races = [r for r in races if str((r.get("date") or r.get("race_date") or "")).startswith(today_str)]
+  61:     targets = []
+  62:     for r in today_races:
+  63:         rid = str(r["race_id"])
+  64:         pt = str(r.get("post_time") or "")
+  65:         if ":" not in pt and len(pt) == 4: pt = f"{pt[:2]}:{pt[2:]}"
+  66:         if pt and pt < now_hm: continue
+  67:         if not force_all_upcoming and rid in sent: continue
+  68:         if not force_all_upcoming and pt:
+  69:             diff = (int(pt[:2])*60 + int(pt[3:5])) - (datetime.now().hour*60 + datetime.now().minute)
+  70:             if diff > 45: continue
+  71:         det = json.loads(urllib.request.urlopen(f"http://127.0.0.1:8000/api/races/{rid}", timeout=10).read().decode("utf-8"))
+  72:         picks = [e for e in det.get("entries", []) if (e.get("ev") or 0) > 1.0 or e.get("is_target") or bool(e.get("judge"))]
+  73:         picks.sort(key=lambda x: x.get("ev") or 0, reverse=True)
+  74:         if picks:
+  75:             targets.append((r, pt, picks[:3]))
+  76:             sent.add(rid)
+  77:     if not targets:
+  78:         print(f"[Discord] {today_str} {now_hm} 時点で発走45分前以内の新規対象レースなし")
+  79:         return
+  80:     sent_file.write_text(json.dumps(sorted(sent)), encoding="utf-8")
+  81:     lines = [f"🏇 **【本日 {today_str} 直前推奨】Mの法則 発走前ピックアップ**\n"]
+  82:     for r, pt, picks in targets[:8]:
+  83:         rid = r["race_id"]
+  84:         p_lbl = det.get("pace_label", "⚖️ 平均")
+  85:         p_rsn = det.get("pace_reason", "")
+  86:         lines.append(f"**■ {r.get('course','')}{r.get('race_num','')}R {r.get('name','')}**（発走 {pt}）")
+  87:         lines.append(f" 展開想定：**{p_lbl}**（{p_rsn}）")
+  88:         for e in picks:
+  89:             w_tag = f" / {e.get('weight_tag')}" if e.get("weight_tag") else ""
+  90:             lines.append(f" {e.get('mark','・')} **{e.get('horse_num')}番 {e.get('horse_name','')}** (単勝{e.get('odds','-')}倍 / EV:{e.get('ev',0):.2f}{w_tag})")
+  91:         lines.append(f" 🔗 https://awaji-longspo.github.io/keiba-m-system/races/{rid}/")
+  92:     send_discord_text("\n".join(lines))
+  93: 
+  94: if __name__ == "__main__":
+  95:     mode = sys.argv[1] if len(sys.argv) > 1 else "weekday"
+  96:     notify_weekday() if mode == "weekday" else notify_weekend()
+  97: 
+  98: 
+  99: 
+ 100: def notify_eve_card(race_count: int = 0, target_date: str = ""):
+ 101:     cfg_net = base_dir / "config_netlify.json"
+ 102:     site_url = "https://awaji-longspo.github.io/keiba-m-system/"
+ 103:     if cfg_net.exists():
+ 104:         c = json.loads(cfg_net.read_text(encoding="utf-8-sig"))
+ 105:         site_url = c.get("site_url") or c.get("url") or site_url
+ 106:     dt_str = f"（{target_date} 開催・全{race_count}R）" if target_date else (f"（全{race_count}R）" if race_count else "")
+ 107:     msg = (
+ 108:         f"📋 **明日の出馬表が作成されました**{dt_str}\n"
+ 109:         f"発売開始直後オッズによる初期予測・期待値計算を反映済みです。\n"
+ 110:         f"🔗 {site_url}"
+ 111:     )
+ 112:     print(f"[Discord送信試行] {msg.splitlines()[0]}")
+ 113:     send_discord_text(msg)

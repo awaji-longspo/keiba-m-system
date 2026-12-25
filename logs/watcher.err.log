@@ -1,0 +1,27 @@
+Exception in thread Thread-1 (_readerthread):
+Traceback (most recent call last):
+  File "C:\Users\awaji\AppData\Local\Programs\Python\Python314\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\awaji\AppData\Local\Programs\Python\Python314\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\awaji\AppData\Local\Programs\Python\Python314\Lib\subprocess.py", line 1613, in _readerthread
+    buffer.append(fh.read())
+                  ~~~~~~~^^
+  File "<frozen codecs>", line 325, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x8f in position 0: invalid start byte
+Traceback (most recent call last):
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 556, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 379, in main
+    ensure_ledger_table()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\paper_trader.py", line 22, in ensure_ledger_table
+    if c: con = duckdb.connect(str(db_path))
+                ~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+_duckdb.IOException: IO Error: Cannot open file "C:\Users\awaji\keiba-m-system\backend\data\keiba.duckdb": プロセスはファイルにアクセスできません。別のプロセスが使用中です。
+
+File is already open in 
+C:\Users\awaji\AppData\Local\Programs\Python\Python314\python.exe (PID 11372)

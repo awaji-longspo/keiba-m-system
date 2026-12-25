@@ -536,9 +536,9 @@ def _restore_locked_5m_odds(date_str: str):
             # 1) odds_snapshots_5m がある場合はそのオッズで predictions.live_odds を固定
             con.execute("""
                 UPDATE predictions AS p
-                SET live_odds = s.live_odds
+                SET live_odds = s.win_odds
                 FROM odds_snapshots_5m AS s
-                WHERE p.race_id = ? AND s.race_id = p.race_id AND p.hnum = s.horse_num AND s.live_odds > 0
+                WHERE p.race_id = ? AND s.race_id = p.race_id AND p.hnum = s.horse_num AND s.win_odds > 0
             """, [rid])
             # 2) bet_ledger に購入記録がある馬は購入時オッズで固定
             con.execute("""

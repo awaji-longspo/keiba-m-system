@@ -1,0 +1,250 @@
+import sys
+if hasattr(sys.stdout, 'reconfigure'): sys.stdout.reconfigure(encoding='utf-8', errors='replace')
+if hasattr(sys.stderr, 'reconfigure'): sys.stderr.reconfigure(encoding='utf-8', errors='replace')
+from pathlib import Path
+import duckdb, numpy as np, pandas as pd
+
+base_dir = Path(__file__).resolve().parent
+C_MAP = {
+    "Tokyo": "東京", "Kyoto": "京都", "Hanshin": "阪神", "Nakayama": "中山",
+    "Chukyo": "中京", "Niigata": "新潟", "Fukushima": "福島", "Kokura": "小倉",
+    "Sapporo": "札幌", "Hakodate": "函館",
+    "05": "東京", "08": "京都", "09": "阪神", "06": "中山", "07": "中京",
+    "04": "新潟", "03": "福島", "10": "小倉", "01": "札幌", "02": "函館",
+}
+DOW = ["月", "火", "水", "木", "金", "土", "日"]
+LOWER_CLASSES = ("新馬", "未勝利", "1勝", "2勝", "500万", "1000万")
+
+def calc_dynamic_factor_rois(con):
+    return {
+        "f_late_burst": 128.9, "f_front_extend": 112.0,
+        "f_closer_shock": 108.0, "f_front_hold": 105.0,
+        "f_fav_rebound": 118.5, "f_dist_shorten": 114.0,
+    }
+
+def run_prediction(target_date=None, target_race_id=None, stage="eve", as_of_date=None):
+    con = duckdb.connect(str(base_dir / "data" / "keiba.duckdb"))
+    con.execute("""CREATE TABLE IF NOT EXISTS horse_rebound_memory (
+        horse_id VARCHAR PRIMARY KEY, last_race_id VARCHAR,
+        last_date VARCHAR, last_course VARCHAR, last_race_num INTEGER,
+        last_pop INTEGER, last_odds DOUBLE, last_fin INTEGER,
+        last_wdiff INTEGER, fail_type VARCHAR,
+        unlock_condition VARCHAR, is_danger_next INTEGER)""")
+    factor_rois = calc_dynamic_factor_rois(con)
+
+    hist = con.execute("""
+        WITH m3 AS (
+            SELECT race_id,
+                   MIN(CASE WHEN last_3f>0 THEN last_3f ELSE 99.9 END) AS b3,
+                   AVG(CASE WHEN finish_time>0 THEN finish_time END) AS avg_ft,
+                   STDDEV(CASE WHEN finish_time>0 THEN finish_time END) AS std_ft
+            FROM race_results GROUP BY race_id),
+        rk AS (
+            SELECT res.horse_id, r.distance AS prev_dist,
+                   res.finish_pos, res.popularity,
+                   COALESCE(res.odds, 99.0) AS prev_odds,
+                   COALESCE(res.corner3_pos, 0) AS c3,
+                   COALESCE(res.corner4_pos, 0) AS c4,
+                   CASE WHEN res.last_3f>0 AND m.b3<90
+                        THEN res.last_3f-m.b3 ELSE 1.5 END AS diff_3f,
+                   COALESCE(res.weight_diff, 0) AS prev_wdiff,
+                   COALESCE(res.time_diff, 1.0) AS prev_tdiff,
+                   CASE WHEN res.finish_time>0 AND m.std_ft>0.1
+                        THEN (m.avg_ft - res.finish_time)/m.std_ft
+                        ELSE 0.0 END AS time_z,
+                   ROW_NUMBER() OVER (
+                       PARTITION BY res.horse_id
+                       ORDER BY r.date DESC, res.race_id DESC) AS rn,
+                   AVG(CASE WHEN res.corner3_pos>0
+                            THEN res.corner3_pos END)
+                       OVER (PARTITION BY res.horse_id) AS avg_c3,
+                   AVG(CASE WHEN res.finish_time>0 AND m.std_ft>0.1
+                            THEN (m.avg_ft - res.finish_time)/m.std_ft END)
+                       OVER (PARTITION BY res.horse_id) AS avg_tz,
+                   COUNT(*) OVER (PARTITION BY res.horse_id) AS cnt
+            FROM race_results res
+            JOIN races r ON res.race_id = r.race_id
+            JOIN m3 m ON res.race_id = m.race_id
+            WHERE res.finish_pos BETWEEN 1 AND 18 AND (? IS NULL OR CAST(r.date AS VARCHAR) < ?))
+        SELECT * FROM rk WHERE rn = 1""", [as_of_date, as_of_date]).df()
+
+    mem_df = con.execute("""
+        SELECT horse_id, fail_type, unlock_condition, is_danger_next
+        FROM horse_rebound_memory WHERE (? IS NULL OR last_date < ?)""", [as_of_date, as_of_date]).df()
+
+    where_clause = "WHERE CAST(r.date AS DATE) >= CURRENT_DATE"
+    if target_race_id:
+        where_clause = f"WHERE e.race_id = '{target_race_id}'"
+    elif target_date:
+        where_clause = f"WHERE SUBSTR(CAST(r.date AS VARCHAR),1,10) = '{target_date}'"
+
+    up = con.execute(f"""
+        SELECT e.race_id,
+               SUBSTR(CAST(r.date AS VARCHAR), 1, 10) AS rdate,
+               COALESCE(r.post_time, '') AS post_time,
+               COALESCE(r.course, '') AS course,
+               TRY_CAST(RIGHT(e.race_id, 2) AS INT) AS rnum,
+               COALESCE(r.race_class, '') AS rclass,
+               COALESCE(r.surface, '') AS surf,
+               COALESCE(r.distance, 0) AS dist,
+               COALESCE(e.horse_num, 0) AS hnum,
+               e.horse_id,
+               COALESCE(lo.win_odds, 0.0) AS live_odds,
+               COALESCE(lo.popularity, 0) AS live_pop,
+               COALESCE(lw.weight, e.weight, 0) AS cur_weight,
+               COALESCE(lw.weight_diff, 0) AS cur_wdiff
+        FROM race_entries e
+        JOIN races r ON e.race_id = r.race_id
+        LEFT JOIN live_odds lo
+            ON e.race_id = lo.race_id AND e.horse_num = lo.horse_num
+        LEFT JOIN live_weights lw
+            ON e.race_id = lw.race_id AND e.horse_num = lw.horse_num
+        {where_clause}""").df()
+
+    if up.empty:
+        con.close()
+        return pd.DataFrame()
+
+    m = up.merge(hist, on="horse_id", how="left").merge(mem_df, on="horse_id", how="left")
+    for col, val in [("cnt", 0), ("finish_pos", 9), ("popularity", 9),
+                     ("prev_odds", 99.0), ("c3", 0), ("c4", 0),
+                     ("diff_3f", 1.5), ("prev_wdiff", 0), ("prev_tdiff", 1.0),
+                     ("avg_c3", 8.0), ("time_z", 0.0), ("avg_tz", 0.0),
+                     ("is_danger_next", 0)]:
+        m[col] = m[col].fillna(val)
+    m["prev_dist"] = m["prev_dist"].fillna(m["dist"])
+    m["dist_diff"] = m["dist"] - m["prev_dist"]
+    m["fail_type"] = m["fail_type"].fillna("")
+    m["unlock_condition"] = m["unlock_condition"].fillna("")
+
+    def second_odds(s):
+        v = sorted([float(x) for x in s if x and float(x) > 0])
+        return v[1] if len(v) >= 2 else 99.0
+    m["sec_odds"] = m["race_id"].map(m.groupby("race_id")["live_odds"].apply(second_odds).to_dict()).fillna(99.0)
+
+    rows_out = []
+    for _, r in m.iterrows():
+        od, pop, cnt = float(r["live_odds"]), int(r["live_pop"]), int(r["cnt"])
+        wdiff, pwdiff = int(r["cur_wdiff"]), int(r["prev_wdiff"])
+        rclass = str(r["rclass"])
+        tz = float(r["avg_tz"]) * 0.6 + float(r["time_z"]) * 0.4
+        fin_b = max(-6.0, (5.0 - float(r["finish_pos"])) * 1.5) if cnt >= 1 else 0.0
+        b3f = max(-4.0, (0.6 - float(r["diff_3f"])) * 5.0) if cnt >= 1 else 0.0
+        base_ab = round(float(np.clip(50.0 + tz * 8.0 + fin_b + b3f, 30.0, 82.0)), 1)
+
+        m_plus, matched, best_roi = 0.0, [], 0.0
+        def add_sig(k, title, pts):
+            nonlocal m_plus, best_roi
+            f_roi = factor_rois.get(k, 105.0)
+            m_plus += pts
+            matched.append((f_roi, f"{title}[ROI:{f_roi:.0f}%]"))
+            if f_roi > best_roi: best_roi = f_roi
+
+        if cnt >= 1 and r["c4"] >= 9 and r["diff_3f"] <= 0.4 and r["finish_pos"] >= 5:
+            add_sig("f_late_burst", f"後方脚余し(4角{int(r['c4'])}番手)", 10.0)
+        if cnt >= 1 and 0 < r["c3"] <= 4 and r["dist_diff"] >= 200:
+            add_sig("f_front_extend", f"先行馬の距離延長(+{int(r['dist_diff'])}m)", 8.0)
+        if cnt >= 2 and r["avg_c3"] >= 9.0 and 0 < r["c3"] <= 4:
+            add_sig("f_closer_shock", f"差し馬の位置取りショック(3角{int(r['c3'])}番手)", 9.0)
+        if cnt >= 2 and r["avg_c3"] <= 4.5 and r["c3"] >= 8:
+            add_sig("f_front_hold", f"逃げ先行控えガス抜き(3角{int(r['c3'])}番手)", 8.0)
+        if cnt >= 1 and r["dist_diff"] <= -200:
+            add_sig("f_dist_shorten", f"距離短縮ローテ({int(r['dist_diff'])}m)", 7.0)
+
+        ft = str(r["fail_type"])
+        if ft == "POS_SHOCK" and r["c3"] > 0:
+            add_sig("f_fav_rebound", "上位人気凡走解放(位置取りショック反動)", 13.0)
+        elif ft == "TRAFFIC_LOSS":
+            add_sig("f_fav_rebound", "上位人気凡走解放(前走物理ロス・脚余し)", 12.0)
+        elif ft == "WEIGHT_DROP" and wdiff >= 4:
+            add_sig("f_fav_rebound", f"上位人気凡走解放(馬体重{wdiff:+d}kg回復)", 13.0)
+
+        wt = int(r["cur_weight"])
+        if wt > 0 and ((wt >= 480 and -10 <= wdiff <= -2) or (wt < 460 and 2 <= wdiff <= 10) or (460 <= wt < 480 and -4 <= wdiff <= 6)):
+            m_plus += 3.0
+
+        m_minus, s_notes = 0.0, []
+        if cnt >= 1 and r["finish_pos"] <= 2 and r["diff_3f"] <= 0.1 and r["c3"] <= 3:
+            m_minus += 7.0; s_notes.append("前走激走消耗")
+        if pwdiff <= -10 and wdiff <= -6:
+            m_minus += 10.0; s_notes.append(f"連続馬体減({pwdiff:+d}→{wdiff:+d}kg)")
+        elif wdiff <= -12:
+            m_minus += 8.0; s_notes.append(f"大幅馬体減({wdiff:+d}kg)")
+        if int(r["is_danger_next"]) == 1:
+            m_minus += 12.0; s_notes.append("⚠️前走人気完敗")
+
+        eff_plus = min(m_plus, 4.0) if od > 50.0 else m_plus
+        m_score = round(base_ab + eff_plus - m_minus, 1)
+        is_lower = not any(k in rclass for k in ('G1','G2','G3','OP','L','オープン','重賞'))
+        odds_gap = (float(r["sec_odds"]) / od) if od > 0 else 0.0
+        is_dom = 1 if (is_lower and 1.1 <= od <= 2.2 and odds_gap >= 2.5 and cnt <= 5 and wdiff > -10) else 0
+
+        if matched:
+            matched.sort(key=lambda x: x[0], reverse=True)
+            rs_str = " / ".join([x[1] for x in matched])
+            if s_notes: rs_str += f" (減点:{','.join(s_notes)})"
+            prob = round(min(0.35, 0.065 * (best_roi / 100.0) + 0.015 * (len(matched) - 1)), 4)
+            capped_od = min(od, 50.0)
+            ev = round(prob * capped_od, 2) if od > 0 else round(best_roi / 100.0, 2)
+        else:
+            rs_str = " / ".join(s_notes) if s_notes else f"基礎能力:{base_ab:.0f}"
+            prob = round(max(0.01, min(0.45, (base_ab - 35.0) * 0.005)), 4)
+            ev = round(prob * min(od, 50.0), 2) if od > 0 else 0.0
+
+        if is_dom == 1:
+            jg = "👑 絶対能力抜け(見推奨)"
+            rs_str = f"下級条件1強({od:.1f}倍/2人気{r['sec_odds']:.1f}倍)"
+        elif matched and od > 0:
+            jg = "🔥 GO (買い)" if (4.0 <= od <= 29.9 and ev >= 0.85 and m_score >= 54.0 and m_minus < 8.0) else "⏸ 見送り"
+        elif matched:
+            jg = "📋 前売りオッズ待ち"
+        else:
+            jg = "・ 対象外"
+
+        rows_out.append({
+            "best_roi": best_roi, "prob": prob, "ev": ev, "judge": jg, "reason": rs_str,
+            "base_ability": base_ab, "m_plus": round(m_plus, 1), "m_minus": round(m_minus, 1),
+            "m_score": m_score, "is_dominant_fav": is_dom
+        })
+
+    rdf = pd.DataFrame(rows_out)
+    for c in rdf.columns: m[c] = rdf[c].values
+    dom_races = set(m[m["is_dominant_fav"] == 1]["race_id"].tolist())
+    m.loc[(m["race_id"].isin(dom_races)) & (m["is_dominant_fav"] == 0), "judge"] = "⏸ 見送り (KEN_DOMINANT)"
+    m["eval_rank"] = m.groupby("race_id")["m_score"].rank(ascending=False, method="min").astype(int)
+
+    def assign_role(r):
+        if r["is_dominant_fav"] == 1: return "DOMINANT_FAV"
+        od = float(r["live_odds"])
+        if 0 < od <= 6.9 and r["m_minus"] >= 8.0: return "DANGER_FAV"
+        if 0 < od <= 6.9 and r["m_minus"] <= 3.0 and r["eval_rank"] <= 3: return "TRUST_AXIS"
+        if r["best_roi"] > 0 and 7.0 <= od <= 79.9 and r["m_minus"] < 10.0: return "VALUE_AXIS"
+        if r["eval_rank"] <= 4 and 0 < od <= 49.9: return "HIMO"
+        return "NONE"
+    m["role_tag"] = m.apply(assign_role, axis=1)
+
+    def make_label(r):
+        dt = pd.to_datetime(r["rdate"])
+        c = C_MAP.get(r["course"], C_MAP.get(str(r["race_id"])[8:10], r["course"]))
+        sf = "芝" if r["surf"] == "Turf" else ("ダ" if r["surf"] == "Dirt" else "")
+        return f"{dt.month}/{dt.day}({DOW[dt.weekday()]}) {c}{int(r['rnum'])}R {sf}{int(r['dist'])}m"
+
+    m["race_label"] = m.apply(make_label, axis=1)
+    m = m.sort_values(["race_id", "eval_rank", "hnum"])
+    out_cols = [
+        "race_id", "race_label", "rdate", "post_time", "course", "rnum",
+        "hnum", "horse_id", "live_odds", "cur_weight", "cur_wdiff",
+        "best_roi", "prob", "ev", "judge", "reason",
+        "base_ability", "m_plus", "m_minus", "m_score", "eval_rank",
+        "role_tag", "is_dominant_fav"
+    ]
+    pred_df = m[out_cols].rename(columns={"rdate": "race_date", "rnum": "race_num"}).copy()
+    if not target_race_id:
+        con.execute("DROP TABLE IF EXISTS predictions")
+        con.execute("CREATE TABLE predictions AS SELECT * FROM pred_df")
+    con.close()
+    print(f"=== 全頭評価完了: 全{len(pred_df)}頭 ===")
+    return pred_df
+
+if __name__ == "__main__":
+    run_prediction(target_date=sys.argv[1] if len(sys.argv) > 1 else None)

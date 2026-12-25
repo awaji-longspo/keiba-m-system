@@ -1,0 +1,61 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-facfb64f78722460.js",
+      "static/chunks/fd9d1056-49422582376284e8.js",
+      "static/chunks/23-29804b68a9aae6f8.js",
+      "static/chunks/main-app-5ab6bda22831ee4d.js",
+      "static/chunks/app/_not-found/page-46e503196b3119f8.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-facfb64f78722460.js",
+      "static/chunks/fd9d1056-49422582376284e8.js",
+      "static/chunks/23-29804b68a9aae6f8.js",
+      "static/chunks/main-app-5ab6bda22831ee4d.js",
+      "static/css/3d9544fe5cd223d9.css",
+      "static/chunks/138-b0f96a781c39ab34.js",
+      "static/chunks/app/layout-bcb6f26148d4dc2b.js"
+    ],
+    "/karte/page": [
+      "static/chunks/webpack-facfb64f78722460.js",
+      "static/chunks/fd9d1056-49422582376284e8.js",
+      "static/chunks/23-29804b68a9aae6f8.js",
+      "static/chunks/main-app-5ab6bda22831ee4d.js",
+      "static/chunks/613-5620a90291b256c5.js",
+      "static/chunks/app/karte/page-1f529134ff26f659.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-facfb64f78722460.js",
+      "static/chunks/fd9d1056-49422582376284e8.js",
+      "static/chunks/23-29804b68a9aae6f8.js",
+      "static/chunks/main-app-5ab6bda22831ee4d.js",
+      "static/chunks/138-b0f96a781c39ab34.js",
+      "static/chunks/871-57199f32f729f15d.js",
+      "static/chunks/app/page-ee33f5e1cb375d22.js"
+    ],
+    "/lab/page": [
+      "static/chunks/webpack-facfb64f78722460.js",
+      "static/chunks/fd9d1056-49422582376284e8.js",
+      "static/chunks/23-29804b68a9aae6f8.js",
+      "static/chunks/main-app-5ab6bda22831ee4d.js",
+      "static/chunks/138-b0f96a781c39ab34.js",
+      "static/chunks/app/lab/page-b5c2d847374a946b.js"
+    ],
+    "/races/page": [
+      "static/chunks/webpack-facfb64f78722460.js",
+      "static/chunks/fd9d1056-49422582376284e8.js",
+      "static/chunks/23-29804b68a9aae6f8.js",
+      "static/chunks/main-app-5ab6bda22831ee4d.js",
+      "static/chunks/138-b0f96a781c39ab34.js",
+      "static/chunks/app/races/page-728ca7a1d40169b9.js"
+    ],
+    "/races/[id]/page": [
+      "static/chunks/webpack-facfb64f78722460.js",
+      "static/chunks/fd9d1056-49422582376284e8.js",
+      "static/chunks/23-29804b68a9aae6f8.js",
+      "static/chunks/main-app-5ab6bda22831ee4d.js",
+      "static/chunks/138-b0f96a781c39ab34.js",
+      "static/chunks/app/races/[id]/page-ed59d09fbe93fd9f.js"
+    ]
+  }
+}

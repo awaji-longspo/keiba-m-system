@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2016〜2025",
-  "updated_at": "2026-12-24 18:26",
+  "updated_at": "2026-12-25 19:29",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑥ 人気帯 × 馬齢（クロス）: 1-3人気 × 2歳（単回0.0% / 8-8-4-10）",
@@ -3109,6 +3109,38 @@
       "status": "ok",
       "rows": [],
       "hidden_rows": [
+        {
+          "label": "500-519kg",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "パイロマンサー(2人1着)"
+          ],
+          "examples_danger": [
+            "パイロマンサー(2人1着)"
+          ]
+        },
+        {
+          "label": "440-459kg",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ライフオブラクーン(7人6着)"
+          ],
+          "examples_danger": [
+            "ライフオブラクーン(7人6着)"
+          ]
+        },
         {
           "label": "460-479kg",
           "record": "0-0-0-1",

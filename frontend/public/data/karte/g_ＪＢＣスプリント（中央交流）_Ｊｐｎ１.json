@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2016〜2026",
-  "updated_at": "2026-12-24 18:32",
+  "updated_at": "2026-12-25 19:35",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑤ 枠順 × 脚質 × 4角位置取り: 逃 × 1番手（単回0.0% / 3-2-1-5）",
@@ -3540,7 +3540,42 @@
       "point": "〜399kgから520kg〜まで8区分での好走傾向・回収率を確認。（展開で前走馬体重を表示）",
       "status": "ok",
       "rows": [],
-      "hidden_rows": []
+      "hidden_rows": [
+        {
+          "label": "500-519kg",
+          "record": "0-1-0-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "ママコチャ(1人2着)"
+          ],
+          "examples_danger": [
+            "ママコチャ(1人2着)"
+          ]
+        },
+        {
+          "label": "480-499kg",
+          "record": "1-0-0-1",
+          "n": 2,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 55.0,
+          "examples": [
+            "ファーンヒル(5人1着)",
+            "テイエムスパーダ(7人14着)"
+          ],
+          "examples_danger": [
+            "テイエムスパーダ(7人14着)",
+            "ファーンヒル(5人1着)"
+          ]
+        }
+      ]
     },
     "pedigree_sire": {
       "title": "血統：父 (sire)",

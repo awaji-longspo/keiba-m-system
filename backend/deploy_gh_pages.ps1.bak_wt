@@ -1,0 +1,48 @@
+﻿$ErrorActionPreference = "Stop"
+$repoRoot = "C:\Users\awaji\keiba-m-system"
+$frontend = Join-Path $repoRoot "frontend"
+$wtDir    = Join-Path $env:TEMP "keiba_gh_pages_wt"
+
+# 1. next.config.mjs を一時的に out_gh 出力へ変更してビルド
+Set-Location $frontend
+$cfg = Join-Path $frontend "next.config.mjs"
+$bak = Join-Path $frontend "next.config.mjs.tmpbak"
+Copy-Item $cfg $bak -Force
+try {
+    (Get-Content $cfg -Raw -Encoding UTF8) -replace 'output:\s*"export"', 'output: "export", distDir: "out_gh"' |
+        Set-Content $cfg -Encoding UTF8
+
+    $env:DEPLOY_TARGET = "gh-pages"
+    npm run build
+} finally {
+    if (Test-Path $bak) {
+        Move-Item $bak $cfg -Force
+    }
+}
+
+# 2. git worktree で gh-pages ブランチを更新 & push
+Set-Location $repoRoot
+if (Test-Path $wtDir) {
+    git worktree remove $wtDir --force 2>$null
+    if (Test-Path $wtDir) { Remove-Item -Recurse -Force $wtDir }
+}
+git worktree add $wtDir gh-pages
+
+Get-ChildItem -Path $wtDir -Force | Where-Object { $_.Name -ne ".git" } | Remove-Item -Recurse -Force
+Copy-Item -Path (Join-Path $frontend "out_gh\*") -Destination $wtDir -Recurse -Force
+New-Item -ItemType File -Path (Join-Path $wtDir ".nojekyll") -Force | Out-Null
+
+Set-Location $wtDir
+git add -A
+$status = git status --porcelain
+if ($status) {
+    $ts = Get-Date -Format "yyyy-MM-dd HH:mm"
+    git commit -m "Auto-deploy static pages ($ts)"
+    git push origin gh-pages
+    Write-Host "[OK] gh-pages deployed at $ts"
+} else {
+    Write-Host "[SKIP] gh-pages に差分はありませんでした"
+}
+
+Set-Location $repoRoot
+git worktree remove $wtDir --force

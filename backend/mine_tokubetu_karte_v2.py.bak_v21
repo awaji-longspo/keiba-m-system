@@ -1,0 +1,403 @@
+﻿import duckdb
+import json
+import pathlib
+import re
+import pandas as pd
+from collections import defaultdict
+from datetime import datetime
+
+DB_PATH = r"backend\data\keiba.duckdb"
+OUT_DIR = pathlib.Path(r"frontend\public\data\karte")
+OUT_DIR.mkdir(parents=True, exist_ok=True)
+
+con = duckdb.connect(DB_PATH, read_only=True)
+
+h_cols = [r[0] for r in con.execute("DESCRIBE horse_full_results").fetchall()]
+kinryo_col = next((c for c in ("kinryo", "carried_weight", "impost", "weight_carried") if c in h_cols), None)
+
+def dist_from_laps_json(raw):
+    if raw is None: return 0
+    try:
+        arr = json.loads(raw) if isinstance(raw, str) else list(raw)
+        vals = [float(x) for x in arr if float(x) > 0]
+        if not vals: return 0
+        return (100 + (len(vals) - 1) * 200) if vals[0] < 9.5 else len(vals) * 200
+    except Exception:
+        return 0
+
+def extract_age(sex_age: str) -> str:
+    m = re.search(r"(\d+)", str(sex_age or ""))
+    if not m: return "不明"
+    a = int(m.group(1))
+    return f"{a}歳" if a <= 5 else "6歳+"
+
+def extract_sex(sex_age: str) -> str:
+    s = str(sex_age or "")
+    if "牝" in s: return "牝"
+    if "牡" in s: return "牡"
+    if "セ" in s or "騸" in s: return "セ"
+    return "不明"
+
+def kinryo_band(val):
+    try: v = float(val)
+    except Exception: return "不明"
+    if v <= 0: return "不明"
+    if v < 54: return "~53.5kg"
+    if v < 56: return "54-55.5kg"
+    if v < 58: return "56-57.5kg"
+    return "58kg~"
+
+def kinryo_diff_label(curr, prev):
+    try: c, p = float(curr), float(prev)
+    except Exception: return "不明"
+    if c <= 0 or p <= 0: return "不明"
+    d = c - p
+    if d == 0: return "同斤量"
+    return f"増(+{d:.1f})" if d > 0 else f"減({d:.1f})"
+
+def style_from_c4(c4):
+    try: v = int(c4)
+    except Exception: return "不明"
+    if v <= 0: return "不明"
+    return "逃" if v == 1 else ("先" if v <= 4 else ("差" if v <= 9 else "追"))
+
+def pop_band(pop):
+    try: p = int(pop)
+    except Exception: return "不明"
+    if p <= 0: return "不明"
+    return "1-3人気" if p <= 3 else ("4-6人気" if p <= 6 else ("7-9人気" if p <= 9 else "10人気~"))
+
+def grade_label(g, jyoken):
+    g = str(g or "").strip()
+    if g == "A": return "G1"
+    if g == "B": return "G2"
+    if g == "C": return "G3"
+    if g in ("D", "E"): return "OP/L"
+    j = str(jyoken or "")
+    return "3勝" if ("16" in j or "3勝" in j) else "条件/他"
+
+def fin_band(f):
+    try: v = int(f)
+    except Exception: return "不明"
+    if v <= 0: return "不明"
+    return "1-3着" if v <= 3 else ("4-6着" if v <= 6 else "7着~")
+
+def is_non_konkan(dist: int) -> bool:
+    return dist in (1400, 1800, 2200, 2500)
+
+def dist_change_label(prev_dist, target_dist):
+    try: pd_v, td_v = int(prev_dist), int(target_dist)
+    except Exception: return "不明"
+    if pd_v <= 0 or td_v <= 0: return "不明"
+    diff = td_v - pd_v
+    if diff == 0: return "同距離"
+    if diff >= 400: return "延長(400m~)"
+    if diff > 0: return "延長(100-300m)"
+    return "短縮(400m~)" if diff <= -400 else "短縮(100-300m)"
+
+def parse_place_payout_map(raw_val) -> dict:
+    res = {}
+    if raw_val is None: return res
+    s = str(raw_val).strip()
+    if not s: return res
+    try:
+        obj = json.loads(s)
+        if isinstance(obj, dict):
+            vals = [float(v) for v in obj.values() if str(v).replace(".", "").isdigit()]
+            if len(vals) >= 3: return {1: vals[0], 2: vals[1], 3: vals[2]}
+        elif isinstance(obj, list):
+            for i, v in enumerate([float(v) for v in obj if str(v).replace(".", "").isdigit()][:3], start=1):
+                res[i] = v
+            if res: return res
+    except Exception:
+        pass
+    pays = [float(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", s) if float(x.replace(",", "")) >= 100]
+    for i, v in enumerate(pays[:3], start=1):
+        res[i] = v
+    return res
+
+def build_record_str(c1, c2, c3, out):
+    return f"{int(c1)}-{int(c2)}-{int(c3)}-{int(out)}"
+
+def safe_key(race_name: str) -> str:
+    if race_name == "有馬記念": return "arima_kinen"
+    if race_name == "ホープフルステークス": return "hopeful_s"
+    cleaned = re.sub(r'[\\/:*?"<>|\s ]+', "_", race_name.strip())
+    return f"g_{cleaned}"
+
+def build_karte_json(exact_name: str, max_years: int = 10):
+    q_races = f"""
+        SELECT r.race_id, r.race_name, r.grade, r.baba, r.laps_json, r.front_3f, r.front_5f, r.back_5f, r.back_3f, p.place_pay
+        FROM race_lap_details r
+        LEFT JOIN race_payouts p ON r.race_id = p.race_id
+        WHERE r.race_name = '{exact_name}'
+          AND r.grade IN ('A', 'B', 'C')
+        ORDER BY r.race_id DESC
+        LIMIT {max_years}
+    """
+    df_r = con.execute(q_races).df()
+    if df_r.empty: return None
+
+    dists = [dist_from_laps_json(x) for x in df_r["laps_json"]]
+    dists = [d for d in dists if d > 0]
+    target_dist = int(pd.Series(dists).mode().iloc[0]) if dists else 0
+
+    place_map_by_race = {str(rr["race_id"]): parse_place_payout_map(rr["place_pay"]) for _, rr in df_r.iterrows()}
+    rids = df_r["race_id"].astype(str).tolist()
+    rids_sql = "(" + ",".join(f"'{x}'" for x in rids) + ")"
+
+    v = df_r[(df_r["front_5f"] > 0) & (df_r["back_5f"] > 0)]
+    lap_info = {}
+    if not v.empty:
+        f5, b5 = float(v["front_5f"].mean()), float(v["back_5f"].mean())
+        f3, b3 = float(v["front_3f"].mean()), float(v["back_3f"].mean())
+        d5, d3 = b5 - f5, b3 - f3
+        if target_dist >= 1800:
+            wave = "後傾ロンスパ型" if (d5 <= -0.5 and abs(d3) < 0.6) else ("後傾瞬発型" if d5 <= -0.5 else ("前傾消耗型" if d5 >= 0.5 else "一貫持続型"))
+        else:
+            wave = "前傾消耗型" if d3 >= 0.6 else ("後傾瞬発型" if d3 <= -0.6 else "一貫持続型")
+        lap_info = {
+            "wave": wave,
+            "front_5f": round(f5, 2), "back_5f": round(b5, 2), "diff_5f": round(d5, 2),
+            "front_3f": round(f3, 2), "back_3f": round(b3, 2), "diff_3f": round(d3, 2),
+        }
+
+    sel_kin = f"h.{kinryo_col} AS raw_kinryo" if kinryo_col else "NULL AS raw_kinryo"
+    q_res = f"""
+        SELECT
+            h.race_id, SUBSTR(h.race_id, 1, 4)::INT AS year,
+            h.horse_id_10, h.horse_name, h.sex_age, h.finish_pos,
+            h.c4, h.odds, h.popularity, {sel_kin},
+            p.sire, p.bms
+        FROM horse_full_results h
+        LEFT JOIN horse_pedigree p ON h.horse_id_10 = p.horse_id_10
+        WHERE h.race_id IN {rids_sql} AND h.finish_pos > 0
+    """
+    df = con.execute(q_res).df()
+    if df.empty: return None
+
+    hids = df["horse_id_10"].dropna().astype(str).unique().tolist()
+    hids_sql = "(" + ",".join(f"'{x}'" for x in hids) + ")"
+
+    sel_kin_h = f"h.{kinryo_col} AS prev_kinryo" if kinryo_col else "NULL AS prev_kinryo"
+    q_hist = f"""
+        SELECT
+            h.horse_id_10, h.race_id, SUBSTR(h.race_id, 9, 2) AS jyo_cd,
+            h.finish_pos, h.c4, {sel_kin_h}, l.grade, l.jyoken, l.race_name, l.laps_json
+        FROM horse_full_results h
+        LEFT JOIN race_lap_details l ON h.race_id = l.race_id
+        WHERE h.horse_id_10 IN {hids_sql} AND h.finish_pos > 0
+        ORDER BY h.horse_id_10, h.race_id
+    """
+    df_h = con.execute(q_hist).df()
+    df_h["g_lbl"] = [grade_label(g, j) for g, j in zip(df_h["grade"], df_h["jyoken"])]
+    df_h["style"] = df_h["c4"].apply(style_from_c4)
+    df_h["prev_dist"] = df_h["laps_json"].apply(dist_from_laps_json)
+    hist_by_horse = {hid: grp.reset_index(drop=True) for hid, grp in df_h.groupby("horse_id_10")}
+
+    link_top2_stats = defaultdict(lambda: {"c1": 0, "c2": 0, "c3": 0, "out": 0, "w_ret": 0.0, "p_ret": 0.0, "grade": ""})
+
+    rows_ext = []
+    for _, r in df.iterrows():
+        hid, rid = str(r["horse_id_10"]), str(r["race_id"])
+        fin = int(r["finish_pos"])
+        target_jyo = rid[8:10]
+        c1, c2, c3, cout = int(fin == 1), int(fin == 2), int(fin == 3), int(fin >= 4)
+        w_ret = float(r["odds"] or 0) * 100 if fin == 1 else 0.0
+        pmap = place_map_by_race.get(rid, {})
+        p_ret = float(pmap.get(fin, max(110.0, float(r["odds"] or 0) * 28.0))) if fin in (1, 2, 3) else 0.0
+
+        sex_lbl = extract_sex(r["sex_age"])
+        k_band = kinryo_band(r["raw_kinryo"]) if kinryo_col else "不明"
+        k_diff = "不明"
+
+        grp = hist_by_horse.get(hid)
+        p1_g, p1_fin, p1_st, p1_dist_chg, p1_rname = "初/不明", "不明", "不明", "不明", "不明"
+        p2_g, p2_st, p2_rname = "初/不明", "不明", "不明"
+        same_jyo_top2 = "なし"
+        if grp is not None:
+            past = grp[grp["race_id"] < rid]
+            if len(past) >= 1:
+                p1 = past.iloc[-1]
+                p1_g, p1_fin, p1_st = p1["g_lbl"], fin_band(p1["finish_pos"]), p1["style"]
+                p1_dist_chg = dist_change_label(p1["prev_dist"], target_dist)
+                rn1 = str(p1["race_name"] or "").strip()
+                if rn1: p1_rname = rn1
+                if kinryo_col:
+                    k_diff = kinryo_diff_label(r["raw_kinryo"], p1["prev_kinryo"])
+            if len(past) >= 2:
+                p2 = past.iloc[-2]
+                p2_g, p2_st = p2["g_lbl"], p2["style"]
+                rn2 = str(p2["race_name"] or "").strip()
+                if rn2: p2_rname = rn2
+            if ((past["jyo_cd"] == target_jyo) & (past["finish_pos"] <= 2)).any():
+                same_jyo_top2 = "あり"
+
+            graded_past = past[past["grade"].isin(["A", "B", "C"]) & past["race_name"].notna()]
+            seen_top2 = {}
+            for _, pr in graded_past.iterrows():
+                rn = str(pr["race_name"]).strip()
+                if not rn or rn == exact_name: continue
+                if pr["finish_pos"] <= 2: seen_top2[rn] = pr["g_lbl"]
+            for rn, gl in seen_top2.items():
+                st = link_top2_stats[rn]
+                st["c1"] += c1; st["c2"] += c2; st["c3"] += c3; st["out"] += cout
+                st["w_ret"] += w_ret; st["p_ret"] += p_ret; st["grade"] = gl
+
+        rows_ext.append({
+            **r.to_dict(),
+            "age": extract_age(r["sex_age"]),
+            "sex": sex_lbl,
+            "k_band": k_band,
+            "k_diff": k_diff,
+            "style": style_from_c4(r["c4"]),
+            "dist_chg": p1_dist_chg,
+            "pop_band": pop_band(r["popularity"]),
+            "p1_g": p1_g, "p1_fin": p1_fin, "p1_st": p1_st,
+            "p2_g": p2_g, "p2_st": p2_st,
+            "p1_rname": p1_rname,
+            "p2_rname": p2_rname,
+            "rname_flow": f"{p2_rname} → {p1_rname}" if (p1_rname != "不明" and p2_rname != "不明") else "不明",
+            "style_flow": f"{p2_st}→{p1_st}",
+            "same_jyo_top2": same_jyo_top2,
+            "c1": c1, "c2": c2, "c3": c3, "cout": cout,
+            "is_win": c1, "is_top3": c1 + c2 + c3,
+            "win_ret": w_ret, "place_ret": p_ret,
+        })
+
+    d = pd.DataFrame(rows_ext)
+
+    linked_races = []
+    for rn, st in link_top2_stats.items():
+        n = st["c1"] + st["c2"] + st["c3"] + st["out"]
+        if n < 4: continue
+        t3_rate = round((st["c1"] + st["c2"] + st["c3"]) / n * 100, 1)
+        w_roi = round(st["w_ret"] / (n * 100) * 100, 1)
+        p_roi = round(st["p_ret"] / (n * 100) * 100, 1)
+        if t3_rate >= 35.0 or w_roi >= 100.0 or p_roi >= 100.0:
+            linked_races.append({
+                "label": f"{rn}({st['grade']}) 連対経験",
+                "record": build_record_str(st["c1"], st["c2"], st["c3"], st["out"]),
+                "n": n, "win": st["c1"], "top3": st["c1"] + st["c2"] + st["c3"],
+                "top3_rate": t3_rate, "win_roi": w_roi, "place_roi": p_roi,
+            })
+    linked_races.sort(key=lambda x: (-x["place_roi"], -x["win_roi"]))
+    linked_races = linked_races[:6]
+
+    def agg_base(cols, min_n=1, drop_unknown=False):
+        dd = d
+        if drop_unknown:
+            for c in cols:
+                dd = dd[dd[c] != "不明"]
+        if dd.empty: return pd.DataFrame()
+        g = dd.groupby(cols).agg(
+            n=("finish_pos", "count"), c1=("c1", "sum"), c2=("c2", "sum"), c3=("c3", "sum"), cout=("cout", "sum"),
+            top3=("is_top3", "sum"), top3_rate=("is_top3", lambda s: round(s.mean() * 100, 1)),
+            win_roi=("win_ret", lambda s: round(s.sum() / (len(s) * 100) * 100, 1)),
+            place_roi=("place_ret", lambda s: round(s.sum() / (len(s) * 100) * 100, 1)),
+        ).reset_index()
+        return g[g["n"] >= min_n]
+
+    def to_list(g, cols):
+        return [
+            {
+                "label": " × ".join(str(row[c]) for c in cols),
+                "record": build_record_str(row["c1"], row["c2"], row["c3"], row["cout"]),
+                "n": int(row["n"]), "win": int(row["c1"]), "top3": int(row["top3"]),
+                "top3_rate": float(row["top3_rate"]), "win_roi": float(row["win_roi"]), "place_roi": float(row["place_roi"]),
+            }
+            for _, row in g.iterrows()
+        ]
+
+    def agg_rows(cols, min_n=4, top=12, drop_unknown=False):
+        g = agg_base(cols, min_n=min_n, drop_unknown=drop_unknown)
+        if g.empty: return []
+        return to_list(g.sort_values(["place_roi", "win_roi"], ascending=False).head(top), cols)
+
+    def agg_top_bottom_by_win(col, min_n=1, k=5):
+        """勝利数（c1）上位k件 ＋ 下位k件（隠し用）を返す"""
+        g = agg_base([col], min_n=min_n, drop_unknown=True)
+        if g.empty: return [], []
+        top_g = g.sort_values(["c1", "top3", "n"], ascending=[False, False, False]).head(k)
+        bot_g = g.sort_values(["c1", "top3", "n"], ascending=[True, True, False]).head(k)
+        return to_list(top_g, [col]), to_list(bot_g, [col])
+
+    p1_top, p1_bot = agg_top_bottom_by_win("p1_rname", min_n=1, k=5)
+    p2_top, p2_bot = agg_top_bottom_by_win("p2_rname", min_n=1, k=5)
+    rf_top, rf_bot = agg_top_bottom_by_win("rname_flow", min_n=1, k=5)
+
+    dist_rows = agg_rows(["dist_chg"], min_n=3, top=8, drop_unknown=True)
+
+    if kinryo_col:
+        kinryo_rows = agg_rows(["k_band", "sex", "k_diff"], min_n=3, top=16, drop_unknown=True)
+        kinryo_note = "斤量帯 × 性別 × 前走からの斤量増減クロス集計"
+    else:
+        kinryo_rows = agg_rows(["sex"], min_n=1, top=6, drop_unknown=True)
+        kinryo_note = "性別（牡/牝/セ）を表示中 ※過去10年の斤量データはDuckDB未収録のため取込待ち"
+
+    sections = {
+        "1_category_stress": {"title": "① カテゴリー＆ストレス（前走格 × 前走着順）", "status": "ok", "rows": agg_rows(["p1_g", "p1_fin"], 4, 12)},
+        "2_distance_konkan": {"title": "② 距離適性＆根幹・非根幹（延長 / 同距離 / 短縮）", "status": "ok", "note": f"対象距離 {target_dist}m（{'非根幹' if is_non_konkan(target_dist) else '根幹'}）｜laps_json から前走距離を復元", "rows": dist_rows},
+        "3_lap_profile": {"title": "③ ラップ適性（5F＋3F二段判定）", "status": "ok", "summary": lap_info, "rows": []},
+        "4_experience_link": {"title": "④ 経験リンク（個別重賞の連対実績 ＋ 同競馬場連対）", "status": "ok", "note": "該当する個別重賞リンクがない場合は『特筆リンクなし』", "linked_races": linked_races, "rows": agg_rows(["same_jyo_top2"], 1, 5)},
+        "5_waku_style": {"title": "⑤ 枠順 × 脚質 × バイアス", "status": "ok", "note": "単体脚質（4角位置）を表示中 ※過去10年の枠番・馬番はDuckDB未収録のため取込待ち", "rows": agg_rows(["style"], 3, 8, drop_unknown=True)},
+        "6_pop_age": {"title": "⑥ 人気帯 × 馬齢（クロス）", "status": "ok", "rows": agg_rows(["pop_band", "age"], 4, 12)},
+        "7_style_transition": {"title": "⑦ 脚質別推移（前々走 → 前走）", "status": "ok", "rows": agg_rows(["style_flow"], 5, 10)},
+        "8_rote_p1": {"title": "⑧-1 ローテ：前走レース名（勝利数上位5 / 下位5隠し）", "status": "ok", "rows": p1_top, "hidden_rows": p1_bot},
+        "8_rote_p2": {"title": "⑧-2 ローテ：前々走レース名（勝利数上位5 / 下位5隠し）", "status": "ok", "rows": p2_top, "hidden_rows": p2_bot},
+        "8_rote_cross": {"title": "⑧-3 ローテ：前々走 × 前走クロス（勝利数上位5 / 下位5隠し）", "status": "ok", "rows": rf_top, "hidden_rows": rf_bot},
+        "9_kinryo_sex": {"title": "⑨ 斤量（斤量帯 × 牡馬牝馬 × 前走比増減）", "status": "ok", "note": kinryo_note, "rows": kinryo_rows},
+        "10_age_sex": {"title": "⑩ 馬齢 × 牡馬牝馬（クロス）", "status": "ok", "rows": agg_rows(["age", "sex"], 3, 16, drop_unknown=True)},
+        "pedigree_sire": {"title": "血統：父 (sire)", "status": "ok", "rows": agg_rows(["sire"], 4, 8)},
+        "pedigree_bms": {"title": "血統：母父 (bms)", "status": "ok", "rows": agg_rows(["bms"], 4, 8)},
+    }
+
+    buy_picks, fade_picks = [], []
+    for lr in linked_races[:2]:
+        buy_picks.append({"section": "④ 経験リンク（個別重賞）", **lr})
+
+    for skey, sec in sections.items():
+        if skey in ("3_lap_profile", "8_rote_p1", "8_rote_p2", "8_rote_cross"): continue
+        for row in sec["rows"]:
+            if row["n"] >= 4 and (row["place_roi"] >= 100.0 or row["win_roi"] >= 100.0):
+                buy_picks.append({"section": sec["title"], **row})
+            if row["n"] >= 6 and row["top3_rate"] <= 5.0:
+                fade_picks.append({"section": sec["title"], **row})
+
+    buy_picks.sort(key=lambda x: (-x["place_roi"], -x["win_roi"]))
+    fade_picks.sort(key=lambda x: (x["place_roi"], -x["n"]))
+
+    key = safe_key(exact_name)
+    payload = {
+        "key": key, "race_name": exact_name, "distance": target_dist,
+        "is_non_konkan": is_non_konkan(target_dist), "sample_races": len(df_r),
+        "years": f"{str(df_r['race_id'].min())[:4]}〜{str(df_r['race_id'].max())[:4]}",
+        "updated_at": datetime.now().strftime("%Y-%m-%d %H:%M"),
+        "highlights": {"buy": buy_picks[:6], "fade": fade_picks[:6]},
+        "sections": sections,
+    }
+
+    (OUT_DIR / f"{key}.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    return {"name": exact_name, "key": key, "races": len(df_r)}
+
+q_all_g = """
+    SELECT DISTINCT race_name
+    FROM race_lap_details
+    WHERE grade IN ('A', 'B', 'C')
+      AND race_name IS NOT NULL AND TRIM(race_name) != ''
+    ORDER BY race_name
+"""
+all_names = [r[0].strip() for r in con.execute(q_all_g).fetchall()]
+print(f"[INFO] 対象重賞数: {len(all_names)} レース")
+
+index = {}
+ok_cnt = 0
+for rn in all_names:
+    res = build_karte_json(rn, 10)
+    if res:
+        index[res["name"]] = res["key"]
+        ok_cnt += 1
+
+(OUT_DIR / "mining_index.json").write_text(json.dumps(index, ensure_ascii=False, indent=2), encoding="utf-8")
+print(f"[OK] 全 {ok_cnt} 重賞のJSON更新完了（⑧ローテ3種＋⑩馬齢×性別）")
+con.close()

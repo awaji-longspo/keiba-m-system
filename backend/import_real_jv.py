@@ -77,8 +77,12 @@ def import_rt_data(target_yyyymmdd: str):
 
     if rt_file.exists():
         with open(rt_file, "r", encoding="utf-8") as f:
+            conn.execute("BEGIN TRANSACTION")
             for line in f:
-                b = json.loads(line).encode("cp932", errors="replace")
+                try:
+                    b = json.loads(line).encode("cp932", errors="replace")
+                except Exception:
+                    continue
                 rec_type = s_sub(b, 1, 2)
                 if rec_type == "O1":
                     race_id = f"{s_sub(b, 12, 4)}{s_sub(b, 16, 2)}{s_sub(b, 18, 2)}{s_sub(b, 20, 2)}{s_sub(b, 26, 2)}"
@@ -152,8 +156,12 @@ def main():
     ra_count, se_count = 0, 0
 
     with open(dump_file, "r", encoding="utf-8") as f:
+        conn.execute("BEGIN TRANSACTION")
         for line in f:
-            b = json.loads(line).encode("cp932", errors="replace")
+            try:
+                b = json.loads(line).encode("cp932", errors="replace")
+            except Exception:
+                continue
             rec_type = s_sub(b, 1, 2)
 
             if rec_type == "RA":
@@ -271,6 +279,7 @@ def main():
                     )
                 se_count += 1
 
+    conn.execute("COMMIT")
     print(f"Imported {ra_count} races and {se_count} entries into DuckDB.")
 
     # [auto-clean] remove stray TK records (bracket_num=0)

@@ -1,0 +1,76 @@
+import React from "react";
+import { Database, ShieldCheck, TrendingUp } from "lucide-react";
+
+export default function AnalysisLab() {
+  return (
+    <div className="space-y-6">
+      <h1 className="text-xl font-bold text-slate-100">分析ラボ</h1>
+
+      <section className="bg-slate-800 p-4 rounded-xl border border-slate-700">
+        <h2 className="text-slate-300 font-bold mb-4 flex items-center gap-2">
+          <Database size={18} /> バックテスト比較
+        </h2>
+        <div className="overflow-x-auto">
+          <table className="w-full text-sm text-left text-slate-300">
+            <thead className="text-xs text-slate-400 uppercase bg-slate-900">
+              <tr>
+                <th className="px-3 py-2 rounded-tl">Run ID</th>
+                <th className="px-3 py-2">期間</th>
+                <th className="px-3 py-2">Races</th>
+                <th className="px-3 py-2 rounded-tr">ROI</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr className="border-b border-slate-700">
+                <td className="px-3 py-3 font-mono text-blue-400">BT_a8f9c1</td>
+                <td className="px-3 py-3">2023-2025</td>
+                <td className="px-3 py-3">3,420</td>
+                <td className="px-3 py-3 text-emerald-400 font-bold">118.4%</td>
+              </tr>
+              <tr className="border-b border-slate-700">
+                <td className="px-3 py-3 font-mono text-blue-400">BT_e21b79</td>
+                <td className="px-3 py-3">2022-2024</td>
+                <td className="px-3 py-3">4,115</td>
+                <td className="px-3 py-3 text-emerald-400 font-bold">112.1%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <div className="grid grid-cols-2 gap-4">
+        <section className="bg-slate-800 p-4 rounded-xl border border-slate-700">
+          <h2 className="text-slate-300 font-bold mb-3 flex items-center gap-2 text-sm">
+            <TrendingUp size={16} /> Mトリガー成績
+          </h2>
+          <div className="space-y-3">
+            <div>
+              <div className="flex justify-between text-xs mb-1">
+                <span>短縮 × 差し</span>
+                <span className="text-emerald-400">142%</span>
+              </div>
+              <div className="w-full bg-slate-900 h-1.5 rounded-full"><div className="bg-emerald-500 h-full w-[80%]"></div></div>
+            </div>
+            <div>
+              <div className="flex justify-between text-xs mb-1">
+                <span>逃げ損の反撃</span>
+                <span className="text-emerald-400">135%</span>
+              </div>
+              <div className="w-full bg-slate-900 h-1.5 rounded-full"><div className="bg-emerald-500 h-full w-[70%]"></div></div>
+            </div>
+          </div>
+        </section>
+
+        <section className="bg-slate-800 p-4 rounded-xl border border-slate-700">
+          <h2 className="text-slate-300 font-bold mb-3 flex items-center gap-2 text-sm">
+            <ShieldCheck size={16} /> 馬体重Veto防衛
+          </h2>
+          <div className="text-3xl font-black text-white mb-1">42<span className="text-sm font-normal text-slate-400 ml-1">件 回避</span></div>
+          <div className="text-xs text-slate-400">
+            想定損失防御額: <span className="text-emerald-400 font-bold">¥384,500</span>
+          </div>
+        </section>
+      </div>
+    </div>
+  );
+}

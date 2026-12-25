@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2016〜2025",
-  "updated_at": "2026-12-24 18:26",
+  "updated_at": "2026-12-25 19:29",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑤ 枠順 × 脚質 × 4角位置取り: 逃 × 1番手（単回0.0% / 4-2-2-2）",
@@ -3434,7 +3434,74 @@
       "point": "〜399kgから520kg〜まで8区分での好走傾向・回収率を確認。（展開で前走馬体重を表示）",
       "status": "ok",
       "rows": [],
-      "hidden_rows": []
+      "hidden_rows": [
+        {
+          "label": "460-479kg",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "ハッピーマン(3人1着)"
+          ],
+          "examples_danger": [
+            "ハッピーマン(3人1着)"
+          ]
+        },
+        {
+          "label": "480-499kg",
+          "record": "0-0-1-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 55.0,
+          "examples": [
+            "オマツリオトコ(9人3着)",
+            "ロレンツォ(5人9着)"
+          ],
+          "examples_danger": [
+            "ロレンツォ(5人9着)",
+            "オマツリオトコ(9人3着)"
+          ]
+        },
+        {
+          "label": "500-519kg",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サンライズホーク(7人7着)"
+          ],
+          "examples_danger": [
+            "サンライズホーク(7人7着)"
+          ]
+        },
+        {
+          "label": "520kg〜",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サンライズフレイム(2人11着)"
+          ],
+          "examples_danger": [
+            "サンライズフレイム(2人11着)"
+          ]
+        }
+      ]
     },
     "pedigree_sire": {
       "title": "血統：父 (sire)",

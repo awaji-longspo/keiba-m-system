@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-24 18:21",
+  "updated_at": "2026-12-25 19:23",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑦ 脚質別推移（前々走 → 前走）: 不明→逃（単回285.6% / 4-1-1-3）",
@@ -3576,7 +3576,60 @@
       "point": "〜399kgから520kg〜まで8区分での好走傾向・回収率を確認。（展開で前走馬体重を表示）",
       "status": "ok",
       "rows": [],
-      "hidden_rows": []
+      "hidden_rows": [
+        {
+          "label": "440-459kg",
+          "record": "0-1-0-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 235.0,
+          "examples": [
+            "ガリレア(7人2着)",
+            "アスクエジンバラ(4人7着)"
+          ],
+          "examples_danger": [
+            "アスクエジンバラ(4人7着)",
+            "ガリレア(7人2着)"
+          ]
+        },
+        {
+          "label": "460-479kg",
+          "record": "0-0-1-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "ゾロアストロ(1人3着)"
+          ],
+          "examples_danger": [
+            "ゾロアストロ(1人3着)"
+          ]
+        },
+        {
+          "label": "480-499kg",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ユウファラオ(6人6着)",
+            "ニシノエースサマ(5人8着)"
+          ],
+          "examples_danger": [
+            "ニシノエースサマ(5人8着)",
+            "ユウファラオ(6人6着)"
+          ]
+        }
+      ]
     },
     "pedigree_sire": {
       "title": "血統：父 (sire)",

@@ -1,0 +1,605 @@
+﻿"use client";
+import React, { useEffect, useState } from "react";
+import { FileSpreadsheet, Compass, Activity, ArrowUpDown, AlertTriangle, Gauge, UserCheck, History, ChevronDown, ChevronUp } from "lucide-react";
+
+interface RaceOption {
+  race_id: string;
+  date: string;
+  post_time: string;
+  course: string;
+  race_num: number;
+  name: string;
+  surface: string;
+  distance: number;
+}
+
+interface HistRunner {
+  finish_pos: number;
+  horse_name: string;
+  sex_age: string;
+  jockey: string;
+  odds: number;
+  popularity: number;
+  pass_order: string;
+  last_3f?: number;
+  sire_info: string;
+  bms_info: string;
+}
+
+interface HistRaceItem {
+  race_id: string;
+  date: string;
+  race_name: string;
+  baba: string;
+  finish_time: string;
+  front_3f: number | null;
+  front_5f: number | null;
+  back_5f: number | null;
+  back_3f: number | null;
+  lap_type: string;
+  top3: HistRunner[];
+  pop1: HistRunner | null;
+  payouts: {
+    win: string;
+    place: string;
+    quinella: string;
+    exacta: string;
+    trio: string;
+    trifecta: string;
+  };
+}
+
+interface PastRun {
+  date: string;
+  course: string;
+  race_name: string;
+  surface: string;
+  distance: number;
+  baba: string;
+  finish_pos: number;
+  pass_order: string;
+  last_3f: number;
+  popularity: number;
+  lap_type: string;
+  is_2win_plus: number;
+}
+
+interface HorseKarte {
+  horse_num: number;
+  bracket_num: number;
+  horse_id: string;
+  horse_name: string;
+  sex_age?: string;
+  jockey: string;
+  trainer?: string;
+  jockey_rhythm: string;
+  odds: number;
+  popularity: number;
+  weight: number;
+  weight_diff: number;
+  best_weight: number;
+  weight_grade: string;
+  style_label: string;
+  lap_aptitude: string;
+  pack_tag: string;
+  dist_tag: string;
+  rote_tag: string;
+  career_runs: number;
+  rank: string;
+  m_score: number;
+  top_trait: string;
+  traits: { c: number; s: number; l: number; m: number };
+  stress_notes: string[];
+  past_runs: PastRun[];
+}
+
+interface KarteData {
+  race: {
+    race_id: string;
+    date: string;
+    post_time: string;
+    course: string;
+    race_num: number;
+    name: string;
+    surface: string;
+    distance: number;
+    pace_label: string;
+    expected_lap_type: string;
+    benchmark_win_time: string;
+    benchmark_3f: number;
+    bias_note: string;
+  };
+  past_10_trend: {
+    summary: string;
+    count: number;
+    items: HistRaceItem[];
+  };
+  formation: {
+    nige: { horse_num: number; horse_name: string }[];
+    senko: { horse_num: number; horse_name: string }[];
+    sashi: { horse_num: number; horse_name: string }[];
+    oikomi: { horse_num: number; horse_name: string }[];
+  };
+  danger_horses: {
+    horse_num: number;
+    horse_name: string;
+    popularity: number;
+    reason: string;
+  }[];
+  horses: HorseKarte[];
+}
+
+export default function SpecialKartePage() {
+  const [raceList, setRaceList] = useState<RaceOption[]>([]);
+  const [selectedId, setSelectedId] = useState<string>("");
+  const [karte, setKarte] = useState<KarteData | null>(null);
+  const [sortBy, setSortBy] = useState<"score" | "num">("score");
+  const [showAllHist, setShowAllHist] = useState<boolean>(false);
+  const [loading, setLoading] = useState<boolean>(true);
+
+  useEffect(() => {
+    const loadRaces = async () => {
+      try {
+        const res = await fetch("/api/karte/races");
+        if (res.ok) {
+          const data = await res.json();
+          if (Array.isArray(data) && data.length > 0) {
+            const _sortedRL = [...(data)].sort((a: any, b: any) => String(b.date || "").localeCompare(String(a.date || "")) || String(b.race_id || "").localeCompare(String(a.race_id || ""))); setRaceList(_sortedRL);
+            setSelectedId(data[0].race_id);
+            return;
+          }
+        }
+      } catch {}
+      try {
+        const base = window.location.pathname.startsWith("/keiba-m-system") ? "/keiba-m-system" : "";
+        const res2 = await fetch(`${base}/data/karte_races.json`);
+        if (res2.ok) {
+          const data2 = await res2.json();
+          if (Array.isArray(data2) && data2.length > 0) {
+            const _sortedRL = [...(data2)].sort((a: any, b: any) => String(b.date || "").localeCompare(String(a.date || "")) || String(b.race_id || "").localeCompare(String(a.race_id || ""))); setRaceList(_sortedRL);
+            setSelectedId(data2[0].race_id);
+            return;
+          }
+        }
+      } catch {}
+      setLoading(false);
+    };
+    loadRaces();
+  }, []);
+
+  useEffect(() => {
+    if (!selectedId) return;
+    setLoading(true);
+    setShowAllHist(false);
+    const loadKarte = async () => {
+      try {
+        const res = await fetch(`/api/karte/${selectedId}`);
+        if (res.ok) {
+          const data = await res.json();
+          if (data && !("error" in data)) {
+            setKarte(data);
+            setLoading(false);
+            return;
+          }
+        }
+      } catch {}
+      try {
+        const base = window.location.pathname.startsWith("/keiba-m-system") ? "/keiba-m-system" : "";
+        const res2 = await fetch(`${base}/data/karte/${selectedId}.json`);
+        if (res2.ok) {
+          const data2 = await res2.json();
+          if (data2 && !("error" in data2)) {
+            setKarte(data2);
+          }
+        }
+      } catch {}
+      setLoading(false);
+    };
+    loadKarte();
+  }, [selectedId]);
+
+  const sortedHorses = karte
+    ? [...karte.horses].sort((a, b) =>
+        sortBy === "score" ? ((b.m_score - a.m_score) || ((b.popularity || 0) - (a.popularity || 0)) || ((b.odds || 0) - (a.odds || 0))) : a.horse_num - b.horse_num
+      )
+    : [];
+
+  const rankBadge = (rank: string) => {
+    switch (rank) {
+      case "S": return "bg-emerald-600 text-white border-emerald-400";
+      case "A": return "bg-sky-600 text-white border-sky-400";
+      case "B": return "bg-slate-600 text-slate-100 border-slate-500";
+      case "C": return "bg-amber-800/80 text-amber-200 border-amber-600";
+      default: return "bg-rose-800/80 text-rose-200 border-rose-600";
+    }
+  };
+
+  const lapBadge = (lap: string) => {
+    if (lap.startsWith("万能")) return "bg-emerald-950 text-emerald-300 border-emerald-600";
+    if (lap.startsWith("前傾")) return "bg-rose-950 text-rose-300 border-rose-600";
+    if (lap.startsWith("一貫")) return "bg-amber-950 text-amber-300 border-amber-600";
+    if (lap.startsWith("後傾")) return "bg-sky-950 text-sky-300 border-sky-600";
+    return "bg-slate-900 text-slate-400 border-slate-700";
+  };
+
+  const visibleHistory = karte
+    ? showAllHist
+      ? karte.past_10_trend.items
+      : karte.past_10_trend.items.slice(0, 5)
+    : [];
+
+  return (
+    <div className="space-y-5 pb-24">
+      <div className="flex items-center justify-between">
+        <h1 className="text-xl font-bold text-slate-100 flex items-center gap-2">
+          <FileSpreadsheet className="text-sky-400" size={22} />
+          重賞レース 個別深掘りカルテ
+        </h1>
+      </div>
+
+      {/* 対象重賞セレクター */}
+      <div className="bg-slate-800 p-3.5 rounded-xl border border-slate-700 space-y-2">
+        <label className="text-xs text-slate-400 font-semibold block">
+          分析対象の重賞レースを選択
+        </label>
+        <select
+          value={selectedId}
+          onChange={(e) => setSelectedId(e.target.value)}
+          className="w-full bg-slate-900 text-slate-100 text-sm rounded-lg px-3 py-2.5 border border-slate-600 focus:outline-none focus:border-sky-500"
+        >
+          {[...raceList].sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")) || String(b.race_id || "").localeCompare(String(a.race_id || ""))).map((r) => (
+            <option key={r.race_id} value={r.race_id}>
+              {r.date} {r.course}{r.race_num}R {r.name} ({r.surface}{r.distance}m)
+            </option>
+          ))}
+        </select>
+      </div>
+
+      {loading && (
+        <div className="text-center py-12 text-slate-400 text-sm">
+          過去10回傾向・ハロンラップ・2勝クラス以上適性を解析中...
+        </div>
+      )}
+
+      {!loading && karte && (
+        <>
+          {/* ヘッダー: 過去10回(同一競馬場) 傾向分析＆履歴テーブル */}
+          <section className="bg-slate-800 p-4 rounded-xl border border-sky-700/60 space-y-3">
+            <div className="flex items-center justify-between">
+              <div className="text-xs font-bold text-sky-300 flex items-center gap-1.5">
+                <History size={15} /> 過去10回 同一競馬場開催・傾向分析ヘッダー
+              </div>
+              <span className="text-[11px] text-slate-400">2勝クラス以上基準</span>
+            </div>
+
+            <div className="bg-sky-950/50 border border-sky-700/60 rounded-lg p-3 text-xs text-sky-100 leading-relaxed">
+              {karte.past_10_trend.summary}
+            </div>
+
+            {visibleHistory.length > 0 && (
+              <div className="space-y-2.5">
+                {visibleHistory.map((item) => (
+                  <div key={item.race_id} className="bg-slate-900/90 p-3 rounded-lg border border-slate-700/80 space-y-2 text-xs">
+                    <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-1.5">
+                      <div className="font-bold text-slate-200">
+                        {item.date} {item.race_name}
+                        <span className="ml-2 px-1.5 py-0.5 rounded bg-slate-800 text-amber-300 text-[11px]">
+                          馬場: {item.baba}
+                        </span>
+                        <span className="ml-1.5 text-slate-300 font-mono">
+                          時計: {item.finish_time}
+                        </span>
+                      </div>
+                      <div className="flex flex-wrap gap-1.5 text-[11px] font-mono">
+                        <span className="px-1.5 py-0.5 rounded bg-slate-800 text-sky-300">
+                          前3F:{item.front_3f ?? "-"} / 前5F:{item.front_5f ?? "-"}
+                        </span>
+                        <span className="px-1.5 py-0.5 rounded bg-slate-800 text-emerald-300">
+                          後5F:{item.back_5f ?? "-"} / 後3F:{item.back_3f ?? "-"}
+                        </span>
+                        <span className={`px-1.5 py-0.5 rounded border font-sans font-bold ${lapBadge(item.lap_type)}`}>
+                          {item.lap_type}
+                        </span>
+                      </div>
+                    </div>
+
+                    {/* 1〜3着＋1番人気テーブル */}
+                    <div className="overflow-x-auto">
+                      <table className="w-full text-[11px] text-left text-slate-300">
+                        <thead className="text-slate-400 border-b border-slate-800">
+                          <tr>
+                            <th className="py-1 pr-2">着順</th>
+                            <th className="py-1 pr-2">馬名 (性齢)</th>
+                            <th className="py-1 pr-2">騎手</th>
+                            <th className="py-1 pr-2">オッズ(人気)</th>
+                            <th className="py-1 pr-2">通過(1-2-3-4角)</th>
+                            <th className="py-1 pr-2">後半3F</th>
+                            <th className="py-1 pr-2">父(系統)</th>
+                            <th className="py-1">母父(系統)</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {item.top3.map((r) => (
+                            <tr key={`${item.race_id}-${r.finish_pos}`} className="border-b border-slate-800/50">
+                              <td className="py-1 pr-2 font-bold text-amber-300">{r.finish_pos}着</td>
+                              <td className="py-1 pr-2 font-bold text-white">{r.horse_name} ({r.sex_age})</td>
+                              <td className="py-1 pr-2">{r.jockey}</td>
+                              <td className="py-1 pr-2">{r.odds.toFixed(1)}倍 ({r.popularity}人)</td>
+                              <td className="py-1 pr-2 font-mono">{r.pass_order}</td>
+                              <td className="py-1 pr-2 font-mono text-emerald-300">{r.last_3f && r.last_3f > 0 ? r.last_3f.toFixed(1) : "-"}</td>
+                              <td className="py-1 pr-2 text-slate-400">{r.sire_info}</td>
+                              <td className="py-1 text-slate-400">{r.bms_info}</td>
+                            </tr>
+                          ))}
+                          {item.pop1 && item.pop1.finish_pos > 3 && (
+                            <tr className="bg-rose-950/30 text-rose-200">
+                              <td className="py-1 pr-2 font-bold">{item.pop1.finish_pos}着(1人気)</td>
+                              <td className="py-1 pr-2 font-bold">{item.pop1.horse_name} ({item.pop1.sex_age})</td>
+                              <td className="py-1 pr-2">{item.pop1.jockey}</td>
+                              <td className="py-1 pr-2">{item.pop1.odds.toFixed(1)}倍 (1人)</td>
+                              <td className="py-1 pr-2 font-mono">{item.pop1.pass_order}</td>
+                              <td className="py-1 pr-2 font-mono text-slate-300">{item.pop1.last_3f && item.pop1.last_3f > 0 ? item.pop1.last_3f.toFixed(1) : "-"}</td>
+                              <td className="py-1 pr-2">{item.pop1.sire_info}</td>
+                              <td className="py-1">{item.pop1.bms_info}</td>
+                            </tr>
+                          )}
+                        </tbody>
+                      </table>
+                    </div>
+
+                    {/* 配当欄 */}
+                    <div className="flex flex-wrap gap-2 text-[11px] text-slate-400 pt-1">
+                      <span>単勝: {item.payouts.win}</span>
+                      <span>複勝: {item.payouts.place}</span>
+                      <span>馬連: {item.payouts.quinella}</span>
+                      <span>馬単: {item.payouts.exacta}</span>
+                      <span>3連複: {item.payouts.trio}</span>
+                      <span>3連単: {item.payouts.trifecta}</span>
+                    </div>
+                  </div>
+                ))}
+
+                {karte.past_10_trend.items.length > 5 && (
+                  <button
+                    onClick={() => setShowAllHist(!showAllHist)}
+                    className="w-full py-2 rounded-lg bg-slate-900 hover:bg-slate-700 border border-slate-600 text-xs text-slate-300 flex items-center justify-center gap-1.5"
+                  >
+                    {showAllHist ? (
+                      <>
+                        <ChevronUp size={14} /> 過去の開催（6〜10回目）を折りたたむ
+                      </>
+                    ) : (
+                      <>
+                        <ChevronDown size={14} /> 過去の開催（残り{karte.past_10_trend.items.length - 5}回）を表示する
+                      </>
+                    )}
+                  </button>
+                )}
+              </div>
+            )}
+          </section>
+
+          {/* Block 1 & 2: レース質・時計・ラップ予測＆隊列 */}
+          <section className="bg-slate-800 p-4 rounded-xl border border-slate-700 space-y-3">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <div className="text-xs text-slate-400">
+                  {karte.race.date} {karte.race.course} {karte.race.race_num}R / {karte.race.surface}{karte.race.distance}m
+                </div>
+                <h2 className="text-lg font-bold text-white">{karte.race.name}</h2>
+              </div>
+              <div className="flex flex-wrap gap-1.5">
+                <span className="px-2.5 py-1 rounded-lg bg-sky-950 text-sky-200 border border-sky-600/70 text-xs font-bold">
+                  ペース: {karte.race.pace_label}
+                </span>
+                <span className="px-2.5 py-1 rounded-lg bg-amber-950 text-amber-200 border border-amber-600/70 text-xs font-bold">
+                  想定ラップ: {karte.race.expected_lap_type}
+                </span>
+              </div>
+            </div>
+
+            <div className="grid grid-cols-2 gap-2 text-xs bg-slate-900/80 p-2.5 rounded-lg border border-slate-700/80">
+              <div className="flex items-center gap-1.5 text-slate-300">
+                <Gauge size={14} className="text-emerald-400" />
+                <span>同条件基準勝ち時計: <strong className="text-white">{karte.race.benchmark_win_time}</strong></span>
+              </div>
+              <div className="text-slate-300">
+                <span>基準上がり3F: <strong className="text-white">{karte.race.benchmark_3f > 0 ? `${karte.race.benchmark_3f}s` : "-"}</strong></span>
+              </div>
+            </div>
+
+            <div className="text-xs text-slate-300 bg-slate-900/60 px-3 py-2 rounded border border-slate-700/70">
+              {karte.race.bias_note}
+            </div>
+
+            <div className="pt-2 border-t border-slate-700/80">
+              <div className="text-xs font-bold text-slate-300 mb-2 flex items-center gap-1.5">
+                <Compass size={14} className="text-amber-400" /> 想定隊列バランス（前 → 後ろ）
+              </div>
+              <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
+                {[
+                  { label: "逃げ", items: karte.formation.nige, color: "border-rose-600/60 bg-rose-950/30" },
+                  { label: "先行", items: karte.formation.senko, color: "border-amber-600/60 bg-amber-950/30" },
+                  { label: "差し", items: karte.formation.sashi, color: "border-sky-600/60 bg-sky-950/30" },
+                  { label: "追込", items: karte.formation.oikomi, color: "border-indigo-600/60 bg-indigo-950/30" },
+                ].map((grp) => (
+                  <div key={grp.label} className={`p-2 rounded-lg border ${grp.color}`}>
+                    <div className="font-bold text-slate-200 mb-1">
+                      {grp.label} ({grp.items.length}頭)
+                    </div>
+                    <div className="flex flex-wrap gap-1">
+                      {grp.items.length > 0 ? (
+                        grp.items.map((h) => (
+                          <span key={h.horse_num} className="px-1.5 py-0.5 bg-slate-900 rounded text-[11px] text-slate-200">
+                            {h.horse_num}.{h.horse_name.slice(0, 6)}
+                          </span>
+                        ))
+                      ) : (
+                        <span className="text-slate-500 text-[11px]">-</span>
+                      )}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+
+          {/* Block 3: 危険な人気馬アラート */}
+          {karte.danger_horses.length > 0 && (
+            <section className="bg-rose-950/40 p-3.5 rounded-xl border border-rose-700/70 space-y-2">
+              <div className="text-xs font-bold text-rose-300 flex items-center gap-1.5">
+                <AlertTriangle size={15} /> 危険な人気馬アラート（1〜2人気敗退ラップ不適・馬群ストレス・反動）
+              </div>
+              <div className="space-y-1.5">
+                {karte.danger_horses.map((d) => (
+                  <div key={d.horse_num} className="text-xs bg-slate-900/80 px-3 py-2 rounded border border-rose-800/60 text-slate-200">
+                    <span className="font-bold text-rose-300">[{d.horse_num}番 {d.horse_name} ({d.popularity}人気)]</span>
+                    <span className="ml-2 text-slate-300">{d.reason}</span>
+                  </div>
+                ))}
+              </div>
+            </section>
+          )}
+
+          {/* ソート切り替え */}
+          <div className="flex items-center justify-between">
+            <span className="text-xs text-slate-400">全{sortedHorses.length}頭 個別深掘りカルテ（2勝クラス以上実績でラップ判定）</span>
+            <button
+              onClick={() => setSortBy(sortBy === "score" ? "num" : "score")}
+              className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800 border border-slate-600 text-xs text-slate-200 hover:bg-slate-700"
+            >
+              <ArrowUpDown size={14} />
+              {sortBy === "score" ? "M評価スコア順" : "馬番順"}
+            </button>
+          </div>
+
+          {/* Block 4 & 5: 出走馬カルテカード一覧 */}
+          <div className="space-y-3">
+            {sortedHorses.map((h) => (
+              <div key={h.horse_num} className="bg-slate-800 p-4 rounded-xl border border-slate-700 space-y-3">
+                <div className="flex items-start justify-between gap-2">
+                  <div className="flex items-center gap-2.5">
+                    <span className={`px-2.5 py-1 rounded-lg border text-sm font-black ${rankBadge(h.rank)}`}>
+                      {h.rank}
+                    </span>
+                    <div>
+                      <div className="flex flex-wrap items-center gap-2">
+                        <span className="px-1.5 py-0.5 rounded bg-slate-700 text-xs font-mono font-bold text-white">
+                          {h.bracket_num}枠 {h.horse_num}
+                        </span>
+                        <span className="font-bold text-base text-white">{h.horse_name}</span>
+                        {h.sex_age && (
+                          <span className="px-1.5 py-0.5 rounded bg-slate-700 text-[11px] font-semibold text-sky-200">
+                            {h.sex_age}
+                          </span>
+                        )}
+                        {(h.jockey || h.trainer) && (
+                          <span className="text-xs text-slate-300">
+                            ({[h.jockey, h.trainer ? `${h.trainer}厩舎` : ""].filter(Boolean).join(" / ")})
+                          </span>
+                        )}
+                      </div>
+                      <div className="flex flex-wrap items-center gap-1.5 mt-1.5 text-[11px]">
+                        <span className={`px-2 py-0.5 rounded border font-bold ${lapBadge(h.lap_aptitude)}`}>
+                          ラップ適性: {h.lap_aptitude}
+                        </span>
+                        <span className="px-2 py-0.5 rounded bg-slate-900 text-sky-300 border border-slate-700">
+                          {h.style_label}
+                        </span>
+                        <span className="px-2 py-0.5 rounded bg-slate-900 text-amber-300 border border-slate-700">
+                          {h.pack_tag}
+                        </span>
+                        <span className="px-2 py-0.5 rounded bg-slate-900 text-slate-300 border border-slate-700">
+                          {h.dist_tag} / {h.rote_tag}
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="text-right">
+                    <div className="text-xs text-slate-400">M指数</div>
+                    <div className="text-lg font-black text-emerald-400">{h.m_score}</div>
+                    {h.odds > 0 && (
+                      <div className="text-[11px] text-slate-400">{h.odds.toFixed(1)}倍 ({h.popularity}人気)</div>
+                    )}
+                  </div>
+                </div>
+
+                {/* 気質・ストレス・騎手リズム */}
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 bg-slate-900/70 p-3 rounded-lg border border-slate-700/70">
+                  <div className="space-y-1.5">
+                    <div className="text-[11px] font-bold text-slate-300 flex items-center justify-between">
+                      <span className="flex items-center gap-1"><Activity size={13} className="text-emerald-400" /> キャラ・M気質 ({h.top_trait})</span>
+                      <span className="text-slate-400">DB収録{h.career_runs}戦</span>
+                    </div>
+                    <div className="grid grid-cols-4 gap-1.5 text-center text-[11px]">
+                      <div className="bg-slate-800 p-1.5 rounded"><div className="text-slate-400">C(集中)</div><div className="font-bold text-sky-300">{h.traits.c}</div></div>
+                      <div className="bg-slate-800 p-1.5 rounded"><div className="text-slate-400">S(闘争)</div><div className="font-bold text-rose-300">{h.traits.s}</div></div>
+                      <div className="bg-slate-800 p-1.5 rounded"><div className="text-slate-400">L(持続)</div><div className="font-bold text-amber-300">{h.traits.l}</div></div>
+                      <div className="bg-slate-800 p-1.5 rounded"><div className="text-slate-400">M(安定)</div><div className="font-bold text-emerald-300">{h.traits.m}</div></div>
+                    </div>
+                    <div className="text-[11px] text-slate-400 flex items-center gap-1 pt-0.5">
+                      <UserCheck size={12} className="text-sky-400" />
+                      <span>騎手リズム(参考): {h.jockey_rhythm}</span>
+                    </div>
+                  </div>
+
+                  <div className="space-y-1.5 text-xs">
+                    <div className="text-[11px] font-bold text-slate-300">ラップ合致・馬群ストレス診断</div>
+                    <div className="flex flex-wrap gap-1">
+                      {h.stress_notes.map((n, idx) => (
+                        <span key={idx} className="px-2 py-0.5 rounded bg-slate-800 text-slate-200 border border-slate-600/80 text-[11px]">
+                          {n}
+                        </span>
+                      ))}
+                    </div>
+                    <div className="text-[11px] text-slate-400">
+                      馬体重: {h.weight > 0 ? `${h.weight}kg (${h.weight_diff >= 0 ? "+" : ""}${h.weight_diff})` : "未計測"}
+                      {h.best_weight > 0 && ` / ベスト ${h.best_weight}kg [${h.weight_grade}]`}
+                    </div>
+                  </div>
+                </div>
+
+                {/* 過去走ラップ経験履歴 */}
+                {h.past_runs.length > 0 && (
+                  <div className="overflow-x-auto">
+                    <table className="w-full text-[11px] text-left text-slate-300">
+                      <thead className="text-slate-400 border-b border-slate-700">
+                        <tr>
+                          <th className="py-1 pr-2">日付</th>
+                          <th className="py-1 pr-2">場・レース</th>
+                          <th className="py-1 pr-2">条件(馬場)</th>
+                          <th className="py-1 pr-2">着順(人気)</th>
+                          <th className="py-1 pr-2">ラップ質</th>
+                          <th className="py-1 pr-2">通過(1-2-3-4)</th>
+                          <th className="py-1">上3F</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {h.past_runs.map((p, idx) => (
+                          <tr key={idx} className={`border-b border-slate-700/40 ${p.is_2win_plus === 0 ? "opacity-50" : ""}`}>
+                            <td className="py-1 pr-2 font-mono text-slate-400">{p.date}</td>
+                            <td className="py-1 pr-2">
+                              {p.course} {p.race_name}
+                              {p.is_2win_plus === 0 && <span className="ml-1 text-[10px] text-slate-500">[1勝以下除外]</span>}
+                            </td>
+                            <td className="py-1 pr-2">{p.surface}{p.distance}({p.baba})</td>
+                            <td className={`py-1 pr-2 font-bold ${p.finish_pos <= 3 ? "text-amber-300" : "text-slate-200"}`}>
+                              {p.finish_pos}着 ({p.popularity}人)
+                            </td>
+                            <td className="py-1 pr-2 text-sky-300">{p.lap_type}</td>
+                            <td className="py-1 pr-2 font-mono">{p.pass_order}</td>
+                            <td className="py-1">{p.last_3f > 0 ? p.last_3f.toFixed(1) : "-"}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+        </>
+      )}
+    </div>
+  );
+}
