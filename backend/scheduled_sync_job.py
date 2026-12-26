@@ -1,4 +1,4 @@
-from db_lock import duckdb_lock
+﻿from db_lock import duckdb_lock
 import inspect, json, os, shutil, subprocess, sys
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -38,7 +38,7 @@ def find_32bit_python() -> list[str]:
             continue
     return [sys.executable]
 
-def run_batch_import_safe(timeout_sec: int = 180) -> bool:
+def run_batch_import_safe(timeout_sec: int = 600) -> bool:
     """?????????????????? 64bit Python ??? batch ????"""
     print("[JV-Link batch] ????????????...", flush=True)
     try:
