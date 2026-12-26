@@ -481,11 +481,37 @@ def run_prediction(target_date=None, target_race_id=None, stage="eve", as_of_dat
 
     def assign_role(r):
         if r["is_dominant_fav"] == 1: return "DOMINANT_FAV"
-        od = float(r["live_odds"])
-        if 0 < od <= 6.9 and r["m_minus"] >= 8.0: return "DANGER_FAV"
-        if 0 < od <= 6.9 and r["m_minus"] <= 3.0 and r["eval_rank"] <= 2 and (r["m_plus"] > 0 or r["prob"] >= 0.10): return "TRUST_AXIS"
-        if r["best_roi"] > 0 and 7.0 <= od <= 79.9 and r["m_minus"] < 10.0: return "VALUE_AXIS"
-        if r["eval_rank"] <= 4 and 0 < od <= 49.9: return "HIMO"
+        od = float(r["live_odds"] or 0.0)
+        mm = float(r["m_minus"] or 0.0)
+        mp = float(r["m_plus"] or 0.0)
+        ev = float(r["ev"] or 0.0)
+        prob = float(r["prob"] or 0.0)
+        roi = float(r["best_roi"] or 0.0)
+        rk = int(r["eval_rank"] or 99)
+
+        # 1) ??? (DANGER_FAV): ???? / ???+???? / ????+????
+        if 0 < od <= 6.9 and (
+            mm >= 8.0
+            or (mm >= 5.0 and rk >= 5)
+            or (od <= 4.9 and ev < 0.70 and mp <= 0.0)
+        ):
+            return "DANGER_FAV"
+
+        # 2) ??????? (TRUST_AXIS)
+        if 0 < od <= 9.9 and mm <= 3.0 and rk <= 2 and (mp >= 3.0 or prob >= 0.12 or ev >= 1.05):
+            return "TRUST_AXIS"
+
+        # 3) ????? (VALUE_AXIS): ???? + ROI/EV/??????
+        if 7.0 <= od <= 79.9 and mm < 6.0 and rk <= 5 and (
+            (roi >= 100.0 and ev >= 1.00)
+            or (mp >= 4.0 and ev >= 1.15)
+        ):
+            return "VALUE_AXIS"
+
+        # 4) ????? (HIMO)
+        if rk <= 5 and 0 < od <= 59.9 and mm < 8.0:
+            return "HIMO"
+
         return "NONE"
     m["role_tag"] = m.apply(assign_role, axis=1)
 
