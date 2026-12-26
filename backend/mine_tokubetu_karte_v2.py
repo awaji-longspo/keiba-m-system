@@ -229,9 +229,11 @@ def build_karte_json(exact_name: str, max_years: int = 10):
             h.race_id, SUBSTR(h.race_id, 1, 4)::INT AS year,
             h.horse_id_10, h.horse_name, h.sex_age, h.finish_pos,
             h.c4, h.odds, h.popularity, {sel_kin},
+            h.jockey, re.bracket_num, re.horse_num,
             p.sire, p.bms
         FROM horse_full_results h
         LEFT JOIN horse_pedigree p ON h.horse_id_10 = p.horse_id_10
+        LEFT JOIN race_entries re ON h.race_id = re.race_id AND h.horse_id_10 = re.horse_id
         WHERE h.race_id IN {rids_sql} AND h.finish_pos > 0
     """
     df = con.execute(q_res).df()
@@ -244,7 +246,7 @@ def build_karte_json(exact_name: str, max_years: int = 10):
     q_hist = f"""
         SELECT
             h.horse_id_10, h.race_id, SUBSTR(h.race_id, 9, 2) AS jyo_cd,
-            h.finish_pos, h.c4, {sel_kin_h}, l.grade, l.jyoken, l.race_name, l.laps_json
+            h.finish_pos, h.c4, {sel_kin_h}, h.jockey AS prev_jockey, l.grade, l.jyoken, l.race_name, l.laps_json
         FROM horse_full_results h
         LEFT JOIN race_lap_details l ON h.race_id = l.race_id
         WHERE h.horse_id_10 IN {hids_sql} AND h.finish_pos > 0
@@ -463,6 +465,43 @@ def build_karte_json(exact_name: str, max_years: int = 10):
         kinryo_rows = agg_rows(["sex"], min_n=1, top=6, drop_unknown=True)
         kinryo_note = "性別（牡/牝/セ）を表示中 ※過去10年の斤量データはDuckDB未収録のため取込待ち"
 
+    # ??????????2??????????????
+    try:
+        active_j_df = con.execute("""
+            SELECT DISTINCT jockey FROM horse_full_results
+            WHERE CAST(SUBSTR(race_id, 1, 4) AS INT) >= 2025 AND jockey IS NOT NULL AND jockey <> ''
+        """).df()
+        active_jockeys = set(active_j_df["jockey"].astype(str).tolist())
+    except Exception:
+        active_jockeys = set()
+
+    # ???? / ?? ???
+    prev_j_map = {}
+    if "prev_jockey" in df_h.columns:
+        for hid, grp in df_h.groupby("horse_id_10"):
+            grp_s = grp.sort_values("race_id")
+            rids_g = grp_s["race_id"].astype(str).tolist()
+            jks_g = grp_s["prev_jockey"].astype(str).tolist()
+            for idx_g in range(1, len(rids_g)):
+                prev_j_map[(str(hid), rids_g[idx_g])] = jks_g[idx_g - 1]
+
+    def _j_chg(row):
+        cur = str(row.get("jockey") or "").strip()
+        prv = str(prev_j_map.get((str(row["horse_id_10"]), str(row["race_id"])), "")).strip()
+        if not cur or not prv or prv == "None" or prv == "nan":
+            return "??"
+        return "????" if cur == prv else "??"
+
+    if "jockey" in df.columns:
+        df["jockey_change"] = df.apply(_j_chg, axis=1)
+        if active_jockeys:
+            df["jockey_active"] = df["jockey"].astype(str).apply(lambda x: x if x in active_jockeys else None)
+        else:
+            df["jockey_active"] = df["jockey"]
+    else:
+        df["jockey_change"] = "??"
+        df["jockey_active"] = None
+
     sections = {
         "1_category_stress": {"title": "① カテゴリー＆ストレス（前走格 × 前走着順）", "point": "格上挑戦か同格か、前走大敗からの巻き返しが可能かを見る。", "status": "ok", "summary_rows": cat_summary_rows, "rows": agg_rows(["p1_g", "p1_fin"], 4, 12)},
         "2_distance_konkan": {"title": "② 距離適性＆根幹・非根幹（延長/同距離/短縮 × 前走4角位置）", "point": "距離変更と前走の勝負どころ（4角位置）の相性を確認する。", "status": "ok", "note": f"対象距離 {target_dist}m（{'非根幹' if is_non_konkan(target_dist) else '根幹'}）｜前走4角（1/2〜4/5〜9/10以降）クロス付き", "rows": dist_c4_rows if dist_c4_rows else dist_rows, "summary_rows": dist_major_rows, "detail_summary_rows": dist_rows},
@@ -477,8 +516,11 @@ def build_karte_json(exact_name: str, max_years: int = 10):
         "9_kinryo_sex": {"title": "⑨ 斤量（斤量帯 × 牡馬牝馬 × 前走比増減）", "point": "ハンデ・別定の負荷や性別差による有利不利を確認。", "status": "ok", "note": kinryo_note, "rows": kinryo_rows},
         "10_age_sex": {"title": "⑩ 馬齢 × 牡馬牝馬（クロス）", "point": "年齢の勢いか古馬の経験値か、性別とのクロスで見極める。", "status": "ok", "rows": agg_rows(["age", "sex"], 3, 16, drop_unknown=True)},
         "11_weight_dist": {"title": "⑪ 馬体重分布（20kgレンジ・8区分）", "point": "〜399kgから520kg〜まで8区分での好走傾向・回収率を確認。（展開で前走馬体重を表示）", "status": "ok", "rows": agg_rows(["weight_band"], 1, 10, drop_unknown=True), "hidden_rows": agg_rows(["p1_weight_band"], 1, 10, drop_unknown=True)},
-        "pedigree_sire": {"title": "血統：父 (sire)", "point": "コース・距離に強い種牡馬ラインを確認。", "status": "ok", "rows": agg_rows(["sire"], 4, 8)},
-        "pedigree_bms": {"title": "血統：母父 (bms)", "point": "底力・時計対応力を支える母父の傾向。", "status": "ok", "rows": agg_rows(["bms"], 4, 8)},
+        "pedigree_sire": (lambda _all: {"title": "???? (sire)", "point": "??????????????????????10??????????????", "status": "ok", "rows": _all[:10], "hidden_rows": _all[10:]})(agg_rows(["sire"], 1, 999, drop_unknown=True)),
+        "pedigree_bms": (lambda _all: {"title": "????? (bms)", "point": "?????????????????????10??????????????", "status": "ok", "rows": _all[:10], "hidden_rows": _all[10:]})(agg_rows(["bms"], 1, 999, drop_unknown=True)),
+        "12_jockey": (lambda _all: {"title": "? ???????????10???10?", "point": "???????2??????????10??????????????", "status": "ok", "rows": _all[:10], "hidden_rows": _all[10:]})(agg_rows(["jockey_active"], 1, 999, drop_unknown=True)),
+        "12_jockey_change": {"title": "?-2 ???? vs ??", "point": "??????????????????????", "status": "ok", "rows": agg_rows(["jockey_change"], 1, 10, drop_unknown=True)},
+        "13_waku": {"title": "? ????????????????", "point": "???1?8???????????????????????", "status": "ok", "rows": agg_rows(["bracket_num"], 1, 8, drop_unknown=True), "hidden_rows": agg_rows(["horse_num"], 1, 18, drop_unknown=True)},
     }
 
     win_picks, partner_picks, danger_picks = [], [], []
