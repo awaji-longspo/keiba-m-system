@@ -505,16 +505,14 @@ def run_prediction(target_date=None, target_race_id=None, stage="eve", as_of_dat
         "role_tag", "is_dominant_fav"
     ]
     pred_df = m[out_cols].rename(columns={"rdate": "race_date", "rnum": "race_num"}).copy()
-    if not target_race_id:
-        con.execute("CREATE TABLE IF NOT EXISTS predictions AS SELECT * FROM pred_df WHERE 1=0")
-        if target_date:
-            if target_race_id:
-                con.execute("DELETE FROM predictions WHERE race_id = ?", [target_race_id])
-            else:
-                con.execute("DELETE FROM predictions WHERE SUBSTR(CAST(race_date AS VARCHAR), 1, 10) = ?", [target_date])
-        else:
-            con.execute("DELETE FROM predictions")
-        con.execute("INSERT INTO predictions SELECT * FROM pred_df")
+    con.execute("CREATE TABLE IF NOT EXISTS predictions AS SELECT * FROM pred_df WHERE 1=0")
+    if target_race_id:
+        con.execute("DELETE FROM predictions WHERE race_id = ?", [target_race_id])
+    elif target_date:
+        con.execute("DELETE FROM predictions WHERE SUBSTR(CAST(race_date AS VARCHAR), 1, 10) = ?", [target_date])
+    else:
+        con.execute("DELETE FROM predictions")
+    con.execute("INSERT INTO predictions SELECT * FROM pred_df")
     con.close()
     print(f"=== 全頭評価完了: 全{len(pred_df)}頭 ===")
     return pred_df
