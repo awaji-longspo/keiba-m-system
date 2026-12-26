@@ -508,7 +508,10 @@ def run_prediction(target_date=None, target_race_id=None, stage="eve", as_of_dat
     if not target_race_id:
         con.execute("CREATE TABLE IF NOT EXISTS predictions AS SELECT * FROM pred_df WHERE 1=0")
         if target_date:
-            con.execute("DELETE FROM predictions WHERE SUBSTR(CAST(race_date AS VARCHAR), 1, 10) = ?", [target_date])
+            if target_race_id:
+                con.execute("DELETE FROM predictions WHERE race_id = ?", [target_race_id])
+            else:
+                con.execute("DELETE FROM predictions WHERE SUBSTR(CAST(race_date AS VARCHAR), 1, 10) = ?", [target_date])
         else:
             con.execute("DELETE FROM predictions")
         con.execute("INSERT INTO predictions SELECT * FROM pred_df")
