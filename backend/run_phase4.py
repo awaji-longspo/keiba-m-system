@@ -15,6 +15,100 @@ C_MAP = {
 DOW = ["月", "火", "水", "木", "金", "土", "日"]
 LOWER_CLASSES = ("新馬", "未勝利", "1勝", "2勝", "500万", "1000万")
 
+
+def calc_upset_stress_penalty(prev_pop, prev_fin, prev_margin, prev_c4_pos, prev_is_open):
+    """人気薄激走（Mショック後の反動・ストレス）減点を算出（シンプル版・負の値で返す）"""
+    if prev_pop is None or prev_fin is None:
+        return 0.0
+    if not (prev_pop >= 6 and prev_fin <= 3):
+        return 0.0
+
+    m = abs(prev_margin) if prev_margin is not None else 0.2
+
+    # 1) 前走人気 × 前走着順 のベース減点
+    if prev_fin == 1:
+        base = -10.0 if prev_pop >= 10 else -8.0
+    else:
+        if m <= 0.1:
+            base = -2.0
+        else:
+            base = -5.0 if prev_pop >= 10 else -4.0
+
+    # 2) 脚質係数（先行ほど消耗大）
+    if prev_c4_pos is not None and prev_c4_pos <= 4:
+        style_mult = 1.2
+    elif prev_c4_pos is not None and prev_c4_pos >= 10:
+        style_mult = 0.7
+    else:
+        style_mult = 1.0
+
+    # 3) クラス係数（3勝クラス以下は半分）
+    class_mult = 1.0 if prev_is_open else 0.5
+
+    penalty = base * style_mult * class_mult
+    cap = -12.0 if prev_is_open else -6.0
+    return round(max(cap, penalty), 1)
+
+
+def _fetch_prev_upset_stress(con, race_id, horse_id):
+    """keiba.duckdb から対象レース直前の1走を取得して激走ストレス減点(正の float)とラベルを返す"""
+    try:
+        import re as _re
+        _m = _re.search(r"(\d{10})", str(horse_id))
+        _hid10 = _m.group(1) if _m else str(horse_id).strip()
+        row = con.execute("""
+            WITH prev_race AS (
+                SELECT
+                    CAST(h.race_id AS VARCHAR) AS rid,
+                    TRY_CAST(h.popularity AS INT) AS pop,
+                    TRY_CAST(h.finish_pos AS INT) AS fin,
+                    TRY_CAST(h.c4 AS INT) AS c4,
+                    TRY_CAST(h.finish_time AS DOUBLE) AS t_sec,
+                    UPPER(TRIM(COALESCE(CAST(r.grade AS VARCHAR), ''))) AS grade
+                FROM horse_full_results h
+                LEFT JOIN race_lap_details r
+                    ON CAST(h.race_id AS VARCHAR) = CAST(r.race_id AS VARCHAR)
+                WHERE CAST(h.horse_id_10 AS VARCHAR) = ?
+                  AND CAST(h.race_id AS VARCHAR) < ?
+                  AND TRY_CAST(h.finish_pos AS INT) IS NOT NULL
+                ORDER BY CAST(h.race_id AS VARCHAR) DESC
+                LIMIT 1
+            )
+            SELECT
+                p.pop,
+                p.fin,
+                p.c4,
+                p.grade,
+                CASE
+                    WHEN p.t_sec IS NULL THEN NULL
+                    WHEN p.fin = 1 THEN (
+                        SELECT ROUND(TRY_CAST(finish_time AS DOUBLE) - p.t_sec, 2)
+                        FROM horse_full_results
+                        WHERE CAST(race_id AS VARCHAR) = p.rid AND TRY_CAST(finish_pos AS INT) = 2
+                        LIMIT 1
+                    )
+                    ELSE (
+                        SELECT ROUND(p.t_sec - TRY_CAST(finish_time AS DOUBLE), 2)
+                        FROM horse_full_results
+                        WHERE CAST(race_id AS VARCHAR) = p.rid AND TRY_CAST(finish_pos AS INT) = 1
+                        LIMIT 1
+                    )
+                END AS margin
+            FROM prev_race p
+        """, [_hid10, str(race_id)]).fetchone()
+        if not row:
+            return 0.0, ""
+        p_pop, p_fin, p_c4, p_grade, p_margin = row
+        is_open = p_grade in ("A", "B", "C", "D", "L")
+        pen = calc_upset_stress_penalty(p_pop, p_fin, p_margin, p_c4, is_open)
+        if pen < 0:
+            cls_tag = "OP" if is_open else "条件"
+            return abs(pen), f"人気薄激走ストレス({cls_tag}:{p_pop}人気{p_fin}着/{pen:+.1f})"
+    except Exception:
+        pass
+    return 0.0, ""
+
+
 def calc_dynamic_factor_rois(con):
     return {
         "f_late_burst": 128.9, "f_front_extend": 112.0,
@@ -412,7 +506,10 @@ def run_prediction(target_date=None, target_race_id=None, stage="eve", as_of_dat
             m_plus += 3.0
 
         m_minus, s_notes = cat_minus, list(cat_notes)
-        if cnt >= 1 and r["finish_pos"] <= 2 and r["diff_3f"] <= 0.1 and r["c3"] <= 3:
+        _us_pen, _us_note = _fetch_prev_upset_stress(con, str(r["race_id"]), str(r["horse_id"]))
+        if _us_pen > 0:
+            m_minus += _us_pen; s_notes.append(_us_note)
+        elif cnt >= 1 and r["finish_pos"] <= 2 and r["diff_3f"] <= 0.1 and r["c3"] <= 3:
             m_minus += 7.0; s_notes.append("前走激走消耗")
         if _ew_g == "D":
             m_minus += 10.0; s_notes.append(_ew_res.get("tag") or f"馬体警告({wdiff:+d}kg)")
@@ -449,7 +546,7 @@ def run_prediction(target_date=None, target_race_id=None, stage="eve", as_of_dat
             rname=rclass,
             sec_odds=float(r["sec_odds"]),
         )
-        m_score = hyb["m_score"]
+        m_score = round(hyb["m_score"] - m_minus, 1)
         is_dom = hyb["is_dominant_fav"]
         is_danger = hyb["is_danger_fav"]
         best_roi = hyb["best_roi"]
