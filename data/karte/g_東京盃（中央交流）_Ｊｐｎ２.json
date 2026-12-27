@@ -5,7 +5,7 @@
   "is_non_konkan": false,
   "sample_races": 10,
   "years": "2017〜2026",
-  "updated_at": "2026-12-25 19:32",
+  "updated_at": "2026-12-28 00:10",
   "briefing": {
     "check_points": [
       "【勝ち馬】⑦ 脚質別推移（前々走 → 前走）: 先→差（単回0.0% / 4-3-1-11）",
@@ -230,6 +230,32 @@
         ]
       },
       {
+        "section": "⑫-2 騎手（現役・過去10回上位10位）",
+        "tier": "partner",
+        "label": "御神本訓",
+        "record": "0-4-0-3",
+        "n": 7,
+        "win": 0,
+        "top3": 4,
+        "top3_rate": 57.1,
+        "win_roi": 0.0,
+        "place_roi": 62.9,
+        "examples": [
+          "マックス(8人2着)",
+          "ブルドッグボス(7人2着)",
+          "ヤマニンチェルキ(6人2着)",
+          "キャンドルグラス(8人5着)",
+          "エアアルマス(8人8着)"
+        ],
+        "examples_danger": [
+          "キャンドルグラス(8人5着)",
+          "エアアルマス(8人8着)",
+          "マックス(9人5着)",
+          "ヤマニンチェルキ(6人2着)",
+          "ブルドッグボス(7人2着)"
+        ]
+      },
+      {
         "section": "④ 経験リンク（個別重賞）",
         "tier": "partner",
         "label": "東京スプリント（中央交流） Ｊｐｎ３(G3) 連対経験",
@@ -265,32 +291,6 @@
           "クロジシジョー(2人5着)",
           "ティントレット(3人5着)",
           "グランドボヌール(3人10着)"
-        ]
-      },
-      {
-        "section": "血統：母父 (bms)",
-        "tier": "partner",
-        "label": "キングカメハメハ",
-        "record": "1-0-2-3",
-        "n": 6,
-        "win": 1,
-        "top3": 3,
-        "top3_rate": 50.0,
-        "win_roi": 0.0,
-        "place_roi": 55.0,
-        "examples": [
-          "レッドルゼル(1人1着)",
-          "トウカイマシェリ(8人3着)",
-          "コンティノアール(5人6着)",
-          "サイクロトロン(6人7着)",
-          "ケイアイサクソニー(14人14着)"
-        ],
-        "examples_danger": [
-          "コンティノアール(5人6着)",
-          "サイクロトロン(6人7着)",
-          "ケイアイサクソニー(14人14着)",
-          "レッドルゼル(1人1着)",
-          "トウカイマシェリ(8人3着)"
         ]
       }
     ],
@@ -3589,85 +3589,191 @@
     },
     "11_weight_dist": {
       "title": "⑪ 馬体重分布（20kgレンジ・8区分）",
-      "point": "〜399kgから520kg〜まで8区分での好走傾向・回収率を確認。（展開で前走馬体重を表示）",
+      "point": "~399kgから520kg~まで8区分での好走傾向・回収率を確認。（展開で前走馬体重を表示）",
       "status": "ok",
-      "rows": [],
+      "rows": [
+        {
+          "label": "~399kg",
+          "n": 21,
+          "win": 2,
+          "c1": 2,
+          "c2": 2,
+          "c3": 1,
+          "cout": 16,
+          "record": "2-2-1-16",
+          "win_rate": 9.5,
+          "quinella_rate": 19.0,
+          "top3_rate": 23.8,
+          "win_roi": 0.0,
+          "place_roi": 26.2
+        }
+      ],
       "hidden_rows": [
         {
-          "label": "460-479kg",
-          "record": "0-0-0-1",
-          "n": 1,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
+          "label": "~399kg",
+          "n": 14,
+          "win": 2,
+          "c1": 2,
+          "c2": 1,
+          "c3": 1,
+          "cout": 10,
+          "record": "2-1-1-10",
+          "win_rate": 14.3,
+          "quinella_rate": 21.4,
+          "top3_rate": 28.6,
           "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "ナスティウェザー(10人7着)"
-          ],
-          "examples_danger": [
-            "ナスティウェザー(10人7着)"
-          ]
-        },
-        {
-          "label": "480-499kg",
-          "record": "0-0-0-2",
-          "n": 2,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "ドンアミティエ(1人4着)",
-            "アームズレイン(8人12着)"
-          ],
-          "examples_danger": [
-            "ドンアミティエ(1人4着)",
-            "アームズレイン(8人12着)"
-          ]
+          "place_roi": 31.4
         },
         {
           "label": "500-519kg",
-          "record": "0-0-0-1",
           "n": 1,
           "win": 0,
-          "top3": 0,
+          "c1": 0,
+          "c2": 0,
+          "c3": 0,
+          "cout": 1,
+          "record": "0-0-0-1",
+          "win_rate": 0.0,
+          "quinella_rate": 0.0,
           "top3_rate": 0.0,
           "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "イグザルト(11人11着)"
-          ],
-          "examples_danger": [
-            "イグザルト(11人11着)"
-          ]
-        },
-        {
-          "label": "520kg〜",
-          "record": "0-0-0-2",
-          "n": 2,
-          "win": 0,
-          "top3": 0,
-          "top3_rate": 0.0,
-          "win_roi": 0.0,
-          "place_roi": 0.0,
-          "examples": [
-            "コンティノアール(5人6着)",
-            "シアージスト(6人14着)"
-          ],
-          "examples_danger": [
-            "コンティノアール(5人6着)",
-            "シアージスト(6人14着)"
-          ]
+          "place_roi": 0.0
         }
       ]
     },
     "pedigree_sire": {
       "title": "血統：父 (sire)",
-      "point": "コース・距離に強い種牡馬ラインを確認。",
+      "point": "上位10頭を表示。11位以降の下位は折りたたみで展開できます。",
       "status": "ok",
       "rows": [
+        {
+          "label": "Malibu Moon",
+          "record": "0-0-1-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "オーロラテソーロ(2人3着)"
+          ],
+          "examples_danger": [
+            "オーロラテソーロ(2人3着)"
+          ]
+        },
+        {
+          "label": "キングヘイロー",
+          "record": "2-0-0-0",
+          "n": 2,
+          "win": 2,
+          "top3": 2,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "キタサンミカヅキ(7人1着)"
+          ],
+          "examples_danger": [
+            "キタサンミカヅキ(2人1着)"
+          ]
+        },
+        {
+          "label": "スマートファルコン",
+          "record": "0-0-1-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "シャマル(3人3着)"
+          ],
+          "examples_danger": [
+            "シャマル(3人3着)"
+          ]
+        },
+        {
+          "label": "フォーウィールドライブ",
+          "record": "1-1-0-0",
+          "n": 2,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "ヤマニンチェルキ(2人1着)"
+          ],
+          "examples_danger": [
+            "ヤマニンチェルキ(2人1着)"
+          ]
+        },
+        {
+          "label": "メイショウボーラー",
+          "record": "0-0-1-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "ニシケンモノノフ(1人3着)"
+          ],
+          "examples_danger": [
+            "ニシケンモノノフ(1人3着)"
+          ]
+        },
+        {
+          "label": "リアルスティール",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "チカッパ(4人1着)"
+          ],
+          "examples_danger": [
+            "チカッパ(4人1着)"
+          ]
+        },
+        {
+          "label": "ヴァーミリアン",
+          "record": "0-2-0-0",
+          "n": 2,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "リュウノユキナ(2人2着)"
+          ],
+          "examples_danger": [
+            "リュウノユキナ(1人2着)"
+          ]
+        },
+        {
+          "label": "Spring At Last",
+          "record": "1-0-1-1",
+          "n": 3,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 66.7,
+          "win_roi": 0.0,
+          "place_roi": 73.3,
+          "examples": [
+            "コパノキッキング(1人1着)"
+          ],
+          "examples_danger": [
+            "コパノキッキング(3人4着)"
+          ]
+        },
         {
           "label": "ダイワメジャー",
           "record": "1-3-0-2",
@@ -3706,6 +3812,40 @@
           "examples_danger": [
             "ヘリオス(4人6着)",
             "ジャスティン(1人1着)"
+          ]
+        }
+      ],
+      "hidden_rows": [
+        {
+          "label": "フリオーソ",
+          "record": "0-1-0-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 55.0,
+          "examples": [
+            "クロジシジョー(4人2着)"
+          ],
+          "examples_danger": [
+            "クロジシジョー(2人5着)"
+          ]
+        },
+        {
+          "label": "モーリス",
+          "record": "0-0-1-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 55.0,
+          "examples": [
+            "サンライズアムール(3人3着)"
+          ],
+          "examples_danger": [
+            "サンライズアムール(5人10着)"
           ]
         },
         {
@@ -3769,6 +3909,26 @@
           ]
         },
         {
+          "label": "ヨハネスブルグ",
+          "record": "0-1-0-2",
+          "n": 3,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 33.3,
+          "win_roi": 0.0,
+          "place_roi": 36.7,
+          "examples": [
+            "ネロ(6人2着)",
+            "ニシノレオニダス(8人8着)",
+            "フランシスコダイゴ(10人9着)"
+          ],
+          "examples_danger": [
+            "ニシノレオニダス(8人8着)",
+            "フランシスコダイゴ(10人9着)",
+            "ネロ(6人2着)"
+          ]
+        },
+        {
           "label": "ドレフォン",
           "record": "0-0-1-3",
           "n": 4,
@@ -3813,6 +3973,120 @@
           ]
         },
         {
+          "label": "Fusaichi Pegasus",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "テーオーヘリオス(5人6着)"
+          ],
+          "examples_danger": [
+            "テーオーヘリオス(5人6着)"
+          ]
+        },
+        {
+          "label": "Ghostzapper",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "エイシンバランサー(7人10着)",
+            "シアージスト(6人14着)"
+          ],
+          "examples_danger": [
+            "シアージスト(6人14着)",
+            "エイシンバランサー(7人10着)"
+          ]
+        },
+        {
+          "label": "Into Mischief",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サトノボヤージュ(1人6着)"
+          ],
+          "examples_danger": [
+            "サトノボヤージュ(1人6着)"
+          ]
+        },
+        {
+          "label": "Majestic Warrior",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "エアアルマス(8人8着)"
+          ],
+          "examples_danger": [
+            "エアアルマス(8人8着)"
+          ]
+        },
+        {
+          "label": "Speightstown",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "マテラスカイ(1人4着)"
+          ],
+          "examples_danger": [
+            "マテラスカイ(1人4着)"
+          ]
+        },
+        {
+          "label": "Tiz the Law",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "エコロレーヴ(2人4着)"
+          ],
+          "examples_danger": [
+            "エコロレーヴ(2人4着)"
+          ]
+        },
+        {
+          "label": "アイルハヴアナザー",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "オメガレインボー(12人10着)"
+          ],
+          "examples_danger": [
+            "オメガレインボー(12人10着)"
+          ]
+        },
+        {
           "label": "アジアエクスプレス",
           "record": "0-0-0-4",
           "n": 4,
@@ -3831,14 +4105,660 @@
             "エンテレケイア(6人4着)",
             "ボイラーハウス(12人10着)"
           ]
+        },
+        {
+          "label": "アドマイヤムーン",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ドーヴァー(13人13着)"
+          ],
+          "examples_danger": [
+            "ドーヴァー(13人13着)"
+          ]
+        },
+        {
+          "label": "アポロキングダム",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "アポロビビ(10人7着)",
+            "ガビーズシスター(7人12着)"
+          ],
+          "examples_danger": [
+            "ガビーズシスター(7人12着)",
+            "アポロビビ(10人7着)"
+          ]
+        },
+        {
+          "label": "エスポワールシチー",
+          "record": "0-0-0-3",
+          "n": 3,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "イグナイター(1人6着)",
+            "ケイアイドリー(3人9着)",
+            "ジョウラン(11人13着)"
+          ],
+          "examples_danger": [
+            "イグナイター(1人6着)",
+            "ケイアイドリー(3人9着)",
+            "ジョウラン(11人13着)"
+          ]
+        },
+        {
+          "label": "エピファネイア",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ウインリブルマン(14人15着)"
+          ],
+          "examples_danger": [
+            "ウインリブルマン(14人15着)"
+          ]
+        },
+        {
+          "label": "エンパイアメーカー",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "スマートダンディー(4人4着)",
+            "グランドボヌール(3人10着)"
+          ],
+          "examples_danger": [
+            "グランドボヌール(3人10着)",
+            "スマートダンディー(4人4着)"
+          ]
+        },
+        {
+          "label": "オレハマッテルゼ",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "マッチレスヒーロー(9人7着)"
+          ],
+          "examples_danger": [
+            "マッチレスヒーロー(9人7着)"
+          ]
+        },
+        {
+          "label": "キングカメハメハ",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サトノタイガー(11人11着)"
+          ],
+          "examples_danger": [
+            "サトノタイガー(11人11着)"
+          ]
+        },
+        {
+          "label": "キングズベスト",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ショウナンバルディ(11人12着)"
+          ],
+          "examples_danger": [
+            "ショウナンバルディ(11人12着)"
+          ]
+        },
+        {
+          "label": "クロフネ",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ショコラブラン(8人4着)"
+          ],
+          "examples_danger": [
+            "ショコラブラン(2人4着)"
+          ]
+        },
+        {
+          "label": "ケイムホーム",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ヒザクリゲ(2人8着)"
+          ],
+          "examples_danger": [
+            "ヒザクリゲ(2人8着)"
+          ]
+        },
+        {
+          "label": "コパノリチャード",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "メンコイボクチャン(11人9着)"
+          ],
+          "examples_danger": [
+            "メンコイボクチャン(11人9着)"
+          ]
+        },
+        {
+          "label": "コパノリッキー",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "アームズレイン(8人12着)"
+          ],
+          "examples_danger": [
+            "アームズレイン(8人12着)"
+          ]
+        },
+        {
+          "label": "サクラプレジデント",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サクラレグナム(13人8着)"
+          ],
+          "examples_danger": [
+            "サクラレグナム(13人8着)"
+          ]
+        },
+        {
+          "label": "シニスターミニスター",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ヤマニンアンプリメ(6人7着)",
+            "ジゼル(10人8着)"
+          ],
+          "examples_danger": [
+            "ヤマニンアンプリメ(6人7着)",
+            "ジゼル(10人8着)"
+          ]
+        },
+        {
+          "label": "ストラヴィンスキー",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "カリスマサンスカイ(16人13着)"
+          ],
+          "examples_danger": [
+            "カリスマサンスカイ(16人13着)"
+          ]
+        },
+        {
+          "label": "タイムパラドックス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "トウケイタイガー(6人7着)"
+          ],
+          "examples_danger": [
+            "トウケイタイガー(6人7着)"
+          ]
+        },
+        {
+          "label": "ダノンシャンティ",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サイタスリーレッド(12人14着)"
+          ],
+          "examples_danger": [
+            "サイタスリーレッド(12人14着)"
+          ]
+        },
+        {
+          "label": "ディープブリランテ",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ラプタス(5人4着)",
+            "エイシンユニコーン(13人14着)"
+          ],
+          "examples_danger": [
+            "ラプタス(5人4着)",
+            "エイシンユニコーン(13人14着)"
+          ]
+        },
+        {
+          "label": "デュランダル",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "マイネルルークス(14人12着)"
+          ],
+          "examples_danger": [
+            "マイネルルークス(14人12着)"
+          ]
+        },
+        {
+          "label": "ドゥラメンテ",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ジョンソンテソーロ(15人9着)",
+            "イグザルト(11人11着)"
+          ],
+          "examples_danger": [
+            "イグザルト(11人11着)",
+            "ジョンソンテソーロ(15人9着)"
+          ]
+        },
+        {
+          "label": "ニューイヤーズデイ",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "エートラックス(9人8着)"
+          ],
+          "examples_danger": [
+            "エートラックス(5人12着)"
+          ]
+        },
+        {
+          "label": "ネオユニヴァース",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "アルカウン(12人13着)"
+          ],
+          "examples_danger": [
+            "アルカウン(12人13着)"
+          ]
+        },
+        {
+          "label": "ハーツクライ",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ミッキーヘネシー(13人12着)"
+          ],
+          "examples_danger": [
+            "ミッキーヘネシー(13人12着)"
+          ]
+        },
+        {
+          "label": "パイロ",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ナスティウェザー(10人7着)",
+            "シゲルカガ(10人15着)"
+          ],
+          "examples_danger": [
+            "ナスティウェザー(10人7着)",
+            "シゲルカガ(10人15着)"
+          ]
+        },
+        {
+          "label": "フレンチデピュティ",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "イノデライト(12人13着)"
+          ],
+          "examples_danger": [
+            "イノデライト(12人13着)"
+          ]
+        },
+        {
+          "label": "ブラックタイド",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ニホンピロタイド(6人6着)"
+          ],
+          "examples_danger": [
+            "ニホンピロタイド(6人6着)"
+          ]
+        },
+        {
+          "label": "マジェスティックウォリアー",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "マーチリリー(13人10着)"
+          ],
+          "examples_danger": [
+            "マーチリリー(13人10着)"
+          ]
+        },
+        {
+          "label": "マツリダゴッホ",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "コスモプラシデス(15人15着)"
+          ],
+          "examples_danger": [
+            "コスモプラシデス(15人15着)"
+          ]
+        },
+        {
+          "label": "ロージズインメイ",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ドリームバレンチノ(8人5着)"
+          ],
+          "examples_danger": [
+            "ドリームバレンチノ(8人5着)"
+          ]
+        },
+        {
+          "label": "ヴィットリオドーロ",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "オマツリオトコ(5人11着)"
+          ],
+          "examples_danger": [
+            "オマツリオトコ(5人11着)"
+          ]
         }
       ]
     },
     "pedigree_bms": {
       "title": "血統：母父 (bms)",
-      "point": "底力・時計対応力を支える母父の傾向。",
+      "point": "上位10頭を表示。11位以降の下位は折りたたみで展開できます。",
       "status": "ok",
       "rows": [
+        {
+          "label": "Into Mischief",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "チカッパ(4人1着)"
+          ],
+          "examples_danger": [
+            "チカッパ(4人1着)"
+          ]
+        },
+        {
+          "label": "エルコンドルパサー",
+          "record": "0-2-0-0",
+          "n": 2,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "リュウノユキナ(2人2着)"
+          ],
+          "examples_danger": [
+            "リュウノユキナ(1人2着)"
+          ]
+        },
+        {
+          "label": "ステイゴールド",
+          "record": "1-0-1-0",
+          "n": 2,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "ジャスティン(1人1着)"
+          ],
+          "examples_danger": [
+            "ジャスティン(1人1着)"
+          ]
+        },
+        {
+          "label": "ダンシングブレーヴ",
+          "record": "2-0-0-0",
+          "n": 2,
+          "win": 2,
+          "top3": 2,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "キタサンミカヅキ(7人1着)"
+          ],
+          "examples_danger": [
+            "キタサンミカヅキ(2人1着)"
+          ]
+        },
+        {
+          "label": "ヤマニンセラフィム",
+          "record": "1-1-0-0",
+          "n": 2,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "ヤマニンチェルキ(2人1着)"
+          ],
+          "examples_danger": [
+            "ヤマニンチェルキ(2人1着)"
+          ]
+        },
+        {
+          "label": "Silver Deputy",
+          "record": "1-0-1-1",
+          "n": 3,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 66.7,
+          "win_roi": 0.0,
+          "place_roi": 73.3,
+          "examples": [
+            "コパノキッキング(1人1着)"
+          ],
+          "examples_danger": [
+            "コパノキッキング(3人4着)"
+          ]
+        },
+        {
+          "label": "タイキシャトル",
+          "record": "0-0-2-1",
+          "n": 3,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 66.7,
+          "win_roi": 0.0,
+          "place_roi": 73.3,
+          "examples": [
+            "サンライズアムール(3人3着)",
+            "ニシケンモノノフ(1人3着)"
+          ],
+          "examples_danger": [
+            "サンライズアムール(5人10着)",
+            "ニシケンモノノフ(1人3着)"
+          ]
+        },
+        {
+          "label": "A.P. Indy",
+          "record": "0-0-1-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 55.0,
+          "examples": [
+            "オーロラテソーロ(2人3着)",
+            "マーチリリー(13人10着)"
+          ],
+          "examples_danger": [
+            "マーチリリー(13人10着)",
+            "オーロラテソーロ(2人3着)"
+          ]
+        },
+        {
+          "label": "アグネスデジタル",
+          "record": "0-0-1-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 55.0,
+          "examples": [
+            "シャマル(3人3着)",
+            "メンコイボクチャン(11人9着)"
+          ],
+          "examples_danger": [
+            "メンコイボクチャン(11人9着)",
+            "シャマル(3人3着)"
+          ]
+        },
         {
           "label": "キングカメハメハ",
           "record": "1-0-2-3",
@@ -3862,7 +4782,9 @@
             "レッドルゼル(1人1着)",
             "トウカイマシェリ(8人3着)"
           ]
-        },
+        }
+      ],
+      "hidden_rows": [
         {
           "label": "Fuji Kiseki",
           "record": "1-0-1-3",
@@ -3881,6 +4803,44 @@
             "サクセスエナジー(3人7着)",
             "ケイアイターコイズ(6人6着)",
             "ブルミラコロ(11人12着)"
+          ]
+        },
+        {
+          "label": "Hennessy",
+          "record": "0-1-0-2",
+          "n": 3,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 33.3,
+          "win_roi": 0.0,
+          "place_roi": 36.7,
+          "examples": [
+            "ネロ(6人2着)",
+            "ニシノレオニダス(8人8着)",
+            "フランシスコダイゴ(10人9着)"
+          ],
+          "examples_danger": [
+            "ニシノレオニダス(8人8着)",
+            "フランシスコダイゴ(10人9着)",
+            "ネロ(6人2着)"
+          ]
+        },
+        {
+          "label": "スペシャルウィーク",
+          "record": "0-1-0-2",
+          "n": 3,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 33.3,
+          "win_roi": 0.0,
+          "place_roi": 36.7,
+          "examples": [
+            "クロジシジョー(4人2着)",
+            "ガビーズシスター(7人12着)"
+          ],
+          "examples_danger": [
+            "クロジシジョー(2人5着)",
+            "ガビーズシスター(7人12着)"
           ]
         },
         {
@@ -3952,6 +4912,464 @@
           ]
         },
         {
+          "label": "Awesome Again",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "エイシンバランサー(7人10着)"
+          ],
+          "examples_danger": [
+            "エイシンバランサー(7人10着)"
+          ]
+        },
+        {
+          "label": "Deputy Minister",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "イノデライト(12人13着)"
+          ],
+          "examples_danger": [
+            "イノデライト(12人13着)"
+          ]
+        },
+        {
+          "label": "Devil His Due",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ドリームバレンチノ(8人5着)"
+          ],
+          "examples_danger": [
+            "ドリームバレンチノ(8人5着)"
+          ]
+        },
+        {
+          "label": "Drosselmeyer",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サトノボヤージュ(1人6着)"
+          ],
+          "examples_danger": [
+            "サトノボヤージュ(1人6着)"
+          ]
+        },
+        {
+          "label": "Empire Maker",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "エアアルマス(8人8着)"
+          ],
+          "examples_danger": [
+            "エアアルマス(8人8着)"
+          ]
+        },
+        {
+          "label": "First Samurai",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "エコロレーヴ(2人4着)"
+          ],
+          "examples_danger": [
+            "エコロレーヴ(2人4着)"
+          ]
+        },
+        {
+          "label": "Flower Alley",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "オメガレインボー(12人10着)"
+          ],
+          "examples_danger": [
+            "オメガレインボー(12人10着)"
+          ]
+        },
+        {
+          "label": "French Deputy",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ショコラブラン(8人4着)"
+          ],
+          "examples_danger": [
+            "ショコラブラン(2人4着)"
+          ]
+        },
+        {
+          "label": "Gone West",
+          "record": "0-0-0-3",
+          "n": 3,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "マテラスカイ(1人4着)",
+            "ヒザクリゲ(2人8着)"
+          ],
+          "examples_danger": [
+            "マテラスカイ(1人4着)",
+            "ヒザクリゲ(2人8着)"
+          ]
+        },
+        {
+          "label": "Henny Hughes",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ボイラーハウス(12人10着)"
+          ],
+          "examples_danger": [
+            "ボイラーハウス(12人10着)"
+          ]
+        },
+        {
+          "label": "Kingmambo",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サトノタイガー(11人11着)",
+            "ショウナンバルディ(11人12着)"
+          ],
+          "examples_danger": [
+            "サトノタイガー(11人11着)",
+            "ショウナンバルディ(11人12着)"
+          ]
+        },
+        {
+          "label": "Lemon Drop Kid",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "アポロビビ(10人7着)"
+          ],
+          "examples_danger": [
+            "アポロビビ(10人7着)"
+          ]
+        },
+        {
+          "label": "Medaglia d'Oro",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "シアージスト(6人14着)"
+          ],
+          "examples_danger": [
+            "シアージスト(6人14着)"
+          ]
+        },
+        {
+          "label": "Mr. Prospector",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "テーオーヘリオス(5人6着)"
+          ],
+          "examples_danger": [
+            "テーオーヘリオス(5人6着)"
+          ]
+        },
+        {
+          "label": "Nureyev",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "カリスマサンスカイ(16人13着)"
+          ],
+          "examples_danger": [
+            "カリスマサンスカイ(16人13着)"
+          ]
+        },
+        {
+          "label": "Old Trieste",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ヤマニンアンプリメ(6人7着)"
+          ],
+          "examples_danger": [
+            "ヤマニンアンプリメ(6人7着)"
+          ]
+        },
+        {
+          "label": "Pulpit",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "シゲルカガ(10人15着)"
+          ],
+          "examples_danger": [
+            "シゲルカガ(10人15着)"
+          ]
+        },
+        {
+          "label": "Scat Daddy",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ジョンソンテソーロ(15人9着)"
+          ],
+          "examples_danger": [
+            "ジョンソンテソーロ(15人9着)"
+          ]
+        },
+        {
+          "label": "Seeking the Gold",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ケイアイドリー(3人9着)"
+          ],
+          "examples_danger": [
+            "ケイアイドリー(3人9着)"
+          ]
+        },
+        {
+          "label": "Stormy Atlantic",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "イグザルト(11人11着)"
+          ],
+          "examples_danger": [
+            "イグザルト(11人11着)"
+          ]
+        },
+        {
+          "label": "Unbridled",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "スマートダンディー(4人4着)",
+            "グランドボヌール(3人10着)"
+          ],
+          "examples_danger": [
+            "グランドボヌール(3人10着)",
+            "スマートダンディー(4人4着)"
+          ]
+        },
+        {
+          "label": "エンドスウィープ",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ドーヴァー(13人13着)"
+          ],
+          "examples_danger": [
+            "ドーヴァー(13人13着)"
+          ]
+        },
+        {
+          "label": "キングヘイロー",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ドンアミティエ(1人4着)"
+          ],
+          "examples_danger": [
+            "ドンアミティエ(1人4着)"
+          ]
+        },
+        {
+          "label": "ゴールドアリュール",
+          "record": "0-0-0-3",
+          "n": 3,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "イグナイター(1人6着)",
+            "アームズレイン(8人12着)",
+            "ジョウラン(11人13着)"
+          ],
+          "examples_danger": [
+            "イグナイター(1人6着)",
+            "アームズレイン(8人12着)",
+            "ジョウラン(11人13着)"
+          ]
+        },
+        {
+          "label": "サウスヴィグラス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ジゼル(10人8着)"
+          ],
+          "examples_danger": [
+            "ジゼル(10人8着)"
+          ]
+        },
+        {
+          "label": "シンボリクリスエス",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "エートラックス(9人8着)"
+          ],
+          "examples_danger": [
+            "エートラックス(5人12着)"
+          ]
+        },
+        {
+          "label": "スマートボーイ",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "オマツリオトコ(5人11着)"
+          ],
+          "examples_danger": [
+            "オマツリオトコ(5人11着)"
+          ]
+        },
+        {
+          "label": "ダンスインザダーク",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ウインリブルマン(14人15着)"
+          ],
+          "examples_danger": [
+            "ウインリブルマン(14人15着)"
+          ]
+        },
+        {
           "label": "ディープインパクト",
           "record": "0-0-0-4",
           "n": 4,
@@ -3969,6 +5387,1635 @@
             "ラプタス(5人4着)",
             "ドリームビリーバー(12人11着)",
             "エイシンユニコーン(13人14着)"
+          ]
+        },
+        {
+          "label": "ディープスカイ",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ナスティウェザー(10人7着)"
+          ],
+          "examples_danger": [
+            "ナスティウェザー(10人7着)"
+          ]
+        },
+        {
+          "label": "フジキセキ",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サイタスリーレッド(12人14着)"
+          ],
+          "examples_danger": [
+            "サイタスリーレッド(12人14着)"
+          ]
+        },
+        {
+          "label": "フレンチデピュティ",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ヘリオス(4人6着)"
+          ],
+          "examples_danger": [
+            "ヘリオス(4人6着)"
+          ]
+        }
+      ]
+    },
+    "12_jockey_change": {
+      "title": "⑫-1 継続騎乗 vs 乗替",
+      "point": "前走からの継続騎乗・乗替別の着順内訳・各率・単複回収率。",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "継続騎乗",
+          "record": "8-8-5-59",
+          "n": 80,
+          "win": 8,
+          "top3": 21,
+          "top3_rate": 26.2,
+          "win_roi": 0.0,
+          "place_roi": 28.9,
+          "examples": [
+            "キタサンミカヅキ(7人1着)",
+            "サクセスエナジー(7人1着)",
+            "ゼーロス(4人1着)",
+            "ヤマニンチェルキ(2人1着)",
+            "コパノキッキング(1人1着)"
+          ],
+          "examples_danger": [
+            "マテラスカイ(1人4着)",
+            "サトノボヤージュ(1人6着)",
+            "イグナイター(1人6着)",
+            "クロジシジョー(2人5着)",
+            "ヒザクリゲ(2人8着)"
+          ]
+        },
+        {
+          "label": "乗替",
+          "record": "2-2-5-48",
+          "n": 57,
+          "win": 2,
+          "top3": 9,
+          "top3_rate": 15.8,
+          "win_roi": 0.0,
+          "place_roi": 17.4,
+          "examples": [
+            "チカッパ(4人1着)",
+            "ジャスティン(1人1着)",
+            "マックス(8人2着)",
+            "ヤマニンチェルキ(6人2着)",
+            "トウカイマシェリ(8人3着)"
+          ],
+          "examples_danger": [
+            "ドンアミティエ(1人4着)",
+            "エコロレーヴ(2人4着)",
+            "ショコラブラン(2人4着)",
+            "マテラスカイ(2人11着)",
+            "コパノキッキング(3人4着)"
+          ]
+        }
+      ]
+    },
+    "12_jockey": {
+      "title": "⑫-2 騎手（現役・過去10回上位10位）",
+      "point": "現役騎手に限定。着順内訳・勝率・連対率・複勝率・単勝回収率・複勝回収率を表示（11位以降は折りたたみ）。",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "岩田望来",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "ヤマニンチェルキ(2人1着)"
+          ],
+          "examples_danger": [
+            "ヤマニンチェルキ(2人1着)"
+          ]
+        },
+        {
+          "label": "川須栄彦",
+          "record": "0-0-1-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "シャマル(3人3着)"
+          ],
+          "examples_danger": [
+            "シャマル(3人3着)"
+          ]
+        },
+        {
+          "label": "柴田善臣",
+          "record": "0-1-0-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "リュウノユキナ(1人2着)"
+          ],
+          "examples_danger": [
+            "リュウノユキナ(1人2着)"
+          ]
+        },
+        {
+          "label": "横山武史",
+          "record": "0-1-0-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "リュウノユキナ(2人2着)"
+          ],
+          "examples_danger": [
+            "リュウノユキナ(2人2着)"
+          ]
+        },
+        {
+          "label": "池添謙一",
+          "record": "1-0-1-0",
+          "n": 2,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "ドンフランキー(1人1着)",
+            "サンライズアムール(3人3着)"
+          ],
+          "examples_danger": [
+            "ドンフランキー(1人1着)",
+            "サンライズアムール(3人3着)"
+          ]
+        },
+        {
+          "label": "横山典弘",
+          "record": "1-0-1-1",
+          "n": 3,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 66.7,
+          "win_roi": 0.0,
+          "place_roi": 73.3,
+          "examples": [
+            "チカッパ(4人1着)",
+            "ニシケンモノノフ(1人3着)",
+            "ヒザクリゲ(2人8着)"
+          ],
+          "examples_danger": [
+            "ヒザクリゲ(2人8着)",
+            "ニシケンモノノフ(1人3着)",
+            "チカッパ(4人1着)"
+          ]
+        },
+        {
+          "label": "鮫島克駿",
+          "record": "0-0-2-1",
+          "n": 3,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 66.7,
+          "win_roi": 0.0,
+          "place_roi": 73.3,
+          "examples": [
+            "トウカイマシェリ(8人3着)",
+            "オーロラテソーロ(2人3着)",
+            "エートラックス(5人12着)"
+          ],
+          "examples_danger": [
+            "エートラックス(5人12着)",
+            "オーロラテソーロ(2人3着)",
+            "トウカイマシェリ(8人3着)"
+          ]
+        },
+        {
+          "label": "御神本訓",
+          "record": "0-4-0-3",
+          "n": 7,
+          "win": 0,
+          "top3": 4,
+          "top3_rate": 57.1,
+          "win_roi": 0.0,
+          "place_roi": 62.9,
+          "examples": [
+            "マックス(8人2着)",
+            "ブルドッグボス(7人2着)",
+            "ヤマニンチェルキ(6人2着)",
+            "キャンドルグラス(8人5着)",
+            "エアアルマス(8人8着)"
+          ],
+          "examples_danger": [
+            "キャンドルグラス(8人5着)",
+            "エアアルマス(8人8着)",
+            "マックス(9人5着)",
+            "ヤマニンチェルキ(6人2着)",
+            "ブルドッグボス(7人2着)"
+          ]
+        },
+        {
+          "label": "岩田康誠",
+          "record": "0-1-0-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 55.0,
+          "examples": [
+            "テイエムサウスダン(3人2着)",
+            "ドリームバレンチノ(8人5着)"
+          ],
+          "examples_danger": [
+            "ドリームバレンチノ(8人5着)",
+            "テイエムサウスダン(3人2着)"
+          ]
+        },
+        {
+          "label": "川田将雅",
+          "record": "1-0-1-2",
+          "n": 4,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 55.0,
+          "examples": [
+            "レッドルゼル(1人1着)",
+            "エコロレーヴ(2人4着)",
+            "ヤマニンアンプリメ(6人7着)"
+          ],
+          "examples_danger": [
+            "エコロレーヴ(2人4着)",
+            "ヤマニンアンプリメ(6人7着)",
+            "レッドルゼル(1人1着)"
+          ]
+        }
+      ],
+      "hidden_rows": [
+        {
+          "label": "戸崎圭太",
+          "record": "1-2-0-3",
+          "n": 6,
+          "win": 1,
+          "top3": 3,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 55.0,
+          "examples": [
+            "ジャスティン(1人1着)",
+            "ネロ(6人2着)",
+            "クロジシジョー(4人2着)",
+            "ショコラブラン(2人4着)",
+            "サトノボヤージュ(1人6着)"
+          ],
+          "examples_danger": [
+            "サトノボヤージュ(1人6着)",
+            "ショコラブラン(2人4着)",
+            "クロジシジョー(2人5着)",
+            "ジャスティン(1人1着)",
+            "ネロ(6人2着)"
+          ]
+        },
+        {
+          "label": "松山弘平",
+          "record": "1-0-1-3",
+          "n": 5,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 40.0,
+          "win_roi": 0.0,
+          "place_roi": 44.0,
+          "examples": [
+            "サクセスエナジー(7人1着)",
+            "コーリンベリー(5人6着)",
+            "オマツリオトコ(5人11着)"
+          ],
+          "examples_danger": [
+            "サクセスエナジー(3人7着)",
+            "コーリンベリー(5人6着)",
+            "オマツリオトコ(5人11着)"
+          ]
+        },
+        {
+          "label": "ルメー",
+          "record": "0-0-1-3",
+          "n": 4,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 25.0,
+          "win_roi": 0.0,
+          "place_roi": 27.5,
+          "examples": [
+            "グレイスフルリープ(4人3着)",
+            "コパノキッキング(3人4着)",
+            "ヘリオス(7人9着)",
+            "マテラスカイ(2人11着)"
+          ],
+          "examples_danger": [
+            "マテラスカイ(2人11着)",
+            "コパノキッキング(3人4着)",
+            "ヘリオス(7人9着)",
+            "グレイスフルリープ(4人3着)"
+          ]
+        },
+        {
+          "label": "笹川翼",
+          "record": "1-0-0-6",
+          "n": 7,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 14.3,
+          "win_roi": 0.0,
+          "place_roi": 15.7,
+          "examples": [
+            "ゼーロス(4人1着)",
+            "ギシギシ(7人4着)",
+            "イグナイター(1人6着)",
+            "ニシノレオニダス(8人8着)",
+            "オメガレインボー(12人10着)"
+          ],
+          "examples_danger": [
+            "イグナイター(1人6着)",
+            "ギシギシ(7人4着)",
+            "ニシノレオニダス(8人8着)",
+            "サトノタイガー(11人11着)",
+            "ポッドギル(11人12着)"
+          ]
+        },
+        {
+          "label": "ゴンサ",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "エートラックス(9人8着)"
+          ],
+          "examples_danger": [
+            "エートラックス(9人8着)"
+          ]
+        },
+        {
+          "label": "下原理",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "エイシンバランサー(7人10着)"
+          ],
+          "examples_danger": [
+            "エイシンバランサー(7人10着)"
+          ]
+        },
+        {
+          "label": "今野忠成",
+          "record": "0-0-0-3",
+          "n": 3,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "フランシスコダイゴ(10人9着)",
+            "マイネルルークス(14人12着)",
+            "ブロンディーヴァ(10人12着)"
+          ],
+          "examples_danger": [
+            "フランシスコダイゴ(10人9着)",
+            "ブロンディーヴァ(10人12着)",
+            "マイネルルークス(14人12着)"
+          ]
+        },
+        {
+          "label": "北村友一",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "コンティノアール(5人6着)"
+          ],
+          "examples_danger": [
+            "コンティノアール(5人6着)"
+          ]
+        },
+        {
+          "label": "吉井章",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ボイラーハウス(12人10着)"
+          ],
+          "examples_danger": [
+            "ボイラーハウス(12人10着)"
+          ]
+        },
+        {
+          "label": "吉原寛人",
+          "record": "0-0-0-4",
+          "n": 4,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ショコラブラン(8人4着)",
+            "エンテレケイア(6人4着)",
+            "マックス(9人5着)"
+          ],
+          "examples_danger": [
+            "エンテレケイア(6人4着)",
+            "ショコラブラン(8人4着)",
+            "マックス(9人5着)"
+          ]
+        },
+        {
+          "label": "吉田隼人",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ケイアイターコイズ(6人6着)"
+          ],
+          "examples_danger": [
+            "ケイアイターコイズ(6人6着)"
+          ]
+        },
+        {
+          "label": "和田竜二",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "グランドボヌール(3人10着)"
+          ],
+          "examples_danger": [
+            "グランドボヌール(3人10着)"
+          ]
+        },
+        {
+          "label": "坂井瑠星",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ドンアミティエ(1人4着)"
+          ],
+          "examples_danger": [
+            "ドンアミティエ(1人4着)"
+          ]
+        },
+        {
+          "label": "増田充宏",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "タッチライフ(12人14着)"
+          ],
+          "examples_danger": [
+            "タッチライフ(12人14着)"
+          ]
+        },
+        {
+          "label": "安藤洋一",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ゴーディー(15人11着)"
+          ],
+          "examples_danger": [
+            "ゴーディー(15人11着)"
+          ]
+        },
+        {
+          "label": "山中悠希",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ポリゴンウェイヴ(14人14着)"
+          ],
+          "examples_danger": [
+            "ポリゴンウェイヴ(14人14着)"
+          ]
+        },
+        {
+          "label": "山崎誠士",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "クルセイズスピリツ(10人9着)",
+            "サイタスリーレッド(12人14着)"
+          ],
+          "examples_danger": [
+            "クルセイズスピリツ(10人9着)",
+            "サイタスリーレッド(12人14着)"
+          ]
+        },
+        {
+          "label": "岡村健司",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ウインリブルマン(14人15着)"
+          ],
+          "examples_danger": [
+            "ウインリブルマン(14人15着)"
+          ]
+        },
+        {
+          "label": "川原正一",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "トウケイタイガー(6人7着)"
+          ],
+          "examples_danger": [
+            "トウケイタイガー(6人7着)"
+          ]
+        },
+        {
+          "label": "幸英明",
+          "record": "0-0-0-3",
+          "n": 3,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ラプタス(5人4着)",
+            "ニホンピロタイド(6人6着)",
+            "サンライズアムール(5人10着)"
+          ],
+          "examples_danger": [
+            "ラプタス(5人4着)",
+            "サンライズアムール(5人10着)",
+            "ニホンピロタイド(6人6着)"
+          ]
+        },
+        {
+          "label": "庄司大輔",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "メンコイボクチャン(11人9着)"
+          ],
+          "examples_danger": [
+            "メンコイボクチャン(11人9着)"
+          ]
+        },
+        {
+          "label": "張田昂",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ワールドリング(5人5着)",
+            "イノデライト(12人13着)"
+          ],
+          "examples_danger": [
+            "ワールドリング(5人5着)",
+            "イノデライト(12人13着)"
+          ]
+        },
+        {
+          "label": "木澤奨",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ケイアイサクソニー(14人14着)"
+          ],
+          "examples_danger": [
+            "ケイアイサクソニー(14人14着)"
+          ]
+        },
+        {
+          "label": "本橋孝太",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "アポロビビ(10人7着)",
+            "ランドマーキュリー(14人14着)"
+          ],
+          "examples_danger": [
+            "アポロビビ(10人7着)",
+            "ランドマーキュリー(14人14着)"
+          ]
+        },
+        {
+          "label": "本田正重",
+          "record": "0-0-0-5",
+          "n": 5,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ナスティウェザー(10人7着)",
+            "カプリフレイバー(9人8着)",
+            "スアデラ(9人8着)",
+            "ジョンソンテソーロ(15人9着)",
+            "スターシューター(11人11着)"
+          ],
+          "examples_danger": [
+            "カプリフレイバー(9人8着)",
+            "スアデラ(9人8着)",
+            "ナスティウェザー(10人7着)",
+            "スターシューター(11人11着)",
+            "ジョンソンテソーロ(15人9着)"
+          ]
+        },
+        {
+          "label": "東原悠善",
+          "record": "0-0-0-4",
+          "n": 4,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ショウナンバルディ(11人12着)",
+            "ドーヴァー(13人13着)",
+            "エイシンユニコーン(13人14着)",
+            "コスモプラシデス(15人15着)"
+          ],
+          "examples_danger": [
+            "ショウナンバルディ(11人12着)",
+            "ドーヴァー(13人13着)",
+            "エイシンユニコーン(13人14着)",
+            "コスモプラシデス(15人15着)"
+          ]
+        },
+        {
+          "label": "松崎正泰",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "マイネルルークス(14人15着)"
+          ],
+          "examples_danger": [
+            "マイネルルークス(14人15着)"
+          ]
+        },
+        {
+          "label": "武豊",
+          "record": "0-0-0-3",
+          "n": 3,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "マテラスカイ(1人4着)",
+            "ヘリオス(4人6着)",
+            "ナックビーナス(4人9着)"
+          ],
+          "examples_danger": [
+            "マテラスカイ(1人4着)",
+            "ヘリオス(4人6着)",
+            "ナックビーナス(4人9着)"
+          ]
+        },
+        {
+          "label": "澤田龍哉",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "アルカウン(12人13着)"
+          ],
+          "examples_danger": [
+            "アルカウン(12人13着)"
+          ]
+        },
+        {
+          "label": "濱中俊",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "テーオーヘリオス(5人6着)"
+          ],
+          "examples_danger": [
+            "テーオーヘリオス(5人6着)"
+          ]
+        },
+        {
+          "label": "町田直希",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ヴァルラーム(8人8着)"
+          ],
+          "examples_danger": [
+            "ヴァルラーム(8人8着)"
+          ]
+        },
+        {
+          "label": "矢野貴之",
+          "record": "0-0-0-6",
+          "n": 6,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ギシギシ(5人5着)",
+            "サブノジュニア(4人5着)",
+            "ギャルダル(9人7着)",
+            "ガビーズシスター(7人12着)",
+            "シアージスト(6人14着)"
+          ],
+          "examples_danger": [
+            "サブノジュニア(4人5着)",
+            "ギシギシ(5人5着)",
+            "シアージスト(6人14着)",
+            "ガビーズシスター(7人12着)",
+            "ギャルダル(9人7着)"
+          ]
+        },
+        {
+          "label": "石崎駿",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "マッチレスヒーロー(14人10着)",
+            "ブラックストーム(13人13着)"
+          ],
+          "examples_danger": [
+            "ブラックストーム(13人13着)",
+            "マッチレスヒーロー(14人10着)"
+          ]
+        },
+        {
+          "label": "石川倭",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ティントレット(3人5着)"
+          ],
+          "examples_danger": [
+            "ティントレット(3人5着)"
+          ]
+        },
+        {
+          "label": "藤本現暉",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "マースインディ(16人13着)"
+          ],
+          "examples_danger": [
+            "マースインディ(16人13着)"
+          ]
+        },
+        {
+          "label": "藤田凌",
+          "record": "0-0-0-4",
+          "n": 4,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "トロヴァオ(8人6着)",
+            "ドリームビリーバー(13人8着)",
+            "マーチリリー(13人10着)"
+          ],
+          "examples_danger": [
+            "トロヴァオ(8人6着)",
+            "ドリームビリーバー(12人11着)",
+            "マーチリリー(13人10着)"
+          ]
+        },
+        {
+          "label": "西啓太",
+          "record": "0-0-0-4",
+          "n": 4,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "クルセイズスピリツ(7人7着)",
+            "マルモリロイヤル(12人10着)"
+          ],
+          "examples_danger": [
+            "クルセイズスピリツ(7人7着)",
+            "マルモリロイヤル(12人10着)"
+          ]
+        },
+        {
+          "label": "赤岡修次",
+          "record": "0-0-0-3",
+          "n": 3,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "キャンドルグラス(5人5着)",
+            "サクラレグナム(13人8着)",
+            "アームズレイン(8人12着)"
+          ],
+          "examples_danger": [
+            "キャンドルグラス(5人5着)",
+            "アームズレイン(8人12着)",
+            "サクラレグナム(13人8着)"
+          ]
+        },
+        {
+          "label": "達城龍次",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ブルミラコロ(11人12着)",
+            "ツツウラウラ(13人13着)"
+          ],
+          "examples_danger": [
+            "ブルミラコロ(11人12着)",
+            "ツツウラウラ(13人13着)"
+          ]
+        },
+        {
+          "label": "野畑凌",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "イグザルト(11人11着)"
+          ],
+          "examples_danger": [
+            "イグザルト(11人11着)"
+          ]
+        },
+        {
+          "label": "高橋哲也",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "メジャーアスリート(15人16着)"
+          ],
+          "examples_danger": [
+            "メジャーアスリート(15人16着)"
+          ]
+        }
+      ]
+    },
+    "12_jockey_course": {
+      "title": "⑫-3 騎手（同コース・直近3年・現役上位10位）",
+      "point": "同競馬場・同距離の直近3年（2024年〜）における現役騎手成績。",
+      "status": "ok",
+      "rows": [],
+      "hidden_rows": []
+    },
+    "12_jockey_dist3y": {
+      "title": "⑫-4 騎手（同距離・直近3年・現役上位10位）",
+      "point": "同距離（全場）の直近3年（2024年〜）における現役騎手成績。",
+      "status": "ok",
+      "rows": [],
+      "hidden_rows": []
+    },
+    "13_waku": {
+      "title": "⑬ 枠番別成績（折りたたみに馬番別）",
+      "point": "枠番1〜8別の成績を表示。馬番別（1〜18番）は折りたたみで展開。",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "4枠",
+          "record": "1-2-3-13",
+          "n": 19,
+          "win": 1,
+          "top3": 6,
+          "top3_rate": 31.6,
+          "win_roi": 0.0,
+          "place_roi": 34.7,
+          "examples": [
+            "チカッパ(4人1着)",
+            "ネロ(6人2着)",
+            "リュウノユキナ(1人2着)",
+            "ジャスティン(6人3着)",
+            "コパノキッキング(3人3着)"
+          ],
+          "examples_danger": [
+            "ドンアミティエ(1人4着)",
+            "サトノボヤージュ(1人6着)",
+            "コパノキッキング(3人4着)",
+            "キャンドルグラス(5人5着)",
+            "コーリンベリー(5人6着)"
+          ]
+        },
+        {
+          "label": "7枠",
+          "record": "2-3-0-14",
+          "n": 19,
+          "win": 2,
+          "top3": 5,
+          "top3_rate": 26.3,
+          "win_roi": 0.0,
+          "place_roi": 28.9,
+          "examples": [
+            "サクセスエナジー(7人1着)",
+            "ゼーロス(4人1着)",
+            "ブルドッグボス(7人2着)",
+            "テイエムサウスダン(3人2着)",
+            "ワールドリング(5人5着)"
+          ],
+          "examples_danger": [
+            "クロジシジョー(2人5着)",
+            "グランドボヌール(3人10着)",
+            "ヘリオス(4人6着)",
+            "ナックビーナス(4人9着)",
+            "ワールドリング(5人5着)"
+          ]
+        },
+        {
+          "label": "8枠",
+          "record": "2-1-2-14",
+          "n": 19,
+          "win": 2,
+          "top3": 5,
+          "top3_rate": 26.3,
+          "win_roi": 0.0,
+          "place_roi": 28.9,
+          "examples": [
+            "レッドルゼル(1人1着)",
+            "ドンフランキー(1人1着)",
+            "クロジシジョー(4人2着)",
+            "トウカイマシェリ(8人3着)",
+            "グレイスフルリープ(4人3着)"
+          ],
+          "examples_danger": [
+            "イグナイター(1人6着)",
+            "エコロレーヴ(2人4着)",
+            "サブノジュニア(4人5着)",
+            "ラプタス(5人4着)",
+            "サイクロトロン(6人7着)"
+          ]
+        },
+        {
+          "label": "3枠",
+          "record": "1-2-1-13",
+          "n": 17,
+          "win": 1,
+          "top3": 4,
+          "top3_rate": 23.5,
+          "win_roi": 0.0,
+          "place_roi": 25.9,
+          "examples": [
+            "キタサンミカヅキ(2人1着)",
+            "マックス(8人2着)",
+            "ブルドッグボス(7人2着)",
+            "ニシケンモノノフ(1人3着)",
+            "ショコラブラン(8人4着)"
+          ],
+          "examples_danger": [
+            "マテラスカイ(1人4着)",
+            "ギシギシ(5人5着)",
+            "ヘリオス(7人9着)",
+            "ショコラブラン(8人4着)",
+            "エートラックス(9人8着)"
+          ]
+        },
+        {
+          "label": "2枠",
+          "record": "2-0-1-12",
+          "n": 15,
+          "win": 2,
+          "top3": 3,
+          "top3_rate": 20.0,
+          "win_roi": 0.0,
+          "place_roi": 22.0,
+          "examples": [
+            "コパノキッキング(1人1着)",
+            "ジャスティン(1人1着)",
+            "オーロラテソーロ(2人3着)",
+            "ショコラブラン(2人4着)",
+            "コンティノアール(5人6着)"
+          ],
+          "examples_danger": [
+            "ショコラブラン(2人4着)",
+            "サブノジュニア(4人6着)",
+            "コンティノアール(5人6着)",
+            "テーオーヘリオス(5人6着)",
+            "エアアルマス(8人8着)"
+          ]
+        },
+        {
+          "label": "1枠",
+          "record": "0-1-1-10",
+          "n": 12,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 16.7,
+          "win_roi": 0.0,
+          "place_roi": 18.3,
+          "examples": [
+            "リュウノユキナ(2人2着)",
+            "レッドルゼル(2人3着)",
+            "エンテレケイア(6人4着)",
+            "スマートダンディー(4人4着)",
+            "マックス(9人5着)"
+          ],
+          "examples_danger": [
+            "スマートダンディー(4人4着)",
+            "エンテレケイア(6人4着)",
+            "ニホンピロタイド(6人6着)",
+            "キャンドルグラス(8人5着)",
+            "マックス(9人5着)"
+          ]
+        },
+        {
+          "label": "6枠",
+          "record": "1-0-2-16",
+          "n": 19,
+          "win": 1,
+          "top3": 3,
+          "top3_rate": 15.8,
+          "win_roi": 0.0,
+          "place_roi": 17.4,
+          "examples": [
+            "ヤマニンチェルキ(2人1着)",
+            "サクセスエナジー(4人3着)",
+            "シャマル(3人3着)",
+            "マックス(9人5着)",
+            "ケイアイターコイズ(6人6着)"
+          ],
+          "examples_danger": [
+            "マテラスカイ(2人11着)",
+            "サクセスエナジー(3人7着)",
+            "ケイアイドリー(3人9着)",
+            "サンライズアムール(5人10着)",
+            "ケイアイターコイズ(6人6着)"
+          ]
+        },
+        {
+          "label": "5枠",
+          "record": "1-1-0-15",
+          "n": 17,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 11.8,
+          "win_roi": 0.0,
+          "place_roi": 12.9,
+          "examples": [
+            "キタサンミカヅキ(7人1着)",
+            "ヤマニンチェルキ(6人2着)",
+            "ドリームバレンチノ(8人5着)",
+            "ティントレット(3人5着)",
+            "ジゼル(10人8着)"
+          ],
+          "examples_danger": [
+            "ヒザクリゲ(2人8着)",
+            "ティントレット(3人5着)",
+            "オマツリオトコ(5人11着)",
+            "ドリームバレンチノ(8人5着)",
+            "ヴァルラーム(8人8着)"
+          ]
+        }
+      ],
+      "hidden_rows": [
+        {
+          "label": "16番",
+          "record": "0-1-0-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 55.0,
+          "examples": [
+            "クロジシジョー(4人2着)",
+            "ミッキーヘネシー(13人12着)"
+          ],
+          "examples_danger": [
+            "ミッキーヘネシー(13人12着)",
+            "クロジシジョー(4人2着)"
+          ]
+        },
+        {
+          "label": "12番",
+          "record": "3-1-0-5",
+          "n": 9,
+          "win": 3,
+          "top3": 4,
+          "top3_rate": 44.4,
+          "win_roi": 0.0,
+          "place_roi": 48.9,
+          "examples": [
+            "ゼーロス(4人1着)",
+            "ヤマニンチェルキ(2人1着)",
+            "ドンフランキー(1人1着)",
+            "ブルドッグボス(7人2着)",
+            "トロヴァオ(8人6着)"
+          ],
+          "examples_danger": [
+            "エートラックス(5人12着)",
+            "トウケイタイガー(6人7着)",
+            "トロヴァオ(8人6着)",
+            "コパノリスボン(10人9着)",
+            "ドーヴァー(13人13着)"
+          ]
+        },
+        {
+          "label": "7番",
+          "record": "0-2-2-6",
+          "n": 10,
+          "win": 0,
+          "top3": 4,
+          "top3_rate": 40.0,
+          "win_roi": 0.0,
+          "place_roi": 44.0,
+          "examples": [
+            "ネロ(6人2着)",
+            "テイエムサウスダン(3人2着)",
+            "コパノキッキング(3人3着)",
+            "サンライズアムール(3人3着)",
+            "キャンドルグラス(5人5着)"
+          ],
+          "examples_danger": [
+            "ティントレット(3人5着)",
+            "キャンドルグラス(5人5着)",
+            "コーリンベリー(5人6着)",
+            "オマツリオトコ(5人11着)",
+            "クルセイズスピリツ(9人10着)"
+          ]
+        },
+        {
+          "label": "5番",
+          "record": "0-2-1-7",
+          "n": 10,
+          "win": 0,
+          "top3": 3,
+          "top3_rate": 30.0,
+          "win_roi": 0.0,
+          "place_roi": 33.0,
+          "examples": [
+            "ブルドッグボス(7人2着)",
+            "リュウノユキナ(1人2着)",
+            "ジャスティン(6人3着)",
+            "マテラスカイ(1人4着)",
+            "サトノボヤージュ(1人6着)"
+          ],
+          "examples_danger": [
+            "マテラスカイ(1人4着)",
+            "サトノボヤージュ(1人6着)",
+            "ヴァルラーム(8人8着)",
+            "イノデライト(12人13着)",
+            "ブラックストーム(13人13着)"
+          ]
+        },
+        {
+          "label": "14番",
+          "record": "0-1-1-5",
+          "n": 7,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 28.6,
+          "win_roi": 0.0,
+          "place_roi": 31.4,
+          "examples": [
+            "ブルドッグボス(3人2着)",
+            "グレイスフルリープ(4人3着)",
+            "エコロレーヴ(2人4着)",
+            "サブノジュニア(4人5着)",
+            "クルセイズスピリツ(10人9着)"
+          ],
+          "examples_danger": [
+            "エコロレーヴ(2人4着)",
+            "サブノジュニア(4人5着)",
+            "シアージスト(6人14着)",
+            "クルセイズスピリツ(10人9着)",
+            "ケイアイサクソニー(14人14着)"
+          ]
+        },
+        {
+          "label": "10番",
+          "record": "1-0-1-6",
+          "n": 8,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 25.0,
+          "win_roi": 0.0,
+          "place_roi": 27.5,
+          "examples": [
+            "サクセスエナジー(7人1着)",
+            "シャマル(3人3着)",
+            "ドリームバレンチノ(8人5着)",
+            "ヘリオス(4人6着)",
+            "ナスティウェザー(10人7着)"
+          ],
+          "examples_danger": [
+            "サクセスエナジー(3人7着)",
+            "ヘリオス(4人6着)",
+            "ドリームバレンチノ(8人5着)",
+            "ナスティウェザー(10人7着)",
+            "ブロンディーヴァ(10人12着)"
+          ]
+        },
+        {
+          "label": "1番",
+          "record": "0-1-1-8",
+          "n": 10,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 20.0,
+          "win_roi": 0.0,
+          "place_roi": 22.0,
+          "examples": [
+            "リュウノユキナ(2人2着)",
+            "レッドルゼル(2人3着)",
+            "エンテレケイア(6人4着)",
+            "スマートダンディー(4人4着)",
+            "キャンドルグラス(8人5着)"
+          ],
+          "examples_danger": [
+            "スマートダンディー(4人4着)",
+            "エンテレケイア(6人4着)",
+            "ニホンピロタイド(6人6着)",
+            "キャンドルグラス(8人5着)",
+            "ツツウラウラ(13人13着)"
+          ]
+        },
+        {
+          "label": "2番",
+          "record": "1-0-1-8",
+          "n": 10,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 20.0,
+          "win_roi": 0.0,
+          "place_roi": 22.0,
+          "examples": [
+            "コパノキッキング(1人1着)",
+            "オーロラテソーロ(2人3着)",
+            "マックス(9人5着)",
+            "サブノジュニア(4人6着)",
+            "カプリフレイバー(9人8着)"
+          ],
+          "examples_danger": [
+            "サブノジュニア(4人6着)",
+            "エアアルマス(8人8着)",
+            "マックス(9人5着)",
+            "カプリフレイバー(9人8着)",
+            "メンコイボクチャン(11人9着)"
+          ]
+        },
+        {
+          "label": "3番",
+          "record": "1-1-0-8",
+          "n": 10,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 20.0,
+          "win_roi": 0.0,
+          "place_roi": 22.0,
+          "examples": [
+            "ジャスティン(1人1着)",
+            "マックス(8人2着)",
+            "ギシギシ(5人5着)",
+            "テーオーヘリオス(5人6着)",
+            "ドリームビリーバー(13人8着)"
+          ],
+          "examples_danger": [
+            "ギシギシ(5人5着)",
+            "テーオーヘリオス(5人6着)",
+            "エートラックス(9人8着)",
+            "フランシスコダイゴ(10人9着)",
+            "シゲルカガ(10人15着)"
+          ]
+        },
+        {
+          "label": "6番",
+          "record": "1-0-1-8",
+          "n": 10,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 20.0,
+          "win_roi": 0.0,
+          "place_roi": 22.0,
+          "examples": [
+            "チカッパ(4人1着)",
+            "ニシケンモノノフ(1人3着)",
+            "ケイアイターコイズ(6人6着)",
+            "マッチレスヒーロー(9人7着)",
+            "ヤマニンアンプリメ(6人7着)"
+          ],
+          "examples_danger": [
+            "ケイアイターコイズ(6人6着)",
+            "ヤマニンアンプリメ(6人7着)",
+            "エイシンバランサー(7人10着)",
+            "マッチレスヒーロー(9人7着)",
+            "ドリームビリーバー(12人11着)"
+          ]
+        },
+        {
+          "label": "8番",
+          "record": "1-1-0-8",
+          "n": 10,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 20.0,
+          "win_roi": 0.0,
+          "place_roi": 22.0,
+          "examples": [
+            "レッドルゼル(1人1着)",
+            "ヤマニンチェルキ(6人2着)",
+            "ドンアミティエ(1人4着)",
+            "ニシノレオニダス(8人8着)",
+            "クルセイズスピリツ(13人9着)"
+          ],
+          "examples_danger": [
+            "ドンアミティエ(1人4着)",
+            "ケイアイドリー(3人9着)",
+            "ニシノレオニダス(8人8着)",
+            "エイシンヴァラー(9人11着)",
+            "スターシューター(11人11着)"
+          ]
+        },
+        {
+          "label": "9番",
+          "record": "1-0-0-7",
+          "n": 8,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 12.5,
+          "win_roi": 0.0,
+          "place_roi": 13.8,
+          "examples": [
+            "キタサンミカヅキ(7人1着)",
+            "マックス(9人5着)",
+            "ギャルダル(9人7着)",
+            "ヒザクリゲ(2人8着)",
+            "サンライズアムール(5人10着)"
+          ],
+          "examples_danger": [
+            "ヒザクリゲ(2人8着)",
+            "サンライズアムール(5人10着)",
+            "アームズレイン(8人12着)",
+            "マックス(9人5着)",
+            "ギャルダル(9人7着)"
+          ]
+        },
+        {
+          "label": "11番",
+          "record": "0-0-1-8",
+          "n": 9,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 11.1,
+          "win_roi": 0.0,
+          "place_roi": 12.2,
+          "examples": [
+            "サクセスエナジー(4人3着)",
+            "ワールドリング(5人5着)",
+            "クロジシジョー(2人5着)",
+            "スアデラ(9人8着)",
+            "マテラスカイ(2人11着)"
+          ],
+          "examples_danger": [
+            "クロジシジョー(2人5着)",
+            "マテラスカイ(2人11着)",
+            "ワールドリング(5人5着)",
+            "ガビーズシスター(7人12着)",
+            "スアデラ(9人8着)"
+          ]
+        },
+        {
+          "label": "13番",
+          "record": "0-0-1-8",
+          "n": 9,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 11.1,
+          "win_roi": 0.0,
+          "place_roi": 12.2,
+          "examples": [
+            "トウカイマシェリ(8人3着)",
+            "イグナイター(1人6着)",
+            "アポロビビ(10人7着)",
+            "サイクロトロン(6人7着)",
+            "サクラレグナム(13人8着)"
+          ],
+          "examples_danger": [
+            "イグナイター(1人6着)",
+            "グランドボヌール(3人10着)",
+            "ナックビーナス(4人9着)",
+            "サイクロトロン(6人7着)",
+            "アポロビビ(10人7着)"
+          ]
+        },
+        {
+          "label": "4番",
+          "record": "1-0-0-9",
+          "n": 10,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 10.0,
+          "win_roi": 0.0,
+          "place_roi": 11.0,
+          "examples": [
+            "キタサンミカヅキ(2人1着)",
+            "ショコラブラン(8人4着)",
+            "ギシギシ(7人4着)",
+            "コパノキッキング(3人4着)",
+            "コンティノアール(5人6着)"
+          ],
+          "examples_danger": [
+            "ショコラブラン(2人4着)",
+            "コパノキッキング(3人4着)",
+            "コンティノアール(5人6着)",
+            "ギシギシ(7人4着)",
+            "クルセイズスピリツ(7人7着)"
+          ]
+        },
+        {
+          "label": "15番",
+          "record": "0-0-0-5",
+          "n": 5,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ラプタス(5人4着)",
+            "オメガレインボー(12人10着)",
+            "マルモリロイヤル(12人10着)",
+            "ゴーディー(15人11着)",
+            "タッチライフ(12人14着)"
+          ],
+          "examples_danger": [
+            "ラプタス(5人4着)",
+            "オメガレインボー(12人10着)",
+            "マルモリロイヤル(12人10着)",
+            "タッチライフ(12人14着)",
+            "ゴーディー(15人11着)"
           ]
         }
       ]
