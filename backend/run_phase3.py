@@ -1,3 +1,11 @@
+﻿import sys
+from pathlib import Path
+_ROOT = Path(__file__).resolve().parent.parent
+_BACKEND = Path(__file__).resolve().parent
+for _d in (str(_ROOT), str(_BACKEND), str(_BACKEND / "src")):
+    if _d not in sys.path:
+        sys.path.insert(0, _d)
+
 import sys
 import os
 import duckdb
@@ -10,7 +18,7 @@ from features.pace_formation import PaceFormationSimulator
 from features.weight_context_evaluator import WeightContextEvaluator
 
 def main():
-    db_path = "backend/data/keiba.duckdb"
+    db_path = str(_BACKEND / "data" / "keiba.duckdb")
     race_id = "202611220501"
     
     print(f"--- Running Phase 3: Pace Formation Simulator ---")

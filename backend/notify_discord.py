@@ -50,13 +50,32 @@ def notify_weekday():
     con.close()
     send_discord_text("\n".join(lines))
 
+
+def _load_races_json():
+    try:
+        return json.loads(urllib.request.urlopen("http://127.0.0.1:8000/api/races", timeout=5).read().decode("utf-8"))
+    except Exception:
+        p = base_dir.parent / "frontend" / "public" / "data" / "races.json"
+        if p.exists():
+            return json.loads(p.read_text(encoding="utf-8"))
+        return []
+
+def _load_race_detail_json(rid: str):
+    try:
+        return json.loads(urllib.request.urlopen(f"http://127.0.0.1:8000/api/races/{rid}", timeout=5).read().decode("utf-8"))
+    except Exception:
+        p = base_dir.parent / "frontend" / "public" / "data" / "races" / f"{rid}.json"
+        if p.exists():
+            return json.loads(p.read_text(encoding="utf-8"))
+        return {}
+
 def notify_weekend(force_all_upcoming: bool = False):
     from datetime import datetime
     today_str = datetime.now().strftime("%Y-%m-%d")
     now_hm = datetime.now().strftime("%H:%M")
     sent_file = base_dir / "data" / "notified_races.json"
     sent = set(json.loads(sent_file.read_text(encoding="utf-8"))) if sent_file.exists() else set()
-    races = json.loads(urllib.request.urlopen("http://127.0.0.1:8000/api/races", timeout=10).read().decode("utf-8"))
+    races = _load_races_json()
     today_races = [r for r in races if str((r.get("date") or r.get("race_date") or "")).startswith(today_str)]
     targets = []
     for r in today_races:
@@ -68,7 +87,7 @@ def notify_weekend(force_all_upcoming: bool = False):
         if not force_all_upcoming and pt:
             diff = (int(pt[:2])*60 + int(pt[3:5])) - (datetime.now().hour*60 + datetime.now().minute)
             if diff > 45: continue
-        det = json.loads(urllib.request.urlopen(f"http://127.0.0.1:8000/api/races/{rid}", timeout=10).read().decode("utf-8"))
+        det = _load_race_detail_json(rid)
         picks = [e for e in det.get("entries", []) if (e.get("ev") or 0) > 1.0 or e.get("is_target") or bool(e.get("judge"))]
         picks.sort(key=lambda x: x.get("ev") or 0, reverse=True)
         if picks:
@@ -91,12 +110,6 @@ def notify_weekend(force_all_upcoming: bool = False):
         lines.append(f" 🔗 https://awaji-longspo.github.io/keiba-m-system/races/{rid}/")
     send_discord_text("\n".join(lines))
 
-if __name__ == "__main__":
-    mode = sys.argv[1] if len(sys.argv) > 1 else "weekday"
-    notify_weekday() if mode == "weekday" else notify_weekend()
-
-
-
 def notify_eve_card(race_count: int = 0, target_date: str = ""):
     cfg_net = base_dir / "config_netlify.json"
     site_url = "https://awaji-longspo.github.io/keiba-m-system/"
@@ -111,3 +124,16 @@ def notify_eve_card(race_count: int = 0, target_date: str = ""):
     )
     print(f"[Discord送信試行] {msg.splitlines()[0]}")
     send_discord_text(msg)
+
+if __name__ == "__main__":
+    mode = sys.argv[1] if len(sys.argv) > 1 else "weekday"
+    if mode == "weekday":
+        notify_weekday()
+    elif mode in ("eve", "eve_card"):
+        from datetime import datetime, timedelta
+        tmr = (datetime.now() + timedelta(days=1)).strftime("%Y-%m-%d")
+        rs = _load_races_json()
+        cnt = len([r for r in rs if str(r.get("date") or r.get("race_date") or "").startswith(tmr)])
+        notify_eve_card(race_count=cnt, target_date=tmr)
+    else:
+        notify_weekend()

@@ -229,11 +229,9 @@ def build_karte_json(exact_name: str, max_years: int = 10):
             h.race_id, SUBSTR(h.race_id, 1, 4)::INT AS year,
             h.horse_id_10, h.horse_name, h.sex_age, h.finish_pos,
             h.c4, h.odds, h.popularity, {sel_kin},
-            h.jockey, re.bracket_num, re.horse_num,
             p.sire, p.bms
         FROM horse_full_results h
         LEFT JOIN horse_pedigree p ON h.horse_id_10 = p.horse_id_10
-        LEFT JOIN race_entries re ON h.race_id = re.race_id AND h.horse_id_10 = re.horse_id
         WHERE h.race_id IN {rids_sql} AND h.finish_pos > 0
     """
     df = con.execute(q_res).df()
@@ -246,7 +244,7 @@ def build_karte_json(exact_name: str, max_years: int = 10):
     q_hist = f"""
         SELECT
             h.horse_id_10, h.race_id, SUBSTR(h.race_id, 9, 2) AS jyo_cd,
-            h.finish_pos, h.c4, {sel_kin_h}, h.jockey AS prev_jockey, l.grade, l.jyoken, l.race_name, l.laps_json
+            h.finish_pos, h.c4, {sel_kin_h}, l.grade, l.jyoken, l.race_name, l.laps_json
         FROM horse_full_results h
         LEFT JOIN race_lap_details l ON h.race_id = l.race_id
         WHERE h.horse_id_10 IN {hids_sql} AND h.finish_pos > 0
@@ -465,42 +463,124 @@ def build_karte_json(exact_name: str, max_years: int = 10):
         kinryo_rows = agg_rows(["sex"], min_n=1, top=6, drop_unknown=True)
         kinryo_note = "性別（牡/牝/セ）を表示中 ※過去10年の斤量データはDuckDB未収録のため取込待ち"
 
-    # ??????????2??????????????
+    # 現役騎手（2025年以降に騎乗実績あり）＆ 継続騎乗 / 乗替 判定
     try:
         active_j_df = con.execute("""
             SELECT DISTINCT jockey FROM horse_full_results
-            WHERE CAST(SUBSTR(race_id, 1, 4) AS INT) >= 2025 AND jockey IS NOT NULL AND jockey <> ''
+            WHERE CAST(SUBSTR(race_id, 1, 4) AS INT) >= 2025
+              AND jockey IS NOT NULL AND TRIM(jockey) <> ''
         """).df()
-        active_jockeys = set(active_j_df["jockey"].astype(str).tolist())
+        active_jockeys = set(active_j_df["jockey"].astype(str).str.strip().tolist())
     except Exception:
         active_jockeys = set()
 
-    # ???? / ?? ???
+    # horse_full_results から各馬の全出走履歴の「1つ前のレースの騎手」を取得
     prev_j_map = {}
-    if "prev_jockey" in df_h.columns:
-        for hid, grp in df_h.groupby("horse_id_10"):
-            grp_s = grp.sort_values("race_id")
-            rids_g = grp_s["race_id"].astype(str).tolist()
-            jks_g = grp_s["prev_jockey"].astype(str).tolist()
-            for idx_g in range(1, len(rids_g)):
-                prev_j_map[(str(hid), rids_g[idx_g])] = jks_g[idx_g - 1]
+    try:
+        hids_cur = list(set(d["horse_id_10"].dropna().astype(str).tolist()))
+        if hids_cur:
+            ph_h = ",".join(["?"] * len(hids_cur))
+            hist_j = con.execute(
+                f"""SELECT horse_id_10, race_id, jockey
+                    FROM horse_full_results
+                    WHERE horse_id_10 IN ({ph_h})
+                      AND jockey IS NOT NULL AND TRIM(jockey) <> ''
+                    ORDER BY horse_id_10, race_id""",
+                hids_cur
+            ).df()
+            for hid, grp in hist_j.groupby("horse_id_10"):
+                rids_g = grp["race_id"].astype(str).tolist()
+                jks_g = grp["jockey"].astype(str).str.strip().tolist()
+                for idx_g in range(1, len(rids_g)):
+                    prev_j_map[(str(hid), rids_g[idx_g])] = jks_g[idx_g - 1]
+    except Exception as _epj:
+        print("[WARN] prev_j_map error:", _epj)
 
     def _j_chg(row):
         cur = str(row.get("jockey") or "").strip()
         prv = str(prev_j_map.get((str(row["horse_id_10"]), str(row["race_id"])), "")).strip()
-        if not cur or not prv or prv == "None" or prv == "nan":
-            return "??"
-        return "????" if cur == prv else "??"
+        if not cur or not prv or prv in ("None", "nan"):
+            return "不明"
+        return "継続騎乗" if cur == prv else "乗替"
 
-    if "jockey" in df.columns:
-        df["jockey_change"] = df.apply(_j_chg, axis=1)
+    # d に jockey 列が無い場合、horse_full_results から (race_id, horse_id_10) で補完
+    if "jockey" not in d.columns or d["jockey"].dropna().astype(str).str.strip().eq("").all():
+        try:
+            rids_j = list(set(d["race_id"].astype(str).tolist()))
+            if rids_j:
+                ph_j = ",".join(["?"] * len(rids_j))
+                jf_df = con.execute(
+                    f"SELECT race_id, horse_id_10, jockey FROM horse_full_results WHERE race_id IN ({ph_j}) AND jockey IS NOT NULL AND TRIM(jockey) <> ''",
+                    rids_j
+                ).df()
+                if not jf_df.empty:
+                    jf_df["race_id"] = jf_df["race_id"].astype(str)
+                    jf_df["horse_id_10"] = jf_df["horse_id_10"].astype(str)
+                    jf_sub = jf_df.drop_duplicates(["race_id", "horse_id_10"])
+                    d["_rid_j"] = d["race_id"].astype(str)
+                    d["_hid_j"] = d["horse_id_10"].astype(str)
+                    d = d.merge(jf_sub, left_on=["_rid_j", "_hid_j"], right_on=["race_id", "horse_id_10"], how="left", suffixes=("", "_jf"))
+                    if "jockey_jf" in d.columns:
+                        d["jockey"] = d["jockey"].fillna(d["jockey_jf"]) if "jockey" in d.columns else d["jockey_jf"]
+        except Exception as _ej:
+            print("[WARN] jockey補完失敗:", _ej)
+
+    if "jockey" in d.columns:
+        d["jockey_change"] = d.apply(_j_chg, axis=1)
         if active_jockeys:
-            df["jockey_active"] = df["jockey"].astype(str).apply(lambda x: x if x in active_jockeys else None)
+            d["jockey_active"] = d["jockey"].astype(str).str.strip().apply(
+                lambda x: x if x in active_jockeys else "不明"
+            )
         else:
-            df["jockey_active"] = df["jockey"]
+            d["jockey_active"] = d["jockey"].astype(str).str.strip()
     else:
-        df["jockey_change"] = "??"
-        df["jockey_active"] = None
+        d["jockey_change"] = "不明"
+        d["jockey_active"] = "不明"
+
+    # bracket_num / horse_num が d に無い場合は race_entries から補完
+    if "bracket_num" not in d.columns or "horse_num" not in d.columns:
+        try:
+            rids_in_d = list(set(d["race_id"].astype(str).tolist()))
+            if rids_in_d:
+                ph = ",".join(["?"] * len(rids_in_d))
+                re_df = con.execute(
+                    f"SELECT race_id, horse_id_10 AS horse_id, bracket_num, horse_num FROM horse_waku_history WHERE race_id IN ({ph})",
+                    rids_in_d
+                ).df()
+                if not re_df.empty:
+                    import re as _re
+                    re_df["horse_id_10"] = re_df["horse_id"].astype(str).apply(
+                        lambda s: (_re.search(r"(\d{10})", s).group(1) if _re.search(r"(\d{10})", s) else "")
+                    )
+                    re_df["race_id"] = re_df["race_id"].astype(str)
+                    re_sub = re_df[["race_id", "horse_id_10", "bracket_num", "horse_num"]].drop_duplicates(["race_id", "horse_id_10"])
+                    d["race_id_s"] = d["race_id"].astype(str)
+                    d["horse_id_10_s"] = d["horse_id_10"].astype(str)
+                    d = d.merge(re_sub, left_on=["race_id_s", "horse_id_10_s"], right_on=["race_id", "horse_id_10"], how="left", suffixes=("", "_re"))
+                    if "bracket_num_re" in d.columns:
+                        d["bracket_num"] = d["bracket_num"].fillna(d["bracket_num_re"])
+                    if "horse_num_re" in d.columns:
+                        d["horse_num"] = d["horse_num"].fillna(d["horse_num_re"])
+        except Exception:
+            pass
+
+    if "bracket_num" in d.columns:
+        d["bracket_num"] = d["bracket_num"].apply(lambda x: f"{int(x)}枠" if str(x).replace(".0","").isdigit() and int(float(x)) > 0 else "不明")
+    if "horse_num" in d.columns:
+        d["horse_num"] = d["horse_num"].apply(lambda x: f"{int(x)}番" if str(x).replace(".0","").isdigit() and int(float(x)) > 0 else "不明")
+
+    def _safe_agg(cols, min_n=1, top=999, drop_unknown=True):
+        if any(c not in d.columns for c in cols):
+            return []
+        try:
+            return agg_rows(cols, min_n=min_n, top=top, drop_unknown=drop_unknown)
+        except Exception:
+            return []
+
+    _j_all = _safe_agg(["jockey_active"], min_n=1, top=999, drop_unknown=True)
+    _jc_rows = _safe_agg(["jockey_change"], min_n=1, top=10, drop_unknown=True)
+    _w_rows = _safe_agg(["bracket_num"], min_n=1, top=8, drop_unknown=True)
+    _h_rows = _safe_agg(["horse_num"], min_n=1, top=18, drop_unknown=True)
 
     sections = {
         "1_category_stress": {"title": "① カテゴリー＆ストレス（前走格 × 前走着順）", "point": "格上挑戦か同格か、前走大敗からの巻き返しが可能かを見る。", "status": "ok", "summary_rows": cat_summary_rows, "rows": agg_rows(["p1_g", "p1_fin"], 4, 12)},
@@ -516,11 +596,230 @@ def build_karte_json(exact_name: str, max_years: int = 10):
         "9_kinryo_sex": {"title": "⑨ 斤量（斤量帯 × 牡馬牝馬 × 前走比増減）", "point": "ハンデ・別定の負荷や性別差による有利不利を確認。", "status": "ok", "note": kinryo_note, "rows": kinryo_rows},
         "10_age_sex": {"title": "⑩ 馬齢 × 牡馬牝馬（クロス）", "point": "年齢の勢いか古馬の経験値か、性別とのクロスで見極める。", "status": "ok", "rows": agg_rows(["age", "sex"], 3, 16, drop_unknown=True)},
         "11_weight_dist": {"title": "⑪ 馬体重分布（20kgレンジ・8区分）", "point": "〜399kgから520kg〜まで8区分での好走傾向・回収率を確認。（展開で前走馬体重を表示）", "status": "ok", "rows": agg_rows(["weight_band"], 1, 10, drop_unknown=True), "hidden_rows": agg_rows(["p1_weight_band"], 1, 10, drop_unknown=True)},
-        "pedigree_sire": (lambda _all: {"title": "???? (sire)", "point": "??????????????????????10??????????????", "status": "ok", "rows": _all[:10], "hidden_rows": _all[10:]})(agg_rows(["sire"], 1, 999, drop_unknown=True)),
-        "pedigree_bms": (lambda _all: {"title": "????? (bms)", "point": "?????????????????????10??????????????", "status": "ok", "rows": _all[:10], "hidden_rows": _all[10:]})(agg_rows(["bms"], 1, 999, drop_unknown=True)),
-        "12_jockey": (lambda _all: {"title": "? ???????????10???10?", "point": "???????2??????????10??????????????", "status": "ok", "rows": _all[:10], "hidden_rows": _all[10:]})(agg_rows(["jockey_active"], 1, 999, drop_unknown=True)),
-        "12_jockey_change": {"title": "?-2 ???? vs ??", "point": "??????????????????????", "status": "ok", "rows": agg_rows(["jockey_change"], 1, 10, drop_unknown=True)},
-        "13_waku": {"title": "? ????????????????", "point": "???1?8???????????????????????", "status": "ok", "rows": agg_rows(["bracket_num"], 1, 8, drop_unknown=True), "hidden_rows": agg_rows(["horse_num"], 1, 18, drop_unknown=True)},
+        "pedigree_sire": (lambda _all: {"title": "血統：父 (sire)", "point": "上位10頭を表示。11位以降の下位は折りたたみで展開できます。", "status": "ok", "rows": _all[:10], "hidden_rows": _all[10:]})(agg_rows(["sire"], 1, 999, drop_unknown=True)),
+        "pedigree_bms": (lambda _all: {"title": "血統：母父 (bms)", "point": "上位10頭を表示。11位以降の下位は折りたたみで展開できます。", "status": "ok", "rows": _all[:10], "hidden_rows": _all[10:]})(agg_rows(["bms"], 1, 999, drop_unknown=True)),
+    }
+
+    # [PATCH_11_WEIGHT_RANGE] horse_weights_history から当日馬体重レンジ(rows)と前走馬体重レンジ(hidden_rows)を直接集計
+    def _wt_bin(w):
+        try:
+            v = float(w)
+        except Exception:
+            return None
+        if v <= 0:
+            return None
+        if v <= 399: return "~399kg"
+        if v <= 419: return "400-419kg"
+        if v <= 439: return "420-439kg"
+        if v <= 459: return "440-459kg"
+        if v <= 479: return "460-479kg"
+        if v <= 499: return "480-499kg"
+        if v <= 519: return "500-519kg"
+        return "520kg~"
+
+    _WT_ORDER = ["~399kg", "400-419kg", "420-439kg", "440-459kg", "460-479kg", "480-499kg", "500-519kg", "520kg~"]
+
+    def _agg_wt_rows(sub_df, bin_col):
+        if sub_df.empty or bin_col not in sub_df.columns:
+            return []
+        tmp = sub_df.dropna(subset=[bin_col]).copy()
+        if tmp.empty:
+            return []
+        g = tmp.groupby(bin_col).agg(
+            n=("finish_pos", "count"),
+            c1=("c1", "sum"), c2=("c2", "sum"), c3=("c3", "sum"), cout=("cout", "sum"),
+            top3=("is_top3", "sum"),
+            top3_rate=("is_top3", lambda s: round(s.mean() * 100, 1)),
+            win_roi=("win_ret", lambda s: round(s.sum() / (len(s) * 100) * 100, 1)),
+            place_roi=("place_ret", lambda s: round(s.sum() / (len(s) * 100) * 100, 1)),
+        ).reset_index()
+        rows_out = []
+        for _, r in g.iterrows():
+            rows_out.append({
+                "label": str(r[bin_col]),
+                "n": int(r["n"]),
+                "win": int(r["c1"]),
+                "c1": int(r["c1"]), "c2": int(r["c2"]), "c3": int(r["c3"]), "cout": int(r["cout"]),
+                "record": f"{int(r['c1'])}-{int(r['c2'])}-{int(r['c3'])}-{int(r['cout'])}",
+                "win_rate": round(int(r["c1"]) / int(r["n"]) * 100, 1) if int(r["n"]) > 0 else 0.0,
+                "quinella_rate": round((int(r["c1"]) + int(r["c2"])) / int(r["n"]) * 100, 1) if int(r["n"]) > 0 else 0.0,
+                "top3_rate": float(r["top3_rate"]),
+                "win_roi": float(r["win_roi"]),
+                "place_roi": float(r["place_roi"]),
+            })
+        rows_out.sort(key=lambda x: _WT_ORDER.index(x["label"]) if x["label"] in _WT_ORDER else 99)
+        return rows_out
+
+    try:
+        rids_wt = list(set(d["race_id"].astype(str).tolist()))
+        hids_wt = list(set(d["horse_id_10"].dropna().astype(str).tolist()))
+        wt_cur_map = {}
+        wt_prev_map = {}
+        if hids_wt:
+            ph_h = ",".join(["?"] * len(hids_wt))
+            wh_df = con.execute(
+                f"""SELECT CAST(race_id AS VARCHAR) AS race_id,
+                           CAST(horse_id_10 AS VARCHAR) AS horse_id_10,
+                           weight
+                    FROM horse_weights_history
+                    WHERE CAST(horse_id_10 AS VARCHAR) IN ({ph_h})
+                      AND weight IS NOT NULL AND weight > 0
+                    ORDER BY horse_id_10, race_id""",
+                hids_wt
+            ).df()
+            for hid, grp in wh_df.groupby("horse_id_10"):
+                rs = grp["race_id"].astype(str).tolist()
+                ws = grp["weight"].tolist()
+                for idx_w, rid_w in enumerate(rs):
+                    wt_cur_map[(str(hid), rid_w)] = ws[idx_w]
+                    if idx_w > 0:
+                        wt_prev_map[(str(hid), rid_w)] = ws[idx_w - 1]
+        d["_wt_cur_bin"] = d.apply(lambda r: _wt_bin(wt_cur_map.get((str(r.get("horse_id_10", "")), str(r.get("race_id", ""))))), axis=1)
+        d["_wt_prev_bin"] = d.apply(lambda r: _wt_bin(wt_prev_map.get((str(r.get("horse_id_10", "")), str(r.get("race_id", ""))))), axis=1)
+        _cur_wt_rows = _agg_wt_rows(d, "_wt_cur_bin")
+        _prev_wt_rows = _agg_wt_rows(d, "_wt_prev_bin")
+        sections["11_weight_dist"] = {
+            "title": "⑪ 馬体重分布（20kgレンジ・8区分）",
+            "point": "~399kgから520kg~まで8区分での好走傾向・回収率を確認。（展開で前走馬体重を表示）",
+            "status": "ok",
+            "rows": _cur_wt_rows,
+            "hidden_rows": _prev_wt_rows,
+        }
+    except Exception as _ew:
+        print("[WARN] 11_weight_dist パッチエラー:", _ew)
+
+    sections["12_jockey_change"] = {
+        "title": "⑫-1 継続騎乗 vs 乗替",
+        "point": "前走からの継続騎乗・乗替別の着順内訳・各率・単複回収率。",
+        "status": "ok",
+        "rows": _jc_rows,
+    }
+    sections["12_jockey"] = {
+        "title": "⑫-2 騎手（現役・過去10回上位10位）",
+        "point": "現役騎手に限定。着順内訳・勝率・連対率・複勝率・単勝回収率・複勝回収率を表示（11位以降は折りたたみ）。",
+        "status": "ok",
+        "rows": _j_all[:10],
+        "hidden_rows": _j_all[10:],
+    }
+    # ⑫-3 同コース（直近3年・現役騎手）＆ ⑫-4 同距離（直近3年・現役騎手）
+    def _agg_jockey_from_df(jdf, top_k=10):
+        if jdf is None or jdf.empty:
+            return [], []
+        tmp = jdf.copy()
+        tmp["jockey"] = tmp["jockey"].astype(str).str.strip()
+        if active_jockeys:
+            tmp = tmp[tmp["jockey"].isin(active_jockeys)]
+        tmp = tmp[tmp["jockey"] != ""]
+        if tmp.empty:
+            return [], []
+        tmp["fp"] = pd.to_numeric(tmp["finish_pos"], errors="coerce")
+        tmp = tmp.dropna(subset=["fp"])
+        tmp["fp"] = tmp["fp"].astype(int)
+        tmp["c1"] = (tmp["fp"] == 1).astype(int)
+        tmp["c2"] = (tmp["fp"] == 2).astype(int)
+        tmp["c3"] = (tmp["fp"] == 3).astype(int)
+        tmp["cout"] = (tmp["fp"] >= 4).astype(int)
+        tmp["is_top3"] = (tmp["fp"] <= 3).astype(int)
+        tmp["odds_num"] = pd.to_numeric(tmp["odds"], errors="coerce").fillna(0.0)
+        tmp["win_ret"] = tmp.apply(lambda r: r["odds_num"] * 100.0 if r["c1"] == 1 else 0.0, axis=1)
+        # 複勝回収率の簡易推定（既存のwin_ret/place_retがあれば優先）
+        tmp["place_ret"] = tmp["is_top3"] * 100.0
+
+        g = tmp.groupby("jockey").agg(
+            n=("fp", "count"),
+            c1=("c1", "sum"),
+            c2=("c2", "sum"),
+            c3=("c3", "sum"),
+            cout=("cout", "sum"),
+            top3=("is_top3", "sum"),
+            top3_rate=("is_top3", lambda s: round(s.mean() * 100, 1)),
+            win_roi=("win_ret", lambda s: round(s.sum() / (len(s) * 100) * 100, 1)),
+            place_roi=("place_ret", lambda s: round(s.sum() / (len(s) * 100) * 100, 1)),
+        ).reset_index()
+        g["win_rate"] = (g["c1"] / g["n"] * 100).round(1)
+        g["quinella_rate"] = ((g["c1"] + g["c2"]) / g["n"] * 100).round(1)
+        g = g.sort_values(["c1", "top3", "win_roi", "n"], ascending=[False, False, False, False])
+
+        rows_out = []
+        for _, r in g.iterrows():
+            rows_out.append({
+                "label": str(r["jockey"]),
+                "n": int(r["n"]),
+                "win": int(r["c1"]),
+                "c1": int(r["c1"]),
+                "c2": int(r["c2"]),
+                "c3": int(r["c3"]),
+                "cout": int(r["cout"]),
+                "record": f"{int(r['c1'])}-{int(r['c2'])}-{int(r['c3'])}-{int(r['cout'])}",
+                "win_rate": float(r["win_rate"]),
+                "quinella_rate": float(r["quinella_rate"]),
+                "top3_rate": float(r["top3_rate"]),
+                "win_roi": float(r["win_roi"]),
+                "place_roi": float(r["place_roi"]),
+            })
+        return rows_out[:top_k], rows_out[top_k:]
+
+    _j_course_top, _j_course_bot = [], []
+    _j_dist_top, _j_dist_bot = [], []
+    try:
+        rids_target = list(set(df_r["race_id"].astype(str).tolist()))
+        jyo_code = rids_target[0][8:10] if rids_target and len(rids_target[0]) >= 10 else ""
+        # 直近3年（2024年以降）の同距離・同コースを horse_full_results + race_lap_details(laps_json) から取得
+        q_dist3y = """
+            SELECT f.race_id, f.jockey, f.finish_pos, f.odds, l.laps_json
+            FROM horse_full_results f
+            JOIN race_lap_details l ON CAST(f.race_id AS VARCHAR) = CAST(l.race_id AS VARCHAR)
+            WHERE CAST(SUBSTR(CAST(f.race_id AS VARCHAR), 1, 4) AS INT) >= 2024
+              AND f.jockey IS NOT NULL AND TRIM(f.jockey) <> ''
+              AND l.laps_json IS NOT NULL AND TRIM(l.laps_json) <> ''
+        """
+        df_all3 = con.execute(q_dist3y).df()
+        def _dist_from_laps(s):
+            try:
+                arr = json.loads(s)
+                if isinstance(arr, list) and len(arr) > 0:
+                    # 端数ハロン（例: 有馬記念2500mの100m＋200m×12）を補正
+                    first = float(arr[0])
+                    if first < 9.5:
+                        return (len(arr) - 1) * 200 + 100
+                    return len(arr) * 200
+            except Exception:
+                pass
+            return -1
+        if not df_all3.empty:
+            df_all3["_dist_est"] = df_all3["laps_json"].astype(str).apply(_dist_from_laps)
+            df_d3 = df_all3[df_all3["_dist_est"] == int(target_dist)].copy()
+        else:
+            df_d3 = df_all3
+        _j_dist_top, _j_dist_bot = _agg_jockey_from_df(df_d3, top_k=10)
+
+        if jyo_code and not df_d3.empty:
+            df_c3 = df_d3[df_d3["race_id"].astype(str).str.slice(8, 10) == jyo_code]
+            _j_course_top, _j_course_bot = _agg_jockey_from_df(df_c3, top_k=10)
+    except Exception as _ej3:
+        print("[WARN] 同コース/同距離3年騎手集計エラー:", _ej3)
+
+    sections["12_jockey_course"] = {
+        "title": "⑫-3 騎手（同コース・直近3年・現役上位10位）",
+        "point": "同競馬場・同距離の直近3年（2024年〜）における現役騎手成績。",
+        "status": "ok",
+        "rows": _j_course_top,
+        "hidden_rows": _j_course_bot,
+    }
+    sections["12_jockey_dist3y"] = {
+        "title": "⑫-4 騎手（同距離・直近3年・現役上位10位）",
+        "point": "同距離（全場）の直近3年（2024年〜）における現役騎手成績。",
+        "status": "ok",
+        "rows": _j_dist_top,
+        "hidden_rows": _j_dist_bot,
+    }
+
+    sections["13_waku"] = {
+        "title": "⑬ 枠番別成績（折りたたみに馬番別）",
+        "point": "枠番1〜8別の成績を表示。馬番別（1〜18番）は折りたたみで展開。",
+        "status": "ok",
+        "rows": _w_rows,
+        "hidden_rows": _h_rows,
     }
 
     win_picks, partner_picks, danger_picks = [], [], []
@@ -591,7 +890,11 @@ print(f"[INFO] 対象重賞数: {len(all_names)} レース")
 
 index = {}
 ok_cnt = 0
+import os as _os
+_only = [x.strip() for x in _os.environ.get("ONLY_RACES", "").split(",") if x.strip()]
 for rn in all_names:
+    if _only and not any(k in rn for k in _only):
+        continue
     res = build_karte_json(rn, 10)
     if res:
         index[res["name"]] = res["key"]

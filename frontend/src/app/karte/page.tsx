@@ -488,17 +488,39 @@ export default function SpecialKartePage() {
       setMining(null);
       return;
     }
-    const rname = karte.race.name;
-    let key = "";
-    if (rname.includes("有馬記念")) key = "arima_kinen";
-    else if (rname.includes("ホープフル")) key = "hopeful_s";
-    if (!key) {
-      setMining(null);
-      return;
-    }
+    const rname = String(karte.race.name || "");
     const base = window.location.pathname.startsWith("/keiba-m-system") ? "/keiba-m-system" : "";
-    fetch(`${base}/data/karte/${key}.json?t=${Date.now()}`, { cache: "no-store" })
-      .then((r) => (r.ok ? r.json() : null))
+    const prefixes = [
+      "\u65e5\u520a\u30b9\u30dd\u30fc\u30c4\u8cde",
+      "\u30b9\u30dd\u30fc\u30c4\u30cb\u30c3\u30dd\u30f3\u8cde",
+      "\u30b9\u30dd\u30cb\u30c1\u8cde",
+      "\u30b5\u30f3\u30b1\u30a4\u30b9\u30dd\u30fc\u30c4\u676f",
+      "\u30d5\u30b8\u30c6\u30ec\u30d3\u8cde",
+      "\u8fb2\u6797\u6c34\u7523\u7701\u8cde\u5178",
+    ];
+    const norm = (s: string) => {
+      let t = String(s || "").replace(/[\s\u3000]/g, "");
+      for (const pre of prefixes) { if (t.startsWith(pre)) { t = t.slice(pre.length); break; } }
+      return t;
+    };
+    fetch(`${base}/data/karte/mining_index.json?t=${Date.now()}`, { cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : {}))
+      .then((idx: Record<string, string>) => {
+        let key = idx[rname] || "";
+        if (!key) {
+          const nr = norm(rname);
+          for (const [k, v] of Object.entries(idx || {})) {
+            if (k === rname || norm(k) === nr || (nr.length >= 3 && (k.includes(nr) || nr.includes(norm(k))))) {
+              key = v;
+              break;
+            }
+          }
+        }
+        if (!key && rname.includes("\u6709\u99ac\u8a18\u5ff5")) key = "arima_kinen";
+        if (!key && rname.includes("\u30db\u30fc\u30d7\u30d5\u30eb")) key = "hopeful_s";
+        if (!key) { setMining(null); return null; }
+        return fetch(`${base}/data/karte/${key}.json?t=${Date.now()}`, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null));
+      })
       .then((d) => setMining(d))
       .catch(() => setMining(null));
   }, [karte?.race?.name]);

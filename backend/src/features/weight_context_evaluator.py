@@ -1,4 +1,4 @@
-import pandas as pd
+﻿import pandas as pd
 import duckdb
 import time
 
@@ -6,7 +6,7 @@ class WeightContextEvaluator:
     def __init__(self, db_path: str):
         self.db_path = db_path
         
-    def _get_conn(self, read_only=True):
+    def _get_conn(self, read_only=False):
         for i in range(10):
             try:
                 return duckdb.connect(self.db_path, read_only=read_only)
@@ -17,7 +17,7 @@ class WeightContextEvaluator:
                     raise e
                     
     def evaluate(self, race_id: str) -> pd.DataFrame:
-        conn = self._get_conn(read_only=True)
+        conn = self._get_conn(read_only=False)
         
         # 現在の馬体重と前走馬体重、その他Mの法則コンテキストの取得
         query = f"""

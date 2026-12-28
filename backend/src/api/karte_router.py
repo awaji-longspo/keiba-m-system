@@ -79,7 +79,7 @@ def list_karte_races():
         "阪神カップ", "阪神Ｃ", "マイルチャンピオンシップ", "マイルＣＳ", "ジャパンカップ",
         "京阪杯", "京都２歳ステークス", "京都2歳S", "エリザベス女王杯", "天皇賞", "菊花賞", "秋華賞",
         "スプリンターズ", "アルゼンチン共和国杯", "みやこステークス", "武蔵野ステークス", "デイリー杯", "ファンタジー",
-        "京王杯", "福島記念", "東京スポーツ杯", "東スポ杯", "G1", "G2", "G3", "GI", "GII", "GIII", "Ｇ１", "Ｇ２", "Ｇ３"
+        "京王杯", "福島記念", "東京スポーツ杯", "東スポ杯", "中山金杯", "京都金杯", "シンザン記念", "フェアリー", "日経新春杯", "京成杯", "アメリカジョッキー", "プロキオン", "シルクロード", "根岸ステークス", "根岸Ｓ", "東京新聞杯", "きさらぎ賞", "G1", "G2", "G3", "GI", "GII", "GIII", "Ｇ１", "Ｇ２", "Ｇ３"
     )
     non_graded_suffix = ("特別", "賞", "ステークス", "Ｓ", "ハンデ", "Ｈ", "オープン", "OP")
 
@@ -90,7 +90,7 @@ def list_karte_races():
         is_g123 = str(grd).strip() in ("A", "B", "C")
         if not is_g123:
             # グレード未登録の未来重賞用判定
-            if any(t in disp_name for t in ("チャンピオンズ", "ステイヤーズ", "鳴尾記念", "中日新聞杯", "ジュベナイル", "カペラ", "朝日杯", "ターコイズ", "有馬記念", "ホープフル", "阪神カップ", "マイルチャンピオン", "ジャパンカップ", "京阪杯", "京都２歳", "京都2歳", "エリザベス", "天皇賞", "菊花賞", "秋華賞", "スプリンターズ", "アルゼンチン", "みやこ", "武蔵野", "デイリー杯", "ファンタジー", "京王杯", "福島記念", "東京スポーツ杯", "G1", "G2", "G3", "GI", "GII", "GIII")):
+            if any(t in disp_name for t in ("チャンピオンズ", "ステイヤーズ", "鳴尾記念", "中日新聞杯", "ジュベナイル", "カペラ", "朝日杯", "ターコイズ", "有馬記念", "ホープフル", "阪神カップ", "マイルチャンピオン", "ジャパンカップ", "京阪杯", "京都２歳", "京都2歳", "エリザベス", "天皇賞", "菊花賞", "秋華賞", "スプリンターズ", "アルゼンチン", "みやこ", "武蔵野", "デイリー杯", "ファンタジー", "京王杯", "福島記念", "東京スポーツ杯", "中山金杯", "京都金杯", "シンザン記念", "フェアリー", "日経新春杯", "京成杯", "アメリカジョッキー", "プロキオン", "シルクロード", "根岸ステークス", "根岸Ｓ", "東京新聞杯", "きさらぎ賞", "G1", "G2", "G3", "GI", "GII", "GIII")):
                 is_g123 = True
         if not is_g123:
             continue
@@ -122,14 +122,21 @@ def _fix_sex_age_from_id(sex_age: str, race_id: str, horse_id_10: str) -> str:
     return sa or "-"
 
 def _core_race_name(name: str) -> str:
+    # _NORM_MAP_APPLIED
     s = str(name or "").strip()
-    s = re.sub(r"^第\d+回\s*", "", s)
-    s = re.sub(r"[（(][^)）]*[)）]", "", s)
-    s = re.sub(r"(G1|G2|G3|GI|GII|GIII|Ｇ１|Ｇ２|Ｇ３|ＧⅠ|ＧⅡ|ＧⅢ)", "", s)
-    s = s.replace("Ｃ", "カップ").replace("Ｓ", "ステークス").replace("Ｈ", "ハンデ")
-    s = re.sub(r"[\s ・]+", "", s)
-    return s
-
+    for a, b in (("\u30b9\u30dd\u30cb\u30c1\u8cde", "\u30b9\u30dd\u30fc\u30c4\u30cb\u30c3\u30dd\u30f3\u8cde"),):
+        s = s.replace(a, b)
+    for pre in (
+        "\u65e5\u520a\u30b9\u30dd\u30fc\u30c4\u8cde",
+        "\u30b9\u30dd\u30fc\u30c4\u30cb\u30c3\u30dd\u30f3\u8cde",
+        "\u30b5\u30f3\u30b1\u30a4\u30b9\u30dd\u30fc\u30c4\u676f",
+        "\u30d5\u30b8\u30c6\u30ec\u30d3\u8cde",
+        "\u8fb2\u6797\u6c34\u7523\u7701\u8cde\u5178",
+    ):
+        if s.startswith(pre):
+            s = s[len(pre):]
+            break
+    return s.replace(" ", "").replace("\u3000", "")
 def _build_past_10_history(con, curr_race_id: str, curr_course: str, curr_name: str, curr_surface: str, curr_dist: int):
     core_name = _core_race_name(curr_name)
     # race_lap_details (68,386件・1987〜2026年全重賞格納) を主軸に検索する
@@ -149,7 +156,7 @@ def _build_past_10_history(con, curr_race_id: str, curr_course: str, curr_name: 
         FROM race_lap_details ld
         LEFT JOIN races r ON ld.race_id = r.race_id
         WHERE ld.race_id < ?
-          AND CAST(SUBSTR(ld.race_id, 11, 2) AS INTEGER) BETWEEN 9 AND 12
+          -- removed month filter for Jan/year-round graded races (Kimpai etc.)
           AND COALESCE(ld.grade, '') IN ('A', 'B', 'C', '')
         ORDER BY ld.race_id DESC
     """, [curr_race_id]).fetchall()

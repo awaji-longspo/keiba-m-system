@@ -125,6 +125,10 @@ def import_rt_data(target_yyyymmdd: str):
                             )
                             wh_cnt += 1
 
+    try:
+        conn.execute("COMMIT")
+    except Exception:
+        pass
     conn.close()
     print(f"RT Updated: {o1_cnt} odds entries, {wh_cnt} weight entries for {target_yyyymmdd}.")
 
@@ -282,11 +286,19 @@ def main():
     conn.execute("COMMIT")
     print(f"Imported {ra_count} races and {se_count} entries into DuckDB.")
 
-    # [auto-clean] remove stray TK records (bracket_num=0)
-    _tk_cnt = conn.execute("SELECT COUNT(*) FROM race_entries WHERE bracket_num = 0 OR bracket_num IS NULL").fetchone()[0]
+    # [auto-clean] remove stray TK records (bracket_num=0) ONLY when confirmed entries exist
+    _tk_cnt = conn.execute("""
+        SELECT COUNT(*) FROM race_entries e
+        WHERE (e.bracket_num = 0 OR e.bracket_num IS NULL)
+          AND EXISTS (SELECT 1 FROM race_entries c WHERE c.race_id = e.race_id AND c.bracket_num > 0)
+    """).fetchone()[0]
     if _tk_cnt > 0:
-        conn.execute("DELETE FROM race_entries WHERE bracket_num = 0 OR bracket_num IS NULL")
-        print(f"Cleaned {_tk_cnt} stray TK/invalid rows (bracket_num=0) from race_entries.")
+        conn.execute("""
+            DELETE FROM race_entries AS e
+            WHERE (e.bracket_num = 0 OR e.bracket_num IS NULL)
+              AND EXISTS (SELECT 1 FROM race_entries c WHERE c.race_id = e.race_id AND c.bracket_num > 0)
+        """)
+        print(f"Cleaned {_tk_cnt} stray TK/invalid rows (bracket_num=0) from confirmed races.")
 
     if "--toku-only" in sys.argv:
         conn.close()

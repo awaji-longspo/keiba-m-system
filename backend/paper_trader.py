@@ -19,7 +19,18 @@ GOOD_COURSES_MID = {'Sapporo', 'Hakodate', 'Fukushima', 'Niigata', 'Nakayama', '
 
 def ensure_ledger_table(con=None):
     c = con is None
-    if c: con = duckdb.connect(str(db_path))
+    if c:
+        import time as _t
+        for _i in range(20):
+            try:
+                con = duckdb.connect(str(db_path))
+                break
+            except Exception as _e:
+                if "Cannot open file" in str(_e) or "already open" in str(_e) or "used by another process" in str(_e):
+                    if _i < 19:
+                        _t.sleep(3)
+                        continue
+                raise
     con.execute('CREATE TABLE IF NOT EXISTS bet_ledger (bet_id VARCHAR PRIMARY KEY, race_id VARCHAR, race_date VARCHAR, race_label VARCHAR, horse_num INT, horse_id VARCHAR, horse_name VARCHAR, odds DOUBLE, ev DOUBLE, best_roi DOUBLE, reason VARCHAR, stake INT, status VARCHAR, finish_rank INT, payout INT, profit INT, created_at VARCHAR, settled_at VARCHAR)')
     try:
         con.execute("ALTER TABLE bet_ledger ADD COLUMN bet_type VARCHAR DEFAULT 'PLACE'")

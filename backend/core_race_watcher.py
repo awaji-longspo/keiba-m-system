@@ -1,4 +1,4 @@
-﻿import json
+import json
 import os
 import re
 import subprocess
@@ -22,6 +22,29 @@ LOCK_FILE = BASE_DIR / "logs" / "core_watcher.lock"
 LOG_FILE = BASE_DIR / "logs" / "core_watcher.log"
 
 sys.path.insert(0, str(BASE_DIR))
+
+def _connect_db(path: str, read_only: bool = False, retries: int = 20, wait_sec: float = 1.5):
+    """??????? DuckDB ????????????????"""
+    import time as _time
+    from db_lock import LOCK_PATH, _try_cleanup_stale_lock
+    last_err = None
+    for i in range(retries):
+        if LOCK_PATH.exists():
+            _try_cleanup_stale_lock()
+            if LOCK_PATH.exists():
+                _time.sleep(wait_sec)
+                continue
+        try:
+            return duckdb.connect(path, read_only=read_only)
+        except Exception as e:
+            last_err = e
+            msg = str(e).lower()
+            if "lock" in msg or "used by another process" in msg or "io" in msg:
+                _time.sleep(wait_sec)
+                continue
+            raise
+    raise last_err if last_err else RuntimeError("DuckDB connection retry exhausted")
+
 sys.path.insert(0, str(BASE_DIR / "src"))
 
 from jv_schedule import check_jra_race_day
@@ -45,7 +68,7 @@ def acquire_singleton_lock() -> bool:
         try:
             old_pid = int(LOCK_FILE.read_text(encoding="utf-8").strip())
             if old_pid != os.getpid():
-                res = subprocess.run(["tasklist", "/FI", f"PID eq {old_pid}"], capture_output=True, text=True)
+                res = subprocess.run(["tasklist", "/FI", f"PID eq {old_pid}"], capture_output=True, text=True, encoding="utf-8", errors="replace")
                 if str(old_pid) in res.stdout:
                     log(f"[EXIT] 既に core_race_watcher (PID:{old_pid}) が稼働中のため終了します")
                     return False
@@ -76,7 +99,7 @@ def save_state(notified: set):
 
 
 def ensure_snapshot_table():
-    con = duckdb.connect(str(DB_PATH))
+    con = _connect_db(str(DB_PATH))
     con.execute("""
         CREATE TABLE IF NOT EXISTS odds_snapshots_5m (
             race_id VARCHAR,
@@ -103,7 +126,7 @@ def save_odds_snapshot(race_id: str, stage: str, rows: list, minutes_to_post: fl
     """発走30分前・5分前時点のリアルオッズ・馬体重スナップショットを即座にDBへ永続保存"""
     try:
         ensure_snapshot_table()
-        con = duckdb.connect(str(DB_PATH))
+        con = _connect_db(str(DB_PATH))
         now_s = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
         for r in rows:
             hn = int(r.get("hnum") or r.get("horse_num") or 0)
@@ -221,7 +244,7 @@ ROLE_LABEL = {
 
 
 def load_race_rows_with_marks(race_id: str) -> list:
-    con = duckdb.connect(str(DB_PATH), read_only=True)
+    con = _connect_db(str(DB_PATH), read_only=True)
     rows_raw = con.execute("""
         SELECT e.horse_num, e.horse_id,
                COALESCE(o.win_odds, p.live_odds, 0),
@@ -294,7 +317,7 @@ def run_periodic_odds_refresh(target_date_str: str, label: str):
 
 def run_eve_2300_summary(target_date_str: str):
     run_periodic_odds_refresh(target_date_str, "前日23:00確定")
-    con = duckdb.connect(str(DB_PATH), read_only=True)
+    con = _connect_db(str(DB_PATH), read_only=True)
     races = con.execute("""
         SELECT r.race_id, COALESCE(MAX(p.race_label), r.race_id), r.post_time
         FROM races r
@@ -451,7 +474,7 @@ def main():
             # E. 当日開催レースの 30分前・5分前 チェック＆発走15分後の自動精算
             races = []
             try:
-                con = duckdb.connect(str(DB_PATH), read_only=True)
+                con = _connect_db(str(DB_PATH), read_only=True)
                 races = con.execute("""
                     SELECT r.race_id, COALESCE(NULLIF(r.post_time, ''), MAX(p.post_time), '') AS pt
                     FROM races r
@@ -513,7 +536,7 @@ def main():
 def _restore_locked_5m_odds(date_str: str):
     """発走5分前を過ぎたレース・購入済みレースの live_odds を5分前スナップショット/購入時オッズで固定保護する"""
     try:
-        con = duckdb.connect(str(DB_PATH))
+        con = _connect_db(str(DB_PATH))
         now_dt = datetime.now()
         rows = con.execute("""
             SELECT r.race_id, COALESCE(NULLIF(r.post_time, ''), MAX(p.post_time), '') AS pt

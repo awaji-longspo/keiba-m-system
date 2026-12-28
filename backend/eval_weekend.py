@@ -69,7 +69,7 @@ def main():
         ps AS (
             SELECT horse_id, AVG(CASE WHEN corner3_pos > 0 THEN corner3_pos END) AS ap,
                    COUNT(*) AS rc FROM race_results GROUP BY horse_id)
-        SELECT r.race_id, r.date, r.course, CAST(RIGHT(r.race_id, 2) AS INT) AS rnum,
+        SELECT r.race_id, r.date, r.course, COALESCE(r.distance, 0) AS distance, CAST(RIGHT(r.race_id, 2) AS INT) AS rnum,
                res.horse_id, res.finish_pos, res.popularity, res.odds,
                res.corner3_pos, res.corner4_pos, res.last_3f, res.weight_diff,
                ROUND(res.last_3f - m.b3, 2) AS d3f,
@@ -98,6 +98,9 @@ def main():
             elif wd <= -10:
                 ft, ul, dg, sc = "WEIGHT_DROP", "次走馬体重+4kg以上回復で買い", 0, 1.45
                 rs = f"③大幅馬体減({pop}人気/{od:.1f}倍→{fin}着, {wd:+d}kg)"
+            elif int(r.get("distance", 0) or 0) >= 2500:
+                ft, ul, dg, sc = "LONG_EXCUSE", "適正距離（中距離）戻りで巻き返し", 0, 1.30
+                rs = f"④長距離適性外救済({pop}人気/{od:.1f}倍→{fin}着, {int(r['distance'])}m)"
             else:
                 ft, ul, dg, sc = "TRUE_LOSS", "有利位置・適正体重で完敗（次走も危険）", 1, 0.50
                 rs = f"⚠️④危険な実力負け({pop}人気/{od:.1f}倍→{fin}着, 言い訳なし)"

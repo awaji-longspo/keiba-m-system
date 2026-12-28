@@ -15,7 +15,8 @@ def run_race_pipeline():
     run_step("1. import_real_jv", ["py", "-3.14", "import_real_jv.py"])
     run_step("2. run_phase3", ["py", "-3.14", "run_phase3.py"])
     run_step("3. run_phase4", ["py", "-3.14", "run_phase4.py"])
-    run_step("4. notify_discord", ["py", "-3.14", "notify_discord.py", "weekend"])
+    run_step("4a. notify_discord_eve_card", ["py", "-3.14", "-X", "utf8", "notify_discord.py", "eve_card"])
+    run_step("4b. notify_discord_weekend", ["py", "-3.14", "-X", "utf8", "notify_discord.py", "weekend"])
 
 if __name__ == "__main__":
     mode = sys.argv[1] if len(sys.argv) > 1 else "weekday"
