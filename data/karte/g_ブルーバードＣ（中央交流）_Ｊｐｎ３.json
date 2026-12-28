@@ -2506,5 +2506,241 @@
       "status": "ok",
       "rows": []
     }
-  }
+  },
+  "race": {
+    "race_id": "g_ブルーバードＣ（中央交流）_Ｊｐｎ３",
+    "date": "2024〜2026",
+    "course": "",
+    "race_num": 11,
+    "name": "ブルーバードＣ（中央交流） Ｊｐｎ３",
+    "surface": "芝",
+    "distance": 0
+  },
+  "past_10_trend": {
+    "summary": "【ブルーバードＣ（中央交流）Ｊｐｎ３の過去3回集計】ラップ傾向は「一貫持続」が主体。4角4番手以内の勝ち馬率は100%、1番人気の複勝率は100%。先行・好位勢の押し切りが優位。",
+    "count": 3,
+    "items": [
+      {
+        "race_id": "202601214311",
+        "date": "2026-01-21",
+        "course": "",
+        "race_name": "ブルーバードＣ（中央交流） Ｊｐｎ３",
+        "baba": "良",
+        "finish_time": "1:55.4",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "フィンガー",
+            "sex_age": "牡3",
+            "jockey": "戸崎圭太",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "4-4-4-3",
+            "last_3f": 0.0,
+            "sire_info": "Gun Runner",
+            "bms_info": "Maclean's Music"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "カタリテ",
+            "sex_age": "牡3",
+            "jockey": "高杉吏麒",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "2-2-3-1",
+            "last_3f": 0.0,
+            "sire_info": "ダノンレジェンド",
+            "bms_info": "デュランダル"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "チャーリー",
+            "sex_age": "牡3",
+            "jockey": "御神本訓",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "6-6-5-4",
+            "last_3f": 0.0,
+            "sire_info": "クリソベリル",
+            "bms_info": "War Front"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "フィンガー",
+          "sex_age": "牡3",
+          "jockey": "戸崎圭太",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "4-4-4-3",
+          "last_3f": 0.0,
+          "sire_info": "Gun Runner",
+          "bms_info": "Maclean's Music"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "202501224311",
+        "date": "2025-01-22",
+        "course": "",
+        "race_name": "ブルーバードＣ（中央交流） Ｊｐｎ３",
+        "baba": "良",
+        "finish_time": "1:53.3",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "メルキオル",
+            "sex_age": "牡3",
+            "jockey": "川田将雅",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "2-2-1-1",
+            "last_3f": 0.0,
+            "sire_info": "ナダル",
+            "bms_info": "ゼンノロブロイ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "クァンタムウェーブ",
+            "sex_age": "牡3",
+            "jockey": "西村淳也",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "3-3-3-2",
+            "last_3f": 0.0,
+            "sire_info": "ナダル",
+            "bms_info": "Smoke Glacken"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ウィルオレオール",
+            "sex_age": "牡3",
+            "jockey": "石川倭",
+            "odds": 0.0,
+            "popularity": 5,
+            "pass_order": "6-6-6-5",
+            "last_3f": 0.0,
+            "sire_info": "レッドベルジュール",
+            "bms_info": "フサイチコンコルド"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "クァンタムウェーブ",
+          "sex_age": "牡3",
+          "jockey": "西村淳也",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "3-3-3-2",
+          "last_3f": 0.0,
+          "sire_info": "ナダル",
+          "bms_info": "Smoke Glacken"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "202401174311",
+        "date": "2024-01-17",
+        "course": "",
+        "race_name": "ブルーバードＣ（中央交流） Ｊｐｎ３",
+        "baba": "良",
+        "finish_time": "1:55.9",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "アンモシエラ",
+            "sex_age": "牝3",
+            "jockey": "坂井瑠星",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "5-5-4-4",
+            "last_3f": 0.0,
+            "sire_info": "ブリックスアンドモルタル",
+            "bms_info": "ゴールドアリュール"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "エコロガイア",
+            "sex_age": "牡3",
+            "jockey": "笹川翼",
+            "odds": 0.0,
+            "popularity": 4,
+            "pass_order": "1-1-1-1",
+            "last_3f": 0.0,
+            "sire_info": "Speightstown",
+            "bms_info": "Distorted Humor"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "バロンドール",
+            "sex_age": "牡3",
+            "jockey": "横山典弘",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "6-6-5-2",
+            "last_3f": 0.0,
+            "sire_info": "ニューイヤーズデイ",
+            "bms_info": "ルーラーシップ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "バロンドール",
+          "sex_age": "牡3",
+          "jockey": "横山典弘",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "6-6-5-2",
+          "last_3f": 0.0,
+          "sire_info": "ニューイヤーズデイ",
+          "bms_info": "ルーラーシップ"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

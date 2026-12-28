@@ -4240,5 +4240,738 @@
         }
       ]
     }
-  }
+  },
+  "race": {
+    "race_id": "g_レパードステークス",
+    "date": "2017〜2026",
+    "course": "",
+    "race_num": 11,
+    "name": "レパードステークス",
+    "surface": "芝",
+    "distance": 1800
+  },
+  "past_10_trend": {
+    "summary": "【レパードステークスの過去10回集計】ラップ傾向は「前傾消耗」が主体。4角4番手以内の勝ち馬率は70%、1番人気の複勝率は60%。先行・好位勢の押し切りが優位。",
+    "count": 10,
+    "items": [
+      {
+        "race_id": "202608090407",
+        "date": "2026-08-09",
+        "course": "Niigata",
+        "race_name": "レパードステークス",
+        "baba": "良",
+        "finish_time": "1:51.2",
+        "front_3f": 35.9,
+        "front_5f": 61.0,
+        "back_5f": 62.3,
+        "back_3f": 38.0,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "チェリヴェント",
+            "sex_age": "牡3",
+            "jockey": "吉村誠之",
+            "odds": 20.8,
+            "popularity": 6,
+            "pass_order": "4-5-4-4",
+            "last_3f": 37.6,
+            "sire_info": "コントレイル",
+            "bms_info": "Successful Appeal"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "パイロマンサー",
+            "sex_age": "牡3",
+            "jockey": "岩田望来",
+            "odds": 5.9,
+            "popularity": 4,
+            "pass_order": "2-2-2-2",
+            "last_3f": 37.9,
+            "sire_info": "パイロ",
+            "bms_info": "ハードスパン"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "メルカントゥール",
+            "sex_age": "牡3",
+            "jockey": "坂井瑠星",
+            "odds": 2.7,
+            "popularity": 1,
+            "pass_order": "4-2-2-3",
+            "last_3f": 38.0,
+            "sire_info": "ルヴァンスレーヴ",
+            "bms_info": "Gold Halo"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "メルカントゥール",
+          "sex_age": "牡3",
+          "jockey": "坂井瑠星",
+          "odds": 2.7,
+          "popularity": 1,
+          "pass_order": "4-2-2-3",
+          "last_3f": 38.0,
+          "sire_info": "ルヴァンスレーヴ",
+          "bms_info": "Gold Halo"
+        },
+        "payouts": {
+          "win": "2,080円",
+          "place": "400円 / 190円 / 130円",
+          "quinella": "5,680円",
+          "exacta": "13,190円",
+          "trio": "3,980円",
+          "trifecta": "43,120円"
+        }
+      },
+      {
+        "race_id": "202508100407",
+        "date": "2025-08-10",
+        "course": "Niigata",
+        "race_name": "レパードステークス",
+        "baba": "良",
+        "finish_time": "1:50.5",
+        "front_3f": 35.8,
+        "front_5f": 61.3,
+        "back_5f": 61.8,
+        "back_3f": 36.9,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ドンインザムード",
+            "sex_age": "牡3",
+            "jockey": "松山弘平",
+            "odds": 8.9,
+            "popularity": 5,
+            "pass_order": "3-3-2-2",
+            "last_3f": 36.8,
+            "sire_info": "アジアエクスプレス",
+            "bms_info": "アグネスタキオン"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ルヴァンユニベール",
+            "sex_age": "牡3",
+            "jockey": "内田博幸",
+            "odds": 43.8,
+            "popularity": 12,
+            "pass_order": "7-7-4-4",
+            "last_3f": 36.7,
+            "sire_info": "ホッコータルマエ",
+            "bms_info": "ストロングリターン"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ヒルノハンブルク",
+            "sex_age": "牡3",
+            "jockey": "石橋脩",
+            "odds": 35.5,
+            "popularity": 11,
+            "pass_order": "2-2-2-2",
+            "last_3f": 36.9,
+            "sire_info": "ナダル",
+            "bms_info": "ステイゴールド"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 7,
+          "horse_name": "ヴィンセンシオ",
+          "sex_age": "牡3",
+          "jockey": "ルメール",
+          "odds": 4.7,
+          "popularity": 1,
+          "pass_order": "9-11-10-9",
+          "last_3f": 37.0,
+          "sire_info": "リアルスティール",
+          "bms_info": "キングカメハメハ"
+        },
+        "payouts": {
+          "win": "890円",
+          "place": "360円 / 840円 / 820円",
+          "quinella": "13,320円",
+          "exacta": "19,930円",
+          "trio": "100,940円",
+          "trifecta": "448,110円"
+        }
+      },
+      {
+        "race_id": "202408040407",
+        "date": "2024-08-04",
+        "course": "Niigata",
+        "race_name": "レパードステークス",
+        "baba": "良",
+        "finish_time": "1:51.2",
+        "front_3f": 35.7,
+        "front_5f": 61.0,
+        "back_5f": 62.7,
+        "back_3f": 37.8,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ミッキーファイト",
+            "sex_age": "牡3",
+            "jockey": "戸崎圭太",
+            "odds": 2.2,
+            "popularity": 1,
+            "pass_order": "3-3-3-3",
+            "last_3f": 37.6,
+            "sire_info": "ドレフォン",
+            "bms_info": "スペシャルウィーク"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "サトノフェニックス",
+            "sex_age": "牡3",
+            "jockey": "和田竜二",
+            "odds": 52.9,
+            "popularity": 11,
+            "pass_order": "2-2-2-2",
+            "last_3f": 37.9,
+            "sire_info": "ヘニーヒューズ",
+            "bms_info": "シンボリクリスエス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ミッキークレスト",
+            "sex_age": "牡3",
+            "jockey": "坂井瑠星",
+            "odds": 15.3,
+            "popularity": 6,
+            "pass_order": "10-9-6-5",
+            "last_3f": 37.7,
+            "sire_info": "ジャスタウェイ",
+            "bms_info": "Shackleford"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ミッキーファイト",
+          "sex_age": "牡3",
+          "jockey": "戸崎圭太",
+          "odds": 2.2,
+          "popularity": 1,
+          "pass_order": "3-3-3-3",
+          "last_3f": 37.6,
+          "sire_info": "ドレフォン",
+          "bms_info": "スペシャルウィーク"
+        },
+        "payouts": {
+          "win": "220円",
+          "place": "130円 / 890円 / 370円",
+          "quinella": "7,720円",
+          "exacta": "9,340円",
+          "trio": "22,770円",
+          "trifecta": "104,110円"
+        }
+      },
+      {
+        "race_id": "202308060411",
+        "date": "2023-08-06",
+        "course": "Niigata",
+        "race_name": "レパードステークス",
+        "baba": "良",
+        "finish_time": "1:50.8",
+        "front_3f": 35.7,
+        "front_5f": 60.5,
+        "back_5f": 62.5,
+        "back_3f": 37.6,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ライオットガール",
+            "sex_age": "牝3",
+            "jockey": "岩田望来",
+            "odds": 11.9,
+            "popularity": 5,
+            "pass_order": "2-2-2-2",
+            "last_3f": 37.3,
+            "sire_info": "シニスターミニスター",
+            "bms_info": "ハーツクライ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "オメガギネス",
+            "sex_age": "牡3",
+            "jockey": "戸崎圭太",
+            "odds": 5.4,
+            "popularity": 3,
+            "pass_order": "4-3-4-4",
+            "last_3f": 37.1,
+            "sire_info": "ロゴタイプ",
+            "bms_info": "ハービンジャー"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ルクスフロンティア",
+            "sex_age": "牡3",
+            "jockey": "秋山真一",
+            "odds": 23.3,
+            "popularity": 8,
+            "pass_order": "1-1-1-1",
+            "last_3f": 37.7,
+            "sire_info": "エピファネイア",
+            "bms_info": "ステイゴールド"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 14,
+          "horse_name": "ミスティックロア",
+          "sex_age": "牡3",
+          "jockey": "川田将雅",
+          "odds": 3.0,
+          "popularity": 1,
+          "pass_order": "8-11-10-12",
+          "last_3f": 39.9,
+          "sire_info": "Arrogate",
+          "bms_info": "Tiznow"
+        },
+        "payouts": {
+          "win": "1,190円",
+          "place": "330円 / 230円 / 500円",
+          "quinella": "3,790円",
+          "exacta": "8,350円",
+          "trio": "20,790円",
+          "trifecta": "124,360円"
+        }
+      },
+      {
+        "race_id": "202208070411",
+        "date": "2022-08-07",
+        "course": "Niigata",
+        "race_name": "レパードステークス",
+        "baba": "良",
+        "finish_time": "1:51.9",
+        "front_3f": 35.4,
+        "front_5f": 60.5,
+        "back_5f": 64.0,
+        "back_3f": 38.4,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "カフジオクタゴン",
+            "sex_age": "牡3",
+            "jockey": "ホー",
+            "odds": 21.6,
+            "popularity": 7,
+            "pass_order": "9-8-7-5",
+            "last_3f": 37.9,
+            "sire_info": "モーリス",
+            "bms_info": "スクリーンヒーロー"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "タイセイドレフォン",
+            "sex_age": "牡3",
+            "jockey": "川田将雅",
+            "odds": 3.5,
+            "popularity": 1,
+            "pass_order": "6-6-3-3",
+            "last_3f": 38.1,
+            "sire_info": "ドレフォン",
+            "bms_info": "トワイニング"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ハピ",
+            "sex_age": "牡3",
+            "jockey": "藤岡佑介",
+            "odds": 3.7,
+            "popularity": 2,
+            "pass_order": "11-11-7-7",
+            "last_3f": 37.9,
+            "sire_info": "キズナ",
+            "bms_info": "キングカメハメハ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "タイセイドレフォン",
+          "sex_age": "牡3",
+          "jockey": "川田将雅",
+          "odds": 3.5,
+          "popularity": 1,
+          "pass_order": "6-6-3-3",
+          "last_3f": 38.1,
+          "sire_info": "ドレフォン",
+          "bms_info": "トワイニング"
+        },
+        "payouts": {
+          "win": "2,160円",
+          "place": "440円 / 150円 / 150円",
+          "quinella": "3,690円",
+          "exacta": "10,390円",
+          "trio": "4,370円",
+          "trifecta": "42,810円"
+        }
+      },
+      {
+        "race_id": "202108080411",
+        "date": "2021-08-08",
+        "course": "Niigata",
+        "race_name": "レパードステークス",
+        "baba": "良",
+        "finish_time": "1:51.3",
+        "front_3f": 35.9,
+        "front_5f": 61.4,
+        "back_5f": 62.5,
+        "back_3f": 37.3,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "メイショウムラクモ",
+            "sex_age": "牡3",
+            "jockey": "柴田善臣",
+            "odds": 2.8,
+            "popularity": 1,
+            "pass_order": "2-3-2-2",
+            "last_3f": 37.2,
+            "sire_info": "ネオユニヴァース",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "スウィープザボード",
+            "sex_age": "牡3",
+            "jockey": "津村明秀",
+            "odds": 40.4,
+            "popularity": 10,
+            "pass_order": "7-7-4-3",
+            "last_3f": 37.4,
+            "sire_info": "スウェプトオーヴァーボード",
+            "bms_info": "End Sweep"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "レプンカムイ",
+            "sex_age": "牡3",
+            "jockey": "鮫島克駿",
+            "odds": 10.1,
+            "popularity": 6,
+            "pass_order": "1-1-1-1",
+            "last_3f": 37.9,
+            "sire_info": "キズナ",
+            "bms_info": "ディープインパクト"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "メイショウムラクモ",
+          "sex_age": "牡3",
+          "jockey": "柴田善臣",
+          "odds": 2.8,
+          "popularity": 1,
+          "pass_order": "2-3-2-2",
+          "last_3f": 37.2,
+          "sire_info": "ネオユニヴァース",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "280円",
+          "place": "150円 / 630円 / 310円",
+          "quinella": "5,240円",
+          "exacta": "7,460円",
+          "trio": "16,040円",
+          "trifecta": "70,670円"
+        }
+      },
+      {
+        "race_id": "202008090411",
+        "date": "2020-08-09",
+        "course": "Niigata",
+        "race_name": "レパードステークス",
+        "baba": "良",
+        "finish_time": "1:49.2",
+        "front_3f": 35.7,
+        "front_5f": 60.7,
+        "back_5f": 60.9,
+        "back_3f": 36.6,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ケンシンコウ",
+            "sex_age": "牡3",
+            "jockey": "丸山元気",
+            "odds": 22.3,
+            "popularity": 7,
+            "pass_order": "2-1-1-1",
+            "last_3f": 36.6,
+            "sire_info": "パイロ",
+            "bms_info": "Pulpit"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ミヤジコクオウ",
+            "sex_age": "牡3",
+            "jockey": "和田竜二",
+            "odds": 4.8,
+            "popularity": 2,
+            "pass_order": "7-7-7-6",
+            "last_3f": 36.1,
+            "sire_info": "ヴィクトワールピサ",
+            "bms_info": "ネオユニヴァース"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ブランクチェック",
+            "sex_age": "牝3",
+            "jockey": "戸崎圭太",
+            "odds": 10.9,
+            "popularity": 5,
+            "pass_order": "6-5-4-4",
+            "last_3f": 36.4,
+            "sire_info": "パイロ",
+            "bms_info": "Pulpit"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 4,
+          "horse_name": "デュードヴァン",
+          "sex_age": "牡3",
+          "jockey": "川田将雅",
+          "odds": 3.0,
+          "popularity": 1,
+          "pass_order": "4-3-4-5",
+          "last_3f": 36.8,
+          "sire_info": "Declaration of War",
+          "bms_info": "War Front"
+        },
+        "payouts": {
+          "win": "2,230円",
+          "place": "550円 / 200円 / 320円",
+          "quinella": "5,060円",
+          "exacta": "12,800円",
+          "trio": "14,320円",
+          "trifecta": "122,050円"
+        }
+      },
+      {
+        "race_id": "201908040411",
+        "date": "2019-08-04",
+        "course": "Niigata",
+        "race_name": "レパードステークス",
+        "baba": "良",
+        "finish_time": "1:51.3",
+        "front_3f": 34.6,
+        "front_5f": 60.1,
+        "back_5f": 64.2,
+        "back_3f": 38.6,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ハヤヤッコ",
+            "sex_age": "牡3",
+            "jockey": "田辺裕信",
+            "odds": 24.0,
+            "popularity": 10,
+            "pass_order": "12-12-11-9",
+            "last_3f": 37.8,
+            "sire_info": "キングカメハメハ",
+            "bms_info": "Kingmambo"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "デルマルーヴル",
+            "sex_age": "牡3",
+            "jockey": "吉田隼人",
+            "odds": 3.5,
+            "popularity": 1,
+            "pass_order": "7-7-3-2",
+            "last_3f": 38.3,
+            "sire_info": "パイロ",
+            "bms_info": "Pulpit"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "トイガー",
+            "sex_age": "牡3",
+            "jockey": "宮崎北斗",
+            "odds": 29.7,
+            "popularity": 11,
+            "pass_order": "14-13-7-9",
+            "last_3f": 38.1,
+            "sire_info": "ヘニーヒューズ",
+            "bms_info": "Hennessy"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "デルマルーヴル",
+          "sex_age": "牡3",
+          "jockey": "吉田隼人",
+          "odds": 3.5,
+          "popularity": 1,
+          "pass_order": "7-7-3-2",
+          "last_3f": 38.3,
+          "sire_info": "パイロ",
+          "bms_info": "Pulpit"
+        },
+        "payouts": {
+          "win": "2,400円",
+          "place": "580円 / 160円 / 740円",
+          "quinella": "5,220円",
+          "exacta": "13,530円",
+          "trio": "33,600円",
+          "trifecta": "279,040円"
+        }
+      },
+      {
+        "race_id": "201808050411",
+        "date": "2018-08-05",
+        "course": "Niigata",
+        "race_name": "レパードステークス",
+        "baba": "良",
+        "finish_time": "1:52.0",
+        "front_3f": 36.6,
+        "front_5f": 61.9,
+        "back_5f": 62.4,
+        "back_3f": 37.8,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "グリム",
+            "sex_age": "牡3",
+            "jockey": "内田博幸",
+            "odds": 10.7,
+            "popularity": 5,
+            "pass_order": "1-1-1-1",
+            "last_3f": 37.8,
+            "sire_info": "ゼンノロブロイ",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ヒラボクラターシュ",
+            "sex_age": "牡3",
+            "jockey": "福永祐一",
+            "odds": 43.0,
+            "popularity": 10,
+            "pass_order": "6-5-6-5",
+            "last_3f": 37.4,
+            "sire_info": "キンシャサノキセキ",
+            "bms_info": "Fuji Kiseki"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ビッグスモーキー",
+            "sex_age": "牡3",
+            "jockey": "大野拓弥",
+            "odds": 27.9,
+            "popularity": 9,
+            "pass_order": "3-3-3-3",
+            "last_3f": 38.1,
+            "sire_info": "キングカメハメハ",
+            "bms_info": "Kingmambo"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 6,
+          "horse_name": "グレートタイム",
+          "sex_age": "牡3",
+          "jockey": "ルメール",
+          "odds": 2.7,
+          "popularity": 1,
+          "pass_order": "15-15-11-10",
+          "last_3f": 37.9,
+          "sire_info": "キングカメハメハ",
+          "bms_info": "Kingmambo"
+        },
+        "payouts": {
+          "win": "1,070円",
+          "place": "420円 / 800円 / 600円",
+          "quinella": "23,100円",
+          "exacta": "41,190円",
+          "trio": "102,870円",
+          "trifecta": "671,670円"
+        }
+      },
+      {
+        "race_id": "201708060411",
+        "date": "2017-08-06",
+        "course": "Niigata",
+        "race_name": "レパードステークス",
+        "baba": "良",
+        "finish_time": "1:52.9",
+        "front_3f": 36.1,
+        "front_5f": 61.7,
+        "back_5f": 63.7,
+        "back_3f": 38.4,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ローズプリンスダム",
+            "sex_age": "牡3",
+            "jockey": "木幡巧也",
+            "odds": 66.3,
+            "popularity": 11,
+            "pass_order": "4-6-5-7",
+            "last_3f": 37.8,
+            "sire_info": "ロージズインメイ",
+            "bms_info": "Devil His Due"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "サルサディオーネ",
+            "sex_age": "牝3",
+            "jockey": "吉田豊",
+            "odds": 87.1,
+            "popularity": 12,
+            "pass_order": "1-1-1-1",
+            "last_3f": 38.6,
+            "sire_info": "ゴールドアリュール",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "エピカリス",
+            "sex_age": "牡3",
+            "jockey": "ルメール",
+            "odds": 1.5,
+            "popularity": 1,
+            "pass_order": "4-4-5-4",
+            "last_3f": 38.2,
+            "sire_info": "ゴールドアリュール",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "エピカリス",
+          "sex_age": "牡3",
+          "jockey": "ルメール",
+          "odds": 1.5,
+          "popularity": 1,
+          "pass_order": "4-4-5-4",
+          "last_3f": 38.2,
+          "sire_info": "ゴールドアリュール",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "6,630円",
+          "place": "810円 / 1,230円 / 110円",
+          "quinella": "95,320円",
+          "exacta": "251,840円",
+          "trio": "42,750円",
+          "trifecta": "807,250円"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

@@ -4128,5 +4128,738 @@
         }
       ]
     }
-  }
+  },
+  "race": {
+    "race_id": "g_東京優駿",
+    "date": "2017〜2026",
+    "course": "東京",
+    "race_num": 11,
+    "name": "東京優駿",
+    "surface": "芝",
+    "distance": 2400
+  },
+  "past_10_trend": {
+    "summary": "【東京優駿の過去10回集計】ラップ傾向は「後傾瞬発」が主体。4角4番手以内の勝ち馬率は40%、1番人気の複勝率は70%。差し・中団勢の台頭も十分ある展開。",
+    "count": 10,
+    "items": [
+      {
+        "race_id": "202605310511",
+        "date": "2026-05-31",
+        "course": "Tokyo",
+        "race_name": "東京優駿",
+        "baba": "良",
+        "finish_time": "2:22.7",
+        "front_3f": 35.6,
+        "front_5f": 60.7,
+        "back_5f": 57.7,
+        "back_3f": 34.2,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ロブチェン",
+            "sex_age": "牡3",
+            "jockey": "松山弘平",
+            "odds": 2.7,
+            "popularity": 1,
+            "pass_order": "9-10-9-8",
+            "last_3f": 33.2,
+            "sire_info": "ワールドプレミア",
+            "bms_info": "Giant's Causeway"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "パントルナイーフ",
+            "sex_age": "牡3",
+            "jockey": "ルメール",
+            "odds": 9.1,
+            "popularity": 4,
+            "pass_order": "6-6-6-5",
+            "last_3f": 33.4,
+            "sire_info": "キズナ",
+            "bms_info": "Makfi"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "バステール",
+            "sex_age": "牡3",
+            "jockey": "川田将雅",
+            "odds": 34.0,
+            "popularity": 11,
+            "pass_order": "18-18-2-2",
+            "last_3f": 34.0,
+            "sire_info": "キタサンブラック",
+            "bms_info": "Aldebaran"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ロブチェン",
+          "sex_age": "牡3",
+          "jockey": "松山弘平",
+          "odds": 2.7,
+          "popularity": 1,
+          "pass_order": "9-10-9-8",
+          "last_3f": 33.2,
+          "sire_info": "ワールドプレミア",
+          "bms_info": "Giant's Causeway"
+        },
+        "payouts": {
+          "win": "270円",
+          "place": "130円 / 250円 / 650円",
+          "quinella": "1,460円",
+          "exacta": "2,290円",
+          "trio": "14,280円",
+          "trifecta": "47,050円"
+        }
+      },
+      {
+        "race_id": "202506010511",
+        "date": "2025-06-01",
+        "course": "Tokyo",
+        "race_name": "東京優駿",
+        "baba": "良",
+        "finish_time": "2:23.7",
+        "front_3f": 35.7,
+        "front_5f": 60.0,
+        "back_5f": 59.5,
+        "back_3f": 34.8,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "クロワデュノール",
+            "sex_age": "牡3",
+            "jockey": "北村友一",
+            "odds": 2.1,
+            "popularity": 1,
+            "pass_order": "4-3-2-3",
+            "last_3f": 34.2,
+            "sire_info": "キタサンブラック",
+            "bms_info": "Cape Cross"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "マスカレードボール",
+            "sex_age": "牡3",
+            "jockey": "坂井瑠星",
+            "odds": 6.8,
+            "popularity": 3,
+            "pass_order": "8-8-7-7",
+            "last_3f": 33.7,
+            "sire_info": "ドゥラメンテ",
+            "bms_info": "ディープインパクト"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ショウヘイ",
+            "sex_age": "牡3",
+            "jockey": "ルメール",
+            "odds": 14.4,
+            "popularity": 6,
+            "pass_order": "3-3-4-4",
+            "last_3f": 34.3,
+            "sire_info": "サートゥルナーリア",
+            "bms_info": "オルフェーヴル"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "クロワデュノール",
+          "sex_age": "牡3",
+          "jockey": "北村友一",
+          "odds": 2.1,
+          "popularity": 1,
+          "pass_order": "4-3-2-3",
+          "last_3f": 34.2,
+          "sire_info": "キタサンブラック",
+          "bms_info": "Cape Cross"
+        },
+        "payouts": {
+          "win": "210円",
+          "place": "110円 / 190円 / 300円",
+          "quinella": "560円",
+          "exacta": "870円",
+          "trio": "2,990円",
+          "trifecta": "8,460円"
+        }
+      },
+      {
+        "race_id": "202405260511",
+        "date": "2024-05-26",
+        "course": "Tokyo",
+        "race_name": "東京優駿",
+        "baba": "良",
+        "finish_time": "2:24.3",
+        "front_3f": 36.3,
+        "front_5f": 62.2,
+        "back_5f": 56.8,
+        "back_3f": 33.8,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ダノンデサイル",
+            "sex_age": "牡3",
+            "jockey": "横山典弘",
+            "odds": 46.6,
+            "popularity": 9,
+            "pass_order": "4-3-6-4",
+            "last_3f": 33.5,
+            "sire_info": "エピファネイア",
+            "bms_info": "Congrats"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ジャスティンミラノ",
+            "sex_age": "牡3",
+            "jockey": "戸崎圭太",
+            "odds": 2.2,
+            "popularity": 1,
+            "pass_order": "2-3-2-4",
+            "last_3f": 33.9,
+            "sire_info": "血統未取得",
+            "bms_info": "-"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "シンエンペラー",
+            "sex_age": "牡3",
+            "jockey": "坂井瑠星",
+            "odds": 17.8,
+            "popularity": 7,
+            "pass_order": "8-7-9-9",
+            "last_3f": 33.4,
+            "sire_info": "Siyouni",
+            "bms_info": "Galileo"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "ジャスティンミラノ",
+          "sex_age": "牡3",
+          "jockey": "戸崎圭太",
+          "odds": 2.2,
+          "popularity": 1,
+          "pass_order": "2-3-2-4",
+          "last_3f": 33.9,
+          "sire_info": "血統未取得",
+          "bms_info": "-"
+        },
+        "payouts": {
+          "win": "4,660円",
+          "place": "700円 / 120円 / 380円",
+          "quinella": "6,860円",
+          "exacta": "21,490円",
+          "trio": "21,250円",
+          "trifecta": "229,910円"
+        }
+      },
+      {
+        "race_id": "202305280511",
+        "date": "2023-05-28",
+        "course": "Tokyo",
+        "race_name": "東京優駿",
+        "baba": "良",
+        "finish_time": "2:25.2",
+        "front_3f": 35.3,
+        "front_5f": 60.4,
+        "back_5f": 59.6,
+        "back_3f": 35.3,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "タスティエーラ",
+            "sex_age": "牡3",
+            "jockey": "レーン",
+            "odds": 8.3,
+            "popularity": 4,
+            "pass_order": "4-4-4-4",
+            "last_3f": 33.5,
+            "sire_info": "サトノクラウン",
+            "bms_info": "マンハッタンカフェ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ソールオリエンス",
+            "sex_age": "牡3",
+            "jockey": "横山武史",
+            "odds": 1.8,
+            "popularity": 1,
+            "pass_order": "6-6-6-6",
+            "last_3f": 33.3,
+            "sire_info": "キタサンブラック",
+            "bms_info": "Motivator"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ハーツコンチェルト",
+            "sex_age": "牡3",
+            "jockey": "松山弘平",
+            "odds": 25.6,
+            "popularity": 6,
+            "pass_order": "16-14-6-6",
+            "last_3f": 33.4,
+            "sire_info": "ハーツクライ",
+            "bms_info": "Unbridled's Song"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "ソールオリエンス",
+          "sex_age": "牡3",
+          "jockey": "横山武史",
+          "odds": 1.8,
+          "popularity": 1,
+          "pass_order": "6-6-6-6",
+          "last_3f": 33.3,
+          "sire_info": "キタサンブラック",
+          "bms_info": "Motivator"
+        },
+        "payouts": {
+          "win": "830円",
+          "place": "200円 / 120円 / 380円",
+          "quinella": "690円",
+          "exacta": "2,330円",
+          "trio": "4,700円",
+          "trifecta": "29,810円"
+        }
+      },
+      {
+        "race_id": "202205290511",
+        "date": "2022-05-29",
+        "course": "Tokyo",
+        "race_name": "東京優駿",
+        "baba": "良",
+        "finish_time": "2:21.9",
+        "front_3f": 35.1,
+        "front_5f": 58.9,
+        "back_5f": 59.0,
+        "back_3f": 35.2,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ドウデュース",
+            "sex_age": "牡3",
+            "jockey": "武豊",
+            "odds": 4.2,
+            "popularity": 3,
+            "pass_order": "13-14-14-14",
+            "last_3f": 33.7,
+            "sire_info": "ハーツクライ",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "イクイノックス",
+            "sex_age": "牡3",
+            "jockey": "ルメール",
+            "odds": 3.8,
+            "popularity": 2,
+            "pass_order": "16-16-16-14",
+            "last_3f": 33.6,
+            "sire_info": "キタサンブラック",
+            "bms_info": "ブラックタイド"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "アスクビクターモア",
+            "sex_age": "牡3",
+            "jockey": "田辺裕信",
+            "odds": 24.7,
+            "popularity": 7,
+            "pass_order": "2-2-2-2",
+            "last_3f": 35.3,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 4,
+          "horse_name": "ダノンベルーガ",
+          "sex_age": "牡3",
+          "jockey": "川田将雅",
+          "odds": 3.5,
+          "popularity": 1,
+          "pass_order": "10-10-11-11",
+          "last_3f": 34.3,
+          "sire_info": "ハーツクライ",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "420円",
+          "place": "160円 / 150円 / 410円",
+          "quinella": "730円",
+          "exacta": "1,440円",
+          "trio": "4,570円",
+          "trifecta": "15,770円"
+        }
+      },
+      {
+        "race_id": "202105300511",
+        "date": "2021-05-30",
+        "course": "Tokyo",
+        "race_name": "東京優駿",
+        "baba": "良",
+        "finish_time": "2:22.5",
+        "front_3f": 35.0,
+        "front_5f": 60.3,
+        "back_5f": 57.0,
+        "back_3f": 33.9,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "シャフリヤール",
+            "sex_age": "牡3",
+            "jockey": "福永祐一",
+            "odds": 11.7,
+            "popularity": 4,
+            "pass_order": "7-7-11-9",
+            "last_3f": 33.4,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "エフフォーリア",
+            "sex_age": "牡3",
+            "jockey": "横山武史",
+            "odds": 1.7,
+            "popularity": 1,
+            "pass_order": "3-4-9-9",
+            "last_3f": 33.4,
+            "sire_info": "エピファネイア",
+            "bms_info": "シンボリクリスエス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ステラヴェローチェ",
+            "sex_age": "牡3",
+            "jockey": "吉田隼人",
+            "odds": 40.2,
+            "popularity": 9,
+            "pass_order": "13-14-13-12",
+            "last_3f": 33.4,
+            "sire_info": "バゴ",
+            "bms_info": "Nashwan"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "エフフォーリア",
+          "sex_age": "牡3",
+          "jockey": "横山武史",
+          "odds": 1.7,
+          "popularity": 1,
+          "pass_order": "3-4-9-9",
+          "last_3f": 33.4,
+          "sire_info": "エピファネイア",
+          "bms_info": "シンボリクリスエス"
+        },
+        "payouts": {
+          "win": "1,170円",
+          "place": "270円 / 120円 / 550円",
+          "quinella": "1,010円",
+          "exacta": "3,360円",
+          "trio": "8,800円",
+          "trifecta": "58,980円"
+        }
+      },
+      {
+        "race_id": "202005310511",
+        "date": "2020-05-31",
+        "course": "Tokyo",
+        "race_name": "東京優駿",
+        "baba": "稍重",
+        "finish_time": "2:24.1",
+        "front_3f": 36.8,
+        "front_5f": 61.7,
+        "back_5f": 58.4,
+        "back_3f": 34.3,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "コントレイル",
+            "sex_age": "牡3",
+            "jockey": "福永祐一",
+            "odds": 1.4,
+            "popularity": 1,
+            "pass_order": "3-3-5-4",
+            "last_3f": 34.0,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "サリオス",
+            "sex_age": "牡3",
+            "jockey": "レーン",
+            "odds": 4.4,
+            "popularity": 2,
+            "pass_order": "10-10-10-11",
+            "last_3f": 34.1,
+            "sire_info": "ハーツクライ",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ヴェルトライゼンデ",
+            "sex_age": "牡3",
+            "jockey": "池添謙一",
+            "odds": 66.4,
+            "popularity": 10,
+            "pass_order": "5-5-7-7",
+            "last_3f": 34.7,
+            "sire_info": "ドリームジャーニー",
+            "bms_info": "ステイゴールド"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "コントレイル",
+          "sex_age": "牡3",
+          "jockey": "福永祐一",
+          "odds": 1.4,
+          "popularity": 1,
+          "pass_order": "3-3-5-4",
+          "last_3f": 34.0,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "140円",
+          "place": "110円 / 140円 / 520円",
+          "quinella": "270円",
+          "exacta": "350円",
+          "trio": "2,480円",
+          "trifecta": "5,140円"
+        }
+      },
+      {
+        "race_id": "201905260511",
+        "date": "2019-05-26",
+        "course": "Tokyo",
+        "race_name": "東京優駿",
+        "baba": "良",
+        "finish_time": "2:22.6",
+        "front_3f": 34.8,
+        "front_5f": 57.8,
+        "back_5f": 60.5,
+        "back_3f": 35.9,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ロジャーバローズ",
+            "sex_age": "牡3",
+            "jockey": "浜中俊",
+            "odds": 93.1,
+            "popularity": 12,
+            "pass_order": "2-2-2-2",
+            "last_3f": 35.1,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ダノンキングリー",
+            "sex_age": "牡3",
+            "jockey": "戸崎圭太",
+            "odds": 4.7,
+            "popularity": 3,
+            "pass_order": "5-5-5-3",
+            "last_3f": 34.5,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ヴェロックス",
+            "sex_age": "牡3",
+            "jockey": "川田将雅",
+            "odds": 4.3,
+            "popularity": 2,
+            "pass_order": "7-7-7-8",
+            "last_3f": 34.3,
+            "sire_info": "ジャスタウェイ",
+            "bms_info": "ハーツクライ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 4,
+          "horse_name": "サートゥルナーリア",
+          "sex_age": "牡3",
+          "jockey": "レーン",
+          "odds": 1.6,
+          "popularity": 1,
+          "pass_order": "11-11-11-11",
+          "last_3f": 34.1,
+          "sire_info": "ロードカナロア",
+          "bms_info": "キングカメハメハ"
+        },
+        "payouts": {
+          "win": "9,310円",
+          "place": "930円 / 210円 / 190円",
+          "quinella": "11,200円",
+          "exacta": "47,090円",
+          "trio": "12,050円",
+          "trifecta": "199,060円"
+        }
+      },
+      {
+        "race_id": "201805270510",
+        "date": "2018-05-27",
+        "course": "Tokyo",
+        "race_name": "東京優駿",
+        "baba": "良",
+        "finish_time": "2:23.6",
+        "front_3f": 36.0,
+        "front_5f": 60.8,
+        "back_5f": 58.3,
+        "back_3f": 34.6,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ワグネリアン",
+            "sex_age": "牡3",
+            "jockey": "福永祐一",
+            "odds": 12.5,
+            "popularity": 5,
+            "pass_order": "4-5-6-4",
+            "last_3f": 34.3,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "エポカドーロ",
+            "sex_age": "牡3",
+            "jockey": "戸崎圭太",
+            "odds": 10.5,
+            "popularity": 4,
+            "pass_order": "1-1-1-1",
+            "last_3f": 34.7,
+            "sire_info": "オルフェーヴル",
+            "bms_info": "ステイゴールド"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "コズミックフォース",
+            "sex_age": "牡3",
+            "jockey": "石橋脩",
+            "odds": 223.7,
+            "popularity": 16,
+            "pass_order": "4-3-2-2",
+            "last_3f": 34.7,
+            "sire_info": "キングカメハメハ",
+            "bms_info": "Kingmambo"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 6,
+          "horse_name": "ダノンプレミアム",
+          "sex_age": "牡3",
+          "jockey": "川田将雅",
+          "odds": 2.1,
+          "popularity": 1,
+          "pass_order": "3-3-2-4",
+          "last_3f": 34.6,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "1,250円",
+          "place": "410円 / 390円 / 3,640円",
+          "quinella": "7,950円",
+          "exacta": "15,520円",
+          "trio": "521,600円",
+          "trifecta": "2,856,300円"
+        }
+      },
+      {
+        "race_id": "201705280510",
+        "date": "2017-05-28",
+        "course": "Tokyo",
+        "race_name": "東京優駿",
+        "baba": "良",
+        "finish_time": "2:26.9",
+        "front_3f": 37.1,
+        "front_5f": 63.2,
+        "back_5f": 59.1,
+        "back_3f": 33.8,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "レイデオロ",
+            "sex_age": "牡3",
+            "jockey": "ルメール",
+            "odds": 5.3,
+            "popularity": 2,
+            "pass_order": "13-14-2-2",
+            "last_3f": 33.8,
+            "sire_info": "キングカメハメハ",
+            "bms_info": "Kingmambo"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "スワーヴリチャード",
+            "sex_age": "牡3",
+            "jockey": "四位洋文",
+            "odds": 5.9,
+            "popularity": 3,
+            "pass_order": "7-7-7-5",
+            "last_3f": 33.5,
+            "sire_info": "ハーツクライ",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "アドミラブル",
+            "sex_age": "牡3",
+            "jockey": "Ｍ．デム",
+            "odds": 3.4,
+            "popularity": 1,
+            "pass_order": "15-17-13-12",
+            "last_3f": 33.3,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "アドミラブル",
+          "sex_age": "牡3",
+          "jockey": "Ｍ．デム",
+          "odds": 3.4,
+          "popularity": 1,
+          "pass_order": "15-17-13-12",
+          "last_3f": 33.3,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "530円",
+          "place": "180円 / 200円 / 150円",
+          "quinella": "1,620円",
+          "exacta": "2,860円",
+          "trio": "2,220円",
+          "trifecta": "11,870円"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

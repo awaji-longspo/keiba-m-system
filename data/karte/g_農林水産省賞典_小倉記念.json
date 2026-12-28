@@ -4634,5 +4634,738 @@
         }
       ]
     }
-  }
+  },
+  "race": {
+    "race_id": "g_農林水産省賞典_小倉記念",
+    "date": "2017〜2026",
+    "course": "小倉",
+    "race_num": 11,
+    "name": "農林水産省賞典 小倉記念",
+    "surface": "芝",
+    "distance": 2000
+  },
+  "past_10_trend": {
+    "summary": "【小倉記念の過去10回集計】ラップ傾向は「前傾消耗」が主体。4角4番手以内の勝ち馬率は50%、1番人気の複勝率は50%。差し・中団勢の台頭も十分ある展開。",
+    "count": 10,
+    "items": [
+      {
+        "race_id": "202607191011",
+        "date": "2026-07-19",
+        "course": "Kokura",
+        "race_name": "農林水産省賞典 小倉記念",
+        "baba": "良",
+        "finish_time": "1:58.0",
+        "front_3f": 34.5,
+        "front_5f": 59.1,
+        "back_5f": 58.9,
+        "back_3f": 35.7,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ゼンダンハヤブサ",
+            "sex_age": "牡4",
+            "jockey": "酒井学",
+            "odds": 33.1,
+            "popularity": 10,
+            "pass_order": "8-6-7-6",
+            "last_3f": 34.7,
+            "sire_info": "スマートオーディン",
+            "bms_info": "アグネスタキオン"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ジョバンニ",
+            "sex_age": "牡4",
+            "jockey": "コレット",
+            "odds": 2.6,
+            "popularity": 1,
+            "pass_order": "6-6-5-6",
+            "last_3f": 34.9,
+            "sire_info": "エピファネイア",
+            "bms_info": "Footstepsinthesand"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "レーゼドラマ",
+            "sex_age": "牝4",
+            "jockey": "松若風馬",
+            "odds": 12.6,
+            "popularity": 6,
+            "pass_order": "2-2-2-2",
+            "last_3f": 35.8,
+            "sire_info": "キズナ",
+            "bms_info": "Burning Roma"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "ジョバンニ",
+          "sex_age": "牡4",
+          "jockey": "コレット",
+          "odds": 2.6,
+          "popularity": 1,
+          "pass_order": "6-6-5-6",
+          "last_3f": 34.9,
+          "sire_info": "エピファネイア",
+          "bms_info": "Footstepsinthesand"
+        },
+        "payouts": {
+          "win": "3,310円",
+          "place": "600円 / 150円 / 420円",
+          "quinella": "5,650円",
+          "exacta": "17,030円",
+          "trio": "22,060円",
+          "trifecta": "261,530円"
+        }
+      },
+      {
+        "race_id": "202507201011",
+        "date": "2025-07-20",
+        "course": "Kokura",
+        "race_name": "農林水産省賞典 小倉記念",
+        "baba": "良",
+        "finish_time": "1:59.9",
+        "front_3f": 35.0,
+        "front_5f": 58.7,
+        "back_5f": 61.2,
+        "back_3f": 37.4,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "イングランドアイズ",
+            "sex_age": "牝5",
+            "jockey": "松若風馬",
+            "odds": 16.3,
+            "popularity": 9,
+            "pass_order": "5-4-4-5",
+            "last_3f": 36.2,
+            "sire_info": "Kingman",
+            "bms_info": "Invincible Spirit"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "シェイクユアハート",
+            "sex_age": "牡5",
+            "jockey": "古川吉洋",
+            "odds": 6.1,
+            "popularity": 3,
+            "pass_order": "8-8-5-4",
+            "last_3f": 36.4,
+            "sire_info": "ハーツクライ",
+            "bms_info": "Sri Pekan"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ディープモンスター",
+            "sex_age": "牡7",
+            "jockey": "北村友一",
+            "odds": 5.8,
+            "popularity": 2,
+            "pass_order": "6-6-7-7",
+            "last_3f": 36.3,
+            "sire_info": "ディープインパクト",
+            "bms_info": "Bellamy Road"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 9,
+          "horse_name": "メリオーレム",
+          "sex_age": "牡4",
+          "jockey": "川田将雅",
+          "odds": 5.0,
+          "popularity": 1,
+          "pass_order": "12-12-12-12",
+          "last_3f": 36.1,
+          "sire_info": "シュヴァルグラン",
+          "bms_info": "Starspangledbanner"
+        },
+        "payouts": {
+          "win": "1,630円",
+          "place": "440円 / 220円 / 220円",
+          "quinella": "4,740円",
+          "exacta": "10,850円",
+          "trio": "9,900円",
+          "trifecta": "74,990円"
+        }
+      },
+      {
+        "race_id": "202408110711",
+        "date": "2024-08-11",
+        "course": "Chukyo",
+        "race_name": "農林水産省賞典 小倉記念",
+        "baba": "良",
+        "finish_time": "1:56.5",
+        "front_3f": 34.3,
+        "front_5f": 57.6,
+        "back_5f": 58.9,
+        "back_3f": 35.5,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "リフレーミング",
+            "sex_age": "牡6",
+            "jockey": "川田将雅",
+            "odds": 4.2,
+            "popularity": 1,
+            "pass_order": "8-8-8-8",
+            "last_3f": 34.1,
+            "sire_info": "キングヘイロー",
+            "bms_info": "バトルプラン"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "コスタボニータ",
+            "sex_age": "牝5",
+            "jockey": "坂井瑠星",
+            "odds": 6.8,
+            "popularity": 4,
+            "pass_order": "2-2-2-2",
+            "last_3f": 35.2,
+            "sire_info": "イスラボニータ",
+            "bms_info": "フジキセキ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ディープモンスター",
+            "sex_age": "牡6",
+            "jockey": "浜中俊",
+            "odds": 4.3,
+            "popularity": 2,
+            "pass_order": "6-6-6-6",
+            "last_3f": 34.5,
+            "sire_info": "ディープインパクト",
+            "bms_info": "Bellamy Road"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "リフレーミング",
+          "sex_age": "牡6",
+          "jockey": "川田将雅",
+          "odds": 4.2,
+          "popularity": 1,
+          "pass_order": "8-8-8-8",
+          "last_3f": 34.1,
+          "sire_info": "キングヘイロー",
+          "bms_info": "バトルプラン"
+        },
+        "payouts": {
+          "win": "420円",
+          "place": "150円 / 220円 / 160円",
+          "quinella": "1,670円",
+          "exacta": "2,710円",
+          "trio": "2,210円",
+          "trifecta": "10,570円"
+        }
+      },
+      {
+        "race_id": "202308131011",
+        "date": "2023-08-13",
+        "course": "Kokura",
+        "race_name": "農林水産省賞典 小倉記念",
+        "baba": "良",
+        "finish_time": "1:57.8",
+        "front_3f": 34.5,
+        "front_5f": 58.7,
+        "back_5f": 59.1,
+        "back_3f": 35.3,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "エヒト",
+            "sex_age": "牡6",
+            "jockey": "川田将雅",
+            "odds": 6.8,
+            "popularity": 3,
+            "pass_order": "4-4-3-2",
+            "last_3f": 34.9,
+            "sire_info": "ルーラーシップ",
+            "bms_info": "ディープインパクト"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "テーオーシリウス",
+            "sex_age": "牡5",
+            "jockey": "西村淳也",
+            "odds": 10.5,
+            "popularity": 5,
+            "pass_order": "1-1-1-1",
+            "last_3f": 35.7,
+            "sire_info": "ジャスタウェイ",
+            "bms_info": "シンボリクリスエス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ゴールドエクリプス",
+            "sex_age": "牝4",
+            "jockey": "角田大河",
+            "odds": 4.5,
+            "popularity": 2,
+            "pass_order": "11-11-10-8",
+            "last_3f": 35.1,
+            "sire_info": "ドゥラメンテ",
+            "bms_info": "キングカメハメハ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 4,
+          "horse_name": "マリアエレーナ",
+          "sex_age": "牝5",
+          "jockey": "松山弘平",
+          "odds": 2.7,
+          "popularity": 1,
+          "pass_order": "3-3-3-2",
+          "last_3f": 35.5,
+          "sire_info": "クロフネ",
+          "bms_info": "French Deputy"
+        },
+        "payouts": {
+          "win": "680円",
+          "place": "250円 / 360円 / 190円",
+          "quinella": "3,870円",
+          "exacta": "7,700円",
+          "trio": "5,940円",
+          "trifecta": "40,620円"
+        }
+      },
+      {
+        "race_id": "202208141011",
+        "date": "2022-08-14",
+        "course": "Kokura",
+        "race_name": "農林水産省賞典 小倉記念",
+        "baba": "良",
+        "finish_time": "1:57.4",
+        "front_3f": 34.7,
+        "front_5f": 58.9,
+        "back_5f": 58.5,
+        "back_3f": 35.0,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "マリアエレーナ",
+            "sex_age": "牝4",
+            "jockey": "松山弘平",
+            "odds": 5.0,
+            "popularity": 2,
+            "pass_order": "5-4-3-2",
+            "last_3f": 34.6,
+            "sire_info": "クロフネ",
+            "bms_info": "French Deputy"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ヒンドゥタイムズ",
+            "sex_age": "セ6",
+            "jockey": "ホー",
+            "odds": 32.0,
+            "popularity": 10,
+            "pass_order": "11-11-11-9",
+            "last_3f": 35.0,
+            "sire_info": "ハービンジャー",
+            "bms_info": "Dansili"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ジェラルディーナ",
+            "sex_age": "牝4",
+            "jockey": "福永祐一",
+            "odds": 3.2,
+            "popularity": 1,
+            "pass_order": "9-9-11-9",
+            "last_3f": 35.0,
+            "sire_info": "モーリス",
+            "bms_info": "スクリーンヒーロー"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "ジェラルディーナ",
+          "sex_age": "牝4",
+          "jockey": "福永祐一",
+          "odds": 3.2,
+          "popularity": 1,
+          "pass_order": "9-9-11-9",
+          "last_3f": 35.0,
+          "sire_info": "モーリス",
+          "bms_info": "スクリーンヒーロー"
+        },
+        "payouts": {
+          "win": "500円",
+          "place": "170円 / 670円 / 140円",
+          "quinella": "8,140円",
+          "exacta": "13,320円",
+          "trio": "6,690円",
+          "trifecta": "49,140円"
+        }
+      },
+      {
+        "race_id": "202108151011",
+        "date": "2021-08-15",
+        "course": "Kokura",
+        "race_name": "農林水産省賞典 小倉記念",
+        "baba": "稍重",
+        "finish_time": "1:59.7",
+        "front_3f": 36.4,
+        "front_5f": 61.4,
+        "back_5f": 58.3,
+        "back_3f": 35.6,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "モズナガレボシ",
+            "sex_age": "牡4",
+            "jockey": "松山弘平",
+            "odds": 9.6,
+            "popularity": 6,
+            "pass_order": "7-8-8-9",
+            "last_3f": 35.0,
+            "sire_info": "グランプリボス",
+            "bms_info": "サクラバクシンオー"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ヒュミドール",
+            "sex_age": "セ5",
+            "jockey": "幸英明",
+            "odds": 7.1,
+            "popularity": 5,
+            "pass_order": "6-6-4-5",
+            "last_3f": 35.4,
+            "sire_info": "オルフェーヴル",
+            "bms_info": "ステイゴールド"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "スーパーフェザー",
+            "sex_age": "セ6",
+            "jockey": "武豊",
+            "odds": 21.3,
+            "popularity": 8,
+            "pass_order": "9-9-8-3",
+            "last_3f": 35.5,
+            "sire_info": "ディープインパクト",
+            "bms_info": "Awesome of Course"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 6,
+          "horse_name": "ファルコニア",
+          "sex_age": "牡4",
+          "jockey": "川田将雅",
+          "odds": 2.7,
+          "popularity": 1,
+          "pass_order": "3-3-2-2",
+          "last_3f": 36.7,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "960円",
+          "place": "290円 / 300円 / 480円",
+          "quinella": "3,870円",
+          "exacta": "7,640円",
+          "trio": "15,470円",
+          "trifecta": "93,130円"
+        }
+      },
+      {
+        "race_id": "202008161011",
+        "date": "2020-08-16",
+        "course": "Kokura",
+        "race_name": "農林水産省賞典 小倉記念",
+        "baba": "良",
+        "finish_time": "1:57.5",
+        "front_3f": 34.1,
+        "front_5f": 58.1,
+        "back_5f": 59.4,
+        "back_3f": 35.2,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "アールスター",
+            "sex_age": "牡5",
+            "jockey": "長岡禎仁",
+            "odds": 26.3,
+            "popularity": 10,
+            "pass_order": "6-6-7-9",
+            "last_3f": 34.8,
+            "sire_info": "ロードカナロア",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "サトノガーネット",
+            "sex_age": "牝5",
+            "jockey": "松山弘平",
+            "odds": 16.5,
+            "popularity": 6,
+            "pass_order": "13-13-14-12",
+            "last_3f": 34.3,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "アウトライアーズ",
+            "sex_age": "牡6",
+            "jockey": "丸田恭介",
+            "odds": 65.9,
+            "popularity": 13,
+            "pass_order": "14-14-10-7",
+            "last_3f": 35.1,
+            "sire_info": "ヴィクトワールピサ",
+            "bms_info": "ネオユニヴァース"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 6,
+          "horse_name": "ランブリングアレー",
+          "sex_age": "牝4",
+          "jockey": "武豊",
+          "odds": 2.7,
+          "popularity": 1,
+          "pass_order": "5-5-3-1",
+          "last_3f": 35.8,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "2,630円",
+          "place": "710円 / 480円 / 970円",
+          "quinella": "15,060円",
+          "exacta": "29,910円",
+          "trio": "253,190円",
+          "trifecta": "1,374,190円"
+        }
+      },
+      {
+        "race_id": "201908041011",
+        "date": "2019-08-04",
+        "course": "Kokura",
+        "race_name": "農林水産省賞典 小倉記念",
+        "baba": "良",
+        "finish_time": "1:58.8",
+        "front_3f": 35.5,
+        "front_5f": 60.4,
+        "back_5f": 58.4,
+        "back_3f": 35.4,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "メールドグラース",
+            "sex_age": "牡4",
+            "jockey": "川田将雅",
+            "odds": 2.6,
+            "popularity": 1,
+            "pass_order": "11-11-8-9",
+            "last_3f": 34.9,
+            "sire_info": "ルーラーシップ",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "カデナ",
+            "sex_age": "牡5",
+            "jockey": "北村友一",
+            "odds": 16.8,
+            "popularity": 6,
+            "pass_order": "12-12-11-12",
+            "last_3f": 34.7,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ノーブルマーズ",
+            "sex_age": "牡6",
+            "jockey": "高倉稜",
+            "odds": 14.7,
+            "popularity": 5,
+            "pass_order": "3-3-2-2",
+            "last_3f": 35.3,
+            "sire_info": "ジャングルポケット",
+            "bms_info": "トニービン"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "メールドグラース",
+          "sex_age": "牡4",
+          "jockey": "川田将雅",
+          "odds": 2.6,
+          "popularity": 1,
+          "pass_order": "11-11-8-9",
+          "last_3f": 34.9,
+          "sire_info": "ルーラーシップ",
+          "bms_info": "キングカメハメハ"
+        },
+        "payouts": {
+          "win": "260円",
+          "place": "140円 / 400円 / 330円",
+          "quinella": "2,080円",
+          "exacta": "3,080円",
+          "trio": "8,030円",
+          "trifecta": "31,100円"
+        }
+      },
+      {
+        "race_id": "201808051011",
+        "date": "2018-08-05",
+        "course": "Kokura",
+        "race_name": "農林水産省賞典 小倉記念",
+        "baba": "良",
+        "finish_time": "1:56.9",
+        "front_3f": 35.6,
+        "front_5f": 60.0,
+        "back_5f": 56.9,
+        "back_3f": 33.5,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "トリオンフ",
+            "sex_age": "セ4",
+            "jockey": "武豊",
+            "odds": 3.3,
+            "popularity": 1,
+            "pass_order": "2-2-2-1",
+            "last_3f": 33.5,
+            "sire_info": "タートルボウル",
+            "bms_info": "Dyhim Diamond"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "サトノクロニクル",
+            "sex_age": "牡4",
+            "jockey": "Ｍ．デム",
+            "odds": 4.3,
+            "popularity": 2,
+            "pass_order": "4-4-3-3",
+            "last_3f": 33.8,
+            "sire_info": "ハーツクライ",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "マウントゴールド",
+            "sex_age": "牡5",
+            "jockey": "浜中俊",
+            "odds": 9.8,
+            "popularity": 5,
+            "pass_order": "1-1-1-2",
+            "last_3f": 34.0,
+            "sire_info": "ステイゴールド",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "トリオンフ",
+          "sex_age": "セ4",
+          "jockey": "武豊",
+          "odds": 3.3,
+          "popularity": 1,
+          "pass_order": "2-2-2-1",
+          "last_3f": 33.5,
+          "sire_info": "タートルボウル",
+          "bms_info": "Dyhim Diamond"
+        },
+        "payouts": {
+          "win": "330円",
+          "place": "130円 / 170円 / 250円",
+          "quinella": "790円",
+          "exacta": "1,500円",
+          "trio": "2,880円",
+          "trifecta": "10,700円"
+        }
+      },
+      {
+        "race_id": "201708061011",
+        "date": "2017-08-06",
+        "course": "Kokura",
+        "race_name": "農林水産省賞典 小倉記念",
+        "baba": "稍重",
+        "finish_time": "1:57.6",
+        "front_3f": 34.4,
+        "front_5f": 58.3,
+        "back_5f": 59.3,
+        "back_3f": 35.9,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "タツゴウゲキ",
+            "sex_age": "牡5",
+            "jockey": "秋山真一",
+            "odds": 7.1,
+            "popularity": 4,
+            "pass_order": "3-3-3-5",
+            "last_3f": 35.7,
+            "sire_info": "マーベラスサンデー",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "サンマルティン",
+            "sex_age": "セ5",
+            "jockey": "戸崎圭太",
+            "odds": 5.2,
+            "popularity": 2,
+            "pass_order": "11-9-6-2",
+            "last_3f": 35.4,
+            "sire_info": "ハービンジャー",
+            "bms_info": "Dansili"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "フェルメッツァ",
+            "sex_age": "牡6",
+            "jockey": "北村友一",
+            "odds": 11.8,
+            "popularity": 6,
+            "pass_order": "5-5-5-6",
+            "last_3f": 36.0,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 8,
+          "horse_name": "ストロングタイタン",
+          "sex_age": "牡4",
+          "jockey": "川田将雅",
+          "odds": 3.2,
+          "popularity": 1,
+          "pass_order": "4-4-3-2",
+          "last_3f": 36.8,
+          "sire_info": "Regal Ransom",
+          "bms_info": "Distorted Humor"
+        },
+        "payouts": {
+          "win": "710円",
+          "place": "260円 / 200円 / 300円",
+          "quinella": "1,910円",
+          "exacta": "3,850円",
+          "trio": "6,820円",
+          "trifecta": "30,410円"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

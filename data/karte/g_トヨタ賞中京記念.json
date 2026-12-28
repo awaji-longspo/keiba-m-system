@@ -4459,5 +4459,525 @@
         }
       ]
     }
-  }
+  },
+  "race": {
+    "race_id": "g_トヨタ賞中京記念",
+    "date": "2016〜2022",
+    "course": "中京",
+    "race_num": 11,
+    "name": "トヨタ賞中京記念",
+    "surface": "芝",
+    "distance": 1600
+  },
+  "past_10_trend": {
+    "summary": "【トヨタ賞中京記念の過去7回集計】ラップ傾向は「後傾瞬発」が主体。4角4番手以内の勝ち馬率は43%、1番人気の複勝率は71%。差し・中団勢の台頭も十分ある展開。",
+    "count": 7,
+    "items": [
+      {
+        "race_id": "202207241011",
+        "date": "2022-07-24",
+        "course": "Kokura",
+        "race_name": "トヨタ賞中京記念",
+        "baba": "稍重",
+        "finish_time": "1:45.9",
+        "front_3f": 36.1,
+        "front_5f": 59.9,
+        "back_5f": 57.8,
+        "back_3f": 34.6,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ベレヌス",
+            "sex_age": "牡5",
+            "jockey": "西村淳也",
+            "odds": 11.6,
+            "popularity": 6,
+            "pass_order": "1-1-1-1",
+            "last_3f": 34.6,
+            "sire_info": "タートルボウル",
+            "bms_info": "Dyhim Diamond"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "カテドラル",
+            "sex_age": "牡6",
+            "jockey": "団野大成",
+            "odds": 28.6,
+            "popularity": 10,
+            "pass_order": "14-15-11-10",
+            "last_3f": 34.0,
+            "sire_info": "ハーツクライ",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ファルコニア",
+            "sex_age": "牡5",
+            "jockey": "川田将雅",
+            "odds": 3.8,
+            "popularity": 1,
+            "pass_order": "8-8-6-2",
+            "last_3f": 34.3,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "ファルコニア",
+          "sex_age": "牡5",
+          "jockey": "川田将雅",
+          "odds": 3.8,
+          "popularity": 1,
+          "pass_order": "8-8-6-2",
+          "last_3f": 34.3,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "1,160円",
+          "place": "350円 / 630円 / 170円",
+          "quinella": "15,860円",
+          "exacta": "28,790円",
+          "trio": "17,920円",
+          "trifecta": "142,070円"
+        }
+      },
+      {
+        "race_id": "202107181011",
+        "date": "2021-07-18",
+        "course": "Kokura",
+        "race_name": "トヨタ賞中京記念",
+        "baba": "稍重",
+        "finish_time": "1:46.2",
+        "front_3f": 35.9,
+        "front_5f": 59.9,
+        "back_5f": 58.3,
+        "back_3f": 34.7,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "アンドラステ",
+            "sex_age": "牝5",
+            "jockey": "川田将雅",
+            "odds": 4.4,
+            "popularity": 1,
+            "pass_order": "4-3-4-2",
+            "last_3f": 34.3,
+            "sire_info": "オルフェーヴル",
+            "bms_info": "ステイゴールド"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "カテドラル",
+            "sex_age": "牡5",
+            "jockey": "福永祐一",
+            "odds": 9.5,
+            "popularity": 6,
+            "pass_order": "9-9-9-8",
+            "last_3f": 33.7,
+            "sire_info": "ハーツクライ",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "クラヴェル",
+            "sex_age": "牝4",
+            "jockey": "横山典弘",
+            "odds": 7.8,
+            "popularity": 5,
+            "pass_order": "10-10-10-10",
+            "last_3f": 33.5,
+            "sire_info": "エピファネイア",
+            "bms_info": "シンボリクリスエス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "アンドラステ",
+          "sex_age": "牝5",
+          "jockey": "川田将雅",
+          "odds": 4.4,
+          "popularity": 1,
+          "pass_order": "4-3-4-2",
+          "last_3f": 34.3,
+          "sire_info": "オルフェーヴル",
+          "bms_info": "ステイゴールド"
+        },
+        "payouts": {
+          "win": "440円",
+          "place": "190円 / 300円 / 280円",
+          "quinella": "2,330円",
+          "exacta": "3,800円",
+          "trio": "5,020円",
+          "trifecta": "25,030円"
+        }
+      },
+      {
+        "race_id": "202007190911",
+        "date": "2020-07-19",
+        "course": "Hanshin",
+        "race_name": "トヨタ賞中京記念",
+        "baba": "良",
+        "finish_time": "1:32.7",
+        "front_3f": 34.0,
+        "front_5f": 57.5,
+        "back_5f": 58.7,
+        "back_3f": 35.2,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "メイケイダイハード",
+            "sex_age": "牡5",
+            "jockey": "酒井学",
+            "odds": 163.0,
+            "popularity": 18,
+            "pass_order": "11-7",
+            "last_3f": 34.8,
+            "sire_info": "ハードスパン",
+            "bms_info": "Danzig"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ラセット",
+            "sex_age": "牡5",
+            "jockey": "秋山真一",
+            "odds": 12.9,
+            "popularity": 6,
+            "pass_order": "16-17",
+            "last_3f": 33.9,
+            "sire_info": "モンテロッソ",
+            "bms_info": "Dubawi"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "エントシャイデン",
+            "sex_age": "牡5",
+            "jockey": "川須栄彦",
+            "odds": 28.9,
+            "popularity": 9,
+            "pass_order": "12-12",
+            "last_3f": 34.7,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 6,
+          "horse_name": "ギルデッドミラー",
+          "sex_age": "牝3",
+          "jockey": "北村友一",
+          "odds": 3.6,
+          "popularity": 1,
+          "pass_order": "3-4",
+          "last_3f": 35.3,
+          "sire_info": "オルフェーヴル",
+          "bms_info": "ステイゴールド"
+        },
+        "payouts": {
+          "win": "16,300円",
+          "place": "3,220円 / 430円 / 810円",
+          "quinella": "80,010円",
+          "exacta": "176,170円",
+          "trio": "382,480円",
+          "trifecta": "3,302,390円"
+        }
+      },
+      {
+        "race_id": "201907210711",
+        "date": "2019-07-21",
+        "course": "Chukyo",
+        "race_name": "トヨタ賞中京記念",
+        "baba": "稍重",
+        "finish_time": "1:33.6",
+        "front_3f": 35.3,
+        "front_5f": 58.0,
+        "back_5f": 58.3,
+        "back_3f": 35.6,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "グルーヴィット",
+            "sex_age": "牡3",
+            "jockey": "松山弘平",
+            "odds": 4.9,
+            "popularity": 3,
+            "pass_order": "4-7-7",
+            "last_3f": 34.6,
+            "sire_info": "ロードカナロア",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "クリノガウディー",
+            "sex_age": "牡3",
+            "jockey": "森裕太朗",
+            "odds": 14.5,
+            "popularity": 6,
+            "pass_order": "6-9-9",
+            "last_3f": 34.4,
+            "sire_info": "スクリーンヒーロー",
+            "bms_info": "グラスワンダー"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "プリモシーン",
+            "sex_age": "牝4",
+            "jockey": "福永祐一",
+            "odds": 2.8,
+            "popularity": 1,
+            "pass_order": "7-5-5",
+            "last_3f": 35.0,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "プリモシーン",
+          "sex_age": "牝4",
+          "jockey": "福永祐一",
+          "odds": 2.8,
+          "popularity": 1,
+          "pass_order": "7-5-5",
+          "last_3f": 35.0,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "490円",
+          "place": "180円 / 330円 / 140円",
+          "quinella": "2,580円",
+          "exacta": "4,590円",
+          "trio": "3,100円",
+          "trifecta": "15,690円"
+        }
+      },
+      {
+        "race_id": "201807220711",
+        "date": "2018-07-22",
+        "course": "Chukyo",
+        "race_name": "トヨタ賞中京記念",
+        "baba": "良",
+        "finish_time": "1:32.3",
+        "front_3f": 33.8,
+        "front_5f": 57.0,
+        "back_5f": 58.5,
+        "back_3f": 35.3,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "グレーターロンドン",
+            "sex_age": "牡6",
+            "jockey": "田辺裕信",
+            "odds": 5.0,
+            "popularity": 1,
+            "pass_order": "8-11-11",
+            "last_3f": 34.1,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ロジクライ",
+            "sex_age": "牡5",
+            "jockey": "浜中俊",
+            "odds": 7.2,
+            "popularity": 5,
+            "pass_order": "4-4-4",
+            "last_3f": 34.9,
+            "sire_info": "ハーツクライ",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "リライアブルエース",
+            "sex_age": "牡5",
+            "jockey": "戸崎圭太",
+            "odds": 7.0,
+            "popularity": 4,
+            "pass_order": "13-13-15",
+            "last_3f": 34.2,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "グレーターロンドン",
+          "sex_age": "牡6",
+          "jockey": "田辺裕信",
+          "odds": 5.0,
+          "popularity": 1,
+          "pass_order": "8-11-11",
+          "last_3f": 34.1,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "500円",
+          "place": "180円 / 240円 / 220円",
+          "quinella": "2,430円",
+          "exacta": "4,570円",
+          "trio": "5,420円",
+          "trifecta": "25,980円"
+        }
+      },
+      {
+        "race_id": "201707230711",
+        "date": "2017-07-23",
+        "course": "Chukyo",
+        "race_name": "トヨタ賞中京記念",
+        "baba": "稍重",
+        "finish_time": "1:33.2",
+        "front_3f": 34.7,
+        "front_5f": 58.4,
+        "back_5f": 58.5,
+        "back_3f": 34.8,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ウインガニオン",
+            "sex_age": "牡5",
+            "jockey": "津村明秀",
+            "odds": 9.0,
+            "popularity": 5,
+            "pass_order": "2-2-2",
+            "last_3f": 34.8,
+            "sire_info": "ステイゴールド",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "グランシルク",
+            "sex_age": "牡5",
+            "jockey": "福永祐一",
+            "odds": 4.9,
+            "popularity": 2,
+            "pass_order": "8-8-9",
+            "last_3f": 34.4,
+            "sire_info": "ステイゴールド",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ブラックムーン",
+            "sex_age": "牡5",
+            "jockey": "Ｍ．デム",
+            "odds": 3.8,
+            "popularity": 1,
+            "pass_order": "16-15-15",
+            "last_3f": 33.9,
+            "sire_info": "アドマイヤムーン",
+            "bms_info": "エンドスウィープ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "ブラックムーン",
+          "sex_age": "牡5",
+          "jockey": "Ｍ．デム",
+          "odds": 3.8,
+          "popularity": 1,
+          "pass_order": "16-15-15",
+          "last_3f": 33.9,
+          "sire_info": "アドマイヤムーン",
+          "bms_info": "エンドスウィープ"
+        },
+        "payouts": {
+          "win": "900円",
+          "place": "280円 / 170円 / 170円",
+          "quinella": "2,640円",
+          "exacta": "5,480円",
+          "trio": "3,590円",
+          "trifecta": "22,780円"
+        }
+      },
+      {
+        "race_id": "201607240711",
+        "date": "2016-07-24",
+        "course": "Chukyo",
+        "race_name": "トヨタ賞中京記念",
+        "baba": "稍重",
+        "finish_time": "1:33.6",
+        "front_3f": 35.5,
+        "front_5f": 59.0,
+        "back_5f": 58.1,
+        "back_3f": 34.6,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ガリバルディ",
+            "sex_age": "牡5",
+            "jockey": "福永祐一",
+            "odds": 11.7,
+            "popularity": 7,
+            "pass_order": "14-13-13",
+            "last_3f": 33.6,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ピークトラム",
+            "sex_age": "牡5",
+            "jockey": "小牧太",
+            "odds": 8.9,
+            "popularity": 6,
+            "pass_order": "3-3-3",
+            "last_3f": 34.4,
+            "sire_info": "チチカステナンゴ",
+            "bms_info": "Smadoun"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ケントオー",
+            "sex_age": "牡4",
+            "jockey": "和田竜二",
+            "odds": 8.0,
+            "popularity": 4,
+            "pass_order": "14-16-16",
+            "last_3f": 33.6,
+            "sire_info": "ダンスインザダーク",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 10,
+          "horse_name": "ダッシングブレイズ",
+          "sex_age": "牡4",
+          "jockey": "ルメール",
+          "odds": 3.5,
+          "popularity": 1,
+          "pass_order": "12-11-9",
+          "last_3f": 34.6,
+          "sire_info": "Kitten's Joy",
+          "bms_info": "El Prado"
+        },
+        "payouts": {
+          "win": "1,170円",
+          "place": "360円 / 280円 / 300円",
+          "quinella": "5,110円",
+          "exacta": "11,700円",
+          "trio": "14,750円",
+          "trifecta": "87,790円"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

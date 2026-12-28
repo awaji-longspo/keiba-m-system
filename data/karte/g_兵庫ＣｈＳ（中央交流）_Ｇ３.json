@@ -1226,5 +1226,241 @@
       "status": "ok",
       "rows": []
     }
-  }
+  },
+  "race": {
+    "race_id": "g_兵庫ＣｈＳ（中央交流）_Ｇ３",
+    "date": "2001〜2003",
+    "course": "",
+    "race_num": 11,
+    "name": "兵庫ＣｈＳ（中央交流） Ｇ３",
+    "surface": "芝",
+    "distance": 0
+  },
+  "past_10_trend": {
+    "summary": "【兵庫ＣｈＳ（中央交流）Ｇ３の過去3回集計】ラップ傾向は「一貫持続」が主体。4角4番手以内の勝ち馬率は0%、1番人気の複勝率は100%。差し・中団勢の台頭も十分ある展開。",
+    "count": 3,
+    "items": [
+      {
+        "race_id": "200304305011",
+        "date": "2003-04-30",
+        "course": "",
+        "race_name": "兵庫ＣｈＳ（中央交流） Ｇ３",
+        "baba": "良",
+        "finish_time": "1:58.9",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ビッグウルフ",
+            "sex_age": "牡3",
+            "jockey": "武豊",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "アフリート",
+            "bms_info": "Mr. Prospector"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ジャズアップ",
+            "sex_age": "牡3",
+            "jockey": "横山典弘",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "ジェイドロバリー",
+            "bms_info": "Mr. Prospector"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "テイエムガルチオー",
+            "sex_age": "牡3",
+            "jockey": "和田竜二",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "サンダーガルチ",
+            "bms_info": "Gulch"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ビッグウルフ",
+          "sex_age": "牡3",
+          "jockey": "武豊",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "-",
+          "last_3f": 0.0,
+          "sire_info": "アフリート",
+          "bms_info": "Mr. Prospector"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "200205015010",
+        "date": "2002-05-01",
+        "course": "",
+        "race_name": "兵庫ＣｈＳ（中央交流） Ｇ３",
+        "baba": "良",
+        "finish_time": "1:57.5",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "インタータイヨウ",
+            "sex_age": "牡3",
+            "jockey": "秋山真一",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "ダンスインザダーク",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "エストレーノ",
+            "sex_age": "牡3",
+            "jockey": "蛯名正義",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "Holy Bull",
+            "bms_info": "Great Above"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ミスイロンデル",
+            "sex_age": "牝3",
+            "jockey": "福永祐一",
+            "odds": 0.0,
+            "popularity": 6,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "コマンダーインチーフ",
+            "bms_info": "Dancing Brave"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "エストレーノ",
+          "sex_age": "牡3",
+          "jockey": "蛯名正義",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "-",
+          "last_3f": 0.0,
+          "sire_info": "Holy Bull",
+          "bms_info": "Great Above"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "200105025010",
+        "date": "2001-05-02",
+        "course": "",
+        "race_name": "兵庫ＣｈＳ（中央交流） Ｇ３",
+        "baba": "良",
+        "finish_time": "1:59.5",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ロードバクシン",
+            "sex_age": "牡3",
+            "jockey": "小牧太",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "血統未取得",
+            "bms_info": "-"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "スキャンボーイ",
+            "sex_age": "牡3",
+            "jockey": "池添謙一",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "スキャン",
+            "bms_info": "Mr. Prospector"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "マイネルエーレ",
+            "sex_age": "牡3",
+            "jockey": "横山典弘",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "Honour and Glory",
+            "bms_info": "Relaunch"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "マイネルエーレ",
+          "sex_age": "牡3",
+          "jockey": "横山典弘",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "-",
+          "last_3f": 0.0,
+          "sire_info": "Honour and Glory",
+          "bms_info": "Relaunch"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

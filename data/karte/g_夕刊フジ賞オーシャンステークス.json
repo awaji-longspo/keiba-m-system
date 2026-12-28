@@ -4431,5 +4431,667 @@
         }
       ]
     }
-  }
+  },
+  "race": {
+    "race_id": "g_夕刊フジ賞オーシャンステークス",
+    "date": "2016〜2024",
+    "course": "",
+    "race_num": 11,
+    "name": "夕刊フジ賞オーシャンステークス",
+    "surface": "芝",
+    "distance": 1200
+  },
+  "past_10_trend": {
+    "summary": "【夕刊フジ賞オーシャンステークスの過去9回集計】ラップ傾向は「前傾消耗」が主体。4角4番手以内の勝ち馬率は56%、1番人気の複勝率は67%。差し・中団勢の台頭も十分ある展開。",
+    "count": 9,
+    "items": [
+      {
+        "race_id": "202403020611",
+        "date": "2024-03-02",
+        "course": "Nakayama",
+        "race_name": "夕刊フジ賞オーシャンステークス",
+        "baba": "稍重",
+        "finish_time": "1:08.0",
+        "front_3f": 33.3,
+        "front_5f": 56.4,
+        "back_5f": 56.1,
+        "back_3f": 34.7,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "トウシンマカオ",
+            "sex_age": "牡5",
+            "jockey": "横山武史",
+            "odds": 3.3,
+            "popularity": 1,
+            "pass_order": "5-5",
+            "last_3f": 34.2,
+            "sire_info": "ビッグアーサー",
+            "bms_info": "サクラバクシンオー"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ビッグシーザー",
+            "sex_age": "牡4",
+            "jockey": "坂井瑠星",
+            "odds": 4.0,
+            "popularity": 2,
+            "pass_order": "7-7",
+            "last_3f": 34.2,
+            "sire_info": "ビッグアーサー",
+            "bms_info": "Tale of Ekati"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "バースクライ",
+            "sex_age": "牝4",
+            "jockey": "岩田望来",
+            "odds": 8.7,
+            "popularity": 3,
+            "pass_order": "7-7",
+            "last_3f": 34.1,
+            "sire_info": "ハーツクライ",
+            "bms_info": "Dubawi"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "トウシンマカオ",
+          "sex_age": "牡5",
+          "jockey": "横山武史",
+          "odds": 3.3,
+          "popularity": 1,
+          "pass_order": "5-5",
+          "last_3f": 34.2,
+          "sire_info": "ビッグアーサー",
+          "bms_info": "サクラバクシンオー"
+        },
+        "payouts": {
+          "win": "330円",
+          "place": "150円 / 160円 / 230円",
+          "quinella": "770円",
+          "exacta": "1,490円",
+          "trio": "2,760円",
+          "trifecta": "7,720円"
+        }
+      },
+      {
+        "race_id": "202303040611",
+        "date": "2023-03-04",
+        "course": "Nakayama",
+        "race_name": "夕刊フジ賞オーシャンステークス",
+        "baba": "良",
+        "finish_time": "1:07.4",
+        "front_3f": 33.4,
+        "front_5f": 55.9,
+        "back_5f": 55.7,
+        "back_3f": 34.0,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ヴェントヴォーチェ",
+            "sex_age": "牡6",
+            "jockey": "ルメール",
+            "odds": 4.4,
+            "popularity": 2,
+            "pass_order": "8-4",
+            "last_3f": 33.3,
+            "sire_info": "タートルボウル",
+            "bms_info": "Dyhim Diamond"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ディヴィナシオン",
+            "sex_age": "牡6",
+            "jockey": "菅原明良",
+            "odds": 154.7,
+            "popularity": 15,
+            "pass_order": "8-8",
+            "last_3f": 33.5,
+            "sire_info": "ヴィクトワールピサ",
+            "bms_info": "Street Sense"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "エイシンスポッター",
+            "sex_age": "牡4",
+            "jockey": "角田大河",
+            "odds": 7.5,
+            "popularity": 5,
+            "pass_order": "10-10",
+            "last_3f": 33.4,
+            "sire_info": "エイシンヒカリ",
+            "bms_info": "ディープインパクト"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 5,
+          "horse_name": "ジュビリーヘッド",
+          "sex_age": "牡6",
+          "jockey": "横山和生",
+          "odds": 4.3,
+          "popularity": 1,
+          "pass_order": "4-4",
+          "last_3f": 34.3,
+          "sire_info": "ロードカナロア",
+          "bms_info": "キングカメハメハ"
+        },
+        "payouts": {
+          "win": "440円",
+          "place": "210円 / 2,430円 / 300円",
+          "quinella": "37,100円",
+          "exacta": "48,790円",
+          "trio": "113,200円",
+          "trifecta": "580,400円"
+        }
+      },
+      {
+        "race_id": "202203050611",
+        "date": "2022-03-05",
+        "course": "Nakayama",
+        "race_name": "夕刊フジ賞オーシャンステークス",
+        "baba": "良",
+        "finish_time": "1:07.9",
+        "front_3f": 33.4,
+        "front_5f": 55.9,
+        "back_5f": 56.0,
+        "back_3f": 34.5,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ジャンダルム",
+            "sex_age": "牡7",
+            "jockey": "荻野極",
+            "odds": 5.4,
+            "popularity": 2,
+            "pass_order": "3-2",
+            "last_3f": 34.2,
+            "sire_info": "Kitten's Joy",
+            "bms_info": "El Prado"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ナランフレグ",
+            "sex_age": "牡6",
+            "jockey": "丸田恭介",
+            "odds": 8.2,
+            "popularity": 4,
+            "pass_order": "13-13",
+            "last_3f": 33.5,
+            "sire_info": "ゴールドアリュール",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ビアンフェ",
+            "sex_age": "セ5",
+            "jockey": "藤岡佑介",
+            "odds": 9.1,
+            "popularity": 5,
+            "pass_order": "1-1",
+            "last_3f": 34.6,
+            "sire_info": "キズナ",
+            "bms_info": "ディープインパクト"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 10,
+          "horse_name": "スマートクラージュ",
+          "sex_age": "牡5",
+          "jockey": "戸崎圭太",
+          "odds": 2.8,
+          "popularity": 1,
+          "pass_order": "5-5",
+          "last_3f": 34.7,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "540円",
+          "place": "220円 / 220円 / 290円",
+          "quinella": "2,600円",
+          "exacta": "5,030円",
+          "trio": "7,050円",
+          "trifecta": "38,290円"
+        }
+      },
+      {
+        "race_id": "202103060611",
+        "date": "2021-03-06",
+        "course": "Nakayama",
+        "race_name": "夕刊フジ賞オーシャンステークス",
+        "baba": "良",
+        "finish_time": "1:08.4",
+        "front_3f": 33.7,
+        "front_5f": 56.3,
+        "back_5f": 56.5,
+        "back_3f": 34.7,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "コントラチェック",
+            "sex_age": "牝5",
+            "jockey": "丸山元気",
+            "odds": 33.4,
+            "popularity": 11,
+            "pass_order": "2-2",
+            "last_3f": 34.3,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "カレンモエ",
+            "sex_age": "牝5",
+            "jockey": "北村友一",
+            "odds": 2.4,
+            "popularity": 1,
+            "pass_order": "2-2",
+            "last_3f": 34.3,
+            "sire_info": "ロードカナロア",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ビアンフェ",
+            "sex_age": "セ4",
+            "jockey": "藤岡佑介",
+            "odds": 15.0,
+            "popularity": 6,
+            "pass_order": "1-1",
+            "last_3f": 34.9,
+            "sire_info": "キズナ",
+            "bms_info": "ディープインパクト"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "カレンモエ",
+          "sex_age": "牝5",
+          "jockey": "北村友一",
+          "odds": 2.4,
+          "popularity": 1,
+          "pass_order": "2-2",
+          "last_3f": 34.3,
+          "sire_info": "ロードカナロア",
+          "bms_info": "キングカメハメハ"
+        },
+        "payouts": {
+          "win": "3,340円",
+          "place": "530円 / 120円 / 420円",
+          "quinella": "4,550円",
+          "exacta": "16,050円",
+          "trio": "18,650円",
+          "trifecta": "168,680円"
+        }
+      },
+      {
+        "race_id": "202003070611",
+        "date": "2020-03-07",
+        "course": "Nakayama",
+        "race_name": "夕刊フジ賞オーシャンステークス",
+        "baba": "稍重",
+        "finish_time": "1:07.4",
+        "front_3f": 33.1,
+        "front_5f": 55.7,
+        "back_5f": 55.6,
+        "back_3f": 34.3,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ダノンスマッシュ",
+            "sex_age": "牡5",
+            "jockey": "川田将雅",
+            "odds": 2.0,
+            "popularity": 1,
+            "pass_order": "4-4",
+            "last_3f": 34.0,
+            "sire_info": "ロードカナロア",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ナックビーナス",
+            "sex_age": "牝7",
+            "jockey": "横山典弘",
+            "odds": 5.4,
+            "popularity": 3,
+            "pass_order": "2-2",
+            "last_3f": 34.4,
+            "sire_info": "ダイワメジャー",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "タワーオブロンドン",
+            "sex_age": "牡5",
+            "jockey": "ルメール",
+            "odds": 2.5,
+            "popularity": 2,
+            "pass_order": "9-6",
+            "last_3f": 34.4,
+            "sire_info": "Raven's Pass",
+            "bms_info": "Elusive Quality"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ダノンスマッシュ",
+          "sex_age": "牡5",
+          "jockey": "川田将雅",
+          "odds": 2.0,
+          "popularity": 1,
+          "pass_order": "4-4",
+          "last_3f": 34.0,
+          "sire_info": "ロードカナロア",
+          "bms_info": "キングカメハメハ"
+        },
+        "payouts": {
+          "win": "200円",
+          "place": "110円 / 120円 / 110円",
+          "quinella": "570円",
+          "exacta": "860円",
+          "trio": "370円",
+          "trifecta": "1,990円"
+        }
+      },
+      {
+        "race_id": "201903020611",
+        "date": "2019-03-02",
+        "course": "Nakayama",
+        "race_name": "夕刊フジ賞オーシャンステークス",
+        "baba": "良",
+        "finish_time": "1:07.1",
+        "front_3f": 32.3,
+        "front_5f": 55.1,
+        "back_5f": 55.7,
+        "back_3f": 34.8,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "モズスーパーフレア",
+            "sex_age": "牝4",
+            "jockey": "ルメール",
+            "odds": 3.1,
+            "popularity": 1,
+            "pass_order": "1-1",
+            "last_3f": 34.8,
+            "sire_info": "Speightstown",
+            "bms_info": "Gone West"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ナックビーナス",
+            "sex_age": "牝6",
+            "jockey": "大野拓弥",
+            "odds": 3.2,
+            "popularity": 2,
+            "pass_order": "2-2",
+            "last_3f": 34.4,
+            "sire_info": "ダイワメジャー",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ダイメイフジ",
+            "sex_age": "牡5",
+            "jockey": "松岡正海",
+            "odds": 15.6,
+            "popularity": 7,
+            "pass_order": "6-7",
+            "last_3f": 34.4,
+            "sire_info": "アグネスデジタル",
+            "bms_info": "Crafty Prospector"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "モズスーパーフレア",
+          "sex_age": "牝4",
+          "jockey": "ルメール",
+          "odds": 3.1,
+          "popularity": 1,
+          "pass_order": "1-1",
+          "last_3f": 34.8,
+          "sire_info": "Speightstown",
+          "bms_info": "Gone West"
+        },
+        "payouts": {
+          "win": "310円",
+          "place": "140円 / 120円 / 350円",
+          "quinella": "520円",
+          "exacta": "1,010円",
+          "trio": "2,870円",
+          "trifecta": "10,140円"
+        }
+      },
+      {
+        "race_id": "201803030611",
+        "date": "2018-03-03",
+        "course": "Nakayama",
+        "race_name": "夕刊フジ賞オーシャンステークス",
+        "baba": "良",
+        "finish_time": "1:08.3",
+        "front_3f": 33.5,
+        "front_5f": 56.2,
+        "back_5f": 56.4,
+        "back_3f": 34.8,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "キングハート",
+            "sex_age": "牡5",
+            "jockey": "北村宏司",
+            "odds": 31.3,
+            "popularity": 10,
+            "pass_order": "4-4",
+            "last_3f": 34.3,
+            "sire_info": "オレハマッテルゼ",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ナックビーナス",
+            "sex_age": "牝5",
+            "jockey": "横山典弘",
+            "odds": 5.1,
+            "popularity": 2,
+            "pass_order": "7-6",
+            "last_3f": 34.1,
+            "sire_info": "ダイワメジャー",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ダイメイフジ",
+            "sex_age": "牡4",
+            "jockey": "Ｍ．デム",
+            "odds": 5.0,
+            "popularity": 1,
+            "pass_order": "12-12",
+            "last_3f": 33.7,
+            "sire_info": "アグネスデジタル",
+            "bms_info": "Crafty Prospector"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "ダイメイフジ",
+          "sex_age": "牡4",
+          "jockey": "Ｍ．デム",
+          "odds": 5.0,
+          "popularity": 1,
+          "pass_order": "12-12",
+          "last_3f": 33.7,
+          "sire_info": "アグネスデジタル",
+          "bms_info": "Crafty Prospector"
+        },
+        "payouts": {
+          "win": "3,130円",
+          "place": "650円 / 180円 / 230円",
+          "quinella": "7,530円",
+          "exacta": "18,140円",
+          "trio": "13,740円",
+          "trifecta": "134,890円"
+        }
+      },
+      {
+        "race_id": "201703040611",
+        "date": "2017-03-04",
+        "course": "Nakayama",
+        "race_name": "夕刊フジ賞オーシャンステークス",
+        "baba": "稍重",
+        "finish_time": "1:08.3",
+        "front_3f": 33.6,
+        "front_5f": 56.4,
+        "back_5f": 56.4,
+        "back_3f": 34.7,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "メラグラーナ",
+            "sex_age": "牝5",
+            "jockey": "戸崎圭太",
+            "odds": 2.3,
+            "popularity": 1,
+            "pass_order": "9-9",
+            "last_3f": 33.9,
+            "sire_info": "Fastnet Rock",
+            "bms_info": "Danehill"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ナックビーナス",
+            "sex_age": "牝4",
+            "jockey": "石川裕紀",
+            "odds": 7.9,
+            "popularity": 3,
+            "pass_order": "4-4",
+            "last_3f": 34.5,
+            "sire_info": "ダイワメジャー",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "クリスマス",
+            "sex_age": "牝6",
+            "jockey": "勝浦正樹",
+            "odds": 8.4,
+            "popularity": 4,
+            "pass_order": "7-6",
+            "last_3f": 34.2,
+            "sire_info": "バゴ",
+            "bms_info": "Nashwan"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "メラグラーナ",
+          "sex_age": "牝5",
+          "jockey": "戸崎圭太",
+          "odds": 2.3,
+          "popularity": 1,
+          "pass_order": "9-9",
+          "last_3f": 33.9,
+          "sire_info": "Fastnet Rock",
+          "bms_info": "Danehill"
+        },
+        "payouts": {
+          "win": "230円",
+          "place": "130円 / 210円 / 220円",
+          "quinella": "830円",
+          "exacta": "1,160円",
+          "trio": "1,930円",
+          "trifecta": "5,350円"
+        }
+      },
+      {
+        "race_id": "201603050611",
+        "date": "2016-03-05",
+        "course": "Nakayama",
+        "race_name": "夕刊フジ賞オーシャンステークス",
+        "baba": "稍重",
+        "finish_time": "1:07.5",
+        "front_3f": 32.7,
+        "front_5f": 55.4,
+        "back_5f": 55.9,
+        "back_3f": 34.8,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "エイシンブルズアイ",
+            "sex_age": "牡5",
+            "jockey": "石橋脩",
+            "odds": 11.0,
+            "popularity": 5,
+            "pass_order": "11-10",
+            "last_3f": 33.9,
+            "sire_info": "Belgravia",
+            "bms_info": "Mr. Greeley"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ハクサンムーン",
+            "sex_age": "牡7",
+            "jockey": "酒井学",
+            "odds": 8.7,
+            "popularity": 4,
+            "pass_order": "1-1",
+            "last_3f": 35.0,
+            "sire_info": "アドマイヤムーン",
+            "bms_info": "エンドスウィープ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "スノードラゴン",
+            "sex_age": "牡8",
+            "jockey": "大野拓弥",
+            "odds": 21.3,
+            "popularity": 8,
+            "pass_order": "12-12",
+            "last_3f": 34.2,
+            "sire_info": "アドマイヤコジーン",
+            "bms_info": "Cozzene"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 5,
+          "horse_name": "アルビアーノ",
+          "sex_age": "牝4",
+          "jockey": "ルメール",
+          "odds": 2.1,
+          "popularity": 1,
+          "pass_order": "15-15",
+          "last_3f": 33.8,
+          "sire_info": "Harlan's Holiday",
+          "bms_info": "Harlan"
+        },
+        "payouts": {
+          "win": "1,100円",
+          "place": "320円 / 320円 / 550円",
+          "quinella": "4,360円",
+          "exacta": "10,160円",
+          "trio": "26,680円",
+          "trifecta": "146,540円"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

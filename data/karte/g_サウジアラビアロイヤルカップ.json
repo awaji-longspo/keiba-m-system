@@ -3829,5 +3829,738 @@
         }
       ]
     }
-  }
+  },
+  "race": {
+    "race_id": "g_サウジアラビアロイヤルカップ",
+    "date": "2017〜2026",
+    "course": "",
+    "race_num": 11,
+    "name": "サウジアラビアロイヤルカップ",
+    "surface": "芝",
+    "distance": 1600
+  },
+  "past_10_trend": {
+    "summary": "【サウジアラビアロイヤルカップの過去10回集計】ラップ傾向は「後傾瞬発」が主体。4角4番手以内の勝ち馬率は50%、1番人気の複勝率は80%。差し・中団勢の台頭も十分ある展開。",
+    "count": 10,
+    "items": [
+      {
+        "race_id": "202610100511",
+        "date": "2026-10-10",
+        "course": "Tokyo",
+        "race_name": "サウジアラビアロイヤルカップ",
+        "baba": "良",
+        "finish_time": "1:34.4",
+        "front_3f": 35.5,
+        "front_5f": 60.1,
+        "back_5f": 58.9,
+        "back_3f": 34.3,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "アゴルディーノ",
+            "sex_age": "牡2",
+            "jockey": "横山和生",
+            "odds": 6.6,
+            "popularity": 3,
+            "pass_order": "9-9",
+            "last_3f": 33.4,
+            "sire_info": "エフフォーリア",
+            "bms_info": "ディープインパクト"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "サトノハクマイ",
+            "sex_age": "牡2",
+            "jockey": "戸崎圭太",
+            "odds": 15.0,
+            "popularity": 6,
+            "pass_order": "3-4",
+            "last_3f": 34.0,
+            "sire_info": "シルバーステート",
+            "bms_info": "Pivotal"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "フィリオソラーレ",
+            "sex_age": "牡2",
+            "jockey": "ルメール",
+            "odds": 2.4,
+            "popularity": 1,
+            "pass_order": "7-7",
+            "last_3f": 33.9,
+            "sire_info": "エピファネイア",
+            "bms_info": "ハービンジャー"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "フィリオソラーレ",
+          "sex_age": "牡2",
+          "jockey": "ルメール",
+          "odds": 2.4,
+          "popularity": 1,
+          "pass_order": "7-7",
+          "last_3f": 33.9,
+          "sire_info": "エピファネイア",
+          "bms_info": "ハービンジャー"
+        },
+        "payouts": {
+          "win": "660円",
+          "place": "200円 / 300円 / 120円",
+          "quinella": "5,180円",
+          "exacta": "8,800円",
+          "trio": "3,400円",
+          "trifecta": "30,580円"
+        }
+      },
+      {
+        "race_id": "202510110511",
+        "date": "2025-10-11",
+        "course": "Tokyo",
+        "race_name": "サウジアラビアロイヤルカップ",
+        "baba": "不良",
+        "finish_time": "1:33.8",
+        "front_3f": 35.7,
+        "front_5f": 59.8,
+        "back_5f": 58.1,
+        "back_3f": 34.0,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "エコロアルバ",
+            "sex_age": "牡2",
+            "jockey": "坂井瑠星",
+            "odds": 3.6,
+            "popularity": 2,
+            "pass_order": "8-8",
+            "last_3f": 33.2,
+            "sire_info": "モズアスコット",
+            "bms_info": "フレンチデピュティ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ガリレア",
+            "sex_age": "牡2",
+            "jockey": "杉原誠人",
+            "odds": 53.4,
+            "popularity": 7,
+            "pass_order": "3-3",
+            "last_3f": 34.0,
+            "sire_info": "モズアスコット",
+            "bms_info": "ステイゴールド"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ゾロアストロ",
+            "sex_age": "牡2",
+            "jockey": "ルメール",
+            "odds": 1.9,
+            "popularity": 1,
+            "pass_order": "5-6",
+            "last_3f": 33.8,
+            "sire_info": "モーリス",
+            "bms_info": "ディープインパクト"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "ゾロアストロ",
+          "sex_age": "牡2",
+          "jockey": "ルメール",
+          "odds": 1.9,
+          "popularity": 1,
+          "pass_order": "5-6",
+          "last_3f": 33.8,
+          "sire_info": "モーリス",
+          "bms_info": "ディープインパクト"
+        },
+        "payouts": {
+          "win": "360円",
+          "place": "130円 / 470円 / 110円",
+          "quinella": "8,690円",
+          "exacta": "13,620円",
+          "trio": "3,490円",
+          "trifecta": "32,330円"
+        }
+      },
+      {
+        "race_id": "202410050511",
+        "date": "2024-10-05",
+        "course": "Tokyo",
+        "race_name": "サウジアラビアロイヤルカップ",
+        "baba": "不良",
+        "finish_time": "1:33.0",
+        "front_3f": 34.0,
+        "front_5f": 57.7,
+        "back_5f": 59.0,
+        "back_3f": 35.3,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "アルテヴェローチェ",
+            "sex_age": "牡2",
+            "jockey": "佐々木大",
+            "odds": 3.5,
+            "popularity": 2,
+            "pass_order": "5-6",
+            "last_3f": 34.5,
+            "sire_info": "モーリス",
+            "bms_info": "ディープインパクト"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "タイセイカレント",
+            "sex_age": "牡2",
+            "jockey": "横山武史",
+            "odds": 12.9,
+            "popularity": 4,
+            "pass_order": "7-7",
+            "last_3f": 34.3,
+            "sire_info": "モーリス",
+            "bms_info": "Galileo"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "マイネルチケット",
+            "sex_age": "牡2",
+            "jockey": "戸崎圭太",
+            "odds": 13.8,
+            "popularity": 5,
+            "pass_order": "3-3",
+            "last_3f": 35.2,
+            "sire_info": "ダノンバラード",
+            "bms_info": "マツリダゴッホ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 5,
+          "horse_name": "アルレッキーノ",
+          "sex_age": "牡2",
+          "jockey": "ルメール",
+          "odds": 1.5,
+          "popularity": 1,
+          "pass_order": "4-4",
+          "last_3f": 35.2,
+          "sire_info": "ブリックスアンドモルタル",
+          "bms_info": "キングカメハメハ"
+        },
+        "payouts": {
+          "win": "350円",
+          "place": "230円 / 480円",
+          "quinella": "2,040円",
+          "exacta": "3,180円",
+          "trio": "4,470円",
+          "trifecta": "17,290円"
+        }
+      },
+      {
+        "race_id": "202310070511",
+        "date": "2023-10-07",
+        "course": "Tokyo",
+        "race_name": "サウジアラビアロイヤルカップ",
+        "baba": "良",
+        "finish_time": "1:33.4",
+        "front_3f": 34.9,
+        "front_5f": 59.2,
+        "back_5f": 58.5,
+        "back_3f": 34.2,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ゴンバデカーブース",
+            "sex_age": "牡2",
+            "jockey": "松山弘平",
+            "odds": 9.6,
+            "popularity": 3,
+            "pass_order": "9-9",
+            "last_3f": 33.5,
+            "sire_info": "ブリックスアンドモルタル",
+            "bms_info": "ディープインパクト"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ボンドガール",
+            "sex_age": "牝2",
+            "jockey": "川田将雅",
+            "odds": 1.4,
+            "popularity": 1,
+            "pass_order": "7-6",
+            "last_3f": 34.1,
+            "sire_info": "ダイワメジャー",
+            "bms_info": "Tizway"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "シュトラウス",
+            "sex_age": "牡2",
+            "jockey": "ルメール",
+            "odds": 2.8,
+            "popularity": 2,
+            "pass_order": "6-3",
+            "last_3f": 34.3,
+            "sire_info": "モーリス",
+            "bms_info": "アドマイヤベガ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "ボンドガール",
+          "sex_age": "牝2",
+          "jockey": "川田将雅",
+          "odds": 1.4,
+          "popularity": 1,
+          "pass_order": "7-6",
+          "last_3f": 34.1,
+          "sire_info": "ダイワメジャー",
+          "bms_info": "Tizway"
+        },
+        "payouts": {
+          "win": "960円",
+          "place": "120円 / 100円 / 100円",
+          "quinella": "560円",
+          "exacta": "2,040円",
+          "trio": "220円",
+          "trifecta": "3,520円"
+        }
+      },
+      {
+        "race_id": "202210080511",
+        "date": "2022-10-08",
+        "course": "Tokyo",
+        "race_name": "サウジアラビアロイヤルカップ",
+        "baba": "稍重",
+        "finish_time": "1:33.4",
+        "front_3f": 34.8,
+        "front_5f": 57.8,
+        "back_5f": 58.6,
+        "back_3f": 35.6,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ドルチェモア",
+            "sex_age": "牡2",
+            "jockey": "横山和生",
+            "odds": 6.8,
+            "popularity": 2,
+            "pass_order": "2-2",
+            "last_3f": 33.4,
+            "sire_info": "ルーラーシップ",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "グラニット",
+            "sex_age": "牡2",
+            "jockey": "嶋田純次",
+            "odds": 40.4,
+            "popularity": 7,
+            "pass_order": "1-1",
+            "last_3f": 35.8,
+            "sire_info": "ダノンバラード",
+            "bms_info": "フサイチコンコルド"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "シルヴァーデューク",
+            "sex_age": "牡2",
+            "jockey": "戸崎圭太",
+            "odds": 8.8,
+            "popularity": 3,
+            "pass_order": "3-3",
+            "last_3f": 33.9,
+            "sire_info": "シルバーステート",
+            "bms_info": "ロックオブジブラルタル"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 4,
+          "horse_name": "ノッキングポイント",
+          "sex_age": "牡2",
+          "jockey": "ルメール",
+          "odds": 1.4,
+          "popularity": 1,
+          "pass_order": "7-6",
+          "last_3f": 33.6,
+          "sire_info": "モーリス",
+          "bms_info": "スクリーンヒーロー"
+        },
+        "payouts": {
+          "win": "680円",
+          "place": "390円 / 1,210円 / 440円",
+          "quinella": "8,800円",
+          "exacta": "18,370円",
+          "trio": "15,130円",
+          "trifecta": "129,400円"
+        }
+      },
+      {
+        "race_id": "202110090511",
+        "date": "2021-10-09",
+        "course": "Tokyo",
+        "race_name": "サウジアラビアロイヤルカップ",
+        "baba": "稍重",
+        "finish_time": "1:36.4",
+        "front_3f": 37.7,
+        "front_5f": 62.6,
+        "back_5f": 58.7,
+        "back_3f": 33.8,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "コマンドライン",
+            "sex_age": "牡2",
+            "jockey": "ルメール",
+            "odds": 2.2,
+            "popularity": 1,
+            "pass_order": "2-2",
+            "last_3f": 33.5,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ステルナティーア",
+            "sex_age": "牝2",
+            "jockey": "福永祐一",
+            "odds": 2.3,
+            "popularity": 2,
+            "pass_order": "3-3",
+            "last_3f": 33.4,
+            "sire_info": "ロードカナロア",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "スタニングローズ",
+            "sex_age": "牝2",
+            "jockey": "戸崎圭太",
+            "odds": 5.4,
+            "popularity": 3,
+            "pass_order": "5-5",
+            "last_3f": 33.2,
+            "sire_info": "キングカメハメハ",
+            "bms_info": "Kingmambo"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "コマンドライン",
+          "sex_age": "牡2",
+          "jockey": "ルメール",
+          "odds": 2.2,
+          "popularity": 1,
+          "pass_order": "2-2",
+          "last_3f": 33.5,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "220円",
+          "place": "120円 / 120円",
+          "quinella": "180円",
+          "exacta": "370円",
+          "trio": "190円",
+          "trifecta": "670円"
+        }
+      },
+      {
+        "race_id": "202010100511",
+        "date": "2020-10-10",
+        "course": "Tokyo",
+        "race_name": "サウジアラビアロイヤルカップ",
+        "baba": "重",
+        "finish_time": "1:39.6",
+        "front_3f": 35.6,
+        "front_5f": 61.9,
+        "back_5f": 64.0,
+        "back_3f": 37.7,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ステラヴェローチェ",
+            "sex_age": "牡2",
+            "jockey": "横山典弘",
+            "odds": 5.7,
+            "popularity": 3,
+            "pass_order": "8-9",
+            "last_3f": 36.8,
+            "sire_info": "バゴ",
+            "bms_info": "Nashwan"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "インフィナイト",
+            "sex_age": "牝2",
+            "jockey": "北村友一",
+            "odds": 2.4,
+            "popularity": 1,
+            "pass_order": "4-4",
+            "last_3f": 37.7,
+            "sire_info": "モーリス",
+            "bms_info": "スクリーンヒーロー"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "セイウンダイモス",
+            "sex_age": "牡2",
+            "jockey": "内田博幸",
+            "odds": 53.6,
+            "popularity": 9,
+            "pass_order": "8-4",
+            "last_3f": 38.2,
+            "sire_info": "ローエングリン",
+            "bms_info": "Singspiel"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "インフィナイト",
+          "sex_age": "牝2",
+          "jockey": "北村友一",
+          "odds": 2.4,
+          "popularity": 1,
+          "pass_order": "4-4",
+          "last_3f": 37.7,
+          "sire_info": "モーリス",
+          "bms_info": "スクリーンヒーロー"
+        },
+        "payouts": {
+          "win": "570円",
+          "place": "180円 / 130円 / 500円",
+          "quinella": "690円",
+          "exacta": "1,880円",
+          "trio": "7,020円",
+          "trifecta": "34,420円"
+        }
+      },
+      {
+        "race_id": "201910050511",
+        "date": "2019-10-05",
+        "course": "Tokyo",
+        "race_name": "サウジアラビアロイヤルカップ",
+        "baba": "良",
+        "finish_time": "1:32.7",
+        "front_3f": 35.1,
+        "front_5f": 59.2,
+        "back_5f": 57.6,
+        "back_3f": 33.5,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "サリオス",
+            "sex_age": "牡2",
+            "jockey": "石橋脩",
+            "odds": 1.5,
+            "popularity": 1,
+            "pass_order": "3-3",
+            "last_3f": 33.1,
+            "sire_info": "ハーツクライ",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "クラヴァシュドール",
+            "sex_age": "牝2",
+            "jockey": "藤岡佑介",
+            "odds": 4.7,
+            "popularity": 2,
+            "pass_order": "5-5",
+            "last_3f": 33.1,
+            "sire_info": "ハーツクライ",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "アブソルティスモ",
+            "sex_age": "牡2",
+            "jockey": "戸崎圭太",
+            "odds": 6.5,
+            "popularity": 3,
+            "pass_order": "1-1",
+            "last_3f": 34.3,
+            "sire_info": "ダイワメジャー",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "サリオス",
+          "sex_age": "牡2",
+          "jockey": "石橋脩",
+          "odds": 1.5,
+          "popularity": 1,
+          "pass_order": "3-3",
+          "last_3f": 33.1,
+          "sire_info": "ハーツクライ",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "150円",
+          "place": "110円 / 120円 / 120円",
+          "quinella": "320円",
+          "exacta": "430円",
+          "trio": "430円",
+          "trifecta": "1,080円"
+        }
+      },
+      {
+        "race_id": "201810060511",
+        "date": "2018-10-06",
+        "course": "Tokyo",
+        "race_name": "サウジアラビアロイヤルカップ",
+        "baba": "良",
+        "finish_time": "1:34.0",
+        "front_3f": 36.8,
+        "front_5f": 59.9,
+        "back_5f": 57.2,
+        "back_3f": 34.1,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "グランアレグリア",
+            "sex_age": "牝2",
+            "jockey": "ルメール",
+            "odds": 1.3,
+            "popularity": 1,
+            "pass_order": "2-2",
+            "last_3f": 34.0,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ドゴール",
+            "sex_age": "牡2",
+            "jockey": "津村明秀",
+            "odds": 45.2,
+            "popularity": 7,
+            "pass_order": "7-7",
+            "last_3f": 33.7,
+            "sire_info": "サクラプレジデント",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "アマーティ",
+            "sex_age": "牝2",
+            "jockey": "三浦皇成",
+            "odds": 17.0,
+            "popularity": 4,
+            "pass_order": "3-3",
+            "last_3f": 34.5,
+            "sire_info": "ルーラーシップ",
+            "bms_info": "キングカメハメハ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "グランアレグリア",
+          "sex_age": "牝2",
+          "jockey": "ルメール",
+          "odds": 1.3,
+          "popularity": 1,
+          "pass_order": "2-2",
+          "last_3f": 34.0,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "130円",
+          "place": "110円 / 390円 / 190円",
+          "quinella": "2,080円",
+          "exacta": "2,290円",
+          "trio": "4,110円",
+          "trifecta": "12,060円"
+        }
+      },
+      {
+        "race_id": "201710070511",
+        "date": "2017-10-07",
+        "course": "Tokyo",
+        "race_name": "サウジアラビアロイヤルカップ",
+        "baba": "稍重",
+        "finish_time": "1:33.0",
+        "front_3f": 34.3,
+        "front_5f": 58.3,
+        "back_5f": 58.7,
+        "back_3f": 34.7,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ダノンプレミアム",
+            "sex_age": "牡2",
+            "jockey": "川田将雅",
+            "odds": 3.6,
+            "popularity": 2,
+            "pass_order": "2-2",
+            "last_3f": 34.4,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ステルヴィオ",
+            "sex_age": "牡2",
+            "jockey": "ルメール",
+            "odds": 2.6,
+            "popularity": 1,
+            "pass_order": "14-16",
+            "last_3f": 33.5,
+            "sire_info": "ロードカナロア",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "カーボナード",
+            "sex_age": "牡2",
+            "jockey": "岩田康誠",
+            "odds": 16.6,
+            "popularity": 6,
+            "pass_order": "7-7",
+            "last_3f": 34.4,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "ステルヴィオ",
+          "sex_age": "牡2",
+          "jockey": "ルメール",
+          "odds": 2.6,
+          "popularity": 1,
+          "pass_order": "14-16",
+          "last_3f": 33.5,
+          "sire_info": "ロードカナロア",
+          "bms_info": "キングカメハメハ"
+        },
+        "payouts": {
+          "win": "360円",
+          "place": "150円 / 120円 / 290円",
+          "quinella": "500円",
+          "exacta": "1,010円",
+          "trio": "2,000円",
+          "trifecta": "6,920円"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

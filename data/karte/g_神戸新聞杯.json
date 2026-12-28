@@ -4270,5 +4270,762 @@
         }
       ]
     }
-  }
+  },
+  "race": {
+    "race_id": "g_神戸新聞杯",
+    "date": "2018〜2026",
+    "course": "",
+    "race_num": 11,
+    "name": "神戸新聞杯",
+    "surface": "芝",
+    "distance": 2400
+  },
+  "past_10_trend": {
+    "summary": "【神戸新聞杯の過去10回集計】ラップ傾向は「後傾瞬発」が主体。4角4番手以内の勝ち馬率は30%、1番人気の複勝率は60%。差し・中団勢の台頭も十分ある展開。",
+    "count": 10,
+    "items": [
+      {
+        "race_id": "202609210911",
+        "date": "2026-09-21",
+        "course": "Hanshin",
+        "race_name": "神戸新聞杯",
+        "baba": "稍重",
+        "finish_time": "2:25.9",
+        "front_3f": 37.3,
+        "front_5f": 61.9,
+        "back_5f": 58.4,
+        "back_3f": 34.0,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ロブチェン",
+            "sex_age": "牡3",
+            "jockey": "松山弘平",
+            "odds": 1.4,
+            "popularity": 1,
+            "pass_order": "5-7-8-4",
+            "last_3f": 33.8,
+            "sire_info": "ワールドプレミア",
+            "bms_info": "Giant's Causeway"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "アルトラムス",
+            "sex_age": "牡3",
+            "jockey": "岩田望来",
+            "odds": 9.6,
+            "popularity": 3,
+            "pass_order": "8-10-9-8",
+            "last_3f": 33.5,
+            "sire_info": "イスラボニータ",
+            "bms_info": "スクリーンヒーロー"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "シートゥサミット",
+            "sex_age": "牡3",
+            "jockey": "酒井学",
+            "odds": 113.7,
+            "popularity": 11,
+            "pass_order": "10-8-1-1",
+            "last_3f": 34.1,
+            "sire_info": "モーリス",
+            "bms_info": "Discreet Cat"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ロブチェン",
+          "sex_age": "牡3",
+          "jockey": "松山弘平",
+          "odds": 1.4,
+          "popularity": 1,
+          "pass_order": "5-7-8-4",
+          "last_3f": 33.8,
+          "sire_info": "ワールドプレミア",
+          "bms_info": "Giant's Causeway"
+        },
+        "payouts": {
+          "win": "140円",
+          "place": "110円 / 190円 / 1,060円",
+          "quinella": "590円",
+          "exacta": "710円",
+          "trio": "14,410円",
+          "trifecta": "33,530円"
+        }
+      },
+      {
+        "race_id": "202609210712",
+        "date": "2026-09-21",
+        "course": "Chukyo",
+        "race_name": "神戸新聞杯",
+        "baba": "良",
+        "finish_time": "2:25.9",
+        "front_3f": 37.3,
+        "front_5f": 61.9,
+        "back_5f": 58.4,
+        "back_3f": 34.0,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ロブチェン",
+            "sex_age": "牡3",
+            "jockey": "松山弘平",
+            "odds": 1.4,
+            "popularity": 1,
+            "pass_order": "5-7-8-4",
+            "last_3f": 33.8,
+            "sire_info": "ワールドプレミア",
+            "bms_info": "Giant's Causeway"
+          },
+          {
+            "finish_pos": 1,
+            "horse_name": "メイショウジンライ",
+            "sex_age": "牡3",
+            "jockey": "岩田望来",
+            "odds": 2.8,
+            "popularity": 1,
+            "pass_order": "6-6-3-2",
+            "last_3f": 39.5,
+            "sire_info": "インディチャンプ",
+            "bms_info": "Distorted Humor"
+          },
+          {
+            "finish_pos": 1,
+            "horse_name": "ジョイボーイ",
+            "sex_age": "牡4",
+            "jockey": "松山弘平",
+            "odds": 8.0,
+            "popularity": 4,
+            "pass_order": "6-8-7-5",
+            "last_3f": 34.5,
+            "sire_info": "レイデオロ",
+            "bms_info": "ダイワメジャー"
+          },
+          {
+            "finish_pos": 1,
+            "horse_name": "マリアンデール",
+            "sex_age": "牝2",
+            "jockey": "岩田望来",
+            "odds": 4.2,
+            "popularity": 2,
+            "pass_order": "7-5",
+            "last_3f": 34.1,
+            "sire_info": "シルバーステート",
+            "bms_info": "Giant's Causeway"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ベルサ",
+            "sex_age": "牝4",
+            "jockey": "今村聖奈",
+            "odds": 17.1,
+            "popularity": 7,
+            "pass_order": "2-2",
+            "last_3f": 34.9,
+            "sire_info": "マクフィ",
+            "bms_info": "ディープインパクト"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 6,
+          "horse_name": "エイントノーウェイ",
+          "sex_age": "牝2",
+          "jockey": "川田将雅",
+          "odds": 3.8,
+          "popularity": 1,
+          "pass_order": "14-14",
+          "last_3f": 38.4,
+          "sire_info": "Curlin",
+          "bms_info": "Into Mischief"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "202509210911",
+        "date": "2025-09-21",
+        "course": "Hanshin",
+        "race_name": "神戸新聞杯",
+        "baba": "稍重",
+        "finish_time": "2:26.4",
+        "front_3f": 36.9,
+        "front_5f": 62.6,
+        "back_5f": 57.7,
+        "back_3f": 33.1,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "エリキング",
+            "sex_age": "牡3",
+            "jockey": "川田将雅",
+            "odds": 2.7,
+            "popularity": 2,
+            "pass_order": "7-7-7-7",
+            "last_3f": 32.3,
+            "sire_info": "キズナ",
+            "bms_info": "High Chaparral"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ショウヘイ",
+            "sex_age": "牡3",
+            "jockey": "坂井瑠星",
+            "odds": 2.5,
+            "popularity": 1,
+            "pass_order": "3-3-3-3",
+            "last_3f": 32.9,
+            "sire_info": "サートゥルナーリア",
+            "bms_info": "オルフェーヴル"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ジョバンニ",
+            "sex_age": "牡3",
+            "jockey": "松山弘平",
+            "odds": 4.6,
+            "popularity": 3,
+            "pass_order": "4-3-3-3",
+            "last_3f": 33.1,
+            "sire_info": "エピファネイア",
+            "bms_info": "Footstepsinthesand"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "ショウヘイ",
+          "sex_age": "牡3",
+          "jockey": "坂井瑠星",
+          "odds": 2.5,
+          "popularity": 1,
+          "pass_order": "3-3-3-3",
+          "last_3f": 32.9,
+          "sire_info": "サートゥルナーリア",
+          "bms_info": "オルフェーヴル"
+        },
+        "payouts": {
+          "win": "270円",
+          "place": "110円 / 110円 / 130円",
+          "quinella": "340円",
+          "exacta": "680円",
+          "trio": "440円",
+          "trifecta": "1,690円"
+        }
+      },
+      {
+        "race_id": "202409220711",
+        "date": "2024-09-22",
+        "course": "Chukyo",
+        "race_name": "神戸新聞杯",
+        "baba": "稍重",
+        "finish_time": "2:11.8",
+        "front_3f": 35.4,
+        "front_5f": 60.0,
+        "back_5f": 59.8,
+        "back_3f": 36.0,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "メイショウタバル",
+            "sex_age": "牡3",
+            "jockey": "浜中俊",
+            "odds": 5.4,
+            "popularity": 2,
+            "pass_order": "1-1-1-1",
+            "last_3f": 36.0,
+            "sire_info": "ゴールドシップ",
+            "bms_info": "フレンチデピュティ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ジューンテイク",
+            "sex_age": "牡3",
+            "jockey": "藤岡佑介",
+            "odds": 5.9,
+            "popularity": 3,
+            "pass_order": "3-3-2-2",
+            "last_3f": 35.4,
+            "sire_info": "キズナ",
+            "bms_info": "シンボリクリスエス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ショウナンラプンタ",
+            "sex_age": "牡3",
+            "jockey": "鮫島克駿",
+            "odds": 8.2,
+            "popularity": 4,
+            "pass_order": "11-11-9-6",
+            "last_3f": 35.2,
+            "sire_info": "キズナ",
+            "bms_info": "Zensational"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 5,
+          "horse_name": "メリオーレム",
+          "sex_age": "牡3",
+          "jockey": "川田将雅",
+          "odds": 3.7,
+          "popularity": 1,
+          "pass_order": "6-5-7-8",
+          "last_3f": 35.5,
+          "sire_info": "シュヴァルグラン",
+          "bms_info": "Starspangledbanner"
+        },
+        "payouts": {
+          "win": "540円",
+          "place": "250円 / 220円 / 250円",
+          "quinella": "2,640円",
+          "exacta": "4,870円",
+          "trio": "6,000円",
+          "trifecta": "33,790円"
+        }
+      },
+      {
+        "race_id": "202309240911",
+        "date": "2023-09-24",
+        "course": "Hanshin",
+        "race_name": "神戸新聞杯",
+        "baba": "良",
+        "finish_time": "2:23.5",
+        "front_3f": 36.9,
+        "front_5f": 61.2,
+        "back_5f": 57.2,
+        "back_3f": 33.6,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "サトノグランツ",
+            "sex_age": "牡3",
+            "jockey": "川田将雅",
+            "odds": 5.0,
+            "popularity": 3,
+            "pass_order": "5-7-7-8",
+            "last_3f": 33.1,
+            "sire_info": "サトノダイヤモンド",
+            "bms_info": "Oratorio"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "サヴォーナ",
+            "sex_age": "牡3",
+            "jockey": "池添謙一",
+            "odds": 24.5,
+            "popularity": 10,
+            "pass_order": "3-3-3-4",
+            "last_3f": 33.4,
+            "sire_info": "キズナ",
+            "bms_info": "スニッツェル"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ファントムシーフ",
+            "sex_age": "牡3",
+            "jockey": "武豊",
+            "odds": 4.3,
+            "popularity": 2,
+            "pass_order": "1-1-1-1",
+            "last_3f": 33.7,
+            "sire_info": "ハービンジャー",
+            "bms_info": "Medaglia d'Oro"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 5,
+          "horse_name": "ハーツコンチェルト",
+          "sex_age": "牡3",
+          "jockey": "松山弘平",
+          "odds": 3.4,
+          "popularity": 1,
+          "pass_order": "9-8-7-7",
+          "last_3f": 33.3,
+          "sire_info": "ハーツクライ",
+          "bms_info": "Unbridled's Song"
+        },
+        "payouts": {
+          "win": "500円",
+          "place": "180円 / 460円 / 180円",
+          "quinella": "4,740円",
+          "exacta": "6,860円",
+          "trio": "6,370円",
+          "trifecta": "34,690円"
+        }
+      },
+      {
+        "race_id": "202209250711",
+        "date": "2022-09-25",
+        "course": "Chukyo",
+        "race_name": "神戸新聞杯",
+        "baba": "良",
+        "finish_time": "2:11.1",
+        "front_3f": 34.7,
+        "front_5f": 60.0,
+        "back_5f": 58.6,
+        "back_3f": 34.7,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ジャスティンパレス",
+            "sex_age": "牡3",
+            "jockey": "鮫島克駿",
+            "odds": 11.0,
+            "popularity": 5,
+            "pass_order": "4-5-4-3",
+            "last_3f": 34.4,
+            "sire_info": "ディープインパクト",
+            "bms_info": "Royal Anthem"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ヤマニンゼスト",
+            "sex_age": "牡3",
+            "jockey": "武豊",
+            "odds": 84.3,
+            "popularity": 12,
+            "pass_order": "13-13-13-11",
+            "last_3f": 34.5,
+            "sire_info": "シンボリクリスエス",
+            "bms_info": "Kris S."
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ボルドグフーシュ",
+            "sex_age": "牡3",
+            "jockey": "吉田隼人",
+            "odds": 8.3,
+            "popularity": 4,
+            "pass_order": "15-15-13-16",
+            "last_3f": 34.3,
+            "sire_info": "スクリーンヒーロー",
+            "bms_info": "Layman"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 7,
+          "horse_name": "パラレルヴィジョン",
+          "sex_age": "牡3",
+          "jockey": "ルメール",
+          "odds": 2.9,
+          "popularity": 1,
+          "pass_order": "10-10-13-11",
+          "last_3f": 35.0,
+          "sire_info": "キズナ",
+          "bms_info": "Makfi"
+        },
+        "payouts": {
+          "win": "1,100円",
+          "place": "380円 / 1,570円 / 280円",
+          "quinella": "37,540円",
+          "exacta": "63,220円",
+          "trio": "70,330円",
+          "trifecta": "453,670円"
+        }
+      },
+      {
+        "race_id": "202109260711",
+        "date": "2021-09-26",
+        "course": "Chukyo",
+        "race_name": "神戸新聞杯",
+        "baba": "重",
+        "finish_time": "2:18.0",
+        "front_3f": 37.0,
+        "front_5f": 63.8,
+        "back_5f": 61.4,
+        "back_3f": 36.5,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ステラヴェローチェ",
+            "sex_age": "牡3",
+            "jockey": "吉田隼人",
+            "odds": 3.0,
+            "popularity": 2,
+            "pass_order": "9-8-9-9",
+            "last_3f": 35.6,
+            "sire_info": "バゴ",
+            "bms_info": "Nashwan"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "レッドジェネシス",
+            "sex_age": "牡3",
+            "jockey": "藤岡康太",
+            "odds": 26.5,
+            "popularity": 5,
+            "pass_order": "7-8-7-6",
+            "last_3f": 35.9,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "モンテディオ",
+            "sex_age": "牡3",
+            "jockey": "池添謙一",
+            "odds": 41.1,
+            "popularity": 8,
+            "pass_order": "2-2-2-2",
+            "last_3f": 36.8,
+            "sire_info": "ジャスタウェイ",
+            "bms_info": "ハーツクライ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 4,
+          "horse_name": "シャフリヤール",
+          "sex_age": "牡3",
+          "jockey": "福永祐一",
+          "odds": 1.8,
+          "popularity": 1,
+          "pass_order": "5-5-6-6",
+          "last_3f": 36.6,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "300円",
+          "place": "170円 / 680円 / 780円",
+          "quinella": "3,310円",
+          "exacta": "4,410円",
+          "trio": "18,540円",
+          "trifecta": "89,330円"
+        }
+      },
+      {
+        "race_id": "202009270711",
+        "date": "2020-09-27",
+        "course": "Chukyo",
+        "race_name": "神戸新聞杯",
+        "baba": "良",
+        "finish_time": "2:12.5",
+        "front_3f": 35.0,
+        "front_5f": 59.9,
+        "back_5f": 60.3,
+        "back_3f": 36.2,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "コントレイル",
+            "sex_age": "牡3",
+            "jockey": "福永祐一",
+            "odds": 1.1,
+            "popularity": 1,
+            "pass_order": "8-7-8-6",
+            "last_3f": 35.6,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ヴェルトライゼンデ",
+            "sex_age": "牡3",
+            "jockey": "池添謙一",
+            "odds": 20.3,
+            "popularity": 3,
+            "pass_order": "14-14-15-16",
+            "last_3f": 35.4,
+            "sire_info": "ドリームジャーニー",
+            "bms_info": "ステイゴールド"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ロバートソンキー",
+            "sex_age": "牡3",
+            "jockey": "伊藤工真",
+            "odds": 112.7,
+            "popularity": 14,
+            "pass_order": "12-12-13-10",
+            "last_3f": 35.7,
+            "sire_info": "ルーラーシップ",
+            "bms_info": "キングカメハメハ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "コントレイル",
+          "sex_age": "牡3",
+          "jockey": "福永祐一",
+          "odds": 1.1,
+          "popularity": 1,
+          "pass_order": "8-7-8-6",
+          "last_3f": 35.6,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "110円",
+          "place": "110円 / 240円 / 870円",
+          "quinella": "610円",
+          "exacta": "620円",
+          "trio": "19,020円",
+          "trifecta": "37,180円"
+        }
+      },
+      {
+        "race_id": "201909220911",
+        "date": "2019-09-22",
+        "course": "Hanshin",
+        "race_name": "神戸新聞杯",
+        "baba": "不良",
+        "finish_time": "2:26.8",
+        "front_3f": 37.1,
+        "front_5f": 63.4,
+        "back_5f": 56.6,
+        "back_3f": 32.3,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "サートゥルナーリア",
+            "sex_age": "牡3",
+            "jockey": "ルメール",
+            "odds": 1.4,
+            "popularity": 1,
+            "pass_order": "2-2-2-1",
+            "last_3f": 32.3,
+            "sire_info": "ロードカナロア",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ヴェロックス",
+            "sex_age": "牡3",
+            "jockey": "川田将雅",
+            "odds": 2.6,
+            "popularity": 2,
+            "pass_order": "4-4-4-3",
+            "last_3f": 32.5,
+            "sire_info": "ジャスタウェイ",
+            "bms_info": "ハーツクライ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ワールドプレミア",
+            "sex_age": "牡3",
+            "jockey": "武豊",
+            "odds": 13.2,
+            "popularity": 3,
+            "pass_order": "7-7-6-6",
+            "last_3f": 32.3,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "サートゥルナーリア",
+          "sex_age": "牡3",
+          "jockey": "ルメール",
+          "odds": 1.4,
+          "popularity": 1,
+          "pass_order": "2-2-2-1",
+          "last_3f": 32.3,
+          "sire_info": "ロードカナロア",
+          "bms_info": "キングカメハメハ"
+        },
+        "payouts": {
+          "win": "140円",
+          "place": "100円 / 100円 / 130円",
+          "quinella": "130円",
+          "exacta": "210円",
+          "trio": "320円",
+          "trifecta": "700円"
+        }
+      },
+      {
+        "race_id": "201809230911",
+        "date": "2018-09-23",
+        "course": "Hanshin",
+        "race_name": "神戸新聞杯",
+        "baba": "稍重",
+        "finish_time": "2:25.6",
+        "front_3f": 36.7,
+        "front_5f": 61.9,
+        "back_5f": 58.7,
+        "back_3f": 34.6,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ワグネリアン",
+            "sex_age": "牡3",
+            "jockey": "藤岡康太",
+            "odds": 2.7,
+            "popularity": 2,
+            "pass_order": "7-7-6-5",
+            "last_3f": 34.2,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "エタリオウ",
+            "sex_age": "牡3",
+            "jockey": "Ｍ．デム",
+            "odds": 4.6,
+            "popularity": 3,
+            "pass_order": "10-10-10-9",
+            "last_3f": 33.9,
+            "sire_info": "ステイゴールド",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "メイショウテッコン",
+            "sex_age": "牡3",
+            "jockey": "松山弘平",
+            "odds": 16.7,
+            "popularity": 6,
+            "pass_order": "1-1-1-1",
+            "last_3f": 34.7,
+            "sire_info": "マンハッタンカフェ",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 4,
+          "horse_name": "エポカドーロ",
+          "sex_age": "牡3",
+          "jockey": "戸崎圭太",
+          "odds": 2.7,
+          "popularity": 1,
+          "pass_order": "8-8-8-8",
+          "last_3f": 34.5,
+          "sire_info": "オルフェーヴル",
+          "bms_info": "ステイゴールド"
+        },
+        "payouts": {
+          "win": "270円",
+          "place": "120円 / 170円 / 330円",
+          "quinella": "720円",
+          "exacta": "1,300円",
+          "trio": "2,930円",
+          "trifecta": "10,650円"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

@@ -3899,5 +3899,738 @@
         }
       ]
     }
-  }
+  },
+  "race": {
+    "race_id": "g_マーキュリーＣ（中央交流）_Ｊｐｎ３",
+    "date": "2017〜2026",
+    "course": "",
+    "race_num": 11,
+    "name": "マーキュリーＣ（中央交流） Ｊｐｎ３",
+    "surface": "芝",
+    "distance": 0
+  },
+  "past_10_trend": {
+    "summary": "【マーキュリーＣ（中央交流）Ｊｐｎ３の過去10回集計】ラップ傾向は「一貫持続」が主体。4角4番手以内の勝ち馬率は50%、1番人気の複勝率は80%。差し・中団勢の台頭も十分ある展開。",
+    "count": 10,
+    "items": [
+      {
+        "race_id": "202607203512",
+        "date": "2026-07-20",
+        "course": "",
+        "race_name": "マーキュリーＣ（中央交流） Ｊｐｎ３",
+        "baba": "良",
+        "finish_time": "2:02.3",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "サンデーファンデー",
+            "sex_age": "牡6",
+            "jockey": "角田大和",
+            "odds": 0.0,
+            "popularity": 5,
+            "pass_order": "1-1-1-1",
+            "last_3f": 0.0,
+            "sire_info": "スズカコーズウェイ",
+            "bms_info": "スマートボーイ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ムルソー",
+            "sex_age": "牡5",
+            "jockey": "坂井瑠星",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "2-2-3-2",
+            "last_3f": 0.0,
+            "sire_info": "レイデオロ",
+            "bms_info": "エンパイアメーカー"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ギュルヴィ",
+            "sex_age": "牡4",
+            "jockey": "武豊",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "6-6-6-4",
+            "last_3f": 0.0,
+            "sire_info": "Nyquist",
+            "bms_info": "Tapit"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "ムルソー",
+          "sex_age": "牡5",
+          "jockey": "坂井瑠星",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "2-2-3-2",
+          "last_3f": 0.0,
+          "sire_info": "レイデオロ",
+          "bms_info": "エンパイアメーカー"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "202507213512",
+        "date": "2025-07-21",
+        "course": "",
+        "race_name": "マーキュリーＣ（中央交流） Ｊｐｎ３",
+        "baba": "良",
+        "finish_time": "2:03.9",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "カズタンジャー",
+            "sex_age": "牡4",
+            "jockey": "川田将雅",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "9-7-7-4",
+            "last_3f": 0.0,
+            "sire_info": "ドレフォン",
+            "bms_info": "アサクサキングス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "クラウンプライド",
+            "sex_age": "牡6",
+            "jockey": "坂井瑠星",
+            "odds": 0.0,
+            "popularity": 4,
+            "pass_order": "3-3-1-1",
+            "last_3f": 0.0,
+            "sire_info": "リーチザクラウン",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ディープリボーン",
+            "sex_age": "牡5",
+            "jockey": "古川吉洋",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "4-5-2-2",
+            "last_3f": 0.0,
+            "sire_info": "ホッコータルマエ",
+            "bms_info": "マンハッタンカフェ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "カズタンジャー",
+          "sex_age": "牡4",
+          "jockey": "川田将雅",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "9-7-7-4",
+          "last_3f": 0.0,
+          "sire_info": "ドレフォン",
+          "bms_info": "アサクサキングス"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "202407153512",
+        "date": "2024-07-15",
+        "course": "",
+        "race_name": "マーキュリーＣ（中央交流） Ｊｐｎ３",
+        "baba": "良",
+        "finish_time": "2:03.8",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "クラウンプライド",
+            "sex_age": "牡5",
+            "jockey": "横山武史",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "2-2-2-1",
+            "last_3f": 0.0,
+            "sire_info": "リーチザクラウン",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ビヨンドザファザー",
+            "sex_age": "牡5",
+            "jockey": "北村友一",
+            "odds": 0.0,
+            "popularity": 5,
+            "pass_order": "13-13-12-5",
+            "last_3f": 0.0,
+            "sire_info": "Curlin",
+            "bms_info": "Smart Strike"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ロードアヴニール",
+            "sex_age": "牡4",
+            "jockey": "團野大成",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "8-7-3-2",
+            "last_3f": 0.0,
+            "sire_info": "ドゥラメンテ",
+            "bms_info": "ディープインパクト"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 8,
+          "horse_name": "メイショウフンジン",
+          "sex_age": "牡6",
+          "jockey": "酒井学",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "4-3-3-5",
+          "last_3f": 0.0,
+          "sire_info": "ホッコータルマエ",
+          "bms_info": "シニスターミニスター"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "202307173512",
+        "date": "2023-07-17",
+        "course": "",
+        "race_name": "マーキュリーＣ（中央交流） Ｊｐｎ３",
+        "baba": "良",
+        "finish_time": "2:01.8",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ウィルソンテソーロ",
+            "sex_age": "牡4",
+            "jockey": "川田将雅",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "5-5-3-2",
+            "last_3f": 0.0,
+            "sire_info": "キタサンブラック",
+            "bms_info": "Uncle Mo"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "テリオスベル",
+            "sex_age": "牝6",
+            "jockey": "江田照男",
+            "odds": 0.0,
+            "popularity": 4,
+            "pass_order": "6-1-1-1",
+            "last_3f": 0.0,
+            "sire_info": "キズナ",
+            "bms_info": "ディープインパクト"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "メイショウフンジン",
+            "sex_age": "牡5",
+            "jockey": "酒井学",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "1-2-2-3",
+            "last_3f": 0.0,
+            "sire_info": "ホッコータルマエ",
+            "bms_info": "シニスターミニスター"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ウィルソンテソーロ",
+          "sex_age": "牡4",
+          "jockey": "川田将雅",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "5-5-3-2",
+          "last_3f": 0.0,
+          "sire_info": "キタサンブラック",
+          "bms_info": "Uncle Mo"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "202207183512",
+        "date": "2022-07-18",
+        "course": "",
+        "race_name": "マーキュリーＣ（中央交流） Ｊｐｎ３",
+        "baba": "良",
+        "finish_time": "2:02.5",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "バーデンヴァイラー",
+            "sex_age": "牡4",
+            "jockey": "福永祐一",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "5-6-6-3",
+            "last_3f": 0.0,
+            "sire_info": "ドゥラメンテ",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "テリオスベル",
+            "sex_age": "牝5",
+            "jockey": "江田照男",
+            "odds": 0.0,
+            "popularity": 7,
+            "pass_order": "10-7-1-1",
+            "last_3f": 0.0,
+            "sire_info": "キズナ",
+            "bms_info": "ディープインパクト"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ヴァケーション",
+            "sex_age": "牡5",
+            "jockey": "村上忍",
+            "odds": 0.0,
+            "popularity": 10,
+            "pass_order": "7-9-7-6",
+            "last_3f": 0.0,
+            "sire_info": "血統未取得",
+            "bms_info": "-"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 4,
+          "horse_name": "ケイアイパープル",
+          "sex_age": "牡6",
+          "jockey": "山本政聡",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "3-3-5-6",
+          "last_3f": 0.0,
+          "sire_info": "パイロ",
+          "bms_info": "Seeking the Gold"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "202107203510",
+        "date": "2021-07-20",
+        "course": "",
+        "race_name": "マーキュリーＣ（中央交流） Ｊｐｎ３",
+        "baba": "良",
+        "finish_time": "2:05.7",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "マスターフェンサー",
+            "sex_age": "牡5",
+            "jockey": "松山弘平",
+            "odds": 0.0,
+            "popularity": 4,
+            "pass_order": "2-2-2-1",
+            "last_3f": 0.0,
+            "sire_info": "ジャスタウェイ",
+            "bms_info": "ハーツクライ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "バンクオブクラウズ",
+            "sex_age": "牡4",
+            "jockey": "大野拓弥",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "3-3-3-2",
+            "last_3f": 0.0,
+            "sire_info": "ロージズインメイ",
+            "bms_info": "Devil His Due"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ヒストリーメイカー",
+            "sex_age": "牡7",
+            "jockey": "藤岡佑介",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "5-5-5-4",
+            "last_3f": 0.0,
+            "sire_info": "エンパイアメーカー",
+            "bms_info": "Unbridled"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "バンクオブクラウズ",
+          "sex_age": "牡4",
+          "jockey": "大野拓弥",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "3-3-3-2",
+          "last_3f": 0.0,
+          "sire_info": "ロージズインメイ",
+          "bms_info": "Devil His Due"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "202007213510",
+        "date": "2020-07-21",
+        "course": "",
+        "race_name": "マーキュリーＣ（中央交流） Ｊｐｎ３",
+        "baba": "良",
+        "finish_time": "2:03.0",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "マスターフェンサー",
+            "sex_age": "牡4",
+            "jockey": "川田将雅",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "5-4-6-4",
+            "last_3f": 0.0,
+            "sire_info": "ジャスタウェイ",
+            "bms_info": "ハーツクライ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "デルマルーヴル",
+            "sex_age": "牡4",
+            "jockey": "岡部誠",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "7-7-4-3",
+            "last_3f": 0.0,
+            "sire_info": "パイロ",
+            "bms_info": "Pulpit"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ランガディア",
+            "sex_age": "牡6",
+            "jockey": "鈴木祐",
+            "odds": 0.0,
+            "popularity": 6,
+            "pass_order": "6-6-7-7",
+            "last_3f": 0.0,
+            "sire_info": "キングカメハメハ",
+            "bms_info": "Kingmambo"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "マスターフェンサー",
+          "sex_age": "牡4",
+          "jockey": "川田将雅",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "5-4-6-4",
+          "last_3f": 0.0,
+          "sire_info": "ジャスタウェイ",
+          "bms_info": "ハーツクライ"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "201907153510",
+        "date": "2019-07-15",
+        "course": "",
+        "race_name": "マーキュリーＣ（中央交流） Ｊｐｎ３",
+        "baba": "良",
+        "finish_time": "2:03.2",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "グリム",
+            "sex_age": "牡4",
+            "jockey": "武豊",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "3-4-4-3",
+            "last_3f": 0.0,
+            "sire_info": "ゼンノロブロイ",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ノーブルサターン",
+            "sex_age": "牡5",
+            "jockey": "鮫島良太",
+            "odds": 0.0,
+            "popularity": 4,
+            "pass_order": "5-5-5-3",
+            "last_3f": 0.0,
+            "sire_info": "カジノドライヴ",
+            "bms_info": "Mineshaft"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "テルペリオン",
+            "sex_age": "牡5",
+            "jockey": "松若風馬",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "2-2-2-2",
+            "last_3f": 0.0,
+            "sire_info": "フリオーソ",
+            "bms_info": "ブライアンズタイム"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "グリム",
+          "sex_age": "牡4",
+          "jockey": "武豊",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "3-4-4-3",
+          "last_3f": 0.0,
+          "sire_info": "ゼンノロブロイ",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "201807163509",
+        "date": "2018-07-16",
+        "course": "",
+        "race_name": "マーキュリーＣ（中央交流） Ｊｐｎ３",
+        "baba": "良",
+        "finish_time": "2:03.5",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ミツバ",
+            "sex_age": "牡6",
+            "jockey": "松山弘平",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "6-6-5-2",
+            "last_3f": 0.0,
+            "sire_info": "カネヒキリ",
+            "bms_info": "フジキセキ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ヨシオ",
+            "sex_age": "牡5",
+            "jockey": "戸崎圭太",
+            "odds": 0.0,
+            "popularity": 4,
+            "pass_order": "1-1-1-1",
+            "last_3f": 0.0,
+            "sire_info": "ヨハネスブルグ",
+            "bms_info": "Hennessy"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "フェニックスマーク",
+            "sex_age": "牡4",
+            "jockey": "横山典弘",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "3-3-3-2",
+            "last_3f": 0.0,
+            "sire_info": "シニスターミニスター",
+            "bms_info": "Old Trieste"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "フェニックスマーク",
+          "sex_age": "牡4",
+          "jockey": "横山典弘",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "3-3-3-2",
+          "last_3f": 0.0,
+          "sire_info": "シニスターミニスター",
+          "bms_info": "Old Trieste"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "201707173509",
+        "date": "2017-07-17",
+        "course": "",
+        "race_name": "マーキュリーＣ（中央交流） Ｊｐｎ３",
+        "baba": "良",
+        "finish_time": "2:02.1",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ミツバ",
+            "sex_age": "牡5",
+            "jockey": "松山弘平",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "6-6-5-5",
+            "last_3f": 0.0,
+            "sire_info": "カネヒキリ",
+            "bms_info": "フジキセキ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ピオネロ",
+            "sex_age": "牡6",
+            "jockey": "戸崎圭太",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "4-4-4-3",
+            "last_3f": 0.0,
+            "sire_info": "ネオユニヴァース",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "クリノスターオー",
+            "sex_age": "牡7",
+            "jockey": "幸英明",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "2-2-2-1",
+            "last_3f": 0.0,
+            "sire_info": "アドマイヤボス",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ミツバ",
+          "sex_age": "牡5",
+          "jockey": "松山弘平",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "6-6-5-5",
+          "last_3f": 0.0,
+          "sire_info": "カネヒキリ",
+          "bms_info": "フジキセキ"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

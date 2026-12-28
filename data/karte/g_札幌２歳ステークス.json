@@ -3353,5 +3353,738 @@
         }
       ]
     }
-  }
+  },
+  "race": {
+    "race_id": "g_札幌２歳ステークス",
+    "date": "2017〜2026",
+    "course": "札幌",
+    "race_num": 11,
+    "name": "札幌２歳ステークス",
+    "surface": "芝",
+    "distance": 1800
+  },
+  "past_10_trend": {
+    "summary": "【札幌２歳ステークスの過去10回集計】ラップ傾向は「前傾消耗」が主体。4角4番手以内の勝ち馬率は30%、1番人気の複勝率は80%。差し・中団勢の台頭も十分ある展開。",
+    "count": 10,
+    "items": [
+      {
+        "race_id": "202609050111",
+        "date": "2026-09-05",
+        "course": "Sapporo",
+        "race_name": "札幌２歳ステークス",
+        "baba": "良",
+        "finish_time": "1:50.3",
+        "front_3f": 37.3,
+        "front_5f": 61.8,
+        "back_5f": 61.1,
+        "back_3f": 36.3,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ショウナンガレオン",
+            "sex_age": "牡2",
+            "jockey": "鮫島克駿",
+            "odds": 1.1,
+            "popularity": 1,
+            "pass_order": "2-2-2-2",
+            "last_3f": 35.9,
+            "sire_info": "Flightline",
+            "bms_info": "Full Mast"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "コスモハナミズキ",
+            "sex_age": "牝2",
+            "jockey": "佐々木大",
+            "odds": 9.3,
+            "popularity": 3,
+            "pass_order": "1-1-1-1",
+            "last_3f": 37.3,
+            "sire_info": "ウインブライト",
+            "bms_info": "ロージズインメイ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "デザートスピリット",
+            "sex_age": "牡2",
+            "jockey": "横山和生",
+            "odds": 18.0,
+            "popularity": 4,
+            "pass_order": "5-5-6-6",
+            "last_3f": 36.6,
+            "sire_info": "イスラボニータ",
+            "bms_info": "Oasis Dream"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ショウナンガレオン",
+          "sex_age": "牡2",
+          "jockey": "鮫島克駿",
+          "odds": 1.1,
+          "popularity": 1,
+          "pass_order": "2-2-2-2",
+          "last_3f": 35.9,
+          "sire_info": "Flightline",
+          "bms_info": "Full Mast"
+        },
+        "payouts": {
+          "win": "110円",
+          "place": "100円 / 130円 / 170円",
+          "quinella": "360円",
+          "exacta": "380円",
+          "trio": "760円",
+          "trifecta": "1,390円"
+        }
+      },
+      {
+        "race_id": "202509060111",
+        "date": "2025-09-06",
+        "course": "Sapporo",
+        "race_name": "札幌２歳ステークス",
+        "baba": "稍重",
+        "finish_time": "1:50.6",
+        "front_3f": 38.2,
+        "front_5f": 62.6,
+        "back_5f": 60.1,
+        "back_3f": 36.1,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ショウナンガルフ",
+            "sex_age": "牡2",
+            "jockey": "池添謙一",
+            "odds": 3.4,
+            "popularity": 1,
+            "pass_order": "9-9-11-9",
+            "last_3f": 35.0,
+            "sire_info": "ハービンジャー",
+            "bms_info": "ハーツクライ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ジーネキング",
+            "sex_age": "牡2",
+            "jockey": "斎藤新",
+            "odds": 31.1,
+            "popularity": 10,
+            "pass_order": "1-1-1-1",
+            "last_3f": 36.1,
+            "sire_info": "コントレイル",
+            "bms_info": "Into Mischief"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "スマートプリエール",
+            "sex_age": "牝2",
+            "jockey": "武豊",
+            "odds": 5.3,
+            "popularity": 4,
+            "pass_order": "7-5-6-6",
+            "last_3f": 35.7,
+            "sire_info": "エピファネイア",
+            "bms_info": "ディープインパクト"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ショウナンガルフ",
+          "sex_age": "牡2",
+          "jockey": "池添謙一",
+          "odds": 3.4,
+          "popularity": 1,
+          "pass_order": "9-9-11-9",
+          "last_3f": 35.0,
+          "sire_info": "ハービンジャー",
+          "bms_info": "ハーツクライ"
+        },
+        "payouts": {
+          "win": "340円",
+          "place": "170円 / 590円 / 170円",
+          "quinella": "4,640円",
+          "exacta": "6,300円",
+          "trio": "6,410円",
+          "trifecta": "32,110円"
+        }
+      },
+      {
+        "race_id": "202408310111",
+        "date": "2024-08-31",
+        "course": "Sapporo",
+        "race_name": "札幌２歳ステークス",
+        "baba": "良",
+        "finish_time": "1:50.3",
+        "front_3f": 36.3,
+        "front_5f": 61.0,
+        "back_5f": 61.5,
+        "back_3f": 37.2,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "マジックサンズ",
+            "sex_age": "牡2",
+            "jockey": "佐々木大",
+            "odds": 4.3,
+            "popularity": 3,
+            "pass_order": "6-6-6-2",
+            "last_3f": 36.6,
+            "sire_info": "キズナ",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "アルマヴェローチェ",
+            "sex_age": "牝2",
+            "jockey": "横山武史",
+            "odds": 23.4,
+            "popularity": 6,
+            "pass_order": "6-6-8-5",
+            "last_3f": 36.3,
+            "sire_info": "ハービンジャー",
+            "bms_info": "ダイワメジャー"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ファイアンクランツ",
+            "sex_age": "牡2",
+            "jockey": "鮫島克駿",
+            "odds": 3.5,
+            "popularity": 1,
+            "pass_order": "11-11-10-5",
+            "last_3f": 36.4,
+            "sire_info": "ドゥラメンテ",
+            "bms_info": "ハーツクライ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "ファイアンクランツ",
+          "sex_age": "牡2",
+          "jockey": "鮫島克駿",
+          "odds": 3.5,
+          "popularity": 1,
+          "pass_order": "11-11-10-5",
+          "last_3f": 36.4,
+          "sire_info": "ドゥラメンテ",
+          "bms_info": "ハーツクライ"
+        },
+        "payouts": {
+          "win": "430円",
+          "place": "160円 / 400円 / 150円",
+          "quinella": "4,070円",
+          "exacta": "5,650円",
+          "trio": "4,100円",
+          "trifecta": "26,070円"
+        }
+      },
+      {
+        "race_id": "202309020111",
+        "date": "2023-09-02",
+        "course": "Sapporo",
+        "race_name": "札幌２歳ステークス",
+        "baba": "稍重",
+        "finish_time": "1:50.5",
+        "front_3f": 36.8,
+        "front_5f": 62.1,
+        "back_5f": 61.1,
+        "back_3f": 36.5,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "セットアップ",
+            "sex_age": "牡2",
+            "jockey": "横山武史",
+            "odds": 6.8,
+            "popularity": 3,
+            "pass_order": "1-1-1-1",
+            "last_3f": 36.5,
+            "sire_info": "デクラレーションオブウォー",
+            "bms_info": "アルデバラン２"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "パワーホール",
+            "sex_age": "牡2",
+            "jockey": "横山典弘",
+            "odds": 6.9,
+            "popularity": 4,
+            "pass_order": "2-2-2-2",
+            "last_3f": 36.8,
+            "sire_info": "スワーヴリチャード",
+            "bms_info": "コマンズ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ギャンブルルーム",
+            "sex_age": "牡2",
+            "jockey": "松山弘平",
+            "odds": 3.9,
+            "popularity": 2,
+            "pass_order": "3-3-3-3",
+            "last_3f": 37.3,
+            "sire_info": "キズナ",
+            "bms_info": "ヴァーミリアン"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 6,
+          "horse_name": "ガイアメンテ",
+          "sex_age": "牡2",
+          "jockey": "武豊",
+          "odds": 2.3,
+          "popularity": 1,
+          "pass_order": "10-10-5-3",
+          "last_3f": 37.6,
+          "sire_info": "ドゥラメンテ",
+          "bms_info": "Concorde's Tune"
+        },
+        "payouts": {
+          "win": "680円",
+          "place": "180円 / 200円 / 150円",
+          "quinella": "2,060円",
+          "exacta": "4,050円",
+          "trio": "2,370円",
+          "trifecta": "16,700円"
+        }
+      },
+      {
+        "race_id": "202209030111",
+        "date": "2022-09-03",
+        "course": "Sapporo",
+        "race_name": "札幌２歳ステークス",
+        "baba": "良",
+        "finish_time": "1:50.0",
+        "front_3f": 36.7,
+        "front_5f": 61.5,
+        "back_5f": 60.7,
+        "back_3f": 36.3,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ドゥーラ",
+            "sex_age": "牝2",
+            "jockey": "斎藤新",
+            "odds": 4.2,
+            "popularity": 1,
+            "pass_order": "6-5-5-4",
+            "last_3f": 35.7,
+            "sire_info": "ドゥラメンテ",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ドゥアイズ",
+            "sex_age": "牝2",
+            "jockey": "吉田隼人",
+            "odds": 14.6,
+            "popularity": 6,
+            "pass_order": "8-5-4-2",
+            "last_3f": 36.0,
+            "sire_info": "ルーラーシップ",
+            "bms_info": "ディープインパクト"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ダイヤモンドハンズ",
+            "sex_age": "牡2",
+            "jockey": "福永祐一",
+            "odds": 6.1,
+            "popularity": 4,
+            "pass_order": "13-13-13-11",
+            "last_3f": 35.7,
+            "sire_info": "サトノダイヤモンド",
+            "bms_info": "El Corredor"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ドゥーラ",
+          "sex_age": "牝2",
+          "jockey": "斎藤新",
+          "odds": 4.2,
+          "popularity": 1,
+          "pass_order": "6-5-5-4",
+          "last_3f": 35.7,
+          "sire_info": "ドゥラメンテ",
+          "bms_info": "キングカメハメハ"
+        },
+        "payouts": {
+          "win": "420円",
+          "place": "170円 / 310円 / 200円",
+          "quinella": "2,040円",
+          "exacta": "3,780円",
+          "trio": "5,620円",
+          "trifecta": "26,540円"
+        }
+      },
+      {
+        "race_id": "202109040111",
+        "date": "2021-09-04",
+        "course": "Sapporo",
+        "race_name": "札幌２歳ステークス",
+        "baba": "良",
+        "finish_time": "1:49.1",
+        "front_3f": 36.4,
+        "front_5f": 60.3,
+        "back_5f": 60.8,
+        "back_3f": 36.8,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ジオグリフ",
+            "sex_age": "牡2",
+            "jockey": "ルメール",
+            "odds": 2.1,
+            "popularity": 1,
+            "pass_order": "9-9-5-3",
+            "last_3f": 36.1,
+            "sire_info": "ドレフォン",
+            "bms_info": "Gio Ponti"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "アスクワイルドモア",
+            "sex_age": "牡2",
+            "jockey": "武豊",
+            "odds": 12.9,
+            "popularity": 4,
+            "pass_order": "7-7-8-7",
+            "last_3f": 36.5,
+            "sire_info": "キズナ",
+            "bms_info": "ディープインパクト"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "トーセンヴァンノ",
+            "sex_age": "牡2",
+            "jockey": "山田敬士",
+            "odds": 23.1,
+            "popularity": 5,
+            "pass_order": "7-7-7-6",
+            "last_3f": 36.9,
+            "sire_info": "ヴァンキッシュラン",
+            "bms_info": "ディープインパクト"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ジオグリフ",
+          "sex_age": "牡2",
+          "jockey": "ルメール",
+          "odds": 2.1,
+          "popularity": 1,
+          "pass_order": "9-9-5-3",
+          "last_3f": 36.1,
+          "sire_info": "ドレフォン",
+          "bms_info": "Gio Ponti"
+        },
+        "payouts": {
+          "win": "210円",
+          "place": "120円 / 220円 / 280円",
+          "quinella": "960円",
+          "exacta": "1,470円",
+          "trio": "2,770円",
+          "trifecta": "11,510円"
+        }
+      },
+      {
+        "race_id": "202009050111",
+        "date": "2020-09-05",
+        "course": "Sapporo",
+        "race_name": "札幌２歳ステークス",
+        "baba": "良",
+        "finish_time": "1:48.2",
+        "front_3f": 35.0,
+        "front_5f": 59.2,
+        "back_5f": 61.1,
+        "back_3f": 36.9,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ソダシ",
+            "sex_age": "牝2",
+            "jockey": "吉田隼人",
+            "odds": 4.7,
+            "popularity": 2,
+            "pass_order": "4-4-3-1",
+            "last_3f": 36.7,
+            "sire_info": "クロフネ",
+            "bms_info": "French Deputy"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ユーバーレーベン",
+            "sex_age": "牝2",
+            "jockey": "戸崎圭太",
+            "odds": 10.6,
+            "popularity": 5,
+            "pass_order": "14-14-5-3",
+            "last_3f": 36.6,
+            "sire_info": "ゴールドシップ",
+            "bms_info": "ステイゴールド"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "バスラットレオン",
+            "sex_age": "牡2",
+            "jockey": "坂井瑠星",
+            "odds": 3.9,
+            "popularity": 1,
+            "pass_order": "2-2-2-2",
+            "last_3f": 37.2,
+            "sire_info": "キズナ",
+            "bms_info": "ディープインパクト"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "バスラットレオン",
+          "sex_age": "牡2",
+          "jockey": "坂井瑠星",
+          "odds": 3.9,
+          "popularity": 1,
+          "pass_order": "2-2-2-2",
+          "last_3f": 37.2,
+          "sire_info": "キズナ",
+          "bms_info": "ディープインパクト"
+        },
+        "payouts": {
+          "win": "470円",
+          "place": "160円 / 290円 / 150円",
+          "quinella": "2,360円",
+          "exacta": "3,920円",
+          "trio": "3,060円",
+          "trifecta": "17,670円"
+        }
+      },
+      {
+        "race_id": "201908310111",
+        "date": "2019-08-31",
+        "course": "Sapporo",
+        "race_name": "札幌２歳ステークス",
+        "baba": "稍重",
+        "finish_time": "1:50.4",
+        "front_3f": 36.0,
+        "front_5f": 60.6,
+        "back_5f": 62.1,
+        "back_3f": 37.3,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ブラックホール",
+            "sex_age": "牡2",
+            "jockey": "石川裕紀",
+            "odds": 29.4,
+            "popularity": 5,
+            "pass_order": "7-7-9-6",
+            "last_3f": 36.5,
+            "sire_info": "ゴールドシップ",
+            "bms_info": "ステイゴールド"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "サトノゴールド",
+            "sex_age": "牡2",
+            "jockey": "武豊",
+            "odds": 10.2,
+            "popularity": 3,
+            "pass_order": "12-12-12-11",
+            "last_3f": 36.4,
+            "sire_info": "ゴールドシップ",
+            "bms_info": "ステイゴールド"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ダーリントンホール",
+            "sex_age": "牡2",
+            "jockey": "池添謙一",
+            "odds": 2.8,
+            "popularity": 2,
+            "pass_order": "4-3-3-6",
+            "last_3f": 37.5,
+            "sire_info": "New Approach",
+            "bms_info": "Galileo"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 6,
+          "horse_name": "ゴルコンダ",
+          "sex_age": "牡2",
+          "jockey": "ルメール",
+          "odds": 1.8,
+          "popularity": 1,
+          "pass_order": "10-7-7-2",
+          "last_3f": 37.3,
+          "sire_info": "ヴィクトワールピサ",
+          "bms_info": "ネオユニヴァース"
+        },
+        "payouts": {
+          "win": "2,940円",
+          "place": "420円 / 290円 / 140円",
+          "quinella": "6,890円",
+          "exacta": "20,480円",
+          "trio": "6,720円",
+          "trifecta": "89,460円"
+        }
+      },
+      {
+        "race_id": "201809010111",
+        "date": "2018-09-01",
+        "course": "Sapporo",
+        "race_name": "札幌２歳ステークス",
+        "baba": "良",
+        "finish_time": "1:50.1",
+        "front_3f": 36.0,
+        "front_5f": 60.4,
+        "back_5f": 61.9,
+        "back_3f": 37.6,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ニシノデイジー",
+            "sex_age": "牡2",
+            "jockey": "勝浦正樹",
+            "odds": 28.2,
+            "popularity": 6,
+            "pass_order": "10-11-8-2",
+            "last_3f": 37.0,
+            "sire_info": "ハービンジャー",
+            "bms_info": "Dansili"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ナイママ",
+            "sex_age": "牡2",
+            "jockey": "五十嵐冬",
+            "odds": 8.0,
+            "popularity": 4,
+            "pass_order": "8-8-4-1",
+            "last_3f": 37.3,
+            "sire_info": "ダノンバラード",
+            "bms_info": "ディープインパクト"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "クラージュゲリエ",
+            "sex_age": "牡2",
+            "jockey": "Ｍ．デム",
+            "odds": 2.5,
+            "popularity": 1,
+            "pass_order": "8-9-12-5",
+            "last_3f": 36.8,
+            "sire_info": "キングカメハメハ",
+            "bms_info": "Kingmambo"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "クラージュゲリエ",
+          "sex_age": "牡2",
+          "jockey": "Ｍ．デム",
+          "odds": 2.5,
+          "popularity": 1,
+          "pass_order": "8-9-12-5",
+          "last_3f": 36.8,
+          "sire_info": "キングカメハメハ",
+          "bms_info": "Kingmambo"
+        },
+        "payouts": {
+          "win": "2,820円",
+          "place": "340円 / 190円 / 140円",
+          "quinella": "8,770円",
+          "exacta": "23,600円",
+          "trio": "6,320円",
+          "trifecta": "87,570円"
+        }
+      },
+      {
+        "race_id": "201709020111",
+        "date": "2017-09-02",
+        "course": "Sapporo",
+        "race_name": "札幌２歳ステークス",
+        "baba": "稍重",
+        "finish_time": "1:51.4",
+        "front_3f": 37.2,
+        "front_5f": 62.4,
+        "back_5f": 61.6,
+        "back_3f": 36.6,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ロックディスタウン",
+            "sex_age": "牝2",
+            "jockey": "ルメール",
+            "odds": 3.0,
+            "popularity": 1,
+            "pass_order": "7-6-6-4",
+            "last_3f": 36.1,
+            "sire_info": "オルフェーヴル",
+            "bms_info": "ステイゴールド"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ファストアプローチ",
+            "sex_age": "牡2",
+            "jockey": "蛯名正義",
+            "odds": 8.9,
+            "popularity": 4,
+            "pass_order": "3-3-2-2",
+            "last_3f": 36.4,
+            "sire_info": "Dawn Approach",
+            "bms_info": "New Approach"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ダブルシャープ",
+            "sex_age": "牡2",
+            "jockey": "石川倭",
+            "odds": 17.8,
+            "popularity": 7,
+            "pass_order": "14-14-14-4",
+            "last_3f": 35.3,
+            "sire_info": "ベーカバド",
+            "bms_info": "Cape Cross"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ロックディスタウン",
+          "sex_age": "牝2",
+          "jockey": "ルメール",
+          "odds": 3.0,
+          "popularity": 1,
+          "pass_order": "7-6-6-4",
+          "last_3f": 36.1,
+          "sire_info": "オルフェーヴル",
+          "bms_info": "ステイゴールド"
+        },
+        "payouts": {
+          "win": "300円",
+          "place": "160円 / 280円 / 420円",
+          "quinella": "1,760円",
+          "exacta": "2,670円",
+          "trio": "9,330円",
+          "trifecta": "33,770円"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

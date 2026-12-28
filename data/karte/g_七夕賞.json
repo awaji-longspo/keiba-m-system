@@ -4582,5 +4582,738 @@
         }
       ]
     }
-  }
+  },
+  "race": {
+    "race_id": "g_七夕賞",
+    "date": "2017〜2026",
+    "course": "",
+    "race_num": 11,
+    "name": "七夕賞",
+    "surface": "芝",
+    "distance": 2000
+  },
+  "past_10_trend": {
+    "summary": "【七夕賞の過去10回集計】ラップ傾向は「前傾消耗」が主体。4角4番手以内の勝ち馬率は40%、1番人気の複勝率は40%。差し・中団勢の台頭も十分ある展開。",
+    "count": 10,
+    "items": [
+      {
+        "race_id": "202607120311",
+        "date": "2026-07-12",
+        "course": "Fukushima",
+        "race_name": "七夕賞",
+        "baba": "稍重",
+        "finish_time": "1:57.9",
+        "front_3f": 34.3,
+        "front_5f": 57.8,
+        "back_5f": 60.1,
+        "back_3f": 36.3,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "アスクナイスショー",
+            "sex_age": "牡5",
+            "jockey": "田辺裕信",
+            "odds": 5.0,
+            "popularity": 2,
+            "pass_order": "2-2-2-1",
+            "last_3f": 35.8,
+            "sire_info": "シルバーステート",
+            "bms_info": "アドマイヤムーン"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "マイネルモーント",
+            "sex_age": "牡6",
+            "jockey": "石川裕紀",
+            "odds": 13.2,
+            "popularity": 6,
+            "pass_order": "8-9-7-5",
+            "last_3f": 35.7,
+            "sire_info": "ゴールドシップ",
+            "bms_info": "ロージズインメイ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "オニャンコポン",
+            "sex_age": "セ7",
+            "jockey": "吉田豊",
+            "odds": 73.5,
+            "popularity": 15,
+            "pass_order": "14-14-13-7",
+            "last_3f": 35.4,
+            "sire_info": "エイシンフラッシュ",
+            "bms_info": "ヴィクトワールピサ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 7,
+          "horse_name": "カラマティアノス",
+          "sex_age": "牡4",
+          "jockey": "岩田康誠",
+          "odds": 4.7,
+          "popularity": 1,
+          "pass_order": "8-7-7-10",
+          "last_3f": 36.5,
+          "sire_info": "レイデオロ",
+          "bms_info": "ハーツクライ"
+        },
+        "payouts": {
+          "win": "500円",
+          "place": "240円 / 370円 / 1,190円",
+          "quinella": "3,260円",
+          "exacta": "5,750円",
+          "trio": "68,290円",
+          "trifecta": "223,050円"
+        }
+      },
+      {
+        "race_id": "202507130311",
+        "date": "2025-07-13",
+        "course": "Fukushima",
+        "race_name": "七夕賞",
+        "baba": "良",
+        "finish_time": "2:00.5",
+        "front_3f": 34.7,
+        "front_5f": 59.4,
+        "back_5f": 61.1,
+        "back_3f": 36.0,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "コスモフリーゲン",
+            "sex_age": "牡5",
+            "jockey": "柴田大知",
+            "odds": 4.2,
+            "popularity": 2,
+            "pass_order": "1-1-1-1",
+            "last_3f": 36.0,
+            "sire_info": "スクリーンヒーロー",
+            "bms_info": "グラスワンダー"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ドゥラドーレス",
+            "sex_age": "牡6",
+            "jockey": "戸崎圭太",
+            "odds": 3.0,
+            "popularity": 1,
+            "pass_order": "7-7-5-4",
+            "last_3f": 35.4,
+            "sire_info": "ドゥラメンテ",
+            "bms_info": "ハービンジャー"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "オニャンコポン",
+            "sex_age": "セ6",
+            "jockey": "菅原明良",
+            "odds": 49.8,
+            "popularity": 11,
+            "pass_order": "8-8-8-8",
+            "last_3f": 35.7,
+            "sire_info": "エイシンフラッシュ",
+            "bms_info": "ヴィクトワールピサ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "ドゥラドーレス",
+          "sex_age": "牡6",
+          "jockey": "戸崎圭太",
+          "odds": 3.0,
+          "popularity": 1,
+          "pass_order": "7-7-5-4",
+          "last_3f": 35.4,
+          "sire_info": "ドゥラメンテ",
+          "bms_info": "ハービンジャー"
+        },
+        "payouts": {
+          "win": "420円",
+          "place": "160円 / 140円 / 790円",
+          "quinella": "780円",
+          "exacta": "1,440円",
+          "trio": "15,500円",
+          "trifecta": "50,320円"
+        }
+      },
+      {
+        "race_id": "202407070311",
+        "date": "2024-07-07",
+        "course": "Fukushima",
+        "race_name": "七夕賞",
+        "baba": "良",
+        "finish_time": "1:57.9",
+        "front_3f": 33.6,
+        "front_5f": 57.3,
+        "back_5f": 60.6,
+        "back_3f": 36.6,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "レッドラディエンス",
+            "sex_age": "牡5",
+            "jockey": "戸崎圭太",
+            "odds": 4.3,
+            "popularity": 2,
+            "pass_order": "8-8-8-8",
+            "last_3f": 34.9,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "キングズパレス",
+            "sex_age": "牡5",
+            "jockey": "松岡正海",
+            "odds": 3.8,
+            "popularity": 1,
+            "pass_order": "10-9-9-9",
+            "last_3f": 34.9,
+            "sire_info": "キングカメハメハ",
+            "bms_info": "Dubawi"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ノッキングポイント",
+            "sex_age": "牡4",
+            "jockey": "杉原誠人",
+            "odds": 20.0,
+            "popularity": 8,
+            "pass_order": "6-6-6-6",
+            "last_3f": 36.0,
+            "sire_info": "モーリス",
+            "bms_info": "スクリーンヒーロー"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "キングズパレス",
+          "sex_age": "牡5",
+          "jockey": "松岡正海",
+          "odds": 3.8,
+          "popularity": 1,
+          "pass_order": "10-9-9-9",
+          "last_3f": 34.9,
+          "sire_info": "キングカメハメハ",
+          "bms_info": "Dubawi"
+        },
+        "payouts": {
+          "win": "430円",
+          "place": "170円 / 160円 / 500円",
+          "quinella": "900円",
+          "exacta": "1,650円",
+          "trio": "5,880円",
+          "trifecta": "22,990円"
+        }
+      },
+      {
+        "race_id": "202307090311",
+        "date": "2023-07-09",
+        "course": "Fukushima",
+        "race_name": "七夕賞",
+        "baba": "稍重",
+        "finish_time": "1:59.8",
+        "front_3f": 35.5,
+        "front_5f": 60.7,
+        "back_5f": 59.1,
+        "back_3f": 35.0,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "セイウンハーデス",
+            "sex_age": "牡4",
+            "jockey": "幸英明",
+            "odds": 5.2,
+            "popularity": 2,
+            "pass_order": "3-4-2-2",
+            "last_3f": 34.9,
+            "sire_info": "シルバーステート",
+            "bms_info": "マンハッタンカフェ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ククナ",
+            "sex_age": "牝5",
+            "jockey": "石川裕紀",
+            "odds": 20.7,
+            "popularity": 9,
+            "pass_order": "3-2-5-4",
+            "last_3f": 34.9,
+            "sire_info": "キングカメハメハ",
+            "bms_info": "Kingmambo"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ホウオウエミーズ",
+            "sex_age": "牝6",
+            "jockey": "丸田恭介",
+            "odds": 50.7,
+            "popularity": 13,
+            "pass_order": "8-7-8-6",
+            "last_3f": 34.6,
+            "sire_info": "ロードカナロア",
+            "bms_info": "キングカメハメハ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 4,
+          "horse_name": "バトルボーン",
+          "sex_age": "牡4",
+          "jockey": "津村明秀",
+          "odds": 4.7,
+          "popularity": 1,
+          "pass_order": "1-1-1-1",
+          "last_3f": 35.3,
+          "sire_info": "シルバーステート",
+          "bms_info": "ジャングルポケット"
+        },
+        "payouts": {
+          "win": "520円",
+          "place": "220円 / 530円 / 1,040円",
+          "quinella": "6,510円",
+          "exacta": "10,090円",
+          "trio": "75,570円",
+          "trifecta": "274,320円"
+        }
+      },
+      {
+        "race_id": "202207100311",
+        "date": "2022-07-10",
+        "course": "Fukushima",
+        "race_name": "七夕賞",
+        "baba": "稍重",
+        "finish_time": "1:57.8",
+        "front_3f": 34.4,
+        "front_5f": 58.5,
+        "back_5f": 59.3,
+        "back_3f": 35.3,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "エヒト",
+            "sex_age": "牡5",
+            "jockey": "田中勝春",
+            "odds": 16.2,
+            "popularity": 6,
+            "pass_order": "6-6-5-3",
+            "last_3f": 34.4,
+            "sire_info": "ルーラーシップ",
+            "bms_info": "ディープインパクト"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ヒートオンビート",
+            "sex_age": "牡5",
+            "jockey": "池添謙一",
+            "odds": 3.3,
+            "popularity": 1,
+            "pass_order": "10-11-10-8",
+            "last_3f": 34.3,
+            "sire_info": "キングカメハメハ",
+            "bms_info": "ディープインパクト"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "アンティシペイト",
+            "sex_age": "牡5",
+            "jockey": "武藤雅",
+            "odds": 4.2,
+            "popularity": 2,
+            "pass_order": "11-9-8-5",
+            "last_3f": 34.5,
+            "sire_info": "ルーラーシップ",
+            "bms_info": "キングカメハメハ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "ヒートオンビート",
+          "sex_age": "牡5",
+          "jockey": "池添謙一",
+          "odds": 3.3,
+          "popularity": 1,
+          "pass_order": "10-11-10-8",
+          "last_3f": 34.3,
+          "sire_info": "キングカメハメハ",
+          "bms_info": "ディープインパクト"
+        },
+        "payouts": {
+          "win": "1,620円",
+          "place": "340円 / 150円 / 170円",
+          "quinella": "3,260円",
+          "exacta": "8,320円",
+          "trio": "5,720円",
+          "trifecta": "39,600円"
+        }
+      },
+      {
+        "race_id": "202107110311",
+        "date": "2021-07-11",
+        "course": "Fukushima",
+        "race_name": "七夕賞",
+        "baba": "稍重",
+        "finish_time": "2:02.2",
+        "front_3f": 35.8,
+        "front_5f": 60.8,
+        "back_5f": 61.4,
+        "back_3f": 37.1,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "トーラスジェミニ",
+            "sex_age": "牡5",
+            "jockey": "戸崎圭太",
+            "odds": 5.9,
+            "popularity": 2,
+            "pass_order": "2-2-2-2",
+            "last_3f": 37.0,
+            "sire_info": "キングズベスト",
+            "bms_info": "Kingmambo"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ロザムール",
+            "sex_age": "牝5",
+            "jockey": "Ｍ．デム",
+            "odds": 14.1,
+            "popularity": 7,
+            "pass_order": "1-1-1-1",
+            "last_3f": 37.1,
+            "sire_info": "ローズキングダム",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ショウナンバルディ",
+            "sex_age": "牡5",
+            "jockey": "岩田康誠",
+            "odds": 16.1,
+            "popularity": 9,
+            "pass_order": "6-6-8-8",
+            "last_3f": 36.7,
+            "sire_info": "キングズベスト",
+            "bms_info": "Kingmambo"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 14,
+          "horse_name": "クレッシェンドラヴ",
+          "sex_age": "牡7",
+          "jockey": "内田博幸",
+          "odds": 4.8,
+          "popularity": 1,
+          "pass_order": "9-8-8-9",
+          "last_3f": 37.9,
+          "sire_info": "ステイゴールド",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "590円",
+          "place": "280円 / 430円 / 520円",
+          "quinella": "4,600円",
+          "exacta": "8,060円",
+          "trio": "15,020円",
+          "trifecta": "64,440円"
+        }
+      },
+      {
+        "race_id": "202007120311",
+        "date": "2020-07-12",
+        "course": "Fukushima",
+        "race_name": "七夕賞",
+        "baba": "稍重",
+        "finish_time": "2:02.5",
+        "front_3f": 36.6,
+        "front_5f": 61.3,
+        "back_5f": 61.2,
+        "back_3f": 37.3,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "クレッシェンドラヴ",
+            "sex_age": "牡6",
+            "jockey": "内田博幸",
+            "odds": 7.4,
+            "popularity": 3,
+            "pass_order": "12-11-9-5",
+            "last_3f": 36.6,
+            "sire_info": "ステイゴールド",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ブラヴァス",
+            "sex_age": "牡4",
+            "jockey": "福永祐一",
+            "odds": 12.4,
+            "popularity": 7,
+            "pass_order": "5-6-2-4",
+            "last_3f": 37.2,
+            "sire_info": "キングカメハメハ",
+            "bms_info": "Kingmambo"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ヴァンケドミンゴ",
+            "sex_age": "牡4",
+            "jockey": "酒井学",
+            "odds": 11.8,
+            "popularity": 6,
+            "pass_order": "7-9-6-7",
+            "last_3f": 37.1,
+            "sire_info": "ルーラーシップ",
+            "bms_info": "キングカメハメハ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 9,
+          "horse_name": "ジナンボー",
+          "sex_age": "牡5",
+          "jockey": "レーン",
+          "odds": 4.8,
+          "popularity": 1,
+          "pass_order": "13-14-14-11",
+          "last_3f": 37.2,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "740円",
+          "place": "260円 / 390円 / 370円",
+          "quinella": "4,730円",
+          "exacta": "8,750円",
+          "trio": "19,850円",
+          "trifecta": "111,330円"
+        }
+      },
+      {
+        "race_id": "201907070311",
+        "date": "2019-07-07",
+        "course": "Fukushima",
+        "race_name": "七夕賞",
+        "baba": "稍重",
+        "finish_time": "1:59.6",
+        "front_3f": 34.3,
+        "front_5f": 58.0,
+        "back_5f": 61.6,
+        "back_3f": 37.5,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ミッキースワロー",
+            "sex_age": "牡5",
+            "jockey": "菊沢一樹",
+            "odds": 8.2,
+            "popularity": 3,
+            "pass_order": "10-10-9-4",
+            "last_3f": 36.7,
+            "sire_info": "トーセンホマレボシ",
+            "bms_info": "ディープインパクト"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "クレッシェンドラヴ",
+            "sex_age": "牡5",
+            "jockey": "内田博幸",
+            "odds": 6.1,
+            "popularity": 2,
+            "pass_order": "14-12-10-8",
+            "last_3f": 36.6,
+            "sire_info": "ステイゴールド",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ロードヴァンドール",
+            "sex_age": "牡6",
+            "jockey": "横山典弘",
+            "odds": 27.0,
+            "popularity": 12,
+            "pass_order": "3-3-3-3",
+            "last_3f": 37.8,
+            "sire_info": "ダイワメジャー",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 11,
+          "horse_name": "ロシュフォール",
+          "sex_age": "牡4",
+          "jockey": "三浦皇成",
+          "odds": 4.2,
+          "popularity": 1,
+          "pass_order": "11-11-11-11",
+          "last_3f": 37.7,
+          "sire_info": "キングカメハメハ",
+          "bms_info": "Kingmambo"
+        },
+        "payouts": {
+          "win": "820円",
+          "place": "300円 / 220円 / 680円",
+          "quinella": "2,710円",
+          "exacta": "5,960円",
+          "trio": "31,460円",
+          "trifecta": "172,290円"
+        }
+      },
+      {
+        "race_id": "201807080311",
+        "date": "2018-07-08",
+        "course": "Fukushima",
+        "race_name": "七夕賞",
+        "baba": "稍重",
+        "finish_time": "2:00.8",
+        "front_3f": 34.4,
+        "front_5f": 58.2,
+        "back_5f": 62.6,
+        "back_3f": 38.6,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "メドウラーク",
+            "sex_age": "牡7",
+            "jockey": "丸田恭介",
+            "odds": 100.8,
+            "popularity": 11,
+            "pass_order": "11-10-8-6",
+            "last_3f": 37.5,
+            "sire_info": "タニノギムレット",
+            "bms_info": "ブライアンズタイム"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "マイネルサージュ",
+            "sex_age": "牡6",
+            "jockey": "津村明秀",
+            "odds": 7.8,
+            "popularity": 4,
+            "pass_order": "12-12-10-6",
+            "last_3f": 37.3,
+            "sire_info": "ハービンジャー",
+            "bms_info": "Dansili"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "パワーポケット",
+            "sex_age": "牡6",
+            "jockey": "江田照男",
+            "odds": 138.1,
+            "popularity": 12,
+            "pass_order": "6-7-4-3",
+            "last_3f": 38.2,
+            "sire_info": "エンパイアメーカー",
+            "bms_info": "Unbridled"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 4,
+          "horse_name": "サーブルオール",
+          "sex_age": "牡5",
+          "jockey": "戸崎圭太",
+          "odds": 2.8,
+          "popularity": 1,
+          "pass_order": "9-9-7-3",
+          "last_3f": 38.2,
+          "sire_info": "ハービンジャー",
+          "bms_info": "Dansili"
+        },
+        "payouts": {
+          "win": "10,080円",
+          "place": "1,290円 / 260円 / 2,660円",
+          "quinella": "23,250円",
+          "exacta": "68,760円",
+          "trio": "293,520円",
+          "trifecta": "2,563,330円"
+        }
+      },
+      {
+        "race_id": "201707090311",
+        "date": "2017-07-09",
+        "course": "Fukushima",
+        "race_name": "七夕賞",
+        "baba": "良",
+        "finish_time": "1:58.2",
+        "front_3f": 33.9,
+        "front_5f": 58.0,
+        "back_5f": 60.2,
+        "back_3f": 36.6,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ゼーヴィント",
+            "sex_age": "牡4",
+            "jockey": "戸崎圭太",
+            "odds": 3.4,
+            "popularity": 1,
+            "pass_order": "7-7-5-3",
+            "last_3f": 36.1,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "マイネルフロスト",
+            "sex_age": "牡6",
+            "jockey": "柴田大知",
+            "odds": 8.6,
+            "popularity": 5,
+            "pass_order": "4-3-2-1",
+            "last_3f": 36.7,
+            "sire_info": "ブラックタイド",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ソールインパクト",
+            "sex_age": "牡5",
+            "jockey": "大野拓弥",
+            "odds": 17.1,
+            "popularity": 7,
+            "pass_order": "9-9-5-5",
+            "last_3f": 36.3,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ゼーヴィント",
+          "sex_age": "牡4",
+          "jockey": "戸崎圭太",
+          "odds": 3.4,
+          "popularity": 1,
+          "pass_order": "7-7-5-3",
+          "last_3f": 36.1,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "340円",
+          "place": "150円 / 240円 / 380円",
+          "quinella": "1,420円",
+          "exacta": "2,300円",
+          "trio": "6,180円",
+          "trifecta": "21,540円"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

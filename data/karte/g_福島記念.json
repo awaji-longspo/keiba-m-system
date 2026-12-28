@@ -4810,5 +4810,667 @@
         }
       ]
     }
-  }
+  },
+  "race": {
+    "race_id": "g_福島記念",
+    "date": "2018〜2026",
+    "course": "福島",
+    "race_num": 11,
+    "name": "福島記念",
+    "surface": "芝",
+    "distance": 2000
+  },
+  "past_10_trend": {
+    "summary": "【福島記念の過去9回集計】ラップ傾向は「前傾消耗」が主体。4角4番手以内の勝ち馬率は56%、1番人気の複勝率は78%。差し・中団勢の台頭も十分ある展開。",
+    "count": 9,
+    "items": [
+      {
+        "race_id": "202611210311",
+        "date": "2026-11-21",
+        "course": "Fukushima",
+        "race_name": "福島記念",
+        "baba": "良",
+        "finish_time": "2:03.2",
+        "front_3f": 36.1,
+        "front_5f": 61.7,
+        "back_5f": 61.5,
+        "back_3f": 36.4,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "マリアイリダータ",
+            "sex_age": "牝4",
+            "jockey": "戸崎圭太",
+            "odds": 3.3,
+            "popularity": 1,
+            "pass_order": "6-6-4-2",
+            "last_3f": 36.1,
+            "sire_info": "ドゥラメンテ",
+            "bms_info": "オルフェーヴル"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ゼンダンハヤブサ",
+            "sex_age": "牡4",
+            "jockey": "酒井学",
+            "odds": 28.5,
+            "popularity": 11,
+            "pass_order": "2-1-2-1",
+            "last_3f": 36.6,
+            "sire_info": "スマートオーディン",
+            "bms_info": "アグネスタキオン"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "カラマティアノス",
+            "sex_age": "牡4",
+            "jockey": "津村明秀",
+            "odds": 8.1,
+            "popularity": 4,
+            "pass_order": "8-6-9-10",
+            "last_3f": 36.3,
+            "sire_info": "レイデオロ",
+            "bms_info": "ハーツクライ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "マリアイリダータ",
+          "sex_age": "牝4",
+          "jockey": "戸崎圭太",
+          "odds": 3.3,
+          "popularity": 1,
+          "pass_order": "6-6-4-2",
+          "last_3f": 36.1,
+          "sire_info": "ドゥラメンテ",
+          "bms_info": "オルフェーヴル"
+        },
+        "payouts": {
+          "win": "330円",
+          "place": "150円 / 640円 / 250円",
+          "quinella": "5,200円",
+          "exacta": "7,510円",
+          "trio": "9,510円",
+          "trifecta": "49,810円"
+        }
+      },
+      {
+        "race_id": "202511220311",
+        "date": "2025-11-22",
+        "course": "Fukushima",
+        "race_name": "福島記念",
+        "baba": "良",
+        "finish_time": "1:59.9",
+        "front_3f": 36.1,
+        "front_5f": 61.1,
+        "back_5f": 58.8,
+        "back_3f": 34.2,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ニシノティアモ",
+            "sex_age": "牝4",
+            "jockey": "津村明秀",
+            "odds": 3.9,
+            "popularity": 2,
+            "pass_order": "2-2-2-2",
+            "last_3f": 34.0,
+            "sire_info": "ドゥラメンテ",
+            "bms_info": "コンデュイット"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "エコロヴァルツ",
+            "sex_age": "牡4",
+            "jockey": "プーシャ",
+            "odds": 3.4,
+            "popularity": 1,
+            "pass_order": "4-8-7-7",
+            "last_3f": 33.8,
+            "sire_info": "ブラックタイド",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "パレハ",
+            "sex_age": "牝4",
+            "jockey": "鮫島克駿",
+            "odds": 18.6,
+            "popularity": 7,
+            "pass_order": "12-12-11-9",
+            "last_3f": 33.6,
+            "sire_info": "サトノクラウン",
+            "bms_info": "ディープインパクト"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "エコロヴァルツ",
+          "sex_age": "牡4",
+          "jockey": "プーシャ",
+          "odds": 3.4,
+          "popularity": 1,
+          "pass_order": "4-8-7-7",
+          "last_3f": 33.8,
+          "sire_info": "ブラックタイド",
+          "bms_info": "キングカメハメハ"
+        },
+        "payouts": {
+          "win": "390円",
+          "place": "160円 / 160円 / 330円",
+          "quinella": "840円",
+          "exacta": "1,850円",
+          "trio": "3,840円",
+          "trifecta": "14,530円"
+        }
+      },
+      {
+        "race_id": "202411100311",
+        "date": "2024-11-10",
+        "course": "Fukushima",
+        "race_name": "福島記念",
+        "baba": "良",
+        "finish_time": "2:00.7",
+        "front_3f": 34.8,
+        "front_5f": 59.5,
+        "back_5f": 61.2,
+        "back_3f": 37.2,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "アラタ",
+            "sex_age": "牡7",
+            "jockey": "大野拓弥",
+            "odds": 12.6,
+            "popularity": 7,
+            "pass_order": "15-15-14-10",
+            "last_3f": 36.3,
+            "sire_info": "キングカメハメハ",
+            "bms_info": "ハーツクライ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "フェアエールング",
+            "sex_age": "牝4",
+            "jockey": "丹内祐次",
+            "odds": 11.2,
+            "popularity": 6,
+            "pass_order": "12-11-13-10",
+            "last_3f": 36.8,
+            "sire_info": "ゴールドシップ",
+            "bms_info": "ステイゴールド"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ダンディズム",
+            "sex_age": "セ8",
+            "jockey": "三浦皇成",
+            "odds": 7.0,
+            "popularity": 3,
+            "pass_order": "13-13-6-3",
+            "last_3f": 37.2,
+            "sire_info": "マンハッタンカフェ",
+            "bms_info": "Singspiel"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 7,
+          "horse_name": "ドクタードリトル",
+          "sex_age": "牡4",
+          "jockey": "幸英明",
+          "odds": 3.7,
+          "popularity": 1,
+          "pass_order": "8-9-10-10",
+          "last_3f": 37.3,
+          "sire_info": "デクラレーションオブウォー",
+          "bms_info": "キングカメハメハ"
+        },
+        "payouts": {
+          "win": "1,260円",
+          "place": "350円 / 400円 / 270円",
+          "quinella": "7,320円",
+          "exacta": "14,020円",
+          "trio": "19,070円",
+          "trifecta": "125,060円"
+        }
+      },
+      {
+        "race_id": "202311120311",
+        "date": "2023-11-12",
+        "course": "Fukushima",
+        "race_name": "福島記念",
+        "baba": "稍重",
+        "finish_time": "2:00.9",
+        "front_3f": 34.6,
+        "front_5f": 59.5,
+        "back_5f": 61.4,
+        "back_3f": 36.9,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ホウオウエミーズ",
+            "sex_age": "牝6",
+            "jockey": "田辺裕信",
+            "odds": 5.5,
+            "popularity": 3,
+            "pass_order": "11-12-8-3",
+            "last_3f": 36.1,
+            "sire_info": "ロードカナロア",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ダンディズム",
+            "sex_age": "セ7",
+            "jockey": "富田暁",
+            "odds": 27.4,
+            "popularity": 12,
+            "pass_order": "13-13-11-6",
+            "last_3f": 35.9,
+            "sire_info": "マンハッタンカフェ",
+            "bms_info": "Singspiel"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "カレンルシェルブル",
+            "sex_age": "牡5",
+            "jockey": "吉田隼人",
+            "odds": 8.6,
+            "popularity": 4,
+            "pass_order": "13-13-13-11",
+            "last_3f": 36.0,
+            "sire_info": "ハービンジャー",
+            "bms_info": "Dansili"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 6,
+          "horse_name": "シルトホルン",
+          "sex_age": "牡3",
+          "jockey": "大野拓弥",
+          "odds": 4.8,
+          "popularity": 1,
+          "pass_order": "2-2-3-3",
+          "last_3f": 37.2,
+          "sire_info": "スクリーンヒーロー",
+          "bms_info": "Langfuhr"
+        },
+        "payouts": {
+          "win": "550円",
+          "place": "200円 / 550円 / 300円",
+          "quinella": "6,330円",
+          "exacta": "10,360円",
+          "trio": "15,600円",
+          "trifecta": "84,550円"
+        }
+      },
+      {
+        "race_id": "202211130311",
+        "date": "2022-11-13",
+        "course": "Fukushima",
+        "race_name": "福島記念",
+        "baba": "稍重",
+        "finish_time": "2:00.2",
+        "front_3f": 34.2,
+        "front_5f": 59.4,
+        "back_5f": 60.8,
+        "back_3f": 36.2,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ユニコーンライオン",
+            "sex_age": "牡6",
+            "jockey": "国分優作",
+            "odds": 24.3,
+            "popularity": 10,
+            "pass_order": "1-1-1-1",
+            "last_3f": 36.2,
+            "sire_info": "No Nay Never",
+            "bms_info": "Scat Daddy"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "サトノセシル",
+            "sex_age": "牝6",
+            "jockey": "古川吉洋",
+            "odds": 5.9,
+            "popularity": 3,
+            "pass_order": "6-6-5-4",
+            "last_3f": 35.9,
+            "sire_info": "Frankel",
+            "bms_info": "Galileo"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "アラタ",
+            "sex_age": "牡5",
+            "jockey": "大野拓弥",
+            "odds": 4.1,
+            "popularity": 1,
+            "pass_order": "8-7-7-6",
+            "last_3f": 35.5,
+            "sire_info": "キングカメハメハ",
+            "bms_info": "ハーツクライ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "アラタ",
+          "sex_age": "牡5",
+          "jockey": "大野拓弥",
+          "odds": 4.1,
+          "popularity": 1,
+          "pass_order": "8-7-7-6",
+          "last_3f": 35.5,
+          "sire_info": "キングカメハメハ",
+          "bms_info": "ハーツクライ"
+        },
+        "payouts": {
+          "win": "2,430円",
+          "place": "640円 / 190円 / 170円",
+          "quinella": "10,200円",
+          "exacta": "22,760円",
+          "trio": "13,320円",
+          "trifecta": "107,530円"
+        }
+      },
+      {
+        "race_id": "202111140311",
+        "date": "2021-11-14",
+        "course": "Fukushima",
+        "race_name": "福島記念",
+        "baba": "良",
+        "finish_time": "1:59.2",
+        "front_3f": 33.6,
+        "front_5f": 57.3,
+        "back_5f": 61.9,
+        "back_3f": 37.6,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "パンサラッサ",
+            "sex_age": "牡4",
+            "jockey": "菱田裕二",
+            "odds": 9.0,
+            "popularity": 5,
+            "pass_order": "1-1-1-1",
+            "last_3f": 37.6,
+            "sire_info": "ロードカナロア",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ヒュミドール",
+            "sex_age": "セ5",
+            "jockey": "吉田豊",
+            "odds": 9.1,
+            "popularity": 6,
+            "pass_order": "6-6-6-6",
+            "last_3f": 35.6,
+            "sire_info": "オルフェーヴル",
+            "bms_info": "ステイゴールド"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "アラタ",
+            "sex_age": "牡4",
+            "jockey": "大野拓弥",
+            "odds": 4.1,
+            "popularity": 1,
+            "pass_order": "9-9-10-9",
+            "last_3f": 35.3,
+            "sire_info": "キングカメハメハ",
+            "bms_info": "ハーツクライ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "アラタ",
+          "sex_age": "牡4",
+          "jockey": "大野拓弥",
+          "odds": 4.1,
+          "popularity": 1,
+          "pass_order": "9-9-10-9",
+          "last_3f": 35.3,
+          "sire_info": "キングカメハメハ",
+          "bms_info": "ハーツクライ"
+        },
+        "payouts": {
+          "win": "900円",
+          "place": "370円 / 310円 / 180円",
+          "quinella": "4,470円",
+          "exacta": "8,200円",
+          "trio": "7,500円",
+          "trifecta": "52,260円"
+        }
+      },
+      {
+        "race_id": "202011150311",
+        "date": "2020-11-15",
+        "course": "Fukushima",
+        "race_name": "福島記念",
+        "baba": "良",
+        "finish_time": "1:59.6",
+        "front_3f": 35.7,
+        "front_5f": 59.6,
+        "back_5f": 60.0,
+        "back_3f": 36.5,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "バイオスパーク",
+            "sex_age": "牡5",
+            "jockey": "池添謙一",
+            "odds": 6.4,
+            "popularity": 2,
+            "pass_order": "7-7-7-7",
+            "last_3f": 35.2,
+            "sire_info": "オルフェーヴル",
+            "bms_info": "ステイゴールド"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ヴァンケドミンゴ",
+            "sex_age": "牡4",
+            "jockey": "酒井学",
+            "odds": 3.4,
+            "popularity": 1,
+            "pass_order": "7-7-7-7",
+            "last_3f": 35.2,
+            "sire_info": "ルーラーシップ",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "テリトーリアル",
+            "sex_age": "牡6",
+            "jockey": "石川裕紀",
+            "odds": 10.4,
+            "popularity": 5,
+            "pass_order": "2-2-2-2",
+            "last_3f": 36.6,
+            "sire_info": "Teofilo",
+            "bms_info": "Galileo"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "ヴァンケドミンゴ",
+          "sex_age": "牡4",
+          "jockey": "酒井学",
+          "odds": 3.4,
+          "popularity": 1,
+          "pass_order": "7-7-7-7",
+          "last_3f": 35.2,
+          "sire_info": "ルーラーシップ",
+          "bms_info": "キングカメハメハ"
+        },
+        "payouts": {
+          "win": "640円",
+          "place": "200円 / 150円 / 270円",
+          "quinella": "1,130円",
+          "exacta": "2,430円",
+          "trio": "4,050円",
+          "trifecta": "19,170円"
+        }
+      },
+      {
+        "race_id": "201911100311",
+        "date": "2019-11-10",
+        "course": "Fukushima",
+        "race_name": "福島記念",
+        "baba": "良",
+        "finish_time": "1:59.5",
+        "front_3f": 35.1,
+        "front_5f": 59.2,
+        "back_5f": 60.3,
+        "back_3f": 35.9,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "クレッシェンドラヴ",
+            "sex_age": "牡5",
+            "jockey": "内田博幸",
+            "odds": 3.9,
+            "popularity": 1,
+            "pass_order": "9-9-6-3",
+            "last_3f": 35.5,
+            "sire_info": "ステイゴールド",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ステイフーリッシュ",
+            "sex_age": "牡4",
+            "jockey": "中谷雄太",
+            "odds": 12.9,
+            "popularity": 6,
+            "pass_order": "8-8-6-3",
+            "last_3f": 35.7,
+            "sire_info": "ステイゴールド",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ミッキースワロー",
+            "sex_age": "牡5",
+            "jockey": "菊沢一樹",
+            "odds": 4.3,
+            "popularity": 2,
+            "pass_order": "13-13-11-8",
+            "last_3f": 35.4,
+            "sire_info": "トーセンホマレボシ",
+            "bms_info": "ディープインパクト"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "クレッシェンドラヴ",
+          "sex_age": "牡5",
+          "jockey": "内田博幸",
+          "odds": 3.9,
+          "popularity": 1,
+          "pass_order": "9-9-6-3",
+          "last_3f": 35.5,
+          "sire_info": "ステイゴールド",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "390円",
+          "place": "150円 / 290円 / 170円",
+          "quinella": "2,070円",
+          "exacta": "3,380円",
+          "trio": "2,740円",
+          "trifecta": "13,360円"
+        }
+      },
+      {
+        "race_id": "201811110311",
+        "date": "2018-11-11",
+        "course": "Fukushima",
+        "race_name": "福島記念",
+        "baba": "良",
+        "finish_time": "1:58.3",
+        "front_3f": 34.4,
+        "front_5f": 57.6,
+        "back_5f": 60.7,
+        "back_3f": 36.6,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "スティッフェリオ",
+            "sex_age": "牡4",
+            "jockey": "丸山元気",
+            "odds": 4.5,
+            "popularity": 2,
+            "pass_order": "3-3-3-3",
+            "last_3f": 35.9,
+            "sire_info": "ステイゴールド",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "マイスタイル",
+            "sex_age": "牡4",
+            "jockey": "田中勝春",
+            "odds": 4.7,
+            "popularity": 3,
+            "pass_order": "2-2-2-2",
+            "last_3f": 36.5,
+            "sire_info": "ハーツクライ",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "エアアンセム",
+            "sex_age": "牡7",
+            "jockey": "田辺裕信",
+            "odds": 3.6,
+            "popularity": 1,
+            "pass_order": "5-4-5-4",
+            "last_3f": 35.9,
+            "sire_info": "シンボリクリスエス",
+            "bms_info": "Kris S."
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "エアアンセム",
+          "sex_age": "牡7",
+          "jockey": "田辺裕信",
+          "odds": 3.6,
+          "popularity": 1,
+          "pass_order": "5-4-5-4",
+          "last_3f": 35.9,
+          "sire_info": "シンボリクリスエス",
+          "bms_info": "Kris S."
+        },
+        "payouts": {
+          "win": "450円",
+          "place": "150円 / 170円 / 140円",
+          "quinella": "1,130円",
+          "exacta": "2,250円",
+          "trio": "1,430円",
+          "trifecta": "7,540円"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

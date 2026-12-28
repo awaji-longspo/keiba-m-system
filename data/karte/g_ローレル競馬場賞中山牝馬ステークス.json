@@ -4584,5 +4584,738 @@
         }
       ]
     }
-  }
+  },
+  "race": {
+    "race_id": "g_ローレル競馬場賞中山牝馬ステークス",
+    "date": "2017〜2026",
+    "course": "中山",
+    "race_num": 11,
+    "name": "ローレル競馬場賞中山牝馬ステークス",
+    "surface": "芝",
+    "distance": 1800
+  },
+  "past_10_trend": {
+    "summary": "【ローレル競馬場賞中山牝馬ステークスの過去10回集計】ラップ傾向は「後傾瞬発」が主体。4角4番手以内の勝ち馬率は40%、1番人気の複勝率は40%。差し・中団勢の台頭も十分ある展開。",
+    "count": 10,
+    "items": [
+      {
+        "race_id": "202603070611",
+        "date": "2026-03-07",
+        "course": "Nakayama",
+        "race_name": "ローレル競馬場賞中山牝馬ステークス",
+        "baba": "良",
+        "finish_time": "1:47.1",
+        "front_3f": 36.1,
+        "front_5f": 59.6,
+        "back_5f": 59.2,
+        "back_3f": 36.0,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "エセルフリーダ",
+            "sex_age": "牝5",
+            "jockey": "武藤雅",
+            "odds": 15.3,
+            "popularity": 6,
+            "pass_order": "2-2-2-2",
+            "last_3f": 35.9,
+            "sire_info": "キタサンブラック",
+            "bms_info": "ハービンジャー"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ビヨンドザヴァレー",
+            "sex_age": "牝6",
+            "jockey": "菱田裕二",
+            "odds": 28.8,
+            "popularity": 11,
+            "pass_order": "5-4-4-4",
+            "last_3f": 35.7,
+            "sire_info": "イスラボニータ",
+            "bms_info": "Galileo"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "パラディレーヌ",
+            "sex_age": "牝4",
+            "jockey": "岩田望来",
+            "odds": 5.3,
+            "popularity": 3,
+            "pass_order": "7-6-6-5",
+            "last_3f": 35.3,
+            "sire_info": "キズナ",
+            "bms_info": "Closing Argument"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 13,
+          "horse_name": "アンゴラブラック",
+          "sex_age": "牝5",
+          "jockey": "戸崎圭太",
+          "odds": 4.2,
+          "popularity": 1,
+          "pass_order": "5-6-6-7",
+          "last_3f": 36.5,
+          "sire_info": "キズナ",
+          "bms_info": "ルーラーシップ"
+        },
+        "payouts": {
+          "win": "1,530円",
+          "place": "410円 / 640円 / 250円",
+          "quinella": "14,990円",
+          "exacta": "28,260円",
+          "trio": "22,020円",
+          "trifecta": "176,630円"
+        }
+      },
+      {
+        "race_id": "202503080611",
+        "date": "2025-03-08",
+        "course": "Nakayama",
+        "race_name": "ローレル競馬場賞中山牝馬ステークス",
+        "baba": "稍重",
+        "finish_time": "1:47.1",
+        "front_3f": 36.5,
+        "front_5f": 59.6,
+        "back_5f": 58.9,
+        "back_3f": 35.7,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "シランケド",
+            "sex_age": "牝5",
+            "jockey": "Ｍ．デム",
+            "odds": 5.8,
+            "popularity": 3,
+            "pass_order": "8-9-7-7",
+            "last_3f": 34.7,
+            "sire_info": "デクラレーションオブウォー",
+            "bms_info": "ディープインパクト"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ホーエリート",
+            "sex_age": "牝4",
+            "jockey": "戸崎圭太",
+            "odds": 13.6,
+            "popularity": 8,
+            "pass_order": "6-6-6-3",
+            "last_3f": 34.9,
+            "sire_info": "ルーラーシップ",
+            "bms_info": "ステイゴールド"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "クリスマスパレード",
+            "sex_age": "牝4",
+            "jockey": "石川裕紀",
+            "odds": 3.8,
+            "popularity": 1,
+            "pass_order": "2-2-2-2",
+            "last_3f": 35.3,
+            "sire_info": "キタサンブラック",
+            "bms_info": "Blame"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "クリスマスパレード",
+          "sex_age": "牝4",
+          "jockey": "石川裕紀",
+          "odds": 3.8,
+          "popularity": 1,
+          "pass_order": "2-2-2-2",
+          "last_3f": 35.3,
+          "sire_info": "キタサンブラック",
+          "bms_info": "Blame"
+        },
+        "payouts": {
+          "win": "580円",
+          "place": "200円 / 320円 / 150円",
+          "quinella": "3,490円",
+          "exacta": "5,260円",
+          "trio": "5,820円",
+          "trifecta": "34,820円"
+        }
+      },
+      {
+        "race_id": "202403090611",
+        "date": "2024-03-09",
+        "course": "Nakayama",
+        "race_name": "ローレル競馬場賞中山牝馬ステークス",
+        "baba": "良",
+        "finish_time": "1:49.0",
+        "front_3f": 37.4,
+        "front_5f": 61.5,
+        "back_5f": 59.4,
+        "back_3f": 36.2,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "コンクシェル",
+            "sex_age": "牝4",
+            "jockey": "岩田望来",
+            "odds": 8.8,
+            "popularity": 5,
+            "pass_order": "1-1-1-1",
+            "last_3f": 36.2,
+            "sire_info": "キズナ",
+            "bms_info": "Galileo"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ククナ",
+            "sex_age": "牝6",
+            "jockey": "戸崎圭太",
+            "odds": 7.5,
+            "popularity": 4,
+            "pass_order": "12-12-7-6",
+            "last_3f": 35.8,
+            "sire_info": "キングカメハメハ",
+            "bms_info": "Kingmambo"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "シンリョクカ",
+            "sex_age": "牝4",
+            "jockey": "木幡初也",
+            "odds": 9.4,
+            "popularity": 6,
+            "pass_order": "3-3-5-3",
+            "last_3f": 35.9,
+            "sire_info": "サトノダイヤモンド",
+            "bms_info": "ディープインパクト"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 9,
+          "horse_name": "フィアスプライド",
+          "sex_age": "牝6",
+          "jockey": "ルメール",
+          "odds": 4.3,
+          "popularity": 1,
+          "pass_order": "10-9-2-3",
+          "last_3f": 36.6,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "880円",
+          "place": "350円 / 260円 / 330円",
+          "quinella": "4,820円",
+          "exacta": "8,030円",
+          "trio": "18,930円",
+          "trifecta": "106,930円"
+        }
+      },
+      {
+        "race_id": "202303110611",
+        "date": "2023-03-11",
+        "course": "Nakayama",
+        "race_name": "ローレル競馬場賞中山牝馬ステークス",
+        "baba": "良",
+        "finish_time": "1:46.5",
+        "front_3f": 36.7,
+        "front_5f": 60.1,
+        "back_5f": 57.8,
+        "back_3f": 34.5,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "スルーセブンシーズ",
+            "sex_age": "牝5",
+            "jockey": "ルメール",
+            "odds": 3.7,
+            "popularity": 2,
+            "pass_order": "9-9-8-5",
+            "last_3f": 33.8,
+            "sire_info": "ドリームジャーニー",
+            "bms_info": "ステイゴールド"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ストーリア",
+            "sex_age": "牝4",
+            "jockey": "横山武史",
+            "odds": 13.2,
+            "popularity": 6,
+            "pass_order": "6-7-3-3",
+            "last_3f": 34.4,
+            "sire_info": "リオンディーズ",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "サトノセシル",
+            "sex_age": "牝7",
+            "jockey": "田辺裕信",
+            "odds": 11.1,
+            "popularity": 5,
+            "pass_order": "8-7-5-5",
+            "last_3f": 34.5,
+            "sire_info": "Frankel",
+            "bms_info": "Galileo"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 4,
+          "horse_name": "アートハウス",
+          "sex_age": "牝4",
+          "jockey": "川田将雅",
+          "odds": 2.9,
+          "popularity": 1,
+          "pass_order": "3-3-3-3",
+          "last_3f": 34.7,
+          "sire_info": "スクリーンヒーロー",
+          "bms_info": "グラスワンダー"
+        },
+        "payouts": {
+          "win": "370円",
+          "place": "160円 / 310円 / 270円",
+          "quinella": "2,150円",
+          "exacta": "3,310円",
+          "trio": "5,920円",
+          "trifecta": "25,320円"
+        }
+      },
+      {
+        "race_id": "202203120611",
+        "date": "2022-03-12",
+        "course": "Nakayama",
+        "race_name": "ローレル競馬場賞中山牝馬ステークス",
+        "baba": "良",
+        "finish_time": "1:46.8",
+        "front_3f": 36.2,
+        "front_5f": 60.2,
+        "back_5f": 58.4,
+        "back_3f": 35.0,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "クリノプレミアム",
+            "sex_age": "牝5",
+            "jockey": "松岡正海",
+            "odds": 97.4,
+            "popularity": 15,
+            "pass_order": "8-10-8-9",
+            "last_3f": 34.3,
+            "sire_info": "オルフェーヴル",
+            "bms_info": "ステイゴールド"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "アブレイズ",
+            "sex_age": "牝5",
+            "jockey": "菅原明良",
+            "odds": 29.2,
+            "popularity": 12,
+            "pass_order": "6-6-7-5",
+            "last_3f": 34.6,
+            "sire_info": "キズナ",
+            "bms_info": "ディープインパクト"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ミスニューヨーク",
+            "sex_age": "牝5",
+            "jockey": "Ｍ．デム",
+            "odds": 3.4,
+            "popularity": 1,
+            "pass_order": "8-6-8-5",
+            "last_3f": 34.5,
+            "sire_info": "キングズベスト",
+            "bms_info": "Kingmambo"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "ミスニューヨーク",
+          "sex_age": "牝5",
+          "jockey": "Ｍ．デム",
+          "odds": 3.4,
+          "popularity": 1,
+          "pass_order": "8-6-8-5",
+          "last_3f": 34.5,
+          "sire_info": "キングズベスト",
+          "bms_info": "Kingmambo"
+        },
+        "payouts": {
+          "win": "9,740円",
+          "place": "2,010円 / 710円 / 180円",
+          "quinella": "106,850円",
+          "exacta": "254,050円",
+          "trio": "145,880円",
+          "trifecta": "1,737,720円"
+        }
+      },
+      {
+        "race_id": "202103130611",
+        "date": "2021-03-13",
+        "course": "Nakayama",
+        "race_name": "ローレル競馬場賞中山牝馬ステークス",
+        "baba": "重",
+        "finish_time": "1:54.8",
+        "front_3f": 37.7,
+        "front_5f": 62.6,
+        "back_5f": 64.6,
+        "back_3f": 39.9,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ランブリングアレー",
+            "sex_age": "牝5",
+            "jockey": "武豊",
+            "odds": 11.1,
+            "popularity": 7,
+            "pass_order": "8-9-9-9",
+            "last_3f": 39.2,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ロザムール",
+            "sex_age": "牝5",
+            "jockey": "北村宏司",
+            "odds": 10.3,
+            "popularity": 5,
+            "pass_order": "1-1-1-1",
+            "last_3f": 39.9,
+            "sire_info": "ローズキングダム",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "フェアリーポルカ",
+            "sex_age": "牝5",
+            "jockey": "和田竜二",
+            "odds": 10.4,
+            "popularity": 6,
+            "pass_order": "11-10-7-3",
+            "last_3f": 39.5,
+            "sire_info": "ルーラーシップ",
+            "bms_info": "キングカメハメハ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 9,
+          "horse_name": "ドナアトラエンテ",
+          "sex_age": "牝5",
+          "jockey": "戸崎圭太",
+          "odds": 4.2,
+          "popularity": 1,
+          "pass_order": "3-3-3-3",
+          "last_3f": 40.6,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "1,110円",
+          "place": "400円 / 310円 / 290円",
+          "quinella": "6,440円",
+          "exacta": "14,310円",
+          "trio": "19,250円",
+          "trifecta": "147,950円"
+        }
+      },
+      {
+        "race_id": "202003140611",
+        "date": "2020-03-14",
+        "course": "Nakayama",
+        "race_name": "ローレル競馬場賞中山牝馬ステークス",
+        "baba": "良",
+        "finish_time": "1:50.2",
+        "front_3f": 37.0,
+        "front_5f": 60.8,
+        "back_5f": 61.2,
+        "back_3f": 37.8,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "フェアリーポルカ",
+            "sex_age": "牝4",
+            "jockey": "和田竜二",
+            "odds": 9.6,
+            "popularity": 3,
+            "pass_order": "6-6-6-6",
+            "last_3f": 37.1,
+            "sire_info": "ルーラーシップ",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "リュヌルージュ",
+            "sex_age": "牝5",
+            "jockey": "団野大成",
+            "odds": 125.0,
+            "popularity": 14,
+            "pass_order": "2-2-2-2",
+            "last_3f": 37.9,
+            "sire_info": "モンテロッソ",
+            "bms_info": "Dubawi"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "エスポワール",
+            "sex_age": "牝4",
+            "jockey": "Ｍ．デム",
+            "odds": 2.7,
+            "popularity": 1,
+            "pass_order": "9-9-10-7",
+            "last_3f": 37.0,
+            "sire_info": "オルフェーヴル",
+            "bms_info": "ステイゴールド"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "エスポワール",
+          "sex_age": "牝4",
+          "jockey": "Ｍ．デム",
+          "odds": 2.7,
+          "popularity": 1,
+          "pass_order": "9-9-10-7",
+          "last_3f": 37.0,
+          "sire_info": "オルフェーヴル",
+          "bms_info": "ステイゴールド"
+        },
+        "payouts": {
+          "win": "960円",
+          "place": "290円 / 1,680円 / 150円",
+          "quinella": "48,730円",
+          "exacta": "77,490円",
+          "trio": "36,620円",
+          "trifecta": "357,990円"
+        }
+      },
+      {
+        "race_id": "201903090611",
+        "date": "2019-03-09",
+        "course": "Nakayama",
+        "race_name": "ローレル競馬場賞中山牝馬ステークス",
+        "baba": "良",
+        "finish_time": "1:47.7",
+        "front_3f": 36.0,
+        "front_5f": 59.8,
+        "back_5f": 59.4,
+        "back_3f": 35.5,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "フロンテアクイーン",
+            "sex_age": "牝6",
+            "jockey": "三浦皇成",
+            "odds": 10.5,
+            "popularity": 5,
+            "pass_order": "8-8-6-5",
+            "last_3f": 35.0,
+            "sire_info": "メイショウサムソン",
+            "bms_info": "オペラハウス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ウラヌスチャーム",
+            "sex_age": "牝4",
+            "jockey": "ミナリク",
+            "odds": 7.8,
+            "popularity": 3,
+            "pass_order": "13-13-13-8",
+            "last_3f": 34.6,
+            "sire_info": "ルーラーシップ",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "アッフィラート",
+            "sex_age": "牝6",
+            "jockey": "武藤雅",
+            "odds": 36.4,
+            "popularity": 11,
+            "pass_order": "10-10-6-8",
+            "last_3f": 35.0,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 7,
+          "horse_name": "ノームコア",
+          "sex_age": "牝4",
+          "jockey": "田辺裕信",
+          "odds": 3.4,
+          "popularity": 1,
+          "pass_order": "10-10-10-12",
+          "last_3f": 34.9,
+          "sire_info": "ハービンジャー",
+          "bms_info": "Dansili"
+        },
+        "payouts": {
+          "win": "1,050円",
+          "place": "320円 / 300円 / 650円",
+          "quinella": "3,920円",
+          "exacta": "8,180円",
+          "trio": "30,730円",
+          "trifecta": "163,380円"
+        }
+      },
+      {
+        "race_id": "201803100611",
+        "date": "2018-03-10",
+        "course": "Nakayama",
+        "race_name": "ローレル競馬場賞中山牝馬ステークス",
+        "baba": "良",
+        "finish_time": "1:49.0",
+        "front_3f": 36.9,
+        "front_5f": 61.3,
+        "back_5f": 59.8,
+        "back_3f": 35.4,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "カワキタエンカ",
+            "sex_age": "牝4",
+            "jockey": "池添謙一",
+            "odds": 8.2,
+            "popularity": 6,
+            "pass_order": "1-1-1-1",
+            "last_3f": 35.4,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "フロンテアクイーン",
+            "sex_age": "牝5",
+            "jockey": "北村宏司",
+            "odds": 5.5,
+            "popularity": 2,
+            "pass_order": "3-3-3-3",
+            "last_3f": 35.1,
+            "sire_info": "メイショウサムソン",
+            "bms_info": "オペラハウス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "レイホーロマンス",
+            "sex_age": "牝5",
+            "jockey": "岩崎翼",
+            "odds": 18.8,
+            "popularity": 9,
+            "pass_order": "12-13-13-11",
+            "last_3f": 34.5,
+            "sire_info": "ハービンジャー",
+            "bms_info": "Dansili"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 12,
+          "horse_name": "マキシマムドパリ",
+          "sex_age": "牝6",
+          "jockey": "藤岡佑介",
+          "odds": 4.9,
+          "popularity": 1,
+          "pass_order": "7-7-9-8",
+          "last_3f": 35.2,
+          "sire_info": "キングカメハメハ",
+          "bms_info": "Kingmambo"
+        },
+        "payouts": {
+          "win": "820円",
+          "place": "280円 / 190円 / 510円",
+          "quinella": "1,940円",
+          "exacta": "4,260円",
+          "trio": "11,120円",
+          "trifecta": "50,360円"
+        }
+      },
+      {
+        "race_id": "201703120611",
+        "date": "2017-03-12",
+        "course": "Nakayama",
+        "race_name": "ローレル競馬場賞中山牝馬ステークス",
+        "baba": "良",
+        "finish_time": "1:49.4",
+        "front_3f": 37.8,
+        "front_5f": 62.4,
+        "back_5f": 59.2,
+        "back_3f": 34.9,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "トーセンビクトリー",
+            "sex_age": "牝5",
+            "jockey": "武豊",
+            "odds": 12.5,
+            "popularity": 5,
+            "pass_order": "3-3-3-4",
+            "last_3f": 34.5,
+            "sire_info": "キングカメハメハ",
+            "bms_info": "Kingmambo"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "マジックタイム",
+            "sex_age": "牝6",
+            "jockey": "ルメール",
+            "odds": 2.9,
+            "popularity": 1,
+            "pass_order": "9-11-11-9",
+            "last_3f": 33.7,
+            "sire_info": "ハーツクライ",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "クインズミラーグロ",
+            "sex_age": "牝5",
+            "jockey": "蛯名正義",
+            "odds": 14.4,
+            "popularity": 7,
+            "pass_order": "5-5-5-6",
+            "last_3f": 34.3,
+            "sire_info": "マンハッタンカフェ",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "マジックタイム",
+          "sex_age": "牝6",
+          "jockey": "ルメール",
+          "odds": 2.9,
+          "popularity": 1,
+          "pass_order": "9-11-11-9",
+          "last_3f": 33.7,
+          "sire_info": "ハーツクライ",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "1,250円",
+          "place": "350円 / 150円 / 320円",
+          "quinella": "2,240円",
+          "exacta": "5,770円",
+          "trio": "6,300円",
+          "trifecta": "41,260円"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

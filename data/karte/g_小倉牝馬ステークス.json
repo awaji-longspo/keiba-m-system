@@ -3112,5 +3112,170 @@
         }
       ]
     }
-  }
+  },
+  "race": {
+    "race_id": "g_小倉牝馬ステークス",
+    "date": "2025〜2026",
+    "course": "小倉",
+    "race_num": 11,
+    "name": "小倉牝馬ステークス",
+    "surface": "芝",
+    "distance": 2000
+  },
+  "past_10_trend": {
+    "summary": "【小倉牝馬ステークスの過去2回集計】ラップ傾向は「前傾消耗」が主体。4角4番手以内の勝ち馬率は0%、1番人気の複勝率は50%。差し・中団勢の台頭も十分ある展開。",
+    "count": 2,
+    "items": [
+      {
+        "race_id": "202601241011",
+        "date": "2026-01-24",
+        "course": "Kokura",
+        "race_name": "小倉牝馬ステークス",
+        "baba": "良",
+        "finish_time": "1:58.1",
+        "front_3f": 34.9,
+        "front_5f": 59.5,
+        "back_5f": 58.6,
+        "back_3f": 34.5,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ジョスラン",
+            "sex_age": "牝4",
+            "jockey": "ルメール",
+            "odds": 3.6,
+            "popularity": 1,
+            "pass_order": "7-9-6-6",
+            "last_3f": 33.9,
+            "sire_info": "エピファネイア",
+            "bms_info": "ハーツクライ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ボンドガール",
+            "sex_age": "牝5",
+            "jockey": "丹内祐次",
+            "odds": 17.7,
+            "popularity": 8,
+            "pass_order": "16-16-14-11",
+            "last_3f": 33.4,
+            "sire_info": "ダイワメジャー",
+            "bms_info": "Tizway"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ココナッツブラウン",
+            "sex_age": "牝6",
+            "jockey": "北村友一",
+            "odds": 3.7,
+            "popularity": 2,
+            "pass_order": "7-7-6-6",
+            "last_3f": 34.1,
+            "sire_info": "キタサンブラック",
+            "bms_info": "キングカメハメハ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ジョスラン",
+          "sex_age": "牝4",
+          "jockey": "ルメール",
+          "odds": 3.6,
+          "popularity": 1,
+          "pass_order": "7-9-6-6",
+          "last_3f": 33.9,
+          "sire_info": "エピファネイア",
+          "bms_info": "ハーツクライ"
+        },
+        "payouts": {
+          "win": "360円",
+          "place": "150円 / 410円 / 170円",
+          "quinella": "4,470円",
+          "exacta": "6,480円",
+          "trio": "7,330円",
+          "trifecta": "36,960円"
+        }
+      },
+      {
+        "race_id": "202501251011",
+        "date": "2025-01-25",
+        "course": "Kokura",
+        "race_name": "小倉牝馬ステークス",
+        "baba": "良",
+        "finish_time": "1:58.4",
+        "front_3f": 33.9,
+        "front_5f": 57.7,
+        "back_5f": 60.7,
+        "back_3f": 36.3,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "シンティレーション",
+            "sex_age": "牝6",
+            "jockey": "杉原誠人",
+            "odds": 7.8,
+            "popularity": 3,
+            "pass_order": "12-12-12-8",
+            "last_3f": 35.3,
+            "sire_info": "ロードカナロア",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 1,
+            "horse_name": "フェアエールング",
+            "sex_age": "牝5",
+            "jockey": "丹内祐次",
+            "odds": 14.4,
+            "popularity": 7,
+            "pass_order": "9-8-7-6",
+            "last_3f": 35.6,
+            "sire_info": "ゴールドシップ",
+            "bms_info": "ステイゴールド"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "コガネノソラ",
+            "sex_age": "牝4",
+            "jockey": "横山武史",
+            "odds": 12.4,
+            "popularity": 5,
+            "pass_order": "12-12-12-15",
+            "last_3f": 35.5,
+            "sire_info": "ゴールドシップ",
+            "bms_info": "ロージズインメイ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 6,
+          "horse_name": "クイーンズウォーク",
+          "sex_age": "牝4",
+          "jockey": "川田将雅",
+          "odds": 3.5,
+          "popularity": 1,
+          "pass_order": "6-6-4-2",
+          "last_3f": 36.2,
+          "sire_info": "キズナ",
+          "bms_info": "Harlington"
+        },
+        "payouts": {
+          "win": "680円",
+          "place": "390円 / 300円 / 380円",
+          "quinella": "4,810円",
+          "exacta": "5,960円",
+          "trio": "16,680円",
+          "trifecta": "61,330円"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

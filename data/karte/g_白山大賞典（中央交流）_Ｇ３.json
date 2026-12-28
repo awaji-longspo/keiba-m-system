@@ -2086,5 +2086,312 @@
         }
       ]
     }
-  }
+  },
+  "race": {
+    "race_id": "g_白山大賞典（中央交流）_Ｇ３",
+    "date": "2001〜2004",
+    "course": "",
+    "race_num": 11,
+    "name": "白山大賞典（中央交流） Ｇ３",
+    "surface": "芝",
+    "distance": 0
+  },
+  "past_10_trend": {
+    "summary": "【白山大賞典（中央交流）Ｇ３の過去4回集計】ラップ傾向は「一貫持続」が主体。4角4番手以内の勝ち馬率は0%、1番人気の複勝率は75%。差し・中団勢の台頭も十分ある展開。",
+    "count": 4,
+    "items": [
+      {
+        "race_id": "200410124609",
+        "date": "2004-10-12",
+        "course": "",
+        "race_name": "白山大賞典（中央交流） Ｇ３",
+        "baba": "良",
+        "finish_time": "2:14.4",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "タイムパラドックス",
+            "sex_age": "牡6",
+            "jockey": "横山典弘",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "ブライアンズタイム",
+            "bms_info": "Roberto"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "エイシンクリバーン",
+            "sex_age": "牡8",
+            "jockey": "加藤和義",
+            "odds": 0.0,
+            "popularity": 7,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "Marquetry",
+            "bms_info": "Conquistador Cielo"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ホシオー",
+            "sex_age": "牡8",
+            "jockey": "渡辺壮",
+            "odds": 0.0,
+            "popularity": 5,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "エルハーブ",
+            "bms_info": "Chief's Crown"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "タイムパラドックス",
+          "sex_age": "牡6",
+          "jockey": "横山典弘",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "-",
+          "last_3f": 0.0,
+          "sire_info": "ブライアンズタイム",
+          "bms_info": "Roberto"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "200310144610",
+        "date": "2003-10-14",
+        "course": "",
+        "race_name": "白山大賞典（中央交流） Ｇ３",
+        "baba": "良",
+        "finish_time": "2:14.6",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "イングランディーレ",
+            "sex_age": "牡4",
+            "jockey": "安藤勝己",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "ホワイトマズル",
+            "bms_info": "Dancing Brave"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ハギノハイグレイド",
+            "sex_age": "牡7",
+            "jockey": "武豊",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "コマンダーインチーフ",
+            "bms_info": "Dancing Brave"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "マッキーローレル",
+            "sex_age": "牡6",
+            "jockey": "赤木高太",
+            "odds": 0.0,
+            "popularity": 8,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "タヤスツヨシ",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "イングランディーレ",
+          "sex_age": "牡4",
+          "jockey": "安藤勝己",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "-",
+          "last_3f": 0.0,
+          "sire_info": "ホワイトマズル",
+          "bms_info": "Dancing Brave"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "200210144609",
+        "date": "2002-10-14",
+        "course": "",
+        "race_name": "白山大賞典（中央交流） Ｇ３",
+        "baba": "良",
+        "finish_time": "2:14.5",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "スナークレイアース",
+            "sex_age": "牡7",
+            "jockey": "和田竜二",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "アサティス",
+            "bms_info": "Topsider"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ミツアキサイレンス",
+            "sex_age": "牡5",
+            "jockey": "川原正一",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "エイシンサンディ",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ブリリアントロード",
+            "sex_age": "牡7",
+            "jockey": "山田和広",
+            "odds": 0.0,
+            "popularity": 6,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "ブライアンズタイム",
+            "bms_info": "Roberto"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 8,
+          "horse_name": "アルアラン",
+          "sex_age": "牡6",
+          "jockey": "本田優",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "-",
+          "last_3f": 0.0,
+          "sire_info": "アルカング",
+          "bms_info": "Sagace"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "200110084609",
+        "date": "2001-10-08",
+        "course": "",
+        "race_name": "白山大賞典（中央交流） Ｇ３",
+        "baba": "良",
+        "finish_time": "2:13.6",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ミラクルオペラ",
+            "sex_age": "牡4",
+            "jockey": "幸英明",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "オペラハウス",
+            "bms_info": "Sadler's Wells"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "タマモストロング",
+            "sex_age": "牡6",
+            "jockey": "小池隆生",
+            "odds": 0.0,
+            "popularity": 4,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "スキャン",
+            "bms_info": "Mr. Prospector"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ゴールドプルーフ",
+            "sex_age": "牡6",
+            "jockey": "河端秀俊",
+            "odds": 0.0,
+            "popularity": 5,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "ゴールドレツト",
+            "bms_info": "ボールドアンドブレーヴ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ミラクルオペラ",
+          "sex_age": "牡4",
+          "jockey": "幸英明",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "-",
+          "last_3f": 0.0,
+          "sire_info": "オペラハウス",
+          "bms_info": "Sadler's Wells"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

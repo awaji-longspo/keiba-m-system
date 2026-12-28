@@ -716,5 +716,99 @@
       "status": "ok",
       "rows": []
     }
-  }
+  },
+  "race": {
+    "race_id": "g_名古屋優駿（中央交流）_Ｇ３",
+    "date": "1999〜1999",
+    "course": "",
+    "race_num": 11,
+    "name": "名古屋優駿（中央交流） Ｇ３",
+    "surface": "芝",
+    "distance": 0
+  },
+  "past_10_trend": {
+    "summary": "【名古屋優駿（中央交流）Ｇ３の過去1回集計】ラップ傾向は「一貫持続」が主体。4角4番手以内の勝ち馬率は0%、1番人気の複勝率は100%。差し・中団勢の台頭も十分ある展開。",
+    "count": 1,
+    "items": [
+      {
+        "race_id": "199906164810",
+        "date": "1999-06-16",
+        "course": "",
+        "race_name": "名古屋優駿（中央交流） Ｇ３",
+        "baba": "良",
+        "finish_time": "2:02.3",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "タイキヘラクレス",
+            "sex_age": "牡3",
+            "jockey": "藤田伸二",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "イブンベイ",
+            "bms_info": "Mill Reef"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "マイシーズン",
+            "sex_age": "牡3",
+            "jockey": "武幸四郎",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "ホワイトマズル",
+            "bms_info": "Dancing Brave"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "アドマイヤマンボ",
+            "sex_age": "牡3",
+            "jockey": "武豊",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "Kingmambo",
+            "bms_info": "Mr. Prospector"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "タイキヘラクレス",
+          "sex_age": "牡3",
+          "jockey": "藤田伸二",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "-",
+          "last_3f": 0.0,
+          "sire_info": "イブンベイ",
+          "bms_info": "Mill Reef"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

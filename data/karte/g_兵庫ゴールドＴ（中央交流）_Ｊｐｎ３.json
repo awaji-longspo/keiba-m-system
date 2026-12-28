@@ -3825,5 +3825,738 @@
         }
       ]
     }
-  }
+  },
+  "race": {
+    "race_id": "g_兵庫ゴールドＴ（中央交流）_Ｊｐｎ３",
+    "date": "2016〜2025",
+    "course": "",
+    "race_num": 11,
+    "name": "兵庫ゴールドＴ（中央交流） Ｊｐｎ３",
+    "surface": "芝",
+    "distance": 0
+  },
+  "past_10_trend": {
+    "summary": "【兵庫ゴールドＴ（中央交流）Ｊｐｎ３の過去10回集計】ラップ傾向は「一貫持続」が主体。4角4番手以内の勝ち馬率は70%、1番人気の複勝率は80%。先行・好位勢の押し切りが優位。",
+    "count": 10,
+    "items": [
+      {
+        "race_id": "202512255011",
+        "date": "2025-12-25",
+        "course": "",
+        "race_name": "兵庫ゴールドＴ（中央交流） Ｊｐｎ３",
+        "baba": "良",
+        "finish_time": "1:27.7",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ハッピーマン",
+            "sex_age": "牡3",
+            "jockey": "坂井瑠星",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "4-4-1-1",
+            "last_3f": 0.0,
+            "sire_info": "ダノンレジェンド",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "マテンロウコマンド",
+            "sex_age": "牡3",
+            "jockey": "松山弘平",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "3-3-4-3",
+            "last_3f": 0.0,
+            "sire_info": "ドレフォン",
+            "bms_info": "キングヘイロー"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "オマツリオトコ",
+            "sex_age": "牡5",
+            "jockey": "下原理",
+            "odds": 0.0,
+            "popularity": 9,
+            "pass_order": "10-10-5-4",
+            "last_3f": 0.0,
+            "sire_info": "ヴィットリオドーロ",
+            "bms_info": "スマートボーイ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "マテンロウコマンド",
+          "sex_age": "牡3",
+          "jockey": "松山弘平",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "3-3-4-3",
+          "last_3f": 0.0,
+          "sire_info": "ドレフォン",
+          "bms_info": "キングヘイロー"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "202412255011",
+        "date": "2024-12-25",
+        "course": "",
+        "race_name": "兵庫ゴールドＴ（中央交流） Ｊｐｎ３",
+        "baba": "良",
+        "finish_time": "1:28.4",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "フォーヴィスム",
+            "sex_age": "牡6",
+            "jockey": "吉原寛人",
+            "odds": 0.0,
+            "popularity": 4,
+            "pass_order": "9-9-7-2",
+            "last_3f": 0.0,
+            "sire_info": "ドゥラメンテ",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "サンライズホーク",
+            "sex_age": "セ5",
+            "jockey": "デムー",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "12-12-9-5",
+            "last_3f": 0.0,
+            "sire_info": "リオンディーズ",
+            "bms_info": "ブライアンズタイム"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "エートラックス",
+            "sex_age": "牡3",
+            "jockey": "鮫島克駿",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "1-1-1-1",
+            "last_3f": 0.0,
+            "sire_info": "ニューイヤーズデイ",
+            "bms_info": "シンボリクリスエス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "サンライズホーク",
+          "sex_age": "セ5",
+          "jockey": "デムー",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "12-12-9-5",
+          "last_3f": 0.0,
+          "sire_info": "リオンディーズ",
+          "bms_info": "ブライアンズタイム"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "202312205011",
+        "date": "2023-12-20",
+        "course": "",
+        "race_name": "兵庫ゴールドＴ（中央交流） Ｊｐｎ３",
+        "baba": "良",
+        "finish_time": "1:28.8",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "サンライズホーク",
+            "sex_age": "セ4",
+            "jockey": "デムー",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "2-2-2-2",
+            "last_3f": 0.0,
+            "sire_info": "リオンディーズ",
+            "bms_info": "ブライアンズタイム"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ケイアイドリー",
+            "sex_age": "牡6",
+            "jockey": "藤岡康太",
+            "odds": 0.0,
+            "popularity": 4,
+            "pass_order": "5-5-4-3",
+            "last_3f": 0.0,
+            "sire_info": "エスポワールシチー",
+            "bms_info": "Seeking the Gold"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "スペシャルエックス",
+            "sex_age": "牡3",
+            "jockey": "杉浦健太",
+            "odds": 0.0,
+            "popularity": 7,
+            "pass_order": "6-6-7-7",
+            "last_3f": 0.0,
+            "sire_info": "血統未取得",
+            "bms_info": "-"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 5,
+          "horse_name": "セキフウ",
+          "sex_age": "牡4",
+          "jockey": "武豊",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "9-9-6-4",
+          "last_3f": 0.0,
+          "sire_info": "ヘニーヒューズ",
+          "bms_info": "Hennessy"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "202212215011",
+        "date": "2022-12-21",
+        "course": "",
+        "race_name": "兵庫ゴールドＴ（中央交流） Ｊｐｎ３",
+        "baba": "良",
+        "finish_time": "1:27.3",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ラプタス",
+            "sex_age": "セ6",
+            "jockey": "幸英明",
+            "odds": 0.0,
+            "popularity": 4,
+            "pass_order": "5-4-5-3",
+            "last_3f": 0.0,
+            "sire_info": "ディープブリランテ",
+            "bms_info": "ディープインパクト"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "シャマル",
+            "sex_age": "牡4",
+            "jockey": "川田将雅",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "3-4-4-4",
+            "last_3f": 0.0,
+            "sire_info": "スマートファルコン",
+            "bms_info": "アグネスデジタル"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "サクセスエナジー",
+            "sex_age": "牡8",
+            "jockey": "松山弘平",
+            "odds": 0.0,
+            "popularity": 5,
+            "pass_order": "6-6-6-6",
+            "last_3f": 0.0,
+            "sire_info": "キンシャサノキセキ",
+            "bms_info": "Fuji Kiseki"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "シャマル",
+          "sex_age": "牡4",
+          "jockey": "川田将雅",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "3-4-4-4",
+          "last_3f": 0.0,
+          "sire_info": "スマートファルコン",
+          "bms_info": "アグネスデジタル"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "202112225007",
+        "date": "2021-12-22",
+        "course": "",
+        "race_name": "兵庫ゴールドＴ（中央交流） Ｊｐｎ３",
+        "baba": "良",
+        "finish_time": "1:27.0",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "テイエムサウスダン",
+            "sex_age": "牡4",
+            "jockey": "岩田康誠",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "4-4-4-3",
+            "last_3f": 0.0,
+            "sire_info": "サウスヴィグラス",
+            "bms_info": "End Sweep"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ラプタス",
+            "sex_age": "セ5",
+            "jockey": "幸英明",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "3-3-2-2",
+            "last_3f": 0.0,
+            "sire_info": "ディープブリランテ",
+            "bms_info": "ディープインパクト"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "イグナイター",
+            "sex_age": "牡3",
+            "jockey": "笹田知宏",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "1-1-1-1",
+            "last_3f": 0.0,
+            "sire_info": "エスポワールシチー",
+            "bms_info": "ゴールドアリュール"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "テイエムサウスダン",
+          "sex_age": "牡4",
+          "jockey": "岩田康誠",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "4-4-4-3",
+          "last_3f": 0.0,
+          "sire_info": "サウスヴィグラス",
+          "bms_info": "End Sweep"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "202012235006",
+        "date": "2020-12-23",
+        "course": "",
+        "race_name": "兵庫ゴールドＴ（中央交流） Ｊｐｎ３",
+        "baba": "良",
+        "finish_time": "1:28.0",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "サクセスエナジー",
+            "sex_age": "牡6",
+            "jockey": "松山弘平",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "8-8-5-5",
+            "last_3f": 0.0,
+            "sire_info": "キンシャサノキセキ",
+            "bms_info": "Fuji Kiseki"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ベストマッチョ",
+            "sex_age": "セ7",
+            "jockey": "森泰斗",
+            "odds": 0.0,
+            "popularity": 4,
+            "pass_order": "1-1-1-1",
+            "last_3f": 0.0,
+            "sire_info": "Macho Uno",
+            "bms_info": "Holy Bull"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ラプタス",
+            "sex_age": "セ4",
+            "jockey": "幸英明",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "7-7-3-2",
+            "last_3f": 0.0,
+            "sire_info": "ディープブリランテ",
+            "bms_info": "ディープインパクト"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "ラプタス",
+          "sex_age": "セ4",
+          "jockey": "幸英明",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "7-7-3-2",
+          "last_3f": 0.0,
+          "sire_info": "ディープブリランテ",
+          "bms_info": "ディープインパクト"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "201912275010",
+        "date": "2019-12-27",
+        "course": "",
+        "race_name": "兵庫ゴールドＴ（中央交流） Ｊｐｎ３",
+        "baba": "良",
+        "finish_time": "1:27.4",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "デュープロセス",
+            "sex_age": "牡3",
+            "jockey": "北村友一",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "1-1-1-1",
+            "last_3f": 0.0,
+            "sire_info": "Daiwa Major",
+            "bms_info": "Sunday Silence"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "イルティモーネ",
+            "sex_age": "セ6",
+            "jockey": "下原理",
+            "odds": 0.0,
+            "popularity": 8,
+            "pass_order": "9-9-9-9",
+            "last_3f": 0.0,
+            "sire_info": "ドリームジャーニー",
+            "bms_info": "ステイゴールド"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "サクラレグナム",
+            "sex_age": "牡10",
+            "jockey": "赤岡修次",
+            "odds": 0.0,
+            "popularity": 9,
+            "pass_order": "6-8-3-3",
+            "last_3f": 0.0,
+            "sire_info": "サクラプレジデント",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "デュープロセス",
+          "sex_age": "牡3",
+          "jockey": "北村友一",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "1-1-1-1",
+          "last_3f": 0.0,
+          "sire_info": "Daiwa Major",
+          "bms_info": "Sunday Silence"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "201812275010",
+        "date": "2018-12-27",
+        "course": "",
+        "race_name": "兵庫ゴールドＴ（中央交流） Ｊｐｎ３",
+        "baba": "良",
+        "finish_time": "1:26.7",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ウインムート",
+            "sex_age": "牡5",
+            "jockey": "和田竜二",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "4-3-3-2",
+            "last_3f": 0.0,
+            "sire_info": "ロージズインメイ",
+            "bms_info": "Devil His Due"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "サクセスエナジー",
+            "sex_age": "牡4",
+            "jockey": "松山弘平",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "1-1-1-1",
+            "last_3f": 0.0,
+            "sire_info": "キンシャサノキセキ",
+            "bms_info": "Fuji Kiseki"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "キクノステラ",
+            "sex_age": "牡6",
+            "jockey": "岡部誠",
+            "odds": 0.0,
+            "popularity": 5,
+            "pass_order": "8-9-7-6",
+            "last_3f": 0.0,
+            "sire_info": "エンパイアメーカー",
+            "bms_info": "Unbridled"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 5,
+          "horse_name": "マテラスカイ",
+          "sex_age": "牡4",
+          "jockey": "吉村智洋",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "2-2-2-2",
+          "last_3f": 0.0,
+          "sire_info": "Speightstown",
+          "bms_info": "Gone West"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "201712275010",
+        "date": "2017-12-27",
+        "course": "",
+        "race_name": "兵庫ゴールドＴ（中央交流） Ｊｐｎ３",
+        "baba": "良",
+        "finish_time": "1:28.4",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "グレイスフルリープ",
+            "sex_age": "牡7",
+            "jockey": "武豊",
+            "odds": 0.0,
+            "popularity": 4,
+            "pass_order": "2-2-1-1",
+            "last_3f": 0.0,
+            "sire_info": "ゴールドアリュール",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ラブバレット",
+            "sex_age": "牡6",
+            "jockey": "山本聡哉",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "5-5-3-2",
+            "last_3f": 0.0,
+            "sire_info": "ノボジャック",
+            "bms_info": "French Deputy"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "サイタスリーレッド",
+            "sex_age": "牡4",
+            "jockey": "戸崎圭太",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "1-1-2-4",
+            "last_3f": 0.0,
+            "sire_info": "ダノンシャンティ",
+            "bms_info": "フジキセキ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "サイタスリーレッド",
+          "sex_age": "牡4",
+          "jockey": "戸崎圭太",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "1-1-2-4",
+          "last_3f": 0.0,
+          "sire_info": "ダノンシャンティ",
+          "bms_info": "フジキセキ"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "201612285010",
+        "date": "2016-12-28",
+        "course": "",
+        "race_name": "兵庫ゴールドＴ（中央交流） Ｊｐｎ３",
+        "baba": "良",
+        "finish_time": "1:25.8",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ニシケンモノノフ",
+            "sex_age": "牡5",
+            "jockey": "横山典弘",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "2-2-2-1",
+            "last_3f": 0.0,
+            "sire_info": "メイショウボーラー",
+            "bms_info": "タイキシャトル"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ドリームバレンチノ",
+            "sex_age": "牡9",
+            "jockey": "岩田康誠",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "9-9-6-3",
+            "last_3f": 0.0,
+            "sire_info": "ロージズインメイ",
+            "bms_info": "Devil His Due"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ノボバカラ",
+            "sex_age": "牡4",
+            "jockey": "内田博幸",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "3-3-1-2",
+            "last_3f": 0.0,
+            "sire_info": "アドマイヤオーラ",
+            "bms_info": "アグネスタキオン"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "ノボバカラ",
+          "sex_age": "牡4",
+          "jockey": "内田博幸",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "3-3-1-2",
+          "last_3f": 0.0,
+          "sire_info": "アドマイヤオーラ",
+          "bms_info": "アグネスタキオン"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

@@ -768,5 +768,99 @@
       "status": "ok",
       "rows": []
     }
-  }
+  },
+  "race": {
+    "race_id": "g_兵庫ＣｈＳ（中央交流）_Ｇ２",
+    "date": "2004〜2004",
+    "course": "",
+    "race_num": 11,
+    "name": "兵庫ＣｈＳ（中央交流） Ｇ２",
+    "surface": "芝",
+    "distance": 0
+  },
+  "past_10_trend": {
+    "summary": "【兵庫ＣｈＳ（中央交流）Ｇ２の過去1回集計】ラップ傾向は「一貫持続」が主体。4角4番手以内の勝ち馬率は0%、1番人気の複勝率は100%。差し・中団勢の台頭も十分ある展開。",
+    "count": 1,
+    "items": [
+      {
+        "race_id": "200405045010",
+        "date": "2004-05-04",
+        "course": "",
+        "race_name": "兵庫ＣｈＳ（中央交流） Ｇ２",
+        "baba": "良",
+        "finish_time": "1:57.3",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "メイショウムネノリ",
+            "sex_age": "牡3",
+            "jockey": "蛯名正義",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "リンドシェーバー",
+            "bms_info": "Alydar"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "タカラアジュディ",
+            "sex_age": "牡3",
+            "jockey": "吉田稔",
+            "odds": 0.0,
+            "popularity": 4,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "アジュディケーティング",
+            "bms_info": "Danzig"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "メテオバースト",
+            "sex_age": "牡3",
+            "jockey": "武豊",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "サンデーサイレンス",
+            "bms_info": "Halo"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "メテオバースト",
+          "sex_age": "牡3",
+          "jockey": "武豊",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "-",
+          "last_3f": 0.0,
+          "sire_info": "サンデーサイレンス",
+          "bms_info": "Halo"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

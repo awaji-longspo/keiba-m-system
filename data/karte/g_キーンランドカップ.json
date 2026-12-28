@@ -4584,5 +4584,738 @@
         }
       ]
     }
-  }
+  },
+  "race": {
+    "race_id": "g_キーンランドカップ",
+    "date": "2017〜2026",
+    "course": "",
+    "race_num": 11,
+    "name": "キーンランドカップ",
+    "surface": "芝",
+    "distance": 1200
+  },
+  "past_10_trend": {
+    "summary": "【キーンランドカップの過去10回集計】ラップ傾向は「前傾消耗」が主体。4角4番手以内の勝ち馬率は40%、1番人気の複勝率は40%。差し・中団勢の台頭も十分ある展開。",
+    "count": 10,
+    "items": [
+      {
+        "race_id": "202608230111",
+        "date": "2026-08-23",
+        "course": "Sapporo",
+        "race_name": "キーンランドカップ",
+        "baba": "良",
+        "finish_time": "1:07.7",
+        "front_3f": 34.0,
+        "front_5f": 56.3,
+        "back_5f": 55.6,
+        "back_3f": 33.7,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "サウンドモリアーナ",
+            "sex_age": "牝4",
+            "jockey": "武豊",
+            "odds": 12.9,
+            "popularity": 5,
+            "pass_order": "2-2",
+            "last_3f": 33.6,
+            "sire_info": "ミッキーアイル",
+            "bms_info": "ケイムホーム"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "パンジャタワー",
+            "sex_age": "牡4",
+            "jockey": "松山弘平",
+            "odds": 1.9,
+            "popularity": 1,
+            "pass_order": "6-6",
+            "last_3f": 33.5,
+            "sire_info": "タワーオブロンドン",
+            "bms_info": "ヴィクトワールピサ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ウインカーネリアン",
+            "sex_age": "牡9",
+            "jockey": "三浦皇成",
+            "odds": 9.8,
+            "popularity": 3,
+            "pass_order": "1-1",
+            "last_3f": 34.0,
+            "sire_info": "スクリーンヒーロー",
+            "bms_info": "マイネルラヴ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "パンジャタワー",
+          "sex_age": "牡4",
+          "jockey": "松山弘平",
+          "odds": 1.9,
+          "popularity": 1,
+          "pass_order": "6-6",
+          "last_3f": 33.5,
+          "sire_info": "タワーオブロンドン",
+          "bms_info": "ヴィクトワールピサ"
+        },
+        "payouts": {
+          "win": "1,290円",
+          "place": "300円 / 110円 / 270円",
+          "quinella": "1,520円",
+          "exacta": "4,700円",
+          "trio": "4,540円",
+          "trifecta": "36,780円"
+        }
+      },
+      {
+        "race_id": "202508240111",
+        "date": "2025-08-24",
+        "course": "Sapporo",
+        "race_name": "キーンランドカップ",
+        "baba": "良",
+        "finish_time": "1:08.2",
+        "front_3f": 33.6,
+        "front_5f": 56.4,
+        "back_5f": 56.2,
+        "back_3f": 34.6,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "パンジャタワー",
+            "sex_age": "牡3",
+            "jockey": "松山弘平",
+            "odds": 5.5,
+            "popularity": 2,
+            "pass_order": "8-7",
+            "last_3f": 33.9,
+            "sire_info": "タワーオブロンドン",
+            "bms_info": "ヴィクトワールピサ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ペアポルックス",
+            "sex_age": "牡4",
+            "jockey": "松若風馬",
+            "odds": 7.3,
+            "popularity": 4,
+            "pass_order": "3-3",
+            "last_3f": 34.4,
+            "sire_info": "キンシャサノキセキ",
+            "bms_info": "ディープインパクト"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "カルプスペルシュ",
+            "sex_age": "牝3",
+            "jockey": "横山武史",
+            "odds": 5.7,
+            "popularity": 3,
+            "pass_order": "3-3",
+            "last_3f": 34.6,
+            "sire_info": "シュヴァルグラン",
+            "bms_info": "ロードカナロア"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 5,
+          "horse_name": "ウインカーネリアン",
+          "sex_age": "牡8",
+          "jockey": "三浦皇成",
+          "odds": 5.4,
+          "popularity": 1,
+          "pass_order": "1-1",
+          "last_3f": 34.8,
+          "sire_info": "スクリーンヒーロー",
+          "bms_info": "マイネルラヴ"
+        },
+        "payouts": {
+          "win": "550円",
+          "place": "230円 / 250円 / 220円",
+          "quinella": "2,870円",
+          "exacta": "4,670円",
+          "trio": "5,780円",
+          "trifecta": "30,510円"
+        }
+      },
+      {
+        "race_id": "202408250111",
+        "date": "2024-08-25",
+        "course": "Sapporo",
+        "race_name": "キーンランドカップ",
+        "baba": "良",
+        "finish_time": "1:07.9",
+        "front_3f": 33.6,
+        "front_5f": 56.5,
+        "back_5f": 55.7,
+        "back_3f": 34.3,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "サトノレーヴ",
+            "sex_age": "牡5",
+            "jockey": "レーン",
+            "odds": 4.3,
+            "popularity": 2,
+            "pass_order": "4-3",
+            "last_3f": 34.0,
+            "sire_info": "ロードカナロア",
+            "bms_info": "サクラバクシンオー"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "エイシンスポッター",
+            "sex_age": "牡5",
+            "jockey": "モレイラ",
+            "odds": 19.4,
+            "popularity": 8,
+            "pass_order": "8-8",
+            "last_3f": 33.9,
+            "sire_info": "エイシンヒカリ",
+            "bms_info": "ディープインパクト"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "オオバンブルマイ",
+            "sex_age": "牡4",
+            "jockey": "武豊",
+            "odds": 18.7,
+            "popularity": 7,
+            "pass_order": "14-16",
+            "last_3f": 33.2,
+            "sire_info": "ディスクリートキャット",
+            "bms_info": "ディープインパクト"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 5,
+          "horse_name": "ナムラクレア",
+          "sex_age": "牝5",
+          "jockey": "浜中俊",
+          "odds": 2.2,
+          "popularity": 1,
+          "pass_order": "5-5",
+          "last_3f": 34.2,
+          "sire_info": "ミッキーアイル",
+          "bms_info": "Storm Cat"
+        },
+        "payouts": {
+          "win": "430円",
+          "place": "220円 / 510円 / 610円",
+          "quinella": "3,960円",
+          "exacta": "5,910円",
+          "trio": "26,660円",
+          "trifecta": "109,420円"
+        }
+      },
+      {
+        "race_id": "202308270111",
+        "date": "2023-08-27",
+        "course": "Sapporo",
+        "race_name": "キーンランドカップ",
+        "baba": "稍重",
+        "finish_time": "1:09.9",
+        "front_3f": 34.3,
+        "front_5f": 57.6,
+        "back_5f": 57.8,
+        "back_3f": 35.6,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ナムラクレア",
+            "sex_age": "牝4",
+            "jockey": "浜中俊",
+            "odds": 2.4,
+            "popularity": 1,
+            "pass_order": "7-4",
+            "last_3f": 35.2,
+            "sire_info": "ミッキーアイル",
+            "bms_info": "Storm Cat"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "シナモンスティック",
+            "sex_age": "牝4",
+            "jockey": "松岡正海",
+            "odds": 30.2,
+            "popularity": 8,
+            "pass_order": "1-1",
+            "last_3f": 35.8,
+            "sire_info": "ジョーカプチーノ",
+            "bms_info": "マンハッタンカフェ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "トウシンマカオ",
+            "sex_age": "牡4",
+            "jockey": "鮫島克駿",
+            "odds": 6.6,
+            "popularity": 2,
+            "pass_order": "5-4",
+            "last_3f": 35.5,
+            "sire_info": "ビッグアーサー",
+            "bms_info": "サクラバクシンオー"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ナムラクレア",
+          "sex_age": "牝4",
+          "jockey": "浜中俊",
+          "odds": 2.4,
+          "popularity": 1,
+          "pass_order": "7-4",
+          "last_3f": 35.2,
+          "sire_info": "ミッキーアイル",
+          "bms_info": "Storm Cat"
+        },
+        "payouts": {
+          "win": "240円",
+          "place": "130円 / 590円 / 230円",
+          "quinella": "3,590円",
+          "exacta": "4,770円",
+          "trio": "6,150円",
+          "trifecta": "30,280円"
+        }
+      },
+      {
+        "race_id": "202208280111",
+        "date": "2022-08-28",
+        "course": "Sapporo",
+        "race_name": "キーンランドカップ",
+        "baba": "良",
+        "finish_time": "1:09.1",
+        "front_3f": 34.5,
+        "front_5f": 57.6,
+        "back_5f": 56.9,
+        "back_3f": 34.6,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ヴェントヴォーチェ",
+            "sex_age": "牡5",
+            "jockey": "ルメール",
+            "odds": 12.3,
+            "popularity": 6,
+            "pass_order": "10-7",
+            "last_3f": 34.0,
+            "sire_info": "タートルボウル",
+            "bms_info": "Dyhim Diamond"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ウインマーベル",
+            "sex_age": "牡3",
+            "jockey": "松山弘平",
+            "odds": 6.0,
+            "popularity": 2,
+            "pass_order": "5-2",
+            "last_3f": 34.5,
+            "sire_info": "アイルハヴアナザー",
+            "bms_info": "フジキセキ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ヴァトレニ",
+            "sex_age": "セ4",
+            "jockey": "横山武史",
+            "odds": 7.8,
+            "popularity": 4,
+            "pass_order": "1-1",
+            "last_3f": 34.8,
+            "sire_info": "グラスワンダー",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 4,
+          "horse_name": "トウシンマカオ",
+          "sex_age": "牡3",
+          "jockey": "川田将雅",
+          "odds": 3.8,
+          "popularity": 1,
+          "pass_order": "8-7",
+          "last_3f": 34.5,
+          "sire_info": "ビッグアーサー",
+          "bms_info": "サクラバクシンオー"
+        },
+        "payouts": {
+          "win": "1,230円",
+          "place": "380円 / 240円 / 290円",
+          "quinella": "4,290円",
+          "exacta": "8,730円",
+          "trio": "8,960円",
+          "trifecta": "56,190円"
+        }
+      },
+      {
+        "race_id": "202108290111",
+        "date": "2021-08-29",
+        "course": "Sapporo",
+        "race_name": "キーンランドカップ",
+        "baba": "良",
+        "finish_time": "1:09.1",
+        "front_3f": 34.0,
+        "front_5f": 57.1,
+        "back_5f": 56.8,
+        "back_3f": 35.1,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "レイハリア",
+            "sex_age": "牝3",
+            "jockey": "亀田温心",
+            "odds": 4.9,
+            "popularity": 3,
+            "pass_order": "2-3",
+            "last_3f": 34.8,
+            "sire_info": "ロードカナロア",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "エイティーンガール",
+            "sex_age": "牝5",
+            "jockey": "横山和生",
+            "odds": 20.2,
+            "popularity": 7,
+            "pass_order": "9-10",
+            "last_3f": 34.0,
+            "sire_info": "ヨハネスブルグ",
+            "bms_info": "Hennessy"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "セイウンコウセイ",
+            "sex_age": "牡8",
+            "jockey": "勝浦正樹",
+            "odds": 32.4,
+            "popularity": 9,
+            "pass_order": "4-6",
+            "last_3f": 34.6,
+            "sire_info": "アドマイヤムーン",
+            "bms_info": "エンドスウィープ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 7,
+          "horse_name": "メイケイエール",
+          "sex_age": "牝3",
+          "jockey": "武豊",
+          "odds": 2.8,
+          "popularity": 1,
+          "pass_order": "1-1",
+          "last_3f": 35.4,
+          "sire_info": "ミッキーアイル",
+          "bms_info": "ディープインパクト"
+        },
+        "payouts": {
+          "win": "490円",
+          "place": "220円 / 490円 / 790円",
+          "quinella": "4,550円",
+          "exacta": "6,720円",
+          "trio": "65,350円",
+          "trifecta": "267,390円"
+        }
+      },
+      {
+        "race_id": "202008300111",
+        "date": "2020-08-30",
+        "course": "Sapporo",
+        "race_name": "キーンランドカップ",
+        "baba": "不良",
+        "finish_time": "1:10.6",
+        "front_3f": 34.8,
+        "front_5f": 58.6,
+        "back_5f": 58.4,
+        "back_3f": 35.8,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "エイティーンガール",
+            "sex_age": "牝4",
+            "jockey": "坂井瑠星",
+            "odds": 15.5,
+            "popularity": 5,
+            "pass_order": "15-12",
+            "last_3f": 34.7,
+            "sire_info": "ヨハネスブルグ",
+            "bms_info": "Hennessy"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ライトオンキュー",
+            "sex_age": "牡5",
+            "jockey": "古川吉洋",
+            "odds": 3.5,
+            "popularity": 2,
+            "pass_order": "8-5",
+            "last_3f": 35.4,
+            "sire_info": "Shamardal",
+            "bms_info": "Giant's Causeway"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ディメンシオン",
+            "sex_age": "牝6",
+            "jockey": "松田大作",
+            "odds": 29.2,
+            "popularity": 9,
+            "pass_order": "11-9",
+            "last_3f": 35.3,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 15,
+          "horse_name": "ダイアトニック",
+          "sex_age": "牡5",
+          "jockey": "武豊",
+          "odds": 2.3,
+          "popularity": 1,
+          "pass_order": "8-12",
+          "last_3f": 37.5,
+          "sire_info": "ロードカナロア",
+          "bms_info": "キングカメハメハ"
+        },
+        "payouts": {
+          "win": "1,550円",
+          "place": "360円 / 170円 / 570円",
+          "quinella": "2,390円",
+          "exacta": "7,260円",
+          "trio": "13,750円",
+          "trifecta": "95,670円"
+        }
+      },
+      {
+        "race_id": "201908250111",
+        "date": "2019-08-25",
+        "course": "Sapporo",
+        "race_name": "キーンランドカップ",
+        "baba": "良",
+        "finish_time": "1:09.2",
+        "front_3f": 33.2,
+        "front_5f": 56.7,
+        "back_5f": 57.3,
+        "back_3f": 36.0,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ダノンスマッシュ",
+            "sex_age": "牡4",
+            "jockey": "川田将雅",
+            "odds": 2.3,
+            "popularity": 1,
+            "pass_order": "7-6",
+            "last_3f": 35.3,
+            "sire_info": "ロードカナロア",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "タワーオブロンドン",
+            "sex_age": "牡4",
+            "jockey": "ルメール",
+            "odds": 4.7,
+            "popularity": 2,
+            "pass_order": "12-12",
+            "last_3f": 34.9,
+            "sire_info": "Raven's Pass",
+            "bms_info": "Elusive Quality"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "リナーテ",
+            "sex_age": "牝5",
+            "jockey": "武豊",
+            "odds": 6.6,
+            "popularity": 3,
+            "pass_order": "8-8",
+            "last_3f": 35.2,
+            "sire_info": "ステイゴールド",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ダノンスマッシュ",
+          "sex_age": "牡4",
+          "jockey": "川田将雅",
+          "odds": 2.3,
+          "popularity": 1,
+          "pass_order": "7-6",
+          "last_3f": 35.3,
+          "sire_info": "ロードカナロア",
+          "bms_info": "キングカメハメハ"
+        },
+        "payouts": {
+          "win": "230円",
+          "place": "110円 / 150円 / 180円",
+          "quinella": "760円",
+          "exacta": "1,170円",
+          "trio": "1,410円",
+          "trifecta": "4,480円"
+        }
+      },
+      {
+        "race_id": "201808260111",
+        "date": "2018-08-26",
+        "course": "Sapporo",
+        "race_name": "キーンランドカップ",
+        "baba": "良",
+        "finish_time": "1:09.4",
+        "front_3f": 33.7,
+        "front_5f": 57.3,
+        "back_5f": 57.3,
+        "back_3f": 35.7,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ナックビーナス",
+            "sex_age": "牝5",
+            "jockey": "モレイラ",
+            "odds": 3.7,
+            "popularity": 1,
+            "pass_order": "1-1",
+            "last_3f": 35.7,
+            "sire_info": "ダイワメジャー",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ダノンスマッシュ",
+            "sex_age": "牡3",
+            "jockey": "北村友一",
+            "odds": 6.4,
+            "popularity": 4,
+            "pass_order": "3-2",
+            "last_3f": 35.9,
+            "sire_info": "ロードカナロア",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ペイシャフェリシタ",
+            "sex_age": "牝5",
+            "jockey": "田辺裕信",
+            "odds": 26.2,
+            "popularity": 9,
+            "pass_order": "4-4",
+            "last_3f": 35.9,
+            "sire_info": "ハーツクライ",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ナックビーナス",
+          "sex_age": "牝5",
+          "jockey": "モレイラ",
+          "odds": 3.7,
+          "popularity": 1,
+          "pass_order": "1-1",
+          "last_3f": 35.7,
+          "sire_info": "ダイワメジャー",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "370円",
+          "place": "160円 / 230円 / 550円",
+          "quinella": "1,250円",
+          "exacta": "2,320円",
+          "trio": "9,740円",
+          "trifecta": "38,480円"
+        }
+      },
+      {
+        "race_id": "201708270111",
+        "date": "2017-08-27",
+        "course": "Sapporo",
+        "race_name": "キーンランドカップ",
+        "baba": "良",
+        "finish_time": "1:09.0",
+        "front_3f": 33.5,
+        "front_5f": 56.8,
+        "back_5f": 57.0,
+        "back_3f": 35.5,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "エポワス",
+            "sex_age": "セ9",
+            "jockey": "ルメール",
+            "odds": 21.2,
+            "popularity": 12,
+            "pass_order": "12-8",
+            "last_3f": 34.4,
+            "sire_info": "ファルブラヴ",
+            "bms_info": "Fairy King"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ソルヴェイグ",
+            "sex_age": "牝4",
+            "jockey": "川田将雅",
+            "odds": 4.7,
+            "popularity": 2,
+            "pass_order": "2-2",
+            "last_3f": 35.5,
+            "sire_info": "ダイワメジャー",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ナックビーナス",
+            "sex_age": "牝4",
+            "jockey": "横山典弘",
+            "odds": 11.4,
+            "popularity": 5,
+            "pass_order": "1-1",
+            "last_3f": 35.6,
+            "sire_info": "ダイワメジャー",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 6,
+          "horse_name": "モンドキャンノ",
+          "sex_age": "牡3",
+          "jockey": "戸崎圭太",
+          "odds": 4.3,
+          "popularity": 1,
+          "pass_order": "7-7",
+          "last_3f": 35.2,
+          "sire_info": "キンシャサノキセキ",
+          "bms_info": "Fuji Kiseki"
+        },
+        "payouts": {
+          "win": "2,120円",
+          "place": "550円 / 190円 / 340円",
+          "quinella": "4,570円",
+          "exacta": "13,640円",
+          "trio": "15,390円",
+          "trifecta": "114,130円"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

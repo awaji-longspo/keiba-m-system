@@ -2718,5 +2718,241 @@
       "status": "ok",
       "rows": []
     }
-  }
+  },
+  "race": {
+    "race_id": "g_さきたま杯（中央交流）_Ｊｐｎ１",
+    "date": "2024〜2026",
+    "course": "",
+    "race_num": 11,
+    "name": "さきたま杯（中央交流） Ｊｐｎ１",
+    "surface": "芝",
+    "distance": 0
+  },
+  "past_10_trend": {
+    "summary": "【さきたま杯（中央交流）Ｊｐｎ１の過去3回集計】ラップ傾向は「一貫持続」が主体。4角4番手以内の勝ち馬率は100%、1番人気の複勝率は100%。先行・好位勢の押し切りが優位。",
+    "count": 3,
+    "items": [
+      {
+        "race_id": "202606244211",
+        "date": "2026-06-24",
+        "course": "",
+        "race_name": "さきたま杯（中央交流） Ｊｐｎ１",
+        "baba": "良",
+        "finish_time": "1:25.3",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ロードフォンス",
+            "sex_age": "牡6",
+            "jockey": "横山和生",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "3-3-3-1",
+            "last_3f": 0.0,
+            "sire_info": "ロードカナロア",
+            "bms_info": "ダイワメジャー"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ウィルソンテソーロ",
+            "sex_age": "牡7",
+            "jockey": "川田将雅",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "10-9-9-5",
+            "last_3f": 0.0,
+            "sire_info": "キタサンブラック",
+            "bms_info": "Uncle Mo"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "イグザルト",
+            "sex_age": "牡7",
+            "jockey": "矢野貴之",
+            "odds": 0.0,
+            "popularity": 8,
+            "pass_order": "11-11-10-8",
+            "last_3f": 0.0,
+            "sire_info": "ドゥラメンテ",
+            "bms_info": "Stormy Atlantic"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "ウィルソンテソーロ",
+          "sex_age": "牡7",
+          "jockey": "川田将雅",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "10-9-9-5",
+          "last_3f": 0.0,
+          "sire_info": "キタサンブラック",
+          "bms_info": "Uncle Mo"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "202506254211",
+        "date": "2025-06-25",
+        "course": "",
+        "race_name": "さきたま杯（中央交流） Ｊｐｎ１",
+        "baba": "良",
+        "finish_time": "1:23.2",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "シャマル",
+            "sex_age": "牡7",
+            "jockey": "川須栄彦",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "1-1-1-1",
+            "last_3f": 0.0,
+            "sire_info": "スマートファルコン",
+            "bms_info": "アグネスデジタル"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ムエックス",
+            "sex_age": "牡7",
+            "jockey": "張田昂",
+            "odds": 0.0,
+            "popularity": 7,
+            "pass_order": "4-4-5-3",
+            "last_3f": 0.0,
+            "sire_info": "アジアエクスプレス",
+            "bms_info": "アドマイヤマックス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "エンペラーワケア",
+            "sex_age": "牡5",
+            "jockey": "川田将雅",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "5-6-6-8",
+            "last_3f": 0.0,
+            "sire_info": "ロードカナロア",
+            "bms_info": "Curlin"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "シャマル",
+          "sex_age": "牡7",
+          "jockey": "川須栄彦",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "1-1-1-1",
+          "last_3f": 0.0,
+          "sire_info": "スマートファルコン",
+          "bms_info": "アグネスデジタル"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "202406194211",
+        "date": "2024-06-19",
+        "course": "",
+        "race_name": "さきたま杯（中央交流） Ｊｐｎ１",
+        "baba": "良",
+        "finish_time": "1:26.7",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "レモンポップ",
+            "sex_age": "牡6",
+            "jockey": "坂井瑠星",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "1-2-1-1",
+            "last_3f": 0.0,
+            "sire_info": "Lemon Drop Kid",
+            "bms_info": "Kingmambo"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "イグナイター",
+            "sex_age": "牡6",
+            "jockey": "笹川翼",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "5-5-5-2",
+            "last_3f": 0.0,
+            "sire_info": "エスポワールシチー",
+            "bms_info": "ゴールドアリュール"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "シャマル",
+            "sex_age": "牡6",
+            "jockey": "川須栄彦",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "3-4-2-3",
+            "last_3f": 0.0,
+            "sire_info": "スマートファルコン",
+            "bms_info": "アグネスデジタル"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "レモンポップ",
+          "sex_age": "牡6",
+          "jockey": "坂井瑠星",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "1-2-1-1",
+          "last_3f": 0.0,
+          "sire_info": "Lemon Drop Kid",
+          "bms_info": "Kingmambo"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

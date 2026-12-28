@@ -4496,5 +4496,738 @@
         }
       ]
     }
-  }
+  },
+  "race": {
+    "race_id": "g_シリウスステークス",
+    "date": "2017〜2026",
+    "course": "",
+    "race_num": 11,
+    "name": "シリウスステークス",
+    "surface": "芝",
+    "distance": 2000
+  },
+  "past_10_trend": {
+    "summary": "【シリウスステークスの過去10回集計】ラップ傾向は「前傾消耗」が主体。4角4番手以内の勝ち馬率は10%、1番人気の複勝率は30%。差し・中団勢の台頭も十分ある展開。",
+    "count": 10,
+    "items": [
+      {
+        "race_id": "202609260911",
+        "date": "2026-09-26",
+        "course": "Hanshin",
+        "race_name": "シリウスステークス",
+        "baba": "重",
+        "finish_time": "2:05.3",
+        "front_3f": 36.1,
+        "front_5f": 62.8,
+        "back_5f": 62.5,
+        "back_3f": 37.1,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ヴァルツァーシャル",
+            "sex_age": "牡7",
+            "jockey": "斎藤新",
+            "odds": 14.7,
+            "popularity": 5,
+            "pass_order": "9-10-9-8",
+            "last_3f": 36.4,
+            "sire_info": "マクフィ",
+            "bms_info": "エンパイアメーカー"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ルシュヴァルドール",
+            "sex_age": "牡5",
+            "jockey": "坂井瑠星",
+            "odds": 24.3,
+            "popularity": 13,
+            "pass_order": "3-3-2-2",
+            "last_3f": 37.0,
+            "sire_info": "リアルスティール",
+            "bms_info": "Sightseeing"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "マイノワール",
+            "sex_age": "牡5",
+            "jockey": "浜中俊",
+            "odds": 16.8,
+            "popularity": 7,
+            "pass_order": "12-13-9-8",
+            "last_3f": 36.4,
+            "sire_info": "マインドユアビスケッツ",
+            "bms_info": "ハービンジャー"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 7,
+          "horse_name": "ラムジェット",
+          "sex_age": "牡5",
+          "jockey": "三浦皇成",
+          "odds": 3.6,
+          "popularity": 1,
+          "pass_order": "4-5-4-4",
+          "last_3f": 37.0,
+          "sire_info": "マジェスティックウォリアー",
+          "bms_info": "ゴールドアリュール"
+        },
+        "payouts": {
+          "win": "1,470円",
+          "place": "420円 / 1,020円 / 520円",
+          "quinella": "22,870円",
+          "exacta": "42,810円",
+          "trio": "118,680円",
+          "trifecta": "699,560円"
+        }
+      },
+      {
+        "race_id": "202509270911",
+        "date": "2025-09-27",
+        "course": "Hanshin",
+        "race_name": "シリウスステークス",
+        "baba": "良",
+        "finish_time": "2:04.8",
+        "front_3f": 35.1,
+        "front_5f": 61.5,
+        "back_5f": 63.3,
+        "back_3f": 37.2,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ホウオウルーレット",
+            "sex_age": "牡6",
+            "jockey": "岩田康誠",
+            "odds": 23.5,
+            "popularity": 8,
+            "pass_order": "14-14-12-11",
+            "last_3f": 36.4,
+            "sire_info": "ロージズインメイ",
+            "bms_info": "ゴールドアリュール"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "サイモンザナドゥ",
+            "sex_age": "牡5",
+            "jockey": "池添謙一",
+            "odds": 37.4,
+            "popularity": 9,
+            "pass_order": "8-8-5-5",
+            "last_3f": 36.7,
+            "sire_info": "アジアエクスプレス",
+            "bms_info": "アグネスデジタル"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ジューンアヲニヨシ",
+            "sex_age": "牡5",
+            "jockey": "西村淳也",
+            "odds": 10.9,
+            "popularity": 4,
+            "pass_order": "2-2-2-1",
+            "last_3f": 37.2,
+            "sire_info": "キズナ",
+            "bms_info": "ノボジャック"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 7,
+          "horse_name": "テーオーパスワード",
+          "sex_age": "牡4",
+          "jockey": "松山弘平",
+          "odds": 2.0,
+          "popularity": 1,
+          "pass_order": "4-6-5-5",
+          "last_3f": 37.2,
+          "sire_info": "コパノリッキー",
+          "bms_info": "キングカメハメハ"
+        },
+        "payouts": {
+          "win": "2,350円",
+          "place": "570円 / 680円 / 360円",
+          "quinella": "28,950円",
+          "exacta": "51,330円",
+          "trio": "85,240円",
+          "trifecta": "823,380円"
+        }
+      },
+      {
+        "race_id": "202409280711",
+        "date": "2024-09-28",
+        "course": "Chukyo",
+        "race_name": "シリウスステークス",
+        "baba": "良",
+        "finish_time": "1:57.1",
+        "front_3f": 35.3,
+        "front_5f": 60.9,
+        "back_5f": 62.6,
+        "back_3f": 37.0,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ハギノアレグリアス",
+            "sex_age": "牡7",
+            "jockey": "岩田望来",
+            "odds": 10.8,
+            "popularity": 5,
+            "pass_order": "6-5-6-5",
+            "last_3f": 36.4,
+            "sire_info": "キズナ",
+            "bms_info": "ディープインパクト"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "オメガギネス",
+            "sex_age": "牡4",
+            "jockey": "松山弘平",
+            "odds": 2.8,
+            "popularity": 1,
+            "pass_order": "3-2-2-2",
+            "last_3f": 36.9,
+            "sire_info": "ロゴタイプ",
+            "bms_info": "ハービンジャー"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "フタイテンロック",
+            "sex_age": "牡5",
+            "jockey": "秋山稔樹",
+            "odds": 101.2,
+            "popularity": 13,
+            "pass_order": "6-5-6-6",
+            "last_3f": 37.0,
+            "sire_info": "トーセンジョーダン",
+            "bms_info": "ダンスインザダーク"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "オメガギネス",
+          "sex_age": "牡4",
+          "jockey": "松山弘平",
+          "odds": 2.8,
+          "popularity": 1,
+          "pass_order": "3-2-2-2",
+          "last_3f": 36.9,
+          "sire_info": "ロゴタイプ",
+          "bms_info": "ハービンジャー"
+        },
+        "payouts": {
+          "win": "1,080円",
+          "place": "320円 / 160円 / 1,700円",
+          "quinella": "1,590円",
+          "exacta": "4,100円",
+          "trio": "47,300円",
+          "trifecta": "235,160円"
+        }
+      },
+      {
+        "race_id": "202309300911",
+        "date": "2023-09-30",
+        "course": "Hanshin",
+        "race_name": "シリウスステークス",
+        "baba": "良",
+        "finish_time": "2:04.4",
+        "front_3f": 36.7,
+        "front_5f": 62.4,
+        "back_5f": 62.0,
+        "back_3f": 37.6,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ハギノアレグリアス",
+            "sex_age": "牡6",
+            "jockey": "岩田望来",
+            "odds": 3.1,
+            "popularity": 1,
+            "pass_order": "6-8-7-6",
+            "last_3f": 36.9,
+            "sire_info": "キズナ",
+            "bms_info": "ディープインパクト"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "アイコンテーラー",
+            "sex_age": "牝5",
+            "jockey": "団野大成",
+            "odds": 5.2,
+            "popularity": 2,
+            "pass_order": "3-3-3-1",
+            "last_3f": 37.6,
+            "sire_info": "ドゥラメンテ",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ヴァンヤール",
+            "sex_age": "牡5",
+            "jockey": "荻野極",
+            "odds": 6.9,
+            "popularity": 3,
+            "pass_order": "4-3-4-3",
+            "last_3f": 37.9,
+            "sire_info": "タートルボウル",
+            "bms_info": "ブライアンズタイム"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ハギノアレグリアス",
+          "sex_age": "牡6",
+          "jockey": "岩田望来",
+          "odds": 3.1,
+          "popularity": 1,
+          "pass_order": "6-8-7-6",
+          "last_3f": 36.9,
+          "sire_info": "キズナ",
+          "bms_info": "ディープインパクト"
+        },
+        "payouts": {
+          "win": "310円",
+          "place": "120円 / 200円 / 170円",
+          "quinella": "970円",
+          "exacta": "1,820円",
+          "trio": "2,000円",
+          "trifecta": "7,060円"
+        }
+      },
+      {
+        "race_id": "202210010711",
+        "date": "2022-10-01",
+        "course": "Chukyo",
+        "race_name": "シリウスステークス",
+        "baba": "良",
+        "finish_time": "1:57.7",
+        "front_3f": 35.8,
+        "front_5f": 60.8,
+        "back_5f": 63.1,
+        "back_3f": 38.1,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ジュンライトボルト",
+            "sex_age": "牡5",
+            "jockey": "石川裕紀",
+            "odds": 7.7,
+            "popularity": 4,
+            "pass_order": "7-7-7-7",
+            "last_3f": 37.6,
+            "sire_info": "キングカメハメハ",
+            "bms_info": "Kingmambo"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ハピ",
+            "sex_age": "牡3",
+            "jockey": "横山典弘",
+            "odds": 3.7,
+            "popularity": 2,
+            "pass_order": "11-10-8-8",
+            "last_3f": 37.6,
+            "sire_info": "キズナ",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "オーヴェルニュ",
+            "sex_age": "牡6",
+            "jockey": "団野大成",
+            "odds": 18.0,
+            "popularity": 7,
+            "pass_order": "4-2-4-4",
+            "last_3f": 38.3,
+            "sire_info": "スマートファルコン",
+            "bms_info": "ゴールドアリュール"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 7,
+          "horse_name": "ハヤブサナンデクン",
+          "sex_age": "牡6",
+          "jockey": "吉田隼人",
+          "odds": 3.5,
+          "popularity": 1,
+          "pass_order": "5-5-6-4",
+          "last_3f": 38.8,
+          "sire_info": "ゴールドアリュール",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "770円",
+          "place": "250円 / 170円 / 450円",
+          "quinella": "1,520円",
+          "exacta": "3,960円",
+          "trio": "8,440円",
+          "trifecta": "49,520円"
+        }
+      },
+      {
+        "race_id": "202110020711",
+        "date": "2021-10-02",
+        "course": "Chukyo",
+        "race_name": "シリウスステークス",
+        "baba": "良",
+        "finish_time": "1:57.4",
+        "front_3f": 35.6,
+        "front_5f": 60.6,
+        "back_5f": 63.1,
+        "back_3f": 38.1,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "サンライズホープ",
+            "sex_age": "牡4",
+            "jockey": "幸英明",
+            "odds": 6.3,
+            "popularity": 4,
+            "pass_order": "3-3-2-2",
+            "last_3f": 37.9,
+            "sire_info": "マジェスティックウォリアー",
+            "bms_info": "A.P. Indy"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ウェスタールンド",
+            "sex_age": "セ9",
+            "jockey": "藤岡佑介",
+            "odds": 10.0,
+            "popularity": 5,
+            "pass_order": "16-16-16-15",
+            "last_3f": 36.4,
+            "sire_info": "ネオユニヴァース",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ブルベアイリーデ",
+            "sex_age": "牡5",
+            "jockey": "福永祐一",
+            "odds": 4.7,
+            "popularity": 2,
+            "pass_order": "4-4-4-3",
+            "last_3f": 38.2,
+            "sire_info": "キンシャサノキセキ",
+            "bms_info": "Fuji Kiseki"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 16,
+          "horse_name": "ゴッドセレクション",
+          "sex_age": "牡3",
+          "jockey": "中井裕二",
+          "odds": 4.0,
+          "popularity": 1,
+          "pass_order": "2-2-2-6",
+          "last_3f": 42.5,
+          "sire_info": "ノヴェリスト",
+          "bms_info": "Monsun"
+        },
+        "payouts": {
+          "win": "630円",
+          "place": "230円 / 260円 / 180円",
+          "quinella": "4,210円",
+          "exacta": "7,170円",
+          "trio": "5,590円",
+          "trifecta": "31,240円"
+        }
+      },
+      {
+        "race_id": "202010030711",
+        "date": "2020-10-03",
+        "course": "Chukyo",
+        "race_name": "シリウスステークス",
+        "baba": "良",
+        "finish_time": "1:57.8",
+        "front_3f": 34.9,
+        "front_5f": 60.9,
+        "back_5f": 63.4,
+        "back_3f": 37.4,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "カフェファラオ",
+            "sex_age": "牡3",
+            "jockey": "ルメール",
+            "odds": 1.7,
+            "popularity": 1,
+            "pass_order": "8-8-7-8",
+            "last_3f": 36.9,
+            "sire_info": "American Pharoah",
+            "bms_info": "Pioneerof the Nile"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "サクラアリュール",
+            "sex_age": "牡5",
+            "jockey": "藤岡康太",
+            "odds": 40.5,
+            "popularity": 7,
+            "pass_order": "9-9-7-2",
+            "last_3f": 37.0,
+            "sire_info": "ゴールドアリュール",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "エイコーン",
+            "sex_age": "牡5",
+            "jockey": "高倉稜",
+            "odds": 56.3,
+            "popularity": 9,
+            "pass_order": "11-11-10-9",
+            "last_3f": 37.0,
+            "sire_info": "フリオーソ",
+            "bms_info": "ブライアンズタイム"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "カフェファラオ",
+          "sex_age": "牡3",
+          "jockey": "ルメール",
+          "odds": 1.7,
+          "popularity": 1,
+          "pass_order": "8-8-7-8",
+          "last_3f": 36.9,
+          "sire_info": "American Pharoah",
+          "bms_info": "Pioneerof the Nile"
+        },
+        "payouts": {
+          "win": "170円",
+          "place": "130円 / 500円 / 650円",
+          "quinella": "3,550円",
+          "exacta": "3,980円",
+          "trio": "25,400円",
+          "trifecta": "65,830円"
+        }
+      },
+      {
+        "race_id": "201909280911",
+        "date": "2019-09-28",
+        "course": "Hanshin",
+        "race_name": "シリウスステークス",
+        "baba": "良",
+        "finish_time": "2:03.5",
+        "front_3f": 34.5,
+        "front_5f": 60.3,
+        "back_5f": 63.2,
+        "back_3f": 36.8,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ロードゴラッソ",
+            "sex_age": "牡4",
+            "jockey": "藤岡佑介",
+            "odds": 11.7,
+            "popularity": 6,
+            "pass_order": "5-5-5-1",
+            "last_3f": 36.4,
+            "sire_info": "ハーツクライ",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "アングライフェン",
+            "sex_age": "牡7",
+            "jockey": "川田将雅",
+            "odds": 14.9,
+            "popularity": 7,
+            "pass_order": "7-6-5-5",
+            "last_3f": 36.2,
+            "sire_info": "ステイゴールド",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "メイショウワザシ",
+            "sex_age": "牡4",
+            "jockey": "松山弘平",
+            "odds": 8.3,
+            "popularity": 5,
+            "pass_order": "1-1-1-2",
+            "last_3f": 37.1,
+            "sire_info": "アイルハヴアナザー",
+            "bms_info": "Flower Alley"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 6,
+          "horse_name": "タイムフライヤー",
+          "sex_age": "牡4",
+          "jockey": "ルメール",
+          "odds": 3.5,
+          "popularity": 1,
+          "pass_order": "4-4-4-2",
+          "last_3f": 37.0,
+          "sire_info": "ハーツクライ",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "1,170円",
+          "place": "330円 / 380円 / 370円",
+          "quinella": "5,540円",
+          "exacta": "10,750円",
+          "trio": "16,690円",
+          "trifecta": "111,770円"
+        }
+      },
+      {
+        "race_id": "201809290911",
+        "date": "2018-09-29",
+        "course": "Hanshin",
+        "race_name": "シリウスステークス",
+        "baba": "良",
+        "finish_time": "2:01.5",
+        "front_3f": 34.7,
+        "front_5f": 60.4,
+        "back_5f": 61.1,
+        "back_3f": 36.5,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "オメガパフューム",
+            "sex_age": "牡3",
+            "jockey": "和田竜二",
+            "odds": 4.8,
+            "popularity": 2,
+            "pass_order": "11-10-10-6",
+            "last_3f": 35.9,
+            "sire_info": "スウェプトオーヴァーボード",
+            "bms_info": "End Sweep"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ウェスタールンド",
+            "sex_age": "セ6",
+            "jockey": "北村友一",
+            "odds": 16.1,
+            "popularity": 7,
+            "pass_order": "16-16-16-15",
+            "last_3f": 35.1,
+            "sire_info": "ネオユニヴァース",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "サンライズソア",
+            "sex_age": "牡4",
+            "jockey": "ルメール",
+            "odds": 5.4,
+            "popularity": 3,
+            "pass_order": "2-2-2-1",
+            "last_3f": 36.8,
+            "sire_info": "シンボリクリスエス",
+            "bms_info": "Kris S."
+          }
+        ],
+        "pop1": {
+          "finish_pos": 11,
+          "horse_name": "グレイトパール",
+          "sex_age": "牡5",
+          "jockey": "川田将雅",
+          "odds": 2.9,
+          "popularity": 1,
+          "pass_order": "11-12-6-4",
+          "last_3f": 38.1,
+          "sire_info": "キングカメハメハ",
+          "bms_info": "Kingmambo"
+        },
+        "payouts": {
+          "win": "480円",
+          "place": "190円 / 370円 / 190円",
+          "quinella": "3,490円",
+          "exacta": "5,040円",
+          "trio": "7,200円",
+          "trifecta": "40,080円"
+        }
+      },
+      {
+        "race_id": "201709300911",
+        "date": "2017-09-30",
+        "course": "Hanshin",
+        "race_name": "シリウスステークス",
+        "baba": "良",
+        "finish_time": "2:03.9",
+        "front_3f": 35.6,
+        "front_5f": 61.6,
+        "back_5f": 62.3,
+        "back_3f": 37.7,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "メイショウスミトモ",
+            "sex_age": "牡6",
+            "jockey": "古川吉洋",
+            "odds": 74.2,
+            "popularity": 11,
+            "pass_order": "7-7-9-7",
+            "last_3f": 36.8,
+            "sire_info": "ゴールドアリュール",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ドラゴンバローズ",
+            "sex_age": "牡5",
+            "jockey": "和田竜二",
+            "odds": 6.7,
+            "popularity": 5,
+            "pass_order": "2-2-2-2",
+            "last_3f": 37.6,
+            "sire_info": "キングカメハメハ",
+            "bms_info": "Kingmambo"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ピオネロ",
+            "sex_age": "牡6",
+            "jockey": "福永祐一",
+            "odds": 5.2,
+            "popularity": 3,
+            "pass_order": "3-3-3-3",
+            "last_3f": 37.6,
+            "sire_info": "ネオユニヴァース",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 7,
+          "horse_name": "マスクゾロ",
+          "sex_age": "牡6",
+          "jockey": "酒井学",
+          "odds": 3.9,
+          "popularity": 1,
+          "pass_order": "1-1-1-1",
+          "last_3f": 38.5,
+          "sire_info": "Roman Ruler",
+          "bms_info": "Fusaichi Pegasus"
+        },
+        "payouts": {
+          "win": "7,420円",
+          "place": "1,110円 / 240円 / 190円",
+          "quinella": "27,130円",
+          "exacta": "72,370円",
+          "trio": "40,000円",
+          "trifecta": "468,950円"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

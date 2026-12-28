@@ -3906,5 +3906,738 @@
         }
       ]
     }
-  }
+  },
+  "race": {
+    "race_id": "g_東京スポーツ杯２歳ステークス",
+    "date": "2017〜2026",
+    "course": "東京",
+    "race_num": 11,
+    "name": "東京スポーツ杯２歳ステークス",
+    "surface": "芝",
+    "distance": 1800
+  },
+  "past_10_trend": {
+    "summary": "【東京スポーツ杯２歳ステークスの過去10回集計】ラップ傾向は「後傾瞬発」が主体。4角4番手以内の勝ち馬率は30%、1番人気の複勝率は70%。差し・中団勢の台頭も十分ある展開。",
+    "count": 10,
+    "items": [
+      {
+        "race_id": "202611230511",
+        "date": "2026-11-23",
+        "course": "Tokyo",
+        "race_name": "東京スポーツ杯２歳ステークス",
+        "baba": "稍重",
+        "finish_time": "1:47.1",
+        "front_3f": 36.0,
+        "front_5f": 61.3,
+        "back_5f": 58.6,
+        "back_3f": 33.2,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "オンユアマークス",
+            "sex_age": "牡2",
+            "jockey": "武豊",
+            "odds": 17.4,
+            "popularity": 6,
+            "pass_order": "12-9-10",
+            "last_3f": 32.5,
+            "sire_info": "キズナ",
+            "bms_info": "マンハッタンカフェ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ショウナンガレオン",
+            "sex_age": "牡2",
+            "jockey": "鮫島克駿",
+            "odds": 2.2,
+            "popularity": 1,
+            "pass_order": "7-8-8",
+            "last_3f": 32.6,
+            "sire_info": "Flightline",
+            "bms_info": "Full Mast"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "コラリオン",
+            "sex_age": "牡2",
+            "jockey": "坂井瑠星",
+            "odds": 7.3,
+            "popularity": 4,
+            "pass_order": "9-9-8",
+            "last_3f": 32.9,
+            "sire_info": "リオンディーズ",
+            "bms_info": "ディープインパクト"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "ショウナンガレオン",
+          "sex_age": "牡2",
+          "jockey": "鮫島克駿",
+          "odds": 2.2,
+          "popularity": 1,
+          "pass_order": "7-8-8",
+          "last_3f": 32.6,
+          "sire_info": "Flightline",
+          "bms_info": "Full Mast"
+        },
+        "payouts": {
+          "win": "1,740円",
+          "place": "400円 / 140円 / 200円",
+          "quinella": "2,590円",
+          "exacta": "7,130円",
+          "trio": "4,470円",
+          "trifecta": "44,340円"
+        }
+      },
+      {
+        "race_id": "202511240511",
+        "date": "2025-11-24",
+        "course": "Tokyo",
+        "race_name": "東京スポーツ杯２歳ステークス",
+        "baba": "良",
+        "finish_time": "1:46.0",
+        "front_3f": 35.9,
+        "front_5f": 61.0,
+        "back_5f": 57.5,
+        "back_3f": 33.5,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "パントルナイーフ",
+            "sex_age": "牡2",
+            "jockey": "ルメール",
+            "odds": 7.3,
+            "popularity": 3,
+            "pass_order": "7-7-4",
+            "last_3f": 32.9,
+            "sire_info": "キズナ",
+            "bms_info": "Makfi"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ゾロアストロ",
+            "sex_age": "牡2",
+            "jockey": "マーカン",
+            "odds": 10.5,
+            "popularity": 5,
+            "pass_order": "8-9-6",
+            "last_3f": 32.7,
+            "sire_info": "モーリス",
+            "bms_info": "ディープインパクト"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ライヒスアドラー",
+            "sex_age": "牡2",
+            "jockey": "佐々木大",
+            "odds": 4.1,
+            "popularity": 2,
+            "pass_order": "3-4-6",
+            "last_3f": 32.9,
+            "sire_info": "シスキン",
+            "bms_info": "ハーツクライ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 7,
+          "horse_name": "ダノンヒストリー",
+          "sex_age": "牡2",
+          "jockey": "レーン",
+          "odds": 2.3,
+          "popularity": 1,
+          "pass_order": "10-10-10",
+          "last_3f": 33.5,
+          "sire_info": "エピファネイア",
+          "bms_info": "Tizway"
+        },
+        "payouts": {
+          "win": "730円",
+          "place": "190円 / 230円 / 170円",
+          "quinella": "2,960円",
+          "exacta": "5,690円",
+          "trio": "4,610円",
+          "trifecta": "33,610円"
+        }
+      },
+      {
+        "race_id": "202411160511",
+        "date": "2024-11-16",
+        "course": "Tokyo",
+        "race_name": "東京スポーツ杯２歳ステークス",
+        "baba": "稍重",
+        "finish_time": "1:46.8",
+        "front_3f": 36.1,
+        "front_5f": 60.9,
+        "back_5f": 58.3,
+        "back_3f": 33.4,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "クロワデュノール",
+            "sex_age": "牡2",
+            "jockey": "北村友一",
+            "odds": 2.2,
+            "popularity": 1,
+            "pass_order": "3-3-2",
+            "last_3f": 33.3,
+            "sire_info": "キタサンブラック",
+            "bms_info": "Cape Cross"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "サトノシャイニング",
+            "sex_age": "牡2",
+            "jockey": "松山弘平",
+            "odds": 5.7,
+            "popularity": 3,
+            "pass_order": "1-1-1",
+            "last_3f": 33.5,
+            "sire_info": "キズナ",
+            "bms_info": "Star Dabbler"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "レッドキングリー",
+            "sex_age": "牡2",
+            "jockey": "ルメール",
+            "odds": 2.7,
+            "popularity": 2,
+            "pass_order": "2-2-3",
+            "last_3f": 33.5,
+            "sire_info": "サートゥルナーリア",
+            "bms_info": "Smart Strike"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "クロワデュノール",
+          "sex_age": "牡2",
+          "jockey": "北村友一",
+          "odds": 2.2,
+          "popularity": 1,
+          "pass_order": "3-3-2",
+          "last_3f": 33.3,
+          "sire_info": "キタサンブラック",
+          "bms_info": "Cape Cross"
+        },
+        "payouts": {
+          "win": "220円",
+          "place": "110円 / 130円 / 110円",
+          "quinella": "660円",
+          "exacta": "990円",
+          "trio": "480円",
+          "trifecta": "2,300円"
+        }
+      },
+      {
+        "race_id": "202311180511",
+        "date": "2023-11-18",
+        "course": "Tokyo",
+        "race_name": "東京スポーツ杯２歳ステークス",
+        "baba": "良",
+        "finish_time": "1:46.5",
+        "front_3f": 35.3,
+        "front_5f": 59.1,
+        "back_5f": 59.2,
+        "back_3f": 35.8,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "シュトラウス",
+            "sex_age": "牡2",
+            "jockey": "モレイラ",
+            "odds": 5.8,
+            "popularity": 4,
+            "pass_order": "3-3-3",
+            "last_3f": 34.9,
+            "sire_info": "モーリス",
+            "bms_info": "アドマイヤベガ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "シュバルツクーゲル",
+            "sex_age": "牡2",
+            "jockey": "西村淳也",
+            "odds": 38.8,
+            "popularity": 8,
+            "pass_order": "2-2-2",
+            "last_3f": 35.6,
+            "sire_info": "キズナ",
+            "bms_info": "Monsun"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ファーヴェント",
+            "sex_age": "牡2",
+            "jockey": "横山武史",
+            "odds": 4.1,
+            "popularity": 2,
+            "pass_order": "4-4-4",
+            "last_3f": 34.7,
+            "sire_info": "ハーツクライ",
+            "bms_info": "Street Cry"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 8,
+          "horse_name": "フォルラニーニ",
+          "sex_age": "牡2",
+          "jockey": "ルメール",
+          "odds": 4.0,
+          "popularity": 1,
+          "pass_order": "9-9-9",
+          "last_3f": 34.6,
+          "sire_info": "エピファネイア",
+          "bms_info": "ステイゴールド"
+        },
+        "payouts": {
+          "win": "580円",
+          "place": "190円 / 790円 / 170円",
+          "quinella": "9,420円",
+          "exacta": "14,100円",
+          "trio": "12,760円",
+          "trifecta": "83,770円"
+        }
+      },
+      {
+        "race_id": "202211190511",
+        "date": "2022-11-19",
+        "course": "Tokyo",
+        "race_name": "東京スポーツ杯２歳ステークス",
+        "baba": "良",
+        "finish_time": "1:45.8",
+        "front_3f": 35.2,
+        "front_5f": 58.9,
+        "back_5f": 59.1,
+        "back_3f": 34.9,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ガストリック",
+            "sex_age": "牡2",
+            "jockey": "三浦皇成",
+            "odds": 12.4,
+            "popularity": 5,
+            "pass_order": "8-8-6",
+            "last_3f": 34.0,
+            "sire_info": "ジャスタウェイ",
+            "bms_info": "ハーツクライ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ダノンザタイガー",
+            "sex_age": "牡2",
+            "jockey": "川田将雅",
+            "odds": 5.1,
+            "popularity": 2,
+            "pass_order": "7-7-8",
+            "last_3f": 34.0,
+            "sire_info": "ハーツクライ",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ハーツコンチェルト",
+            "sex_age": "牡2",
+            "jockey": "松山弘平",
+            "odds": 1.8,
+            "popularity": 1,
+            "pass_order": "10-8-10",
+            "last_3f": 33.8,
+            "sire_info": "ハーツクライ",
+            "bms_info": "Unbridled's Song"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "ハーツコンチェルト",
+          "sex_age": "牡2",
+          "jockey": "松山弘平",
+          "odds": 1.8,
+          "popularity": 1,
+          "pass_order": "10-8-10",
+          "last_3f": 33.8,
+          "sire_info": "ハーツクライ",
+          "bms_info": "Unbridled's Song"
+        },
+        "payouts": {
+          "win": "1,240円",
+          "place": "190円 / 130円 / 110円",
+          "quinella": "2,430円",
+          "exacta": "5,680円",
+          "trio": "1,200円",
+          "trifecta": "13,870円"
+        }
+      },
+      {
+        "race_id": "202111200511",
+        "date": "2021-11-20",
+        "course": "Tokyo",
+        "race_name": "東京スポーツ杯２歳ステークス",
+        "baba": "良",
+        "finish_time": "1:46.2",
+        "front_3f": 36.2,
+        "front_5f": 60.3,
+        "back_5f": 57.6,
+        "back_3f": 34.3,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "イクイノックス",
+            "sex_age": "牡2",
+            "jockey": "ルメール",
+            "odds": 2.6,
+            "popularity": 1,
+            "pass_order": "9-10-8",
+            "last_3f": 32.9,
+            "sire_info": "キタサンブラック",
+            "bms_info": "ブラックタイド"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "アサヒ",
+            "sex_age": "牡2",
+            "jockey": "田辺裕信",
+            "odds": 8.9,
+            "popularity": 4,
+            "pass_order": "6-6-6",
+            "last_3f": 33.5,
+            "sire_info": "カレンブラックヒル",
+            "bms_info": "Danehill"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "テンダンス",
+            "sex_age": "牡2",
+            "jockey": "和田竜二",
+            "odds": 11.4,
+            "popularity": 6,
+            "pass_order": "3-4-4",
+            "last_3f": 33.9,
+            "sire_info": "ジャスタウェイ",
+            "bms_info": "ハーツクライ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "イクイノックス",
+          "sex_age": "牡2",
+          "jockey": "ルメール",
+          "odds": 2.6,
+          "popularity": 1,
+          "pass_order": "9-10-8",
+          "last_3f": 32.9,
+          "sire_info": "キタサンブラック",
+          "bms_info": "ブラックタイド"
+        },
+        "payouts": {
+          "win": "260円",
+          "place": "140円 / 210円 / 230円",
+          "quinella": "1,200円",
+          "exacta": "1,580円",
+          "trio": "2,800円",
+          "trifecta": "9,350円"
+        }
+      },
+      {
+        "race_id": "202011230511",
+        "date": "2020-11-23",
+        "course": "Tokyo",
+        "race_name": "東京スポーツ杯２歳ステークス",
+        "baba": "稍重",
+        "finish_time": "1:47.5",
+        "front_3f": 35.8,
+        "front_5f": 60.5,
+        "back_5f": 59.5,
+        "back_3f": 34.3,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ダノンザキッド",
+            "sex_age": "牡2",
+            "jockey": "川田将雅",
+            "odds": 1.7,
+            "popularity": 1,
+            "pass_order": "3-3-3",
+            "last_3f": 33.5,
+            "sire_info": "ジャスタウェイ",
+            "bms_info": "ハーツクライ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "タイトルホルダー",
+            "sex_age": "牡2",
+            "jockey": "戸崎圭太",
+            "odds": 16.6,
+            "popularity": 5,
+            "pass_order": "1-2-2",
+            "last_3f": 33.9,
+            "sire_info": "ドゥラメンテ",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ジュンブルースカイ",
+            "sex_age": "牡2",
+            "jockey": "武豊",
+            "odds": 8.8,
+            "popularity": 3,
+            "pass_order": "6-7-6",
+            "last_3f": 33.6,
+            "sire_info": "ドゥラメンテ",
+            "bms_info": "キングカメハメハ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ダノンザキッド",
+          "sex_age": "牡2",
+          "jockey": "川田将雅",
+          "odds": 1.7,
+          "popularity": 1,
+          "pass_order": "3-3-3",
+          "last_3f": 33.5,
+          "sire_info": "ジャスタウェイ",
+          "bms_info": "ハーツクライ"
+        },
+        "payouts": {
+          "win": "170円",
+          "place": "110円 / 230円 / 200円",
+          "quinella": "1,330円",
+          "exacta": "1,580円",
+          "trio": "2,170円",
+          "trifecta": "7,080円"
+        }
+      },
+      {
+        "race_id": "201911160511",
+        "date": "2019-11-16",
+        "course": "Tokyo",
+        "race_name": "東京スポーツ杯２歳ステークス",
+        "baba": "良",
+        "finish_time": "1:44.5",
+        "front_3f": 35.3,
+        "front_5f": 58.8,
+        "back_5f": 57.4,
+        "back_3f": 33.9,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "コントレイル",
+            "sex_age": "牡2",
+            "jockey": "ムーア",
+            "odds": 2.5,
+            "popularity": 1,
+            "pass_order": "5-5-5",
+            "last_3f": 33.1,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "アルジャンナ",
+            "sex_age": "牡2",
+            "jockey": "川田将雅",
+            "odds": 3.0,
+            "popularity": 2,
+            "pass_order": "6-7-7",
+            "last_3f": 33.6,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ラインベック",
+            "sex_age": "牡2",
+            "jockey": "ビュイッ",
+            "odds": 4.6,
+            "popularity": 3,
+            "pass_order": "2-3-2",
+            "last_3f": 34.9,
+            "sire_info": "ディープインパクト",
+            "bms_info": "キングカメハメハ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "コントレイル",
+          "sex_age": "牡2",
+          "jockey": "ムーア",
+          "odds": 2.5,
+          "popularity": 1,
+          "pass_order": "5-5-5",
+          "last_3f": 33.1,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "250円",
+          "place": "110円 / 110円 / 130円",
+          "quinella": "360円",
+          "exacta": "640円",
+          "trio": "330円",
+          "trifecta": "1,330円"
+        }
+      },
+      {
+        "race_id": "201811170511",
+        "date": "2018-11-17",
+        "course": "Tokyo",
+        "race_name": "東京スポーツ杯２歳ステークス",
+        "baba": "良",
+        "finish_time": "1:46.6",
+        "front_3f": 36.2,
+        "front_5f": 60.4,
+        "back_5f": 58.1,
+        "back_3f": 34.6,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ニシノデイジー",
+            "sex_age": "牡2",
+            "jockey": "勝浦正樹",
+            "odds": 38.4,
+            "popularity": 8,
+            "pass_order": "8-9-9",
+            "last_3f": 33.9,
+            "sire_info": "ハービンジャー",
+            "bms_info": "Dansili"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "アガラス",
+            "sex_age": "牡2",
+            "jockey": "ビュイッ",
+            "odds": 34.8,
+            "popularity": 7,
+            "pass_order": "12-13-13",
+            "last_3f": 33.7,
+            "sire_info": "ブラックタイド",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ヴァンドギャルド",
+            "sex_age": "牡2",
+            "jockey": "Ｃ．デム",
+            "odds": 7.9,
+            "popularity": 4,
+            "pass_order": "8-10-9",
+            "last_3f": 33.9,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 9,
+          "horse_name": "ルヴォルグ",
+          "sex_age": "牡2",
+          "jockey": "ムーア",
+          "odds": 2.5,
+          "popularity": 1,
+          "pass_order": "15-16-16",
+          "last_3f": 34.1,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "3,840円",
+          "place": "760円 / 670円 / 280円",
+          "quinella": "24,750円",
+          "exacta": "57,730円",
+          "trio": "58,480円",
+          "trifecta": "593,030円"
+        }
+      },
+      {
+        "race_id": "201711180511",
+        "date": "2017-11-18",
+        "course": "Tokyo",
+        "race_name": "東京スポーツ杯２歳ステークス",
+        "baba": "稍重",
+        "finish_time": "1:46.6",
+        "front_3f": 34.7,
+        "front_5f": 58.5,
+        "back_5f": 60.1,
+        "back_3f": 35.8,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ワグネリアン",
+            "sex_age": "牡2",
+            "jockey": "福永祐一",
+            "odds": 1.4,
+            "popularity": 1,
+            "pass_order": "5-5-4",
+            "last_3f": 34.6,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ルーカス",
+            "sex_age": "牡2",
+            "jockey": "ムーア",
+            "odds": 3.1,
+            "popularity": 2,
+            "pass_order": "6-7-6",
+            "last_3f": 34.9,
+            "sire_info": "スクリーンヒーロー",
+            "bms_info": "グラスワンダー"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "シャルルマーニュ",
+            "sex_age": "牡2",
+            "jockey": "戸崎圭太",
+            "odds": 14.4,
+            "popularity": 3,
+            "pass_order": "3-3-3",
+            "last_3f": 35.6,
+            "sire_info": "ヴィクトワールピサ",
+            "bms_info": "ネオユニヴァース"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ワグネリアン",
+          "sex_age": "牡2",
+          "jockey": "福永祐一",
+          "odds": 1.4,
+          "popularity": 1,
+          "pass_order": "5-5-4",
+          "last_3f": 34.6,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "140円",
+          "place": "110円 / 120円",
+          "quinella": "170円",
+          "exacta": "240円",
+          "trio": "380円",
+          "trifecta": "820円"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

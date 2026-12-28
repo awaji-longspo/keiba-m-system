@@ -3333,5 +3333,738 @@
         }
       ]
     }
-  }
+  },
+  "race": {
+    "race_id": "g_全日本２歳優駿（中央交流）_Ｊｐｎ１",
+    "date": "2016〜2025",
+    "course": "",
+    "race_num": 11,
+    "name": "全日本２歳優駿（中央交流） Ｊｐｎ１",
+    "surface": "芝",
+    "distance": 0
+  },
+  "past_10_trend": {
+    "summary": "【全日本２歳優駿（中央交流）Ｊｐｎ１の過去10回集計】ラップ傾向は「一貫持続」が主体。4角4番手以内の勝ち馬率は70%、1番人気の複勝率は70%。先行・好位勢の押し切りが優位。",
+    "count": 10,
+    "items": [
+      {
+        "race_id": "202512174511",
+        "date": "2025-12-17",
+        "course": "",
+        "race_name": "全日本２歳優駿（中央交流） Ｊｐｎ１",
+        "baba": "良",
+        "finish_time": "1:44.2",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "パイロマンサー",
+            "sex_age": "牡2",
+            "jockey": "岩田望来",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "3-2-2-1",
+            "last_3f": 0.0,
+            "sire_info": "パイロ",
+            "bms_info": "ハードスパン"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "タマモフリージア",
+            "sex_age": "牝2",
+            "jockey": "田口貫太",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "6-4-4-4",
+            "last_3f": 0.0,
+            "sire_info": "ルヴァンスレーヴ",
+            "bms_info": "ゴールドアリュール"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ベストグリーン",
+            "sex_age": "牡2",
+            "jockey": "小野楓馬",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "2-3-3-2",
+            "last_3f": 0.0,
+            "sire_info": "スマートファルコン",
+            "bms_info": "パイロ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "ベストグリーン",
+          "sex_age": "牡2",
+          "jockey": "小野楓馬",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "2-3-3-2",
+          "last_3f": 0.0,
+          "sire_info": "スマートファルコン",
+          "bms_info": "パイロ"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "202412114511",
+        "date": "2024-12-11",
+        "course": "",
+        "race_name": "全日本２歳優駿（中央交流） Ｊｐｎ１",
+        "baba": "良",
+        "finish_time": "1:42.4",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ミリアッドラヴ",
+            "sex_age": "牝2",
+            "jockey": "西村淳也",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "2-2-2-1",
+            "last_3f": 0.0,
+            "sire_info": "血統未取得",
+            "bms_info": "-"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ハッピーマン",
+            "sex_age": "牡2",
+            "jockey": "坂井瑠星",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "4-3-4-2",
+            "last_3f": 0.0,
+            "sire_info": "ダノンレジェンド",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ソルジャーフィルド",
+            "sex_age": "牡2",
+            "jockey": "小野楓馬",
+            "odds": 0.0,
+            "popularity": 4,
+            "pass_order": "6-6-6-5",
+            "last_3f": 0.0,
+            "sire_info": "血統未取得",
+            "bms_info": "-"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 4,
+          "horse_name": "ナチュラルライズ",
+          "sex_age": "牡2",
+          "jockey": "横山武史",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "5-5-5-4",
+          "last_3f": 0.0,
+          "sire_info": "キズナ",
+          "bms_info": "Distorted Humor"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "202312134511",
+        "date": "2023-12-13",
+        "course": "",
+        "race_name": "全日本２歳優駿（中央交流） Ｊｐｎ１",
+        "baba": "良",
+        "finish_time": "1:43.5",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "フォーエバーヤング",
+            "sex_age": "牡2",
+            "jockey": "坂井瑠星",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "2-2-1-1",
+            "last_3f": 0.0,
+            "sire_info": "リアルスティール",
+            "bms_info": "Congrats"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "イーグルノワール",
+            "sex_age": "牡2",
+            "jockey": "松山弘平",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "3-3-2-2",
+            "last_3f": 0.0,
+            "sire_info": "ブリックスアンドモルタル",
+            "bms_info": "シンボリクリスエス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "サントノーレ",
+            "sex_age": "牡2",
+            "jockey": "服部茂史",
+            "odds": 0.0,
+            "popularity": 7,
+            "pass_order": "5-4-4-3",
+            "last_3f": 0.0,
+            "sire_info": "エピカリス",
+            "bms_info": "サウスヴィグラス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "フォーエバーヤング",
+          "sex_age": "牡2",
+          "jockey": "坂井瑠星",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "2-2-1-1",
+          "last_3f": 0.0,
+          "sire_info": "リアルスティール",
+          "bms_info": "Congrats"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "202212144511",
+        "date": "2022-12-14",
+        "course": "",
+        "race_name": "全日本２歳優駿（中央交流） Ｊｐｎ１",
+        "baba": "良",
+        "finish_time": "1:43.3",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "デルマソトガケ",
+            "sex_age": "牡2",
+            "jockey": "松若風馬",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "7-7-6-4",
+            "last_3f": 0.0,
+            "sire_info": "マインドユアビスケッツ",
+            "bms_info": "ネオユニヴァース"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "オマツリオトコ",
+            "sex_age": "牡2",
+            "jockey": "横山武史",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "5-4-4-3",
+            "last_3f": 0.0,
+            "sire_info": "ヴィットリオドーロ",
+            "bms_info": "スマートボーイ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ペリエール",
+            "sex_age": "牡2",
+            "jockey": "福永祐一",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "4-5-4-1",
+            "last_3f": 0.0,
+            "sire_info": "ヘニーヒューズ",
+            "bms_info": "フジキセキ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "ペリエール",
+          "sex_age": "牡2",
+          "jockey": "福永祐一",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "4-5-4-1",
+          "last_3f": 0.0,
+          "sire_info": "ヘニーヒューズ",
+          "bms_info": "フジキセキ"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "202112154511",
+        "date": "2021-12-15",
+        "course": "",
+        "race_name": "全日本２歳優駿（中央交流） Ｊｐｎ１",
+        "baba": "良",
+        "finish_time": "1:39.2",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ドライスタウト",
+            "sex_age": "牡2",
+            "jockey": "戸崎圭太",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "2-2-2-1",
+            "last_3f": 0.0,
+            "sire_info": "シニスターミニスター",
+            "bms_info": "Old Trieste"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "コンバスチョン",
+            "sex_age": "牡2",
+            "jockey": "松山弘平",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "5-5-4-3",
+            "last_3f": 0.0,
+            "sire_info": "ディスクリートキャット",
+            "bms_info": "パイロ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "プライルード",
+            "sex_age": "牡2",
+            "jockey": "張田昂",
+            "odds": 0.0,
+            "popularity": 11,
+            "pass_order": "6-6-7-4",
+            "last_3f": 0.0,
+            "sire_info": "血統未取得",
+            "bms_info": "-"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ドライスタウト",
+          "sex_age": "牡2",
+          "jockey": "戸崎圭太",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "2-2-2-1",
+          "last_3f": 0.0,
+          "sire_info": "シニスターミニスター",
+          "bms_info": "Old Trieste"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "202012164511",
+        "date": "2020-12-16",
+        "course": "",
+        "race_name": "全日本２歳優駿（中央交流） Ｊｐｎ１",
+        "baba": "良",
+        "finish_time": "1:40.7",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "アランバローズ",
+            "sex_age": "牡2",
+            "jockey": "左海誠二",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "1-1-1-1",
+            "last_3f": 0.0,
+            "sire_info": "血統未取得",
+            "bms_info": "-"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ランリョウオー",
+            "sex_age": "牡2",
+            "jockey": "本橋孝太",
+            "odds": 0.0,
+            "popularity": 6,
+            "pass_order": "2-2-2-2",
+            "last_3f": 0.0,
+            "sire_info": "血統未取得",
+            "bms_info": "-"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ルーチェドーロ",
+            "sex_age": "牡2",
+            "jockey": "戸崎圭太",
+            "odds": 0.0,
+            "popularity": 8,
+            "pass_order": "3-3-3-4",
+            "last_3f": 0.0,
+            "sire_info": "マクフィ",
+            "bms_info": "Dubawi"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 7,
+          "horse_name": "デュアリスト",
+          "sex_age": "牡2",
+          "jockey": "北村友一",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "4-4-4-3",
+          "last_3f": 0.0,
+          "sire_info": "ミッキーアイル",
+          "bms_info": "ディープインパクト"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "201912184511",
+        "date": "2019-12-18",
+        "course": "",
+        "race_name": "全日本２歳優駿（中央交流） Ｊｐｎ１",
+        "baba": "良",
+        "finish_time": "1:41.9",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ヴァケーション",
+            "sex_age": "牡2",
+            "jockey": "吉原寛人",
+            "odds": 0.0,
+            "popularity": 5,
+            "pass_order": "8-8-6-3",
+            "last_3f": 0.0,
+            "sire_info": "血統未取得",
+            "bms_info": "-"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "アイオライト",
+            "sex_age": "牡2",
+            "jockey": "武藤雅",
+            "odds": 0.0,
+            "popularity": 4,
+            "pass_order": "1-1-1-1",
+            "last_3f": 0.0,
+            "sire_info": "ローレルゲレイロ",
+            "bms_info": "キングヘイロー"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ティーズダンク",
+            "sex_age": "牡2",
+            "jockey": "石川倭",
+            "odds": 0.0,
+            "popularity": 9,
+            "pass_order": "10-11-8-7",
+            "last_3f": 0.0,
+            "sire_info": "血統未取得",
+            "bms_info": "-"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 4,
+          "horse_name": "メイショウテンスイ",
+          "sex_age": "牡2",
+          "jockey": "武豊",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "4-4-5-3",
+          "last_3f": 0.0,
+          "sire_info": "ダンカーク",
+          "bms_info": "Unbridled's Song"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "201812194511",
+        "date": "2018-12-19",
+        "course": "",
+        "race_name": "全日本２歳優駿（中央交流） Ｊｐｎ１",
+        "baba": "良",
+        "finish_time": "1:42.8",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ノーヴァレンダ",
+            "sex_age": "牡2",
+            "jockey": "北村友一",
+            "odds": 0.0,
+            "popularity": 5,
+            "pass_order": "2-2-1-1",
+            "last_3f": 0.0,
+            "sire_info": "ダイワメジャー",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "デルマルーヴル",
+            "sex_age": "牡2",
+            "jockey": "デムー",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "7-7-6-5",
+            "last_3f": 0.0,
+            "sire_info": "パイロ",
+            "bms_info": "Pulpit"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ガルヴィハーラ",
+            "sex_age": "牡2",
+            "jockey": "ルメー",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "3-3-1-1",
+            "last_3f": 0.0,
+            "sire_info": "ゴールドアリュール",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "ガルヴィハーラ",
+          "sex_age": "牡2",
+          "jockey": "ルメー",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "3-3-1-1",
+          "last_3f": 0.0,
+          "sire_info": "ゴールドアリュール",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "201712134511",
+        "date": "2017-12-13",
+        "course": "",
+        "race_name": "全日本２歳優駿（中央交流） Ｊｐｎ１",
+        "baba": "良",
+        "finish_time": "1:41.6",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ルヴァンスレーヴ",
+            "sex_age": "牡2",
+            "jockey": "デムー",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "11-10-8-5",
+            "last_3f": 0.0,
+            "sire_info": "シンボリクリスエス",
+            "bms_info": "Kris S."
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ドンフォルティス",
+            "sex_age": "牡2",
+            "jockey": "武豊",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "8-8-9-9",
+            "last_3f": 0.0,
+            "sire_info": "ヘニーヒューズ",
+            "bms_info": "Hennessy"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ハセノパイロ",
+            "sex_age": "牡2",
+            "jockey": "本田正重",
+            "odds": 0.0,
+            "popularity": 6,
+            "pass_order": "6-4-4-3",
+            "last_3f": 0.0,
+            "sire_info": "血統未取得",
+            "bms_info": "-"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ルヴァンスレーヴ",
+          "sex_age": "牡2",
+          "jockey": "デムー",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "11-10-8-5",
+          "last_3f": 0.0,
+          "sire_info": "シンボリクリスエス",
+          "bms_info": "Kris S."
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "201612144511",
+        "date": "2016-12-14",
+        "course": "",
+        "race_name": "全日本２歳優駿（中央交流） Ｊｐｎ１",
+        "baba": "良",
+        "finish_time": "1:42.8",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "リエノテソーロ",
+            "sex_age": "牝2",
+            "jockey": "吉田隼人",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "4-3-4-3",
+            "last_3f": 0.0,
+            "sire_info": "Speightstown",
+            "bms_info": "Gone West"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "シゲルコング",
+            "sex_age": "牡2",
+            "jockey": "内田博幸",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "2-2-2-2",
+            "last_3f": 0.0,
+            "sire_info": "シニスターミニスター",
+            "bms_info": "Old Trieste"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ローズジュレップ",
+            "sex_age": "牡2",
+            "jockey": "川原正一",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "1-1-1-1",
+            "last_3f": 0.0,
+            "sire_info": "ロージズインメイ",
+            "bms_info": "Devil His Due"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "リエノテソーロ",
+          "sex_age": "牝2",
+          "jockey": "吉田隼人",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "4-3-4-3",
+          "last_3f": 0.0,
+          "sire_info": "Speightstown",
+          "bms_info": "Gone West"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

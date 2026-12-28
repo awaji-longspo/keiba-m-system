@@ -1094,5 +1094,99 @@
       "status": "ok",
       "rows": []
     }
-  }
+  },
+  "race": {
+    "race_id": "g_川崎記念（中央交流）_Ｇ１",
+    "date": "2005〜2005",
+    "course": "",
+    "race_num": 11,
+    "name": "川崎記念（中央交流） Ｇ１",
+    "surface": "芝",
+    "distance": 0
+  },
+  "past_10_trend": {
+    "summary": "【川崎記念（中央交流）Ｇ１の過去1回集計】ラップ傾向は「一貫持続」が主体。4角4番手以内の勝ち馬率は0%、1番人気の複勝率は100%。差し・中団勢の台頭も十分ある展開。",
+    "count": 1,
+    "items": [
+      {
+        "race_id": "200501264510",
+        "date": "2005-01-26",
+        "course": "",
+        "race_name": "川崎記念（中央交流） Ｇ１",
+        "baba": "良",
+        "finish_time": "2:14.2",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "タイムパラドックス",
+            "sex_age": "牡7",
+            "jockey": "武豊",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "ブライアンズタイム",
+            "bms_info": "Roberto"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "シーキングザダイヤ",
+            "sex_age": "牡4",
+            "jockey": "横山典弘",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "Storm Cat",
+            "bms_info": "Storm Bird"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ウツミジョーダン",
+            "sex_age": "牡5",
+            "jockey": "小林俊彦",
+            "odds": 0.0,
+            "popularity": 6,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "血統未取得",
+            "bms_info": "-"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "タイムパラドックス",
+          "sex_age": "牡7",
+          "jockey": "武豊",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "-",
+          "last_3f": 0.0,
+          "sire_info": "ブライアンズタイム",
+          "bms_info": "Roberto"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

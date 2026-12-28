@@ -2483,5 +2483,241 @@
       "status": "ok",
       "rows": []
     }
-  }
+  },
+  "race": {
+    "race_id": "g_不来方賞（中央交流）_Ｊｐｎ２",
+    "date": "2024〜2026",
+    "course": "",
+    "race_num": 11,
+    "name": "不来方賞（中央交流） Ｊｐｎ２",
+    "surface": "芝",
+    "distance": 0
+  },
+  "past_10_trend": {
+    "summary": "【不来方賞（中央交流）Ｊｐｎ２の過去3回集計】ラップ傾向は「一貫持続」が主体。4角4番手以内の勝ち馬率は100%、1番人気の複勝率は100%。先行・好位勢の押し切りが優位。",
+    "count": 3,
+    "items": [
+      {
+        "race_id": "202609013510",
+        "date": "2026-09-01",
+        "course": "",
+        "race_name": "不来方賞（中央交流） Ｊｐｎ２",
+        "baba": "良",
+        "finish_time": "2:00.9",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "イッテラッシャイ",
+            "sex_age": "牡3",
+            "jockey": "戸崎圭太",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "1-1-1-1",
+            "last_3f": 0.0,
+            "sire_info": "ミスチヴィアスアレックス",
+            "bms_info": "ディープスカイ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ロックターミガン",
+            "sex_age": "牡3",
+            "jockey": "西村淳也",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "4-3-3-2",
+            "last_3f": 0.0,
+            "sire_info": "シスキン",
+            "bms_info": "ダイワメジャー"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "シーズザスローン",
+            "sex_age": "牡3",
+            "jockey": "武豊",
+            "odds": 0.0,
+            "popularity": 4,
+            "pass_order": "8-8-7-6",
+            "last_3f": 0.0,
+            "sire_info": "キズナ",
+            "bms_info": "Frankel"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "イッテラッシャイ",
+          "sex_age": "牡3",
+          "jockey": "戸崎圭太",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "1-1-1-1",
+          "last_3f": 0.0,
+          "sire_info": "ミスチヴィアスアレックス",
+          "bms_info": "ディープスカイ"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "202509023510",
+        "date": "2025-09-02",
+        "course": "",
+        "race_name": "不来方賞（中央交流） Ｊｐｎ２",
+        "baba": "良",
+        "finish_time": "2:01.2",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ナルカミ",
+            "sex_age": "牡3",
+            "jockey": "戸崎圭太",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "1-1-1-1",
+            "last_3f": 0.0,
+            "sire_info": "サンダースノー",
+            "bms_info": "ディープインパクト"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ハグ",
+            "sex_age": "牡3",
+            "jockey": "高杉吏麒",
+            "odds": 0.0,
+            "popularity": 4,
+            "pass_order": "2-2-2-2",
+            "last_3f": 0.0,
+            "sire_info": "Justify",
+            "bms_info": "Afleet Alex"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "メイショウズイウン",
+            "sex_age": "牡3",
+            "jockey": "武豊",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "4-4-4-3",
+            "last_3f": 0.0,
+            "sire_info": "ホッコータルマエ",
+            "bms_info": "エンパイアメーカー"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ナルカミ",
+          "sex_age": "牡3",
+          "jockey": "戸崎圭太",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "1-1-1-1",
+          "last_3f": 0.0,
+          "sire_info": "サンダースノー",
+          "bms_info": "ディープインパクト"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "202409033510",
+        "date": "2024-09-03",
+        "course": "",
+        "race_name": "不来方賞（中央交流） Ｊｐｎ２",
+        "baba": "良",
+        "finish_time": "2:03.2",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "サンライズジパング",
+            "sex_age": "牡3",
+            "jockey": "武豊",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "4-4-3-2",
+            "last_3f": 0.0,
+            "sire_info": "キズナ",
+            "bms_info": "Zoffany"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "カシマエスパーダ",
+            "sex_age": "牡3",
+            "jockey": "田邊裕信",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "1-1-1-1",
+            "last_3f": 0.0,
+            "sire_info": "ホッコータルマエ",
+            "bms_info": "シニスターミニスター"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "サトノフェニックス",
+            "sex_age": "牡3",
+            "jockey": "和田竜二",
+            "odds": 0.0,
+            "popularity": 4,
+            "pass_order": "3-3-3-3",
+            "last_3f": 0.0,
+            "sire_info": "ヘニーヒューズ",
+            "bms_info": "シンボリクリスエス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "カシマエスパーダ",
+          "sex_age": "牡3",
+          "jockey": "田邊裕信",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "1-1-1-1",
+          "last_3f": 0.0,
+          "sire_info": "ホッコータルマエ",
+          "bms_info": "シニスターミニスター"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

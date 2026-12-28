@@ -2546,5 +2546,170 @@
       "status": "ok",
       "rows": []
     }
-  }
+  },
+  "race": {
+    "race_id": "g_東海テレビ杯金鯱賞",
+    "date": "2025〜2026",
+    "course": "",
+    "race_num": 11,
+    "name": "東海テレビ杯金鯱賞",
+    "surface": "芝",
+    "distance": 2000
+  },
+  "past_10_trend": {
+    "summary": "【東海テレビ杯金鯱賞の過去2回集計】ラップ傾向は「前傾消耗」が主体。4角4番手以内の勝ち馬率は50%、1番人気の複勝率は100%。差し・中団勢の台頭も十分ある展開。",
+    "count": 2,
+    "items": [
+      {
+        "race_id": "202603150711",
+        "date": "2026-03-15",
+        "course": "Chukyo",
+        "race_name": "東海テレビ杯金鯱賞",
+        "baba": "良",
+        "finish_time": "1:58.1",
+        "front_3f": 36.1,
+        "front_5f": 60.4,
+        "back_5f": 57.7,
+        "back_3f": 35.1,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "シェイクユアハート",
+            "sex_age": "牡6",
+            "jockey": "古川吉洋",
+            "odds": 13.5,
+            "popularity": 8,
+            "pass_order": "11-11-12-10",
+            "last_3f": 33.5,
+            "sire_info": "ハーツクライ",
+            "bms_info": "Sri Pekan"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ジョバンニ",
+            "sex_age": "牡4",
+            "jockey": "松山弘平",
+            "odds": 8.7,
+            "popularity": 6,
+            "pass_order": "1-3-4-4",
+            "last_3f": 34.5,
+            "sire_info": "エピファネイア",
+            "bms_info": "Footstepsinthesand"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "クイーンズウォーク",
+            "sex_age": "牝5",
+            "jockey": "川田将雅",
+            "odds": 3.6,
+            "popularity": 1,
+            "pass_order": "5-5-6-6",
+            "last_3f": 34.1,
+            "sire_info": "キズナ",
+            "bms_info": "Harlington"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "クイーンズウォーク",
+          "sex_age": "牝5",
+          "jockey": "川田将雅",
+          "odds": 3.6,
+          "popularity": 1,
+          "pass_order": "5-5-6-6",
+          "last_3f": 34.1,
+          "sire_info": "キズナ",
+          "bms_info": "Harlington"
+        },
+        "payouts": {
+          "win": "1,350円",
+          "place": "300円 / 270円 / 150円",
+          "quinella": "4,870円",
+          "exacta": "12,480円",
+          "trio": "5,180円",
+          "trifecta": "51,310円"
+        }
+      },
+      {
+        "race_id": "202503160711",
+        "date": "2025-03-16",
+        "course": "Chukyo",
+        "race_name": "東海テレビ杯金鯱賞",
+        "baba": "不良",
+        "finish_time": "2:01.3",
+        "front_3f": 35.7,
+        "front_5f": 58.2,
+        "back_5f": 63.1,
+        "back_3f": 38.6,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "クイーンズウォーク",
+            "sex_age": "牝4",
+            "jockey": "川田将雅",
+            "odds": 8.2,
+            "popularity": 4,
+            "pass_order": "3-3-3-3",
+            "last_3f": 36.3,
+            "sire_info": "キズナ",
+            "bms_info": "Harlington"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ホウオウビスケッツ",
+            "sex_age": "牡5",
+            "jockey": "岩田康誠",
+            "odds": 3.1,
+            "popularity": 1,
+            "pass_order": "2-2-2-2",
+            "last_3f": 36.8,
+            "sire_info": "マインドユアビスケッツ",
+            "bms_info": "ルーラーシップ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "キングズパレス",
+            "sex_age": "牡6",
+            "jockey": "池添謙一",
+            "odds": 23.9,
+            "popularity": 6,
+            "pass_order": "10-10-9-7",
+            "last_3f": 36.0,
+            "sire_info": "キングカメハメハ",
+            "bms_info": "Dubawi"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "ホウオウビスケッツ",
+          "sex_age": "牡5",
+          "jockey": "岩田康誠",
+          "odds": 3.1,
+          "popularity": 1,
+          "pass_order": "2-2-2-2",
+          "last_3f": 36.8,
+          "sire_info": "マインドユアビスケッツ",
+          "bms_info": "ルーラーシップ"
+        },
+        "payouts": {
+          "win": "820円",
+          "place": "220円 / 150円 / 400円",
+          "quinella": "1,180円",
+          "exacta": "3,040円",
+          "trio": "4,470円",
+          "trifecta": "28,480円"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

@@ -3850,5 +3850,738 @@
         }
       ]
     }
-  }
+  },
+  "race": {
+    "race_id": "g_共同通信杯",
+    "date": "2017〜2026",
+    "course": "",
+    "race_num": 11,
+    "name": "共同通信杯",
+    "surface": "芝",
+    "distance": 1800
+  },
+  "past_10_trend": {
+    "summary": "【共同通信杯の過去10回集計】ラップ傾向は「後傾瞬発」が主体。4角4番手以内の勝ち馬率は70%、1番人気の複勝率は60%。先行・好位勢の押し切りが優位。",
+    "count": 10,
+    "items": [
+      {
+        "race_id": "202602150511",
+        "date": "2026-02-15",
+        "course": "Tokyo",
+        "race_name": "共同通信杯",
+        "baba": "良",
+        "finish_time": "1:45.5",
+        "front_3f": 35.2,
+        "front_5f": 59.5,
+        "back_5f": 58.1,
+        "back_3f": 34.3,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "リアライズシリウス",
+            "sex_age": "牡3",
+            "jockey": "津村明秀",
+            "odds": 3.7,
+            "popularity": 2,
+            "pass_order": "1-2-2",
+            "last_3f": 34.1,
+            "sire_info": "ポエティックフレア",
+            "bms_info": "ステイゴールド"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ベレシート",
+            "sex_age": "牡3",
+            "jockey": "北村友一",
+            "odds": 6.9,
+            "popularity": 4,
+            "pass_order": "8-8-8",
+            "last_3f": 33.0,
+            "sire_info": "エピファネイア",
+            "bms_info": "バゴ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ロブチェン",
+            "sex_age": "牡3",
+            "jockey": "松山弘平",
+            "odds": 4.2,
+            "popularity": 3,
+            "pass_order": "4-4-4",
+            "last_3f": 33.4,
+            "sire_info": "ワールドプレミア",
+            "bms_info": "Giant's Causeway"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 4,
+          "horse_name": "ラヴェニュー",
+          "sex_age": "牡3",
+          "jockey": "菅原明良",
+          "odds": 2.8,
+          "popularity": 1,
+          "pass_order": "7-6-6",
+          "last_3f": 33.4,
+          "sire_info": "ロードカナロア",
+          "bms_info": "Ghostzapper"
+        },
+        "payouts": {
+          "win": "370円",
+          "place": "140円 / 190円 / 150円",
+          "quinella": "1,180円",
+          "exacta": "1,930円",
+          "trio": "1,450円",
+          "trifecta": "6,950円"
+        }
+      },
+      {
+        "race_id": "202502160511",
+        "date": "2025-02-16",
+        "course": "Tokyo",
+        "race_name": "共同通信杯",
+        "baba": "稍重",
+        "finish_time": "1:46.0",
+        "front_3f": 36.4,
+        "front_5f": 60.0,
+        "back_5f": 58.0,
+        "back_3f": 34.2,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "マスカレードボール",
+            "sex_age": "牡3",
+            "jockey": "坂井瑠星",
+            "odds": 3.8,
+            "popularity": 1,
+            "pass_order": "2-3-3",
+            "last_3f": 33.7,
+            "sire_info": "ドゥラメンテ",
+            "bms_info": "ディープインパクト"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "カラマティアノス",
+            "sex_age": "牡3",
+            "jockey": "戸崎圭太",
+            "odds": 14.1,
+            "popularity": 6,
+            "pass_order": "6-6-5",
+            "last_3f": 33.4,
+            "sire_info": "レイデオロ",
+            "bms_info": "ハーツクライ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "リトルジャイアンツ",
+            "sex_age": "牡3",
+            "jockey": "横山典弘",
+            "odds": 5.4,
+            "popularity": 4,
+            "pass_order": "8-8-8",
+            "last_3f": 33.3,
+            "sire_info": "トーセンラー",
+            "bms_info": "アドマイヤジャパン"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "マスカレードボール",
+          "sex_age": "牡3",
+          "jockey": "坂井瑠星",
+          "odds": 3.8,
+          "popularity": 1,
+          "pass_order": "2-3-3",
+          "last_3f": 33.7,
+          "sire_info": "ドゥラメンテ",
+          "bms_info": "ディープインパクト"
+        },
+        "payouts": {
+          "win": "380円",
+          "place": "150円 / 270円 / 170円",
+          "quinella": "2,730円",
+          "exacta": "4,150円",
+          "trio": "4,160円",
+          "trifecta": "21,280円"
+        }
+      },
+      {
+        "race_id": "202402110511",
+        "date": "2024-02-11",
+        "course": "Tokyo",
+        "race_name": "共同通信杯",
+        "baba": "稍重",
+        "finish_time": "1:48.0",
+        "front_3f": 37.3,
+        "front_5f": 62.7,
+        "back_5f": 58.0,
+        "back_3f": 33.1,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ジャスティンミラノ",
+            "sex_age": "牡3",
+            "jockey": "戸崎圭太",
+            "odds": 6.6,
+            "popularity": 4,
+            "pass_order": "5-2-2",
+            "last_3f": 32.6,
+            "sire_info": "血統未取得",
+            "bms_info": "-"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ジャンタルマンタル",
+            "sex_age": "牡3",
+            "jockey": "川田将雅",
+            "odds": 2.5,
+            "popularity": 1,
+            "pass_order": "3-5-4",
+            "last_3f": 32.6,
+            "sire_info": "Palace Malice",
+            "bms_info": "Wilburn"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "パワーホール",
+            "sex_age": "牡3",
+            "jockey": "田辺裕信",
+            "odds": 151.2,
+            "popularity": 9,
+            "pass_order": "1-1-1",
+            "last_3f": 33.5,
+            "sire_info": "スワーヴリチャード",
+            "bms_info": "コマンズ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "ジャンタルマンタル",
+          "sex_age": "牡3",
+          "jockey": "川田将雅",
+          "odds": 2.5,
+          "popularity": 1,
+          "pass_order": "3-5-4",
+          "last_3f": 32.6,
+          "sire_info": "Palace Malice",
+          "bms_info": "Wilburn"
+        },
+        "payouts": {
+          "win": "660円",
+          "place": "210円 / 140円 / 1,620円",
+          "quinella": "1,050円",
+          "exacta": "2,300円",
+          "trio": "20,370円",
+          "trifecta": "110,030円"
+        }
+      },
+      {
+        "race_id": "202302120511",
+        "date": "2023-02-12",
+        "course": "Tokyo",
+        "race_name": "共同通信杯",
+        "baba": "良",
+        "finish_time": "1:47.0",
+        "front_3f": 35.3,
+        "front_5f": 60.5,
+        "back_5f": 59.3,
+        "back_3f": 34.1,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ファントムシーフ",
+            "sex_age": "牡3",
+            "jockey": "ルメール",
+            "odds": 4.1,
+            "popularity": 3,
+            "pass_order": "3-2-2",
+            "last_3f": 34.0,
+            "sire_info": "ハービンジャー",
+            "bms_info": "Medaglia d'Oro"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "タッチウッド",
+            "sex_age": "牡3",
+            "jockey": "バシュロ",
+            "odds": 9.2,
+            "popularity": 5,
+            "pass_order": "5-1-1",
+            "last_3f": 34.3,
+            "sire_info": "ドゥラメンテ",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ダノンザタイガー",
+            "sex_age": "牡3",
+            "jockey": "川田将雅",
+            "odds": 3.6,
+            "popularity": 1,
+            "pass_order": "5-6-6",
+            "last_3f": 33.6,
+            "sire_info": "ハーツクライ",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "ダノンザタイガー",
+          "sex_age": "牡3",
+          "jockey": "川田将雅",
+          "odds": 3.6,
+          "popularity": 1,
+          "pass_order": "5-6-6",
+          "last_3f": 33.6,
+          "sire_info": "ハーツクライ",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "410円",
+          "place": "150円 / 250円 / 130円",
+          "quinella": "1,940円",
+          "exacta": "3,610円",
+          "trio": "2,480円",
+          "trifecta": "13,800円"
+        }
+      },
+      {
+        "race_id": "202202130511",
+        "date": "2022-02-13",
+        "course": "Tokyo",
+        "race_name": "共同通信杯",
+        "baba": "重",
+        "finish_time": "1:47.9",
+        "front_3f": 36.1,
+        "front_5f": 61.1,
+        "back_5f": 59.3,
+        "back_3f": 34.3,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ダノンベルーガ",
+            "sex_age": "牡3",
+            "jockey": "松山弘平",
+            "odds": 3.9,
+            "popularity": 3,
+            "pass_order": "6-6-5",
+            "last_3f": 33.7,
+            "sire_info": "ハーツクライ",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ジオグリフ",
+            "sex_age": "牡3",
+            "jockey": "ルメール",
+            "odds": 3.4,
+            "popularity": 1,
+            "pass_order": "2-4-5",
+            "last_3f": 34.0,
+            "sire_info": "ドレフォン",
+            "bms_info": "Gio Ponti"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ビーアストニッシド",
+            "sex_age": "牡3",
+            "jockey": "岩田康誠",
+            "odds": 29.8,
+            "popularity": 8,
+            "pass_order": "1-1-1",
+            "last_3f": 34.7,
+            "sire_info": "アメリカンペイトリオット",
+            "bms_info": "ネオユニヴァース"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "ジオグリフ",
+          "sex_age": "牡3",
+          "jockey": "ルメール",
+          "odds": 3.4,
+          "popularity": 1,
+          "pass_order": "2-4-5",
+          "last_3f": 34.0,
+          "sire_info": "ドレフォン",
+          "bms_info": "Gio Ponti"
+        },
+        "payouts": {
+          "win": "390円",
+          "place": "180円 / 160円 / 440円",
+          "quinella": "960円",
+          "exacta": "1,750円",
+          "trio": "6,640円",
+          "trifecta": "24,280円"
+        }
+      },
+      {
+        "race_id": "202102140511",
+        "date": "2021-02-14",
+        "course": "Tokyo",
+        "race_name": "共同通信杯",
+        "baba": "良",
+        "finish_time": "1:47.6",
+        "front_3f": 37.4,
+        "front_5f": 61.9,
+        "back_5f": 58.0,
+        "back_3f": 33.8,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "エフフォーリア",
+            "sex_age": "牡3",
+            "jockey": "横山武史",
+            "odds": 6.8,
+            "popularity": 4,
+            "pass_order": "2-4-3",
+            "last_3f": 33.4,
+            "sire_info": "エピファネイア",
+            "bms_info": "シンボリクリスエス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ヴィクティファルス",
+            "sex_age": "牡3",
+            "jockey": "松山弘平",
+            "odds": 41.9,
+            "popularity": 7,
+            "pass_order": "7-5-5",
+            "last_3f": 33.6,
+            "sire_info": "ハーツクライ",
+            "bms_info": "Galileo"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "シャフリヤール",
+            "sex_age": "牡3",
+            "jockey": "福永祐一",
+            "odds": 4.9,
+            "popularity": 2,
+            "pass_order": "7-8-8",
+            "last_3f": 33.4,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 5,
+          "horse_name": "ステラヴェローチェ",
+          "sex_age": "牡3",
+          "jockey": "横山典弘",
+          "odds": 2.3,
+          "popularity": 1,
+          "pass_order": "6-5-6",
+          "last_3f": 33.6,
+          "sire_info": "バゴ",
+          "bms_info": "Nashwan"
+        },
+        "payouts": {
+          "win": "680円",
+          "place": "220円 / 630円 / 210円",
+          "quinella": "8,120円",
+          "exacta": "11,530円",
+          "trio": "10,520円",
+          "trifecta": "67,820円"
+        }
+      },
+      {
+        "race_id": "202002160511",
+        "date": "2020-02-16",
+        "course": "Tokyo",
+        "race_name": "共同通信杯",
+        "baba": "稍重",
+        "finish_time": "1:49.6",
+        "front_3f": 37.6,
+        "front_5f": 63.2,
+        "back_5f": 59.1,
+        "back_3f": 34.3,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ダーリントンホール",
+            "sex_age": "牡3",
+            "jockey": "ルメール",
+            "odds": 6.0,
+            "popularity": 3,
+            "pass_order": "4-4-3",
+            "last_3f": 34.1,
+            "sire_info": "New Approach",
+            "bms_info": "Galileo"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ビターエンダー",
+            "sex_age": "牡3",
+            "jockey": "ミナリク",
+            "odds": 14.1,
+            "popularity": 4,
+            "pass_order": "2-1-1",
+            "last_3f": 34.3,
+            "sire_info": "オルフェーヴル",
+            "bms_info": "ステイゴールド"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "フィリオアレグロ",
+            "sex_age": "牡3",
+            "jockey": "Ｍ．デム",
+            "odds": 4.6,
+            "popularity": 2,
+            "pass_order": "2-4-5",
+            "last_3f": 34.6,
+            "sire_info": "ディープインパクト",
+            "bms_info": "Rossini"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 4,
+          "horse_name": "マイラプソディ",
+          "sex_age": "牡3",
+          "jockey": "武豊",
+          "odds": 1.5,
+          "popularity": 1,
+          "pass_order": "6-7-7",
+          "last_3f": 34.3,
+          "sire_info": "ハーツクライ",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "600円",
+          "place": "310円 / 460円 / 310円",
+          "quinella": "2,580円",
+          "exacta": "4,540円",
+          "trio": "2,460円",
+          "trifecta": "16,600円"
+        }
+      },
+      {
+        "race_id": "201902100511",
+        "date": "2019-02-10",
+        "course": "Tokyo",
+        "race_name": "共同通信杯",
+        "baba": "良",
+        "finish_time": "1:46.8",
+        "front_3f": 37.1,
+        "front_5f": 61.5,
+        "back_5f": 57.3,
+        "back_3f": 33.3,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ダノンキングリー",
+            "sex_age": "牡3",
+            "jockey": "戸崎圭太",
+            "odds": 4.2,
+            "popularity": 3,
+            "pass_order": "3-4-4",
+            "last_3f": 32.9,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "アドマイヤマーズ",
+            "sex_age": "牡3",
+            "jockey": "Ｍ．デム",
+            "odds": 1.7,
+            "popularity": 1,
+            "pass_order": "1-1-1",
+            "last_3f": 33.5,
+            "sire_info": "ダイワメジャー",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "クラージュゲリエ",
+            "sex_age": "牡3",
+            "jockey": "武豊",
+            "odds": 6.9,
+            "popularity": 4,
+            "pass_order": "4-5-4",
+            "last_3f": 33.7,
+            "sire_info": "キングカメハメハ",
+            "bms_info": "Kingmambo"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "アドマイヤマーズ",
+          "sex_age": "牡3",
+          "jockey": "Ｍ．デム",
+          "odds": 1.7,
+          "popularity": 1,
+          "pass_order": "1-1-1",
+          "last_3f": 33.5,
+          "sire_info": "ダイワメジャー",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "420円",
+          "place": "160円 / 110円",
+          "quinella": "330円",
+          "exacta": "800円",
+          "trio": "390円",
+          "trifecta": "2,170円"
+        }
+      },
+      {
+        "race_id": "201802110511",
+        "date": "2018-02-11",
+        "course": "Tokyo",
+        "race_name": "共同通信杯",
+        "baba": "良",
+        "finish_time": "1:47.4",
+        "front_3f": 35.7,
+        "front_5f": 60.2,
+        "back_5f": 59.4,
+        "back_3f": 34.8,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "オウケンムーン",
+            "sex_age": "牡3",
+            "jockey": "北村宏司",
+            "odds": 13.6,
+            "popularity": 6,
+            "pass_order": "3-5-5",
+            "last_3f": 33.5,
+            "sire_info": "オウケンブルースリ",
+            "bms_info": "ジャングルポケット"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "サトノソルタス",
+            "sex_age": "牡3",
+            "jockey": "ムーア",
+            "odds": 6.3,
+            "popularity": 3,
+            "pass_order": "6-7-7",
+            "last_3f": 33.3,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "エイムアンドエンド",
+            "sex_age": "牡3",
+            "jockey": "ミナリク",
+            "odds": 132.9,
+            "popularity": 10,
+            "pass_order": "2-2-2",
+            "last_3f": 34.7,
+            "sire_info": "エイシンフラッシュ",
+            "bms_info": "King's Best"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 7,
+          "horse_name": "グレイル",
+          "sex_age": "牡3",
+          "jockey": "武豊",
+          "odds": 1.8,
+          "popularity": 1,
+          "pass_order": "8-9-7",
+          "last_3f": 33.9,
+          "sire_info": "ハーツクライ",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "1,360円",
+          "place": "390円 / 270円 / 1,720円",
+          "quinella": "5,080円",
+          "exacta": "13,620円",
+          "trio": "77,670円",
+          "trifecta": "566,290円"
+        }
+      },
+      {
+        "race_id": "201702120511",
+        "date": "2017-02-12",
+        "course": "Tokyo",
+        "race_name": "共同通信杯",
+        "baba": "良",
+        "finish_time": "1:47.5",
+        "front_3f": 36.0,
+        "front_5f": 60.6,
+        "back_5f": 59.2,
+        "back_3f": 34.7,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "スワーヴリチャード",
+            "sex_age": "牡3",
+            "jockey": "四位洋文",
+            "odds": 3.1,
+            "popularity": 2,
+            "pass_order": "4-6-6",
+            "last_3f": 34.2,
+            "sire_info": "ハーツクライ",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "エトルディーニュ",
+            "sex_age": "牡3",
+            "jockey": "柴山雄一",
+            "odds": 25.6,
+            "popularity": 6,
+            "pass_order": "3-2-2",
+            "last_3f": 35.1,
+            "sire_info": "エイシンサンディ",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ムーヴザワールド",
+            "sex_age": "牡3",
+            "jockey": "戸崎圭太",
+            "odds": 2.8,
+            "popularity": 1,
+            "pass_order": "4-5-4",
+            "last_3f": 34.7,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "ムーヴザワールド",
+          "sex_age": "牡3",
+          "jockey": "戸崎圭太",
+          "odds": 2.8,
+          "popularity": 1,
+          "pass_order": "4-5-4",
+          "last_3f": 34.7,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "310円",
+          "place": "130円 / 310円 / 120円",
+          "quinella": "3,410円",
+          "exacta": "4,860円",
+          "trio": "2,260円",
+          "trifecta": "16,620円"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

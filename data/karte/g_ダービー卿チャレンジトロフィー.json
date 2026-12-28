@@ -4614,5 +4614,738 @@
         }
       ]
     }
-  }
+  },
+  "race": {
+    "race_id": "g_ダービー卿チャレンジトロフィー",
+    "date": "2017〜2026",
+    "course": "",
+    "race_num": 11,
+    "name": "ダービー卿チャレンジトロフィー",
+    "surface": "芝",
+    "distance": 1600
+  },
+  "past_10_trend": {
+    "summary": "【ダービー卿チャレンジトロフィーの過去10回集計】ラップ傾向は「前傾消耗」が主体。4角4番手以内の勝ち馬率は30%、1番人気の複勝率は40%。差し・中団勢の台頭も十分ある展開。",
+    "count": 10,
+    "items": [
+      {
+        "race_id": "202604040611",
+        "date": "2026-04-04",
+        "course": "Nakayama",
+        "race_name": "ダービー卿チャレンジトロフィー",
+        "baba": "稍重",
+        "finish_time": "1:33.4",
+        "front_3f": 35.4,
+        "front_5f": 57.9,
+        "back_5f": 58.0,
+        "back_3f": 35.5,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "スズハローム",
+            "sex_age": "牡6",
+            "jockey": "藤懸貴志",
+            "odds": 15.9,
+            "popularity": 10,
+            "pass_order": "14-15-14",
+            "last_3f": 33.8,
+            "sire_info": "サトノダイヤモンド",
+            "bms_info": "ローレルゲレイロ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "サイルーン",
+            "sex_age": "セ7",
+            "jockey": "大野拓弥",
+            "odds": 12.4,
+            "popularity": 6,
+            "pass_order": "10-12-11",
+            "last_3f": 34.3,
+            "sire_info": "ディープインパクト",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ファーヴェント",
+            "sex_age": "牡5",
+            "jockey": "横山武史",
+            "odds": 5.7,
+            "popularity": 1,
+            "pass_order": "4-8-8",
+            "last_3f": 34.8,
+            "sire_info": "ハーツクライ",
+            "bms_info": "Street Cry"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "ファーヴェント",
+          "sex_age": "牡5",
+          "jockey": "横山武史",
+          "odds": 5.7,
+          "popularity": 1,
+          "pass_order": "4-8-8",
+          "last_3f": 34.8,
+          "sire_info": "ハーツクライ",
+          "bms_info": "Street Cry"
+        },
+        "payouts": {
+          "win": "1,590円",
+          "place": "450円 / 320円 / 210円",
+          "quinella": "13,450円",
+          "exacta": "25,450円",
+          "trio": "23,540円",
+          "trifecta": "188,810円"
+        }
+      },
+      {
+        "race_id": "202504050611",
+        "date": "2025-04-05",
+        "course": "Nakayama",
+        "race_name": "ダービー卿チャレンジトロフィー",
+        "baba": "良",
+        "finish_time": "1:32.4",
+        "front_3f": 34.9,
+        "front_5f": 57.9,
+        "back_5f": 57.5,
+        "back_3f": 34.5,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "トロヴァトーレ",
+            "sex_age": "牡4",
+            "jockey": "モレイラ",
+            "odds": 1.7,
+            "popularity": 1,
+            "pass_order": "9-6-8",
+            "last_3f": 34.0,
+            "sire_info": "レイデオロ",
+            "bms_info": "エンパイアメーカー"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "コントラポスト",
+            "sex_age": "牡5",
+            "jockey": "田辺裕信",
+            "odds": 10.6,
+            "popularity": 3,
+            "pass_order": "4-6-6",
+            "last_3f": 34.1,
+            "sire_info": "ルーラーシップ",
+            "bms_info": "フジキセキ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "キープカルム",
+            "sex_age": "牡4",
+            "jockey": "シュタル",
+            "odds": 14.2,
+            "popularity": 6,
+            "pass_order": "9-9-11",
+            "last_3f": 33.9,
+            "sire_info": "ロードカナロア",
+            "bms_info": "サクラバクシンオー"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "トロヴァトーレ",
+          "sex_age": "牡4",
+          "jockey": "モレイラ",
+          "odds": 1.7,
+          "popularity": 1,
+          "pass_order": "9-6-8",
+          "last_3f": 34.0,
+          "sire_info": "レイデオロ",
+          "bms_info": "エンパイアメーカー"
+        },
+        "payouts": {
+          "win": "170円",
+          "place": "110円 / 230円 / 250円",
+          "quinella": "910円",
+          "exacta": "1,250円",
+          "trio": "3,070円",
+          "trifecta": "9,170円"
+        }
+      },
+      {
+        "race_id": "202403300611",
+        "date": "2024-03-30",
+        "course": "Nakayama",
+        "race_name": "ダービー卿チャレンジトロフィー",
+        "baba": "良",
+        "finish_time": "1:32.9",
+        "front_3f": 35.5,
+        "front_5f": 57.8,
+        "back_5f": 57.4,
+        "back_3f": 35.1,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "パラレルヴィジョン",
+            "sex_age": "牡5",
+            "jockey": "戸崎圭太",
+            "odds": 6.1,
+            "popularity": 2,
+            "pass_order": "2-2-2",
+            "last_3f": 34.0,
+            "sire_info": "キズナ",
+            "bms_info": "Makfi"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "エエヤン",
+            "sex_age": "牡4",
+            "jockey": "Ｍ．デム",
+            "odds": 14.5,
+            "popularity": 8,
+            "pass_order": "2-1-1",
+            "last_3f": 35.2,
+            "sire_info": "シルバーステート",
+            "bms_info": "ティンバーカントリー"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "アスクコンナモンダ",
+            "sex_age": "牡5",
+            "jockey": "岩田望来",
+            "odds": 7.8,
+            "popularity": 5,
+            "pass_order": "12-9-7",
+            "last_3f": 33.9,
+            "sire_info": "ダイワメジャー",
+            "bms_info": "Monsun"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 11,
+          "horse_name": "ディオ",
+          "sex_age": "牡5",
+          "jockey": "北村宏司",
+          "odds": 4.6,
+          "popularity": 1,
+          "pass_order": "4-5-7",
+          "last_3f": 34.8,
+          "sire_info": "リオンディーズ",
+          "bms_info": "キングカメハメハ"
+        },
+        "payouts": {
+          "win": "610円",
+          "place": "250円 / 460円 / 240円",
+          "quinella": "6,460円",
+          "exacta": "11,250円",
+          "trio": "15,740円",
+          "trifecta": "91,710円"
+        }
+      },
+      {
+        "race_id": "202304010611",
+        "date": "2023-04-01",
+        "course": "Nakayama",
+        "race_name": "ダービー卿チャレンジトロフィー",
+        "baba": "良",
+        "finish_time": "1:33.2",
+        "front_3f": 35.4,
+        "front_5f": 59.1,
+        "back_5f": 57.8,
+        "back_3f": 34.1,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "インダストリア",
+            "sex_age": "牡4",
+            "jockey": "戸崎圭太",
+            "odds": 8.1,
+            "popularity": 3,
+            "pass_order": "7-6-6",
+            "last_3f": 33.4,
+            "sire_info": "リオンディーズ",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ジャスティンカフェ",
+            "sex_age": "牡5",
+            "jockey": "ルメール",
+            "odds": 3.6,
+            "popularity": 2,
+            "pass_order": "9-8-7",
+            "last_3f": 33.4,
+            "sire_info": "エピファネイア",
+            "bms_info": "シンボリクリスエス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ゾンニッヒ",
+            "sex_age": "牡5",
+            "jockey": "菅原明良",
+            "odds": 9.5,
+            "popularity": 5,
+            "pass_order": "3-4-4",
+            "last_3f": 33.7,
+            "sire_info": "ラブリーデイ",
+            "bms_info": "ディープインパクト"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 7,
+          "horse_name": "レッドモンレーヴ",
+          "sex_age": "牡4",
+          "jockey": "川田将雅",
+          "odds": 2.8,
+          "popularity": 1,
+          "pass_order": "15-14-14",
+          "last_3f": 33.0,
+          "sire_info": "ロードカナロア",
+          "bms_info": "ディープインパクト"
+        },
+        "payouts": {
+          "win": "810円",
+          "place": "250円 / 170円 / 240円",
+          "quinella": "1,800円",
+          "exacta": "4,060円",
+          "trio": "4,760円",
+          "trifecta": "29,210円"
+        }
+      },
+      {
+        "race_id": "202204020611",
+        "date": "2022-04-02",
+        "course": "Nakayama",
+        "race_name": "ダービー卿チャレンジトロフィー",
+        "baba": "良",
+        "finish_time": "1:32.3",
+        "front_3f": 34.2,
+        "front_5f": 57.1,
+        "back_5f": 58.1,
+        "back_3f": 35.2,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "タイムトゥヘヴン",
+            "sex_age": "牡4",
+            "jockey": "大野拓弥",
+            "odds": 27.4,
+            "popularity": 11,
+            "pass_order": "15-14-14",
+            "last_3f": 33.7,
+            "sire_info": "ロードカナロア",
+            "bms_info": "アドマイヤベガ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "フォルコメン",
+            "sex_age": "セ6",
+            "jockey": "Ｍ．デム",
+            "odds": 27.5,
+            "popularity": 12,
+            "pass_order": "14-14-11",
+            "last_3f": 33.8,
+            "sire_info": "ヴィクトワールピサ",
+            "bms_info": "ネオユニヴァース"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ダーリントンホール",
+            "sex_age": "牡5",
+            "jockey": "横山武史",
+            "odds": 4.3,
+            "popularity": 1,
+            "pass_order": "8-6-7",
+            "last_3f": 34.6,
+            "sire_info": "New Approach",
+            "bms_info": "Galileo"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "ダーリントンホール",
+          "sex_age": "牡5",
+          "jockey": "横山武史",
+          "odds": 4.3,
+          "popularity": 1,
+          "pass_order": "8-6-7",
+          "last_3f": 34.6,
+          "sire_info": "New Approach",
+          "bms_info": "Galileo"
+        },
+        "payouts": {
+          "win": "2,740円",
+          "place": "600円 / 770円 / 190円",
+          "quinella": "34,610円",
+          "exacta": "60,700円",
+          "trio": "59,460円",
+          "trifecta": "552,340円"
+        }
+      },
+      {
+        "race_id": "202104030611",
+        "date": "2021-04-03",
+        "course": "Nakayama",
+        "race_name": "ダービー卿チャレンジトロフィー",
+        "baba": "良",
+        "finish_time": "1:32.6",
+        "front_3f": 34.3,
+        "front_5f": 57.1,
+        "back_5f": 58.3,
+        "back_3f": 35.5,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "テルツェット",
+            "sex_age": "牝4",
+            "jockey": "Ｍ．デム",
+            "odds": 6.3,
+            "popularity": 3,
+            "pass_order": "11-10-8",
+            "last_3f": 34.7,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "カテドラル",
+            "sex_age": "牡5",
+            "jockey": "田辺裕信",
+            "odds": 7.8,
+            "popularity": 4,
+            "pass_order": "13-13-11",
+            "last_3f": 34.2,
+            "sire_info": "ハーツクライ",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ボンセルヴィーソ",
+            "sex_age": "牡7",
+            "jockey": "木幡巧也",
+            "odds": 8.4,
+            "popularity": 5,
+            "pass_order": "2-5-5",
+            "last_3f": 35.3,
+            "sire_info": "ダイワメジャー",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 14,
+          "horse_name": "スマイルカナ",
+          "sex_age": "牝4",
+          "jockey": "柴田大知",
+          "odds": 3.0,
+          "popularity": 1,
+          "pass_order": "2-3-3",
+          "last_3f": 36.8,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "630円",
+          "place": "230円 / 250円 / 220円",
+          "quinella": "2,220円",
+          "exacta": "3,860円",
+          "trio": "5,210円",
+          "trifecta": "26,010円"
+        }
+      },
+      {
+        "race_id": "202004040611",
+        "date": "2020-04-04",
+        "course": "Nakayama",
+        "race_name": "ダービー卿チャレンジトロフィー",
+        "baba": "良",
+        "finish_time": "1:32.8",
+        "front_3f": 34.3,
+        "front_5f": 57.1,
+        "back_5f": 58.5,
+        "back_3f": 35.7,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "クルーガー",
+            "sex_age": "牡8",
+            "jockey": "石橋脩",
+            "odds": 10.2,
+            "popularity": 4,
+            "pass_order": "4-6-5",
+            "last_3f": 35.2,
+            "sire_info": "キングカメハメハ",
+            "bms_info": "Kingmambo"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ボンセルヴィーソ",
+            "sex_age": "牡6",
+            "jockey": "木幡巧也",
+            "odds": 51.6,
+            "popularity": 13,
+            "pass_order": "4-8-5",
+            "last_3f": 35.4,
+            "sire_info": "ダイワメジャー",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "レイエンダ",
+            "sex_age": "牡5",
+            "jockey": "丸山元気",
+            "odds": 11.8,
+            "popularity": 5,
+            "pass_order": "10-9-9",
+            "last_3f": 35.2,
+            "sire_info": "キングカメハメハ",
+            "bms_info": "Kingmambo"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 5,
+          "horse_name": "プリモシーン",
+          "sex_age": "牝5",
+          "jockey": "Ｍ．デム",
+          "odds": 2.4,
+          "popularity": 1,
+          "pass_order": "10-11-8",
+          "last_3f": 35.2,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "1,020円",
+          "place": "330円 / 870円 / 390円",
+          "quinella": "22,560円",
+          "exacta": "38,750円",
+          "trio": "69,040円",
+          "trifecta": "419,280円"
+        }
+      },
+      {
+        "race_id": "201903300611",
+        "date": "2019-03-30",
+        "course": "Nakayama",
+        "race_name": "ダービー卿チャレンジトロフィー",
+        "baba": "稍重",
+        "finish_time": "1:31.7",
+        "front_3f": 33.9,
+        "front_5f": 56.5,
+        "back_5f": 57.8,
+        "back_3f": 35.2,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "フィアーノロマーノ",
+            "sex_age": "牡5",
+            "jockey": "川田将雅",
+            "odds": 6.0,
+            "popularity": 2,
+            "pass_order": "3-4-3",
+            "last_3f": 34.8,
+            "sire_info": "Fastnet Rock",
+            "bms_info": "Danehill"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "プリモシーン",
+            "sex_age": "牝4",
+            "jockey": "福永祐一",
+            "odds": 7.1,
+            "popularity": 3,
+            "pass_order": "8-8-8",
+            "last_3f": 34.0,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "マイスタイル",
+            "sex_age": "牡5",
+            "jockey": "横山典弘",
+            "odds": 13.6,
+            "popularity": 7,
+            "pass_order": "6-7-6",
+            "last_3f": 34.5,
+            "sire_info": "ハーツクライ",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 7,
+          "horse_name": "ドーヴァー",
+          "sex_age": "牡6",
+          "jockey": "田辺裕信",
+          "odds": 5.2,
+          "popularity": 1,
+          "pass_order": "10-9-9",
+          "last_3f": 34.2,
+          "sire_info": "アドマイヤムーン",
+          "bms_info": "エンドスウィープ"
+        },
+        "payouts": {
+          "win": "600円",
+          "place": "250円 / 260円 / 400円",
+          "quinella": "2,350円",
+          "exacta": "4,550円",
+          "trio": "13,120円",
+          "trifecta": "59,280円"
+        }
+      },
+      {
+        "race_id": "201803310611",
+        "date": "2018-03-31",
+        "course": "Nakayama",
+        "race_name": "ダービー卿チャレンジトロフィー",
+        "baba": "良",
+        "finish_time": "1:32.2",
+        "front_3f": 35.0,
+        "front_5f": 57.4,
+        "back_5f": 57.2,
+        "back_3f": 34.8,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ヒーズインラブ",
+            "sex_age": "牡5",
+            "jockey": "藤岡康太",
+            "odds": 6.5,
+            "popularity": 4,
+            "pass_order": "8-11-7",
+            "last_3f": 34.1,
+            "sire_info": "ハービンジャー",
+            "bms_info": "Dansili"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "キャンベルジュニア",
+            "sex_age": "牡6",
+            "jockey": "石橋脩",
+            "odds": 13.4,
+            "popularity": 6,
+            "pass_order": "2-4-3",
+            "last_3f": 34.7,
+            "sire_info": "Encosta De Lago",
+            "bms_info": "Fairy King"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ストーミーシー",
+            "sex_age": "牡5",
+            "jockey": "大野拓弥",
+            "odds": 26.3,
+            "popularity": 9,
+            "pass_order": "13-12-10",
+            "last_3f": 34.1,
+            "sire_info": "アドマイヤムーン",
+            "bms_info": "エンドスウィープ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 5,
+          "horse_name": "グレーターロンドン",
+          "sex_age": "牡6",
+          "jockey": "田辺裕信",
+          "odds": 3.6,
+          "popularity": 1,
+          "pass_order": "12-13-12",
+          "last_3f": 34.3,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "650円",
+          "place": "230円 / 470円 / 580円",
+          "quinella": "3,890円",
+          "exacta": "6,770円",
+          "trio": "27,990円",
+          "trifecta": "126,530円"
+        }
+      },
+      {
+        "race_id": "201704010611",
+        "date": "2017-04-01",
+        "course": "Nakayama",
+        "race_name": "ダービー卿チャレンジトロフィー",
+        "baba": "稍重",
+        "finish_time": "1:34.7",
+        "front_3f": 36.2,
+        "front_5f": 60.0,
+        "back_5f": 58.5,
+        "back_3f": 34.7,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ロジチャリス",
+            "sex_age": "牡5",
+            "jockey": "内田博幸",
+            "odds": 11.1,
+            "popularity": 5,
+            "pass_order": "2-2-2",
+            "last_3f": 34.6,
+            "sire_info": "ダイワメジャー",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "キャンベルジュニア",
+            "sex_age": "牡5",
+            "jockey": "シュタル",
+            "odds": 3.4,
+            "popularity": 1,
+            "pass_order": "3-4-3",
+            "last_3f": 34.4,
+            "sire_info": "Encosta De Lago",
+            "bms_info": "Fairy King"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "グランシルク",
+            "sex_age": "牡5",
+            "jockey": "戸崎圭太",
+            "odds": 3.6,
+            "popularity": 2,
+            "pass_order": "11-10-10",
+            "last_3f": 33.9,
+            "sire_info": "ステイゴールド",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "キャンベルジュニア",
+          "sex_age": "牡5",
+          "jockey": "シュタル",
+          "odds": 3.4,
+          "popularity": 1,
+          "pass_order": "3-4-3",
+          "last_3f": 34.4,
+          "sire_info": "Encosta De Lago",
+          "bms_info": "Fairy King"
+        },
+        "payouts": {
+          "win": "1,110円",
+          "place": "240円 / 150円 / 130円",
+          "quinella": "2,070円",
+          "exacta": "4,820円",
+          "trio": "2,100円",
+          "trifecta": "15,660円"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

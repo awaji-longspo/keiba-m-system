@@ -1388,5 +1388,99 @@
       "status": "ok",
       "rows": []
     }
-  }
+  },
+  "race": {
+    "race_id": "g_オーバルスプリント（中央交流）_Ｊｐｎ３",
+    "date": "2026〜2026",
+    "course": "",
+    "race_num": 11,
+    "name": "オーバルスプリント（中央交流） Ｊｐｎ３",
+    "surface": "芝",
+    "distance": 0
+  },
+  "past_10_trend": {
+    "summary": "【オーバルスプリント（中央交流）Ｊｐｎ３の過去1回集計】ラップ傾向は「一貫持続」が主体。4角4番手以内の勝ち馬率は100%、1番人気の複勝率は100%。先行・好位勢の押し切りが優位。",
+    "count": 1,
+    "items": [
+      {
+        "race_id": "202609234210",
+        "date": "2026-09-23",
+        "course": "",
+        "race_name": "オーバルスプリント（中央交流） Ｊｐｎ３",
+        "baba": "良",
+        "finish_time": "1:23.6",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "タガノミスト",
+            "sex_age": "牝5",
+            "jockey": "岩田望来",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "1-1-1-1",
+            "last_3f": 0.0,
+            "sire_info": "マジェスティックウォリアー",
+            "bms_info": "エンパイアメーカー"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "インユアパレス",
+            "sex_age": "牡5",
+            "jockey": "戸崎圭太",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "4-3-5-3",
+            "last_3f": 0.0,
+            "sire_info": "Palace Malice",
+            "bms_info": "Deep Impact"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ケイズレーヴ",
+            "sex_age": "牡4",
+            "jockey": "吉原寛人",
+            "odds": 0.0,
+            "popularity": 8,
+            "pass_order": "8-8-8-6",
+            "last_3f": 0.0,
+            "sire_info": "ブリックスアンドモルタル",
+            "bms_info": "ディープブリランテ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "タガノミスト",
+          "sex_age": "牝5",
+          "jockey": "岩田望来",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "1-1-1-1",
+          "last_3f": 0.0,
+          "sire_info": "マジェスティックウォリアー",
+          "bms_info": "エンパイアメーカー"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

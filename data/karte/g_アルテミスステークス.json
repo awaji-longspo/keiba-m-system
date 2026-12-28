@@ -3770,5 +3770,738 @@
         }
       ]
     }
-  }
+  },
+  "race": {
+    "race_id": "g_アルテミスステークス",
+    "date": "2017〜2026",
+    "course": "",
+    "race_num": 11,
+    "name": "アルテミスステークス",
+    "surface": "芝",
+    "distance": 1600
+  },
+  "past_10_trend": {
+    "summary": "【アルテミスステークスの過去10回集計】ラップ傾向は「後傾瞬発」が主体。4角4番手以内の勝ち馬率は60%、1番人気の複勝率は50%。先行・好位勢の押し切りが優位。",
+    "count": 10,
+    "items": [
+      {
+        "race_id": "202610240511",
+        "date": "2026-10-24",
+        "course": "Tokyo",
+        "race_name": "アルテミスステークス",
+        "baba": "重",
+        "finish_time": "1:35.8",
+        "front_3f": 36.2,
+        "front_5f": 61.2,
+        "back_5f": 59.6,
+        "back_3f": 34.6,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "プルヴィナル",
+            "sex_age": "牝2",
+            "jockey": "ルメール",
+            "odds": 2.9,
+            "popularity": 1,
+            "pass_order": "4-2",
+            "last_3f": 34.6,
+            "sire_info": "モーリス",
+            "bms_info": "ディープインパクト"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ローズサルーテ",
+            "sex_age": "牝2",
+            "jockey": "小林美駒",
+            "odds": 33.8,
+            "popularity": 10,
+            "pass_order": "11-7",
+            "last_3f": 34.1,
+            "sire_info": "ロジャーバローズ",
+            "bms_info": "クロフネ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "シティオブドリーム",
+            "sex_age": "牝2",
+            "jockey": "横山典弘",
+            "odds": 6.0,
+            "popularity": 3,
+            "pass_order": "2-4",
+            "last_3f": 34.5,
+            "sire_info": "コントレイル",
+            "bms_info": "Street Cry"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "プルヴィナル",
+          "sex_age": "牝2",
+          "jockey": "ルメール",
+          "odds": 2.9,
+          "popularity": 1,
+          "pass_order": "4-2",
+          "last_3f": 34.6,
+          "sire_info": "モーリス",
+          "bms_info": "ディープインパクト"
+        },
+        "payouts": {
+          "win": "290円",
+          "place": "130円 / 520円 / 190円",
+          "quinella": "6,200円",
+          "exacta": "8,810円",
+          "trio": "11,170円",
+          "trifecta": "67,050円"
+        }
+      },
+      {
+        "race_id": "202510250511",
+        "date": "2025-10-25",
+        "course": "Tokyo",
+        "race_name": "アルテミスステークス",
+        "baba": "重",
+        "finish_time": "1:33.8",
+        "front_3f": 35.2,
+        "front_5f": 59.3,
+        "back_5f": 58.6,
+        "back_3f": 34.5,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "フィロステファニ",
+            "sex_age": "牝2",
+            "jockey": "川田将雅",
+            "odds": 3.9,
+            "popularity": 2,
+            "pass_order": "3-3",
+            "last_3f": 33.9,
+            "sire_info": "血統未取得",
+            "bms_info": "-"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ミツカネベネラ",
+            "sex_age": "牝2",
+            "jockey": "津村明秀",
+            "odds": 60.9,
+            "popularity": 9,
+            "pass_order": "4-4",
+            "last_3f": 34.0,
+            "sire_info": "モーリス",
+            "bms_info": "ダイワメジャー"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "タイセイボーグ",
+            "sex_age": "牝2",
+            "jockey": "佐々木大",
+            "odds": 6.1,
+            "popularity": 3,
+            "pass_order": "9-9",
+            "last_3f": 33.7,
+            "sire_info": "インディチャンプ",
+            "bms_info": "Azamour"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 5,
+          "horse_name": "マルガ",
+          "sex_age": "牝2",
+          "jockey": "武豊",
+          "odds": 2.2,
+          "popularity": 1,
+          "pass_order": "1-1",
+          "last_3f": 35.2,
+          "sire_info": "モーリス",
+          "bms_info": "キングカメハメハ"
+        },
+        "payouts": {
+          "win": "390円",
+          "place": "170円 / 870円 / 180円",
+          "quinella": "9,170円",
+          "exacta": "12,830円",
+          "trio": "11,190円",
+          "trifecta": "70,480円"
+        }
+      },
+      {
+        "race_id": "202410260511",
+        "date": "2024-10-26",
+        "course": "Tokyo",
+        "race_name": "アルテミスステークス",
+        "baba": "稍重",
+        "finish_time": "1:33.8",
+        "front_3f": 35.1,
+        "front_5f": 60.2,
+        "back_5f": 58.7,
+        "back_3f": 33.6,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ブラウンラチェット",
+            "sex_age": "牝2",
+            "jockey": "ルメール",
+            "odds": 4.7,
+            "popularity": 3,
+            "pass_order": "3-3",
+            "last_3f": 33.3,
+            "sire_info": "キズナ",
+            "bms_info": "Congrats"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ミストレス",
+            "sex_age": "牝2",
+            "jockey": "坂井瑠星",
+            "odds": 15.6,
+            "popularity": 7,
+            "pass_order": "1-1",
+            "last_3f": 33.8,
+            "sire_info": "キズナ",
+            "bms_info": "Distorted Humor"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ショウナンザナドゥ",
+            "sex_age": "牝2",
+            "jockey": "池添謙一",
+            "odds": 4.1,
+            "popularity": 2,
+            "pass_order": "6-6",
+            "last_3f": 33.2,
+            "sire_info": "キズナ",
+            "bms_info": "Pulpit"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 6,
+          "horse_name": "カムニャック",
+          "sex_age": "牝2",
+          "jockey": "川田将雅",
+          "odds": 3.1,
+          "popularity": 1,
+          "pass_order": "3-3",
+          "last_3f": 33.5,
+          "sire_info": "ブラックタイド",
+          "bms_info": "サクラバクシンオー"
+        },
+        "payouts": {
+          "win": "470円",
+          "place": "180円 / 420円 / 180円",
+          "quinella": "4,380円",
+          "exacta": "6,260円",
+          "trio": "6,510円",
+          "trifecta": "42,370円"
+        }
+      },
+      {
+        "race_id": "202310280511",
+        "date": "2023-10-28",
+        "course": "Tokyo",
+        "race_name": "アルテミスステークス",
+        "baba": "良",
+        "finish_time": "1:33.6",
+        "front_3f": 35.9,
+        "front_5f": 60.0,
+        "back_5f": 57.7,
+        "back_3f": 33.6,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "チェルヴィニア",
+            "sex_age": "牝2",
+            "jockey": "ルメール",
+            "odds": 1.5,
+            "popularity": 1,
+            "pass_order": "3-3",
+            "last_3f": 33.3,
+            "sire_info": "ハービンジャー",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "サフィラ",
+            "sex_age": "牝2",
+            "jockey": "松山弘平",
+            "odds": 5.7,
+            "popularity": 2,
+            "pass_order": "6-6",
+            "last_3f": 33.4,
+            "sire_info": "ハーツクライ",
+            "bms_info": "Lomitas"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "スティールブルー",
+            "sex_age": "牝2",
+            "jockey": "荻野極",
+            "odds": 11.0,
+            "popularity": 4,
+            "pass_order": "3-3",
+            "last_3f": 33.8,
+            "sire_info": "ルーラーシップ",
+            "bms_info": "スマートファルコン"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "チェルヴィニア",
+          "sex_age": "牝2",
+          "jockey": "ルメール",
+          "odds": 1.5,
+          "popularity": 1,
+          "pass_order": "3-3",
+          "last_3f": 33.3,
+          "sire_info": "ハービンジャー",
+          "bms_info": "キングカメハメハ"
+        },
+        "payouts": {
+          "win": "150円",
+          "place": "110円 / 140円 / 180円",
+          "quinella": "350円",
+          "exacta": "420円",
+          "trio": "810円",
+          "trifecta": "2,050円"
+        }
+      },
+      {
+        "race_id": "202210290511",
+        "date": "2022-10-29",
+        "course": "Tokyo",
+        "race_name": "アルテミスステークス",
+        "baba": "良",
+        "finish_time": "1:33.8",
+        "front_3f": 35.8,
+        "front_5f": 60.0,
+        "back_5f": 58.0,
+        "back_3f": 33.8,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ラヴェル",
+            "sex_age": "牝2",
+            "jockey": "坂井瑠星",
+            "odds": 7.9,
+            "popularity": 3,
+            "pass_order": "9-9",
+            "last_3f": 33.0,
+            "sire_info": "キタサンブラック",
+            "bms_info": "ブラックタイド"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "リバティアイランド",
+            "sex_age": "牝2",
+            "jockey": "川田将雅",
+            "odds": 1.4,
+            "popularity": 1,
+            "pass_order": "6-6",
+            "last_3f": 33.3,
+            "sire_info": "ドゥラメンテ",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "アリスヴェリテ",
+            "sex_age": "牝2",
+            "jockey": "田辺裕信",
+            "odds": 15.7,
+            "popularity": 6,
+            "pass_order": "1-1",
+            "last_3f": 33.9,
+            "sire_info": "キズナ",
+            "bms_info": "ディープインパクト"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "リバティアイランド",
+          "sex_age": "牝2",
+          "jockey": "川田将雅",
+          "odds": 1.4,
+          "popularity": 1,
+          "pass_order": "6-6",
+          "last_3f": 33.3,
+          "sire_info": "ドゥラメンテ",
+          "bms_info": "キングカメハメハ"
+        },
+        "payouts": {
+          "win": "790円",
+          "place": "170円 / 110円 / 210円",
+          "quinella": "460円",
+          "exacta": "1,970円",
+          "trio": "1,810円",
+          "trifecta": "14,700円"
+        }
+      },
+      {
+        "race_id": "202110300511",
+        "date": "2021-10-30",
+        "course": "Tokyo",
+        "race_name": "アルテミスステークス",
+        "baba": "良",
+        "finish_time": "1:34.0",
+        "front_3f": 35.2,
+        "front_5f": 59.2,
+        "back_5f": 58.8,
+        "back_3f": 34.8,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "サークルオブライフ",
+            "sex_age": "牝2",
+            "jockey": "Ｍ．デム",
+            "odds": 21.9,
+            "popularity": 7,
+            "pass_order": "7-8",
+            "last_3f": 33.5,
+            "sire_info": "エピファネイア",
+            "bms_info": "シンボリクリスエス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ベルクレスタ",
+            "sex_age": "牝2",
+            "jockey": "松山弘平",
+            "odds": 4.8,
+            "popularity": 2,
+            "pass_order": "3-3",
+            "last_3f": 34.0,
+            "sire_info": "ドゥラメンテ",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "シゲルイワイザケ",
+            "sex_age": "牝2",
+            "jockey": "福永祐一",
+            "odds": 22.8,
+            "popularity": 8,
+            "pass_order": "2-2",
+            "last_3f": 34.4,
+            "sire_info": "エピファネイア",
+            "bms_info": "シンボリクリスエス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 5,
+          "horse_name": "フォラブリューテ",
+          "sex_age": "牝2",
+          "jockey": "ルメール",
+          "odds": 2.1,
+          "popularity": 1,
+          "pass_order": "8-5",
+          "last_3f": 34.2,
+          "sire_info": "エピファネイア",
+          "bms_info": "シンボリクリスエス"
+        },
+        "payouts": {
+          "win": "2,190円",
+          "place": "440円 / 190円 / 410円",
+          "quinella": "4,870円",
+          "exacta": "13,960円",
+          "trio": "19,850円",
+          "trifecta": "164,230円"
+        }
+      },
+      {
+        "race_id": "202010310511",
+        "date": "2020-10-31",
+        "course": "Tokyo",
+        "race_name": "アルテミスステークス",
+        "baba": "良",
+        "finish_time": "1:34.9",
+        "front_3f": 36.1,
+        "front_5f": 60.9,
+        "back_5f": 58.8,
+        "back_3f": 34.0,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ソダシ",
+            "sex_age": "牝2",
+            "jockey": "吉田隼人",
+            "odds": 3.5,
+            "popularity": 1,
+            "pass_order": "2-2",
+            "last_3f": 33.9,
+            "sire_info": "クロフネ",
+            "bms_info": "French Deputy"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ククナ",
+            "sex_age": "牝2",
+            "jockey": "ルメール",
+            "odds": 4.0,
+            "popularity": 2,
+            "pass_order": "13-10",
+            "last_3f": 33.4,
+            "sire_info": "キングカメハメハ",
+            "bms_info": "Kingmambo"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "テンハッピーローズ",
+            "sex_age": "牝2",
+            "jockey": "田辺裕信",
+            "odds": 6.4,
+            "popularity": 3,
+            "pass_order": "7-6",
+            "last_3f": 33.9,
+            "sire_info": "エピファネイア",
+            "bms_info": "シンボリクリスエス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ソダシ",
+          "sex_age": "牝2",
+          "jockey": "吉田隼人",
+          "odds": 3.5,
+          "popularity": 1,
+          "pass_order": "2-2",
+          "last_3f": 33.9,
+          "sire_info": "クロフネ",
+          "bms_info": "French Deputy"
+        },
+        "payouts": {
+          "win": "350円",
+          "place": "140円 / 160円 / 180円",
+          "quinella": "990円",
+          "exacta": "1,730円",
+          "trio": "2,170円",
+          "trifecta": "8,080円"
+        }
+      },
+      {
+        "race_id": "201910260511",
+        "date": "2019-10-26",
+        "course": "Tokyo",
+        "race_name": "アルテミスステークス",
+        "baba": "良",
+        "finish_time": "1:34.3",
+        "front_3f": 36.3,
+        "front_5f": 60.6,
+        "back_5f": 58.0,
+        "back_3f": 33.7,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "リアアメリア",
+            "sex_age": "牝2",
+            "jockey": "川田将雅",
+            "odds": 1.3,
+            "popularity": 1,
+            "pass_order": "7-8",
+            "last_3f": 33.0,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "サンクテュエール",
+            "sex_age": "牝2",
+            "jockey": "ルメール",
+            "odds": 5.2,
+            "popularity": 2,
+            "pass_order": "2-2",
+            "last_3f": 33.6,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ビッククインバイオ",
+            "sex_age": "牝2",
+            "jockey": "大野拓弥",
+            "odds": 23.5,
+            "popularity": 5,
+            "pass_order": "1-1",
+            "last_3f": 33.9,
+            "sire_info": "キングズベスト",
+            "bms_info": "Kingmambo"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "リアアメリア",
+          "sex_age": "牝2",
+          "jockey": "川田将雅",
+          "odds": 1.3,
+          "popularity": 1,
+          "pass_order": "7-8",
+          "last_3f": 33.0,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "130円",
+          "place": "110円 / 110円 / 170円",
+          "quinella": "260円",
+          "exacta": "300円",
+          "trio": "990円",
+          "trifecta": "2,020円"
+        }
+      },
+      {
+        "race_id": "201810270511",
+        "date": "2018-10-27",
+        "course": "Tokyo",
+        "race_name": "アルテミスステークス",
+        "baba": "良",
+        "finish_time": "1:33.7",
+        "front_3f": 33.9,
+        "front_5f": 58.7,
+        "back_5f": 59.8,
+        "back_3f": 35.0,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "シェーングランツ",
+            "sex_age": "牝2",
+            "jockey": "武豊",
+            "odds": 13.6,
+            "popularity": 6,
+            "pass_order": "13-13",
+            "last_3f": 33.8,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ビーチサンバ",
+            "sex_age": "牝2",
+            "jockey": "藤岡康太",
+            "odds": 10.5,
+            "popularity": 5,
+            "pass_order": "9-7",
+            "last_3f": 34.4,
+            "sire_info": "クロフネ",
+            "bms_info": "French Deputy"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "エールヴォア",
+            "sex_age": "牝2",
+            "jockey": "浜中俊",
+            "odds": 4.3,
+            "popularity": 2,
+            "pass_order": "9-10",
+            "last_3f": 34.5,
+            "sire_info": "ヴィクトワールピサ",
+            "bms_info": "ネオユニヴァース"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 11,
+          "horse_name": "グレイシア",
+          "sex_age": "牝2",
+          "jockey": "田辺裕信",
+          "odds": 2.9,
+          "popularity": 1,
+          "pass_order": "3-3",
+          "last_3f": 35.6,
+          "sire_info": "ダイワメジャー",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "1,360円",
+          "place": "360円 / 270円 / 180円",
+          "quinella": "5,420円",
+          "exacta": "11,760円",
+          "trio": "7,640円",
+          "trifecta": "64,280円"
+        }
+      },
+      {
+        "race_id": "201710280511",
+        "date": "2017-10-28",
+        "course": "Tokyo",
+        "race_name": "アルテミスステークス",
+        "baba": "重",
+        "finish_time": "1:34.9",
+        "front_3f": 35.4,
+        "front_5f": 59.8,
+        "back_5f": 59.5,
+        "back_3f": 35.1,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ラッキーライラック",
+            "sex_age": "牝2",
+            "jockey": "石橋脩",
+            "odds": 4.4,
+            "popularity": 2,
+            "pass_order": "4-3",
+            "last_3f": 34.7,
+            "sire_info": "オルフェーヴル",
+            "bms_info": "ステイゴールド"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "サヤカチャン",
+            "sex_age": "牝2",
+            "jockey": "松岡正海",
+            "odds": 108.5,
+            "popularity": 13,
+            "pass_order": "1-1",
+            "last_3f": 35.2,
+            "sire_info": "リーチザクラウン",
+            "bms_info": "スペシャルウィーク"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ラテュロス",
+            "sex_age": "牝2",
+            "jockey": "秋山真一",
+            "odds": 11.4,
+            "popularity": 4,
+            "pass_order": "2-3",
+            "last_3f": 35.0,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 6,
+          "horse_name": "トーセンブレス",
+          "sex_age": "牝2",
+          "jockey": "ルメール",
+          "odds": 2.2,
+          "popularity": 1,
+          "pass_order": "10-7",
+          "last_3f": 34.9,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "440円",
+          "place": "190円 / 1,400円 / 290円",
+          "quinella": "25,700円",
+          "exacta": "33,400円",
+          "trio": "57,400円",
+          "trifecta": "308,150円"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

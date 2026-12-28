@@ -1690,5 +1690,99 @@
       "status": "ok",
       "rows": []
     }
-  }
+  },
+  "race": {
+    "race_id": "g_兵庫ＣｈＳ（中央交流）_Ｊｐｎ２_重賞",
+    "date": "2023〜2023",
+    "course": "",
+    "race_num": 11,
+    "name": "兵庫ＣｈＳ（中央交流） Ｊｐｎ２ 重賞",
+    "surface": "芝",
+    "distance": 0
+  },
+  "past_10_trend": {
+    "summary": "【兵庫ＣｈＳ（中央交流）Ｊｐｎ２重賞の過去1回集計】ラップ傾向は「一貫持続」が主体。4角4番手以内の勝ち馬率は100%、1番人気の複勝率は100%。先行・好位勢の押し切りが優位。",
+    "count": 1,
+    "items": [
+      {
+        "race_id": "202305035011",
+        "date": "2023-05-03",
+        "course": "",
+        "race_name": "兵庫ＣｈＳ（中央交流） Ｊｐｎ２ 重賞",
+        "baba": "良",
+        "finish_time": "2:00.7",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ミトノオー",
+            "sex_age": "牡3",
+            "jockey": "武豊",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "1-1-1-1",
+            "last_3f": 0.0,
+            "sire_info": "ロゴタイプ",
+            "bms_info": "ローエングリン"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "キリンジ",
+            "sex_age": "牡3",
+            "jockey": "下原理",
+            "odds": 0.0,
+            "popularity": 4,
+            "pass_order": "6-6-5-3",
+            "last_3f": 0.0,
+            "sire_info": "キズナ",
+            "bms_info": "ディープインパクト"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "メイショウオーロラ",
+            "sex_age": "牝3",
+            "jockey": "横山典弘",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "2-2-2-2",
+            "last_3f": 0.0,
+            "sire_info": "ホッコータルマエ",
+            "bms_info": "エンパイアメーカー"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ミトノオー",
+          "sex_age": "牡3",
+          "jockey": "武豊",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "1-1-1-1",
+          "last_3f": 0.0,
+          "sire_info": "ロゴタイプ",
+          "bms_info": "ローエングリン"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

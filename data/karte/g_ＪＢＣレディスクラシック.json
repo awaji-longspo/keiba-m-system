@@ -2018,5 +2018,99 @@
         }
       ]
     }
-  }
+  },
+  "race": {
+    "race_id": "g_ＪＢＣレディスクラシック",
+    "date": "2018〜2018",
+    "course": "",
+    "race_num": 11,
+    "name": "ＪＢＣレディスクラシック",
+    "surface": "芝",
+    "distance": 1800
+  },
+  "past_10_trend": {
+    "summary": "【ＪＢＣレディスクラシックの過去1回集計】ラップ傾向は「前傾消耗」が主体。4角4番手以内の勝ち馬率は100%、1番人気の複勝率は100%。先行・好位勢の押し切りが優位。",
+    "count": 1,
+    "items": [
+      {
+        "race_id": "201811040812",
+        "date": "2018-11-04",
+        "course": "Kyoto",
+        "race_name": "ＪＢＣレディスクラシック",
+        "baba": "良",
+        "finish_time": "1:50.4",
+        "front_3f": 35.5,
+        "front_5f": 60.4,
+        "back_5f": 62.4,
+        "back_3f": 37.8,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "アンジュデジール",
+            "sex_age": "牝4",
+            "jockey": "横山典弘",
+            "odds": 13.1,
+            "popularity": 6,
+            "pass_order": "5-5-4-2",
+            "last_3f": 37.3,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ラビットラン",
+            "sex_age": "牝4",
+            "jockey": "Ｍ．デム",
+            "odds": 2.8,
+            "popularity": 1,
+            "pass_order": "5-5-4-2",
+            "last_3f": 37.3,
+            "sire_info": "Tapit",
+            "bms_info": "Pulpit"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ファッショニスタ",
+            "sex_age": "牝4",
+            "jockey": "大野拓弥",
+            "odds": 11.9,
+            "popularity": 5,
+            "pass_order": "14-14-13-10",
+            "last_3f": 36.3,
+            "sire_info": "ストリートセンス",
+            "bms_info": "Street Cry"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "ラビットラン",
+          "sex_age": "牝4",
+          "jockey": "Ｍ．デム",
+          "odds": 2.8,
+          "popularity": 1,
+          "pass_order": "5-5-4-2",
+          "last_3f": 37.3,
+          "sire_info": "Tapit",
+          "bms_info": "Pulpit"
+        },
+        "payouts": {
+          "win": "1,310円",
+          "place": "300円 / 150円 / 290円",
+          "quinella": "2,090円",
+          "exacta": "5,890円",
+          "trio": "7,060円",
+          "trifecta": "53,720円"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

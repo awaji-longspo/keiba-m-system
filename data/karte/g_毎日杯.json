@@ -3822,5 +3822,738 @@
         }
       ]
     }
-  }
+  },
+  "race": {
+    "race_id": "g_毎日杯",
+    "date": "2017〜2026",
+    "course": "",
+    "race_num": 11,
+    "name": "毎日杯",
+    "surface": "芝",
+    "distance": 1800
+  },
+  "past_10_trend": {
+    "summary": "【毎日杯の過去10回集計】ラップ傾向は「後傾瞬発」が主体。4角4番手以内の勝ち馬率は60%、1番人気の複勝率は80%。先行・好位勢の押し切りが優位。",
+    "count": 10,
+    "items": [
+      {
+        "race_id": "202603280911",
+        "date": "2026-03-28",
+        "course": "Hanshin",
+        "race_name": "毎日杯",
+        "baba": "良",
+        "finish_time": "1:45.1",
+        "front_3f": 35.0,
+        "front_5f": 59.7,
+        "back_5f": 57.9,
+        "back_3f": 33.4,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "アルトラムス",
+            "sex_age": "牡3",
+            "jockey": "岩田望来",
+            "odds": 2.4,
+            "popularity": 1,
+            "pass_order": "5-5",
+            "last_3f": 33.1,
+            "sire_info": "イスラボニータ",
+            "bms_info": "スクリーンヒーロー"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ローベルクランツ",
+            "sex_age": "牡3",
+            "jockey": "松山弘平",
+            "odds": 5.0,
+            "popularity": 3,
+            "pass_order": "2-2",
+            "last_3f": 33.4,
+            "sire_info": "サトノダイヤモンド",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "カフジエメンタール",
+            "sex_age": "牡3",
+            "jockey": "武豊",
+            "odds": 3.0,
+            "popularity": 2,
+            "pass_order": "3-3",
+            "last_3f": 33.8,
+            "sire_info": "ポエティックフレア",
+            "bms_info": "キングカメハメハ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "アルトラムス",
+          "sex_age": "牡3",
+          "jockey": "岩田望来",
+          "odds": 2.4,
+          "popularity": 1,
+          "pass_order": "5-5",
+          "last_3f": 33.1,
+          "sire_info": "イスラボニータ",
+          "bms_info": "スクリーンヒーロー"
+        },
+        "payouts": {
+          "win": "240円",
+          "place": "140円 / 220円",
+          "quinella": "650円",
+          "exacta": "1,120円",
+          "trio": "420円",
+          "trifecta": "2,440円"
+        }
+      },
+      {
+        "race_id": "202503290911",
+        "date": "2025-03-29",
+        "course": "Hanshin",
+        "race_name": "毎日杯",
+        "baba": "稍重",
+        "finish_time": "1:45.9",
+        "front_3f": 35.2,
+        "front_5f": 60.5,
+        "back_5f": 58.0,
+        "back_3f": 33.3,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ファンダム",
+            "sex_age": "牡3",
+            "jockey": "北村宏司",
+            "odds": 4.5,
+            "popularity": 2,
+            "pass_order": "7-9",
+            "last_3f": 32.5,
+            "sire_info": "サートゥルナーリア",
+            "bms_info": "ジャスタウェイ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ガルダイア",
+            "sex_age": "牡3",
+            "jockey": "藤岡佑介",
+            "odds": 30.8,
+            "popularity": 7,
+            "pass_order": "1-1",
+            "last_3f": 33.5,
+            "sire_info": "エピファネイア",
+            "bms_info": "ネオユニヴァース"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ネブラディスク",
+            "sex_age": "牡3",
+            "jockey": "武豊",
+            "odds": 9.7,
+            "popularity": 5,
+            "pass_order": "7-6",
+            "last_3f": 33.1,
+            "sire_info": "ドゥラメンテ",
+            "bms_info": "American Post"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 7,
+          "horse_name": "リラエンブレム",
+          "sex_age": "牡3",
+          "jockey": "浜中俊",
+          "odds": 2.1,
+          "popularity": 1,
+          "pass_order": "5-5",
+          "last_3f": 33.7,
+          "sire_info": "キズナ",
+          "bms_info": "Galileo"
+        },
+        "payouts": {
+          "win": "450円",
+          "place": "190円 / 590円 / 290円",
+          "quinella": "6,610円",
+          "exacta": "9,830円",
+          "trio": "14,420円",
+          "trifecta": "72,780円"
+        }
+      },
+      {
+        "race_id": "202403230911",
+        "date": "2024-03-23",
+        "course": "Hanshin",
+        "race_name": "毎日杯",
+        "baba": "稍重",
+        "finish_time": "1:46.0",
+        "front_3f": 35.2,
+        "front_5f": 59.6,
+        "back_5f": 58.7,
+        "back_3f": 34.4,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "メイショウタバル",
+            "sex_age": "牡3",
+            "jockey": "坂井瑠星",
+            "odds": 9.4,
+            "popularity": 5,
+            "pass_order": "1-1",
+            "last_3f": 34.4,
+            "sire_info": "ゴールドシップ",
+            "bms_info": "フレンチデピュティ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ノーブルロジャー",
+            "sex_age": "牡3",
+            "jockey": "川田将雅",
+            "odds": 2.9,
+            "popularity": 1,
+            "pass_order": "2-2",
+            "last_3f": 35.3,
+            "sire_info": "Palace Malice",
+            "bms_info": "More Than Ready"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ベラジオボンド",
+            "sex_age": "牡3",
+            "jockey": "岩田望来",
+            "odds": 7.9,
+            "popularity": 4,
+            "pass_order": "4-4",
+            "last_3f": 35.1,
+            "sire_info": "ロードカナロア",
+            "bms_info": "Dubai Destination"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "ノーブルロジャー",
+          "sex_age": "牡3",
+          "jockey": "川田将雅",
+          "odds": 2.9,
+          "popularity": 1,
+          "pass_order": "2-2",
+          "last_3f": 35.3,
+          "sire_info": "Palace Malice",
+          "bms_info": "More Than Ready"
+        },
+        "payouts": {
+          "win": "940円",
+          "place": "250円 / 130円 / 230円",
+          "quinella": "1,360円",
+          "exacta": "2,830円",
+          "trio": "2,550円",
+          "trifecta": "18,880円"
+        }
+      },
+      {
+        "race_id": "202303250911",
+        "date": "2023-03-25",
+        "course": "Hanshin",
+        "race_name": "毎日杯",
+        "baba": "稍重",
+        "finish_time": "1:46.6",
+        "front_3f": 35.0,
+        "front_5f": 59.2,
+        "back_5f": 59.6,
+        "back_3f": 35.6,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "シーズンリッチ",
+            "sex_age": "牡3",
+            "jockey": "角田大河",
+            "odds": 11.6,
+            "popularity": 5,
+            "pass_order": "5-5",
+            "last_3f": 35.1,
+            "sire_info": "ドゥラメンテ",
+            "bms_info": "ハーツクライ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ノッキングポイント",
+            "sex_age": "牡3",
+            "jockey": "藤岡佑介",
+            "odds": 5.6,
+            "popularity": 2,
+            "pass_order": "5-7",
+            "last_3f": 35.0,
+            "sire_info": "モーリス",
+            "bms_info": "スクリーンヒーロー"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ドットクルー",
+            "sex_age": "牡3",
+            "jockey": "岩田望来",
+            "odds": 15.1,
+            "popularity": 6,
+            "pass_order": "5-5",
+            "last_3f": 35.3,
+            "sire_info": "ディーマジェスティ",
+            "bms_info": "ロードカナロア"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 12,
+          "horse_name": "キングズレイン",
+          "sex_age": "牡3",
+          "jockey": "岩田康誠",
+          "odds": 2.0,
+          "popularity": 1,
+          "pass_order": "12-12",
+          "last_3f": 35.2,
+          "sire_info": "ルーラーシップ",
+          "bms_info": "キングカメハメハ"
+        },
+        "payouts": {
+          "win": "1,160円",
+          "place": "400円 / 230円 / 410円",
+          "quinella": "3,620円",
+          "exacta": "7,730円",
+          "trio": "14,510円",
+          "trifecta": "92,050円"
+        }
+      },
+      {
+        "race_id": "202203260911",
+        "date": "2022-03-26",
+        "course": "Hanshin",
+        "race_name": "毎日杯",
+        "baba": "不良",
+        "finish_time": "1:47.5",
+        "front_3f": 35.9,
+        "front_5f": 59.6,
+        "back_5f": 59.9,
+        "back_3f": 35.6,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ピースオブエイト",
+            "sex_age": "牡3",
+            "jockey": "藤岡佑介",
+            "odds": 6.5,
+            "popularity": 4,
+            "pass_order": "1-1",
+            "last_3f": 35.6,
+            "sire_info": "スクリーンヒーロー",
+            "bms_info": "グラスワンダー"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ベジャール",
+            "sex_age": "牡3",
+            "jockey": "藤岡康太",
+            "odds": 107.4,
+            "popularity": 9,
+            "pass_order": "2-4",
+            "last_3f": 35.4,
+            "sire_info": "モーリス",
+            "bms_info": "アフリート"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ドゥラドーレス",
+            "sex_age": "牡3",
+            "jockey": "戸崎圭太",
+            "odds": 2.1,
+            "popularity": 1,
+            "pass_order": "6-7",
+            "last_3f": 35.2,
+            "sire_info": "ドゥラメンテ",
+            "bms_info": "ハービンジャー"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "ドゥラドーレス",
+          "sex_age": "牡3",
+          "jockey": "戸崎圭太",
+          "odds": 2.1,
+          "popularity": 1,
+          "pass_order": "6-7",
+          "last_3f": 35.2,
+          "sire_info": "ドゥラメンテ",
+          "bms_info": "ハービンジャー"
+        },
+        "payouts": {
+          "win": "650円",
+          "place": "190円 / 1,230円 / 130円",
+          "quinella": "25,370円",
+          "exacta": "36,430円",
+          "trio": "12,930円",
+          "trifecta": "128,170円"
+        }
+      },
+      {
+        "race_id": "202103270911",
+        "date": "2021-03-27",
+        "course": "Hanshin",
+        "race_name": "毎日杯",
+        "baba": "良",
+        "finish_time": "1:43.9",
+        "front_3f": 34.5,
+        "front_5f": 57.6,
+        "back_5f": 58.0,
+        "back_3f": 34.4,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "シャフリヤール",
+            "sex_age": "牡3",
+            "jockey": "川田将雅",
+            "odds": 2.9,
+            "popularity": 2,
+            "pass_order": "4-4",
+            "last_3f": 34.1,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "グレートマジシャン",
+            "sex_age": "牡3",
+            "jockey": "ルメール",
+            "odds": 1.9,
+            "popularity": 1,
+            "pass_order": "6-6",
+            "last_3f": 34.0,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "プログノーシス",
+            "sex_age": "牡3",
+            "jockey": "藤岡佑介",
+            "odds": 11.8,
+            "popularity": 4,
+            "pass_order": "9-7",
+            "last_3f": 34.1,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "グレートマジシャン",
+          "sex_age": "牡3",
+          "jockey": "ルメール",
+          "odds": 1.9,
+          "popularity": 1,
+          "pass_order": "6-6",
+          "last_3f": 34.0,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "290円",
+          "place": "110円 / 110円 / 200円",
+          "quinella": "260円",
+          "exacta": "580円",
+          "trio": "710円",
+          "trifecta": "2,550円"
+        }
+      },
+      {
+        "race_id": "202003280911",
+        "date": "2020-03-28",
+        "course": "Hanshin",
+        "race_name": "毎日杯",
+        "baba": "稍重",
+        "finish_time": "1:47.9",
+        "front_3f": 35.4,
+        "front_5f": 59.6,
+        "back_5f": 60.6,
+        "back_3f": 36.2,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "サトノインプレッサ",
+            "sex_age": "牡3",
+            "jockey": "武豊",
+            "odds": 2.9,
+            "popularity": 2,
+            "pass_order": "10-8",
+            "last_3f": 35.3,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "アルジャンナ",
+            "sex_age": "牡3",
+            "jockey": "ヒューイ",
+            "odds": 2.1,
+            "popularity": 1,
+            "pass_order": "7-4",
+            "last_3f": 35.7,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ダノンアレー",
+            "sex_age": "牡3",
+            "jockey": "福永祐一",
+            "odds": 9.8,
+            "popularity": 4,
+            "pass_order": "3-2",
+            "last_3f": 36.3,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "アルジャンナ",
+          "sex_age": "牡3",
+          "jockey": "ヒューイ",
+          "odds": 2.1,
+          "popularity": 1,
+          "pass_order": "7-4",
+          "last_3f": 35.7,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "290円",
+          "place": "120円 / 110円 / 150円",
+          "quinella": "380円",
+          "exacta": "680円",
+          "trio": "810円",
+          "trifecta": "2,520円"
+        }
+      },
+      {
+        "race_id": "201903230911",
+        "date": "2019-03-23",
+        "course": "Hanshin",
+        "race_name": "毎日杯",
+        "baba": "稍重",
+        "finish_time": "1:47.2",
+        "front_3f": 36.5,
+        "front_5f": 60.7,
+        "back_5f": 58.5,
+        "back_3f": 34.3,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ランスオブプラーナ",
+            "sex_age": "牡3",
+            "jockey": "松山弘平",
+            "odds": 5.1,
+            "popularity": 3,
+            "pass_order": "1-1",
+            "last_3f": 34.3,
+            "sire_info": "ケープブランコ",
+            "bms_info": "Galileo"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ウーリリ",
+            "sex_age": "牡3",
+            "jockey": "福永祐一",
+            "odds": 4.6,
+            "popularity": 2,
+            "pass_order": "3-4",
+            "last_3f": 34.0,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ヴァンドギャルド",
+            "sex_age": "牡3",
+            "jockey": "ルメール",
+            "odds": 3.2,
+            "popularity": 1,
+            "pass_order": "12-10",
+            "last_3f": 33.9,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "ヴァンドギャルド",
+          "sex_age": "牡3",
+          "jockey": "ルメール",
+          "odds": 3.2,
+          "popularity": 1,
+          "pass_order": "12-10",
+          "last_3f": 33.9,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "510円",
+          "place": "150円 / 160円 / 130円",
+          "quinella": "1,230円",
+          "exacta": "2,330円",
+          "trio": "1,430円",
+          "trifecta": "8,510円"
+        }
+      },
+      {
+        "race_id": "201803240911",
+        "date": "2018-03-24",
+        "course": "Hanshin",
+        "race_name": "毎日杯",
+        "baba": "良",
+        "finish_time": "1:46.5",
+        "front_3f": 36.0,
+        "front_5f": 60.3,
+        "back_5f": 58.5,
+        "back_3f": 34.1,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ブラストワンピース",
+            "sex_age": "牡3",
+            "jockey": "池添謙一",
+            "odds": 2.5,
+            "popularity": 1,
+            "pass_order": "2-2",
+            "last_3f": 33.9,
+            "sire_info": "ハービンジャー",
+            "bms_info": "Dansili"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ギベオン",
+            "sex_age": "牡3",
+            "jockey": "バルジュ",
+            "odds": 3.9,
+            "popularity": 2,
+            "pass_order": "5-5",
+            "last_3f": 34.0,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "インディチャンプ",
+            "sex_age": "牡3",
+            "jockey": "岩田康誠",
+            "odds": 5.1,
+            "popularity": 3,
+            "pass_order": "10-10",
+            "last_3f": 33.6,
+            "sire_info": "ステイゴールド",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ブラストワンピース",
+          "sex_age": "牡3",
+          "jockey": "池添謙一",
+          "odds": 2.5,
+          "popularity": 1,
+          "pass_order": "2-2",
+          "last_3f": 33.9,
+          "sire_info": "ハービンジャー",
+          "bms_info": "Dansili"
+        },
+        "payouts": {
+          "win": "250円",
+          "place": "120円 / 130円 / 140円",
+          "quinella": "660円",
+          "exacta": "1,050円",
+          "trio": "860円",
+          "trifecta": "3,570円"
+        }
+      },
+      {
+        "race_id": "201703250911",
+        "date": "2017-03-25",
+        "course": "Hanshin",
+        "race_name": "毎日杯",
+        "baba": "良",
+        "finish_time": "1:46.5",
+        "front_3f": 35.2,
+        "front_5f": 60.1,
+        "back_5f": 59.1,
+        "back_3f": 34.4,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "アルアイン",
+            "sex_age": "牡3",
+            "jockey": "松山弘平",
+            "odds": 7.7,
+            "popularity": 2,
+            "pass_order": "2-2",
+            "last_3f": 34.3,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "サトノアーサー",
+            "sex_age": "牡3",
+            "jockey": "川田将雅",
+            "odds": 1.2,
+            "popularity": 1,
+            "pass_order": "8-7",
+            "last_3f": 33.3,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "キセキ",
+            "sex_age": "牡3",
+            "jockey": "シュタル",
+            "odds": 32.8,
+            "popularity": 7,
+            "pass_order": "7-7",
+            "last_3f": 33.4,
+            "sire_info": "ルーラーシップ",
+            "bms_info": "キングカメハメハ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "サトノアーサー",
+          "sex_age": "牡3",
+          "jockey": "川田将雅",
+          "odds": 1.2,
+          "popularity": 1,
+          "pass_order": "8-7",
+          "last_3f": 33.3,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "770円",
+          "place": "150円 / 110円 / 320円",
+          "quinella": "370円",
+          "exacta": "1,310円",
+          "trio": "1,990円",
+          "trifecta": "14,420円"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

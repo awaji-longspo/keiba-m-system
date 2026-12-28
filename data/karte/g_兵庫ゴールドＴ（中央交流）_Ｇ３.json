@@ -2170,5 +2170,312 @@
         }
       ]
     }
-  }
+  },
+  "race": {
+    "race_id": "g_兵庫ゴールドＴ（中央交流）_Ｇ３",
+    "date": "2001〜2004",
+    "course": "",
+    "race_num": 11,
+    "name": "兵庫ゴールドＴ（中央交流） Ｇ３",
+    "surface": "芝",
+    "distance": 0
+  },
+  "past_10_trend": {
+    "summary": "【兵庫ゴールドＴ（中央交流）Ｇ３の過去4回集計】ラップ傾向は「一貫持続」が主体。4角4番手以内の勝ち馬率は0%、1番人気の複勝率は100%。差し・中団勢の台頭も十分ある展開。",
+    "count": 4,
+    "items": [
+      {
+        "race_id": "200412285009",
+        "date": "2004-12-28",
+        "course": "",
+        "race_name": "兵庫ゴールドＴ（中央交流） Ｇ３",
+        "baba": "良",
+        "finish_time": "1:27.3",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "シーキングザダイヤ",
+            "sex_age": "牡3",
+            "jockey": "武豊",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "Storm Cat",
+            "bms_info": "Storm Bird"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ノボジャック",
+            "sex_age": "牡7",
+            "jockey": "小牧太",
+            "odds": 0.0,
+            "popularity": 6,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "French Deputy",
+            "bms_info": "Deputy Minister"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ノボトゥルー",
+            "sex_age": "牡8",
+            "jockey": "横山典弘",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "Broad Brush",
+            "bms_info": "Ack Ack"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "シーキングザダイヤ",
+          "sex_age": "牡3",
+          "jockey": "武豊",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "-",
+          "last_3f": 0.0,
+          "sire_info": "Storm Cat",
+          "bms_info": "Storm Bird"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "200312245010",
+        "date": "2003-12-24",
+        "course": "",
+        "race_name": "兵庫ゴールドＴ（中央交流） Ｇ３",
+        "baba": "良",
+        "finish_time": "1:26.9",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "スターリングローズ",
+            "sex_age": "牡6",
+            "jockey": "福永祐一",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "アフリート",
+            "bms_info": "Mr. Prospector"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ノボトゥルー",
+            "sex_age": "牡7",
+            "jockey": "武豊",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "Broad Brush",
+            "bms_info": "Ack Ack"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "レジェンドハンター",
+            "sex_age": "牡6",
+            "jockey": "安藤光彰",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "サクラダイオー",
+            "bms_info": "マルゼンスキー"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "スターリングローズ",
+          "sex_age": "牡6",
+          "jockey": "福永祐一",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "-",
+          "last_3f": 0.0,
+          "sire_info": "アフリート",
+          "bms_info": "Mr. Prospector"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "200212285010",
+        "date": "2002-12-28",
+        "course": "",
+        "race_name": "兵庫ゴールドＴ（中央交流） Ｇ３",
+        "baba": "良",
+        "finish_time": "1:26.8",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ノボトゥルー",
+            "sex_age": "牡6",
+            "jockey": "武豊",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "Broad Brush",
+            "bms_info": "Ack Ack"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ディバインシルバー",
+            "sex_age": "牡4",
+            "jockey": "穂苅寿彦",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "Silver Deputy",
+            "bms_info": "Deputy Minister"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ヤマカツスズラン",
+            "sex_age": "牝5",
+            "jockey": "池添謙一",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "ジェイドロバリー",
+            "bms_info": "Mr. Prospector"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "ヤマカツスズラン",
+          "sex_age": "牝5",
+          "jockey": "池添謙一",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "-",
+          "last_3f": 0.0,
+          "sire_info": "ジェイドロバリー",
+          "bms_info": "Mr. Prospector"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "200112275010",
+        "date": "2001-12-27",
+        "course": "",
+        "race_name": "兵庫ゴールドＴ（中央交流） Ｇ３",
+        "baba": "良",
+        "finish_time": "1:27.0",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ゲイリーイグリット",
+            "sex_age": "牝6",
+            "jockey": "松永幹夫",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "Storm Cat",
+            "bms_info": "Storm Bird"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ブラウンシャトレー",
+            "sex_age": "牡4",
+            "jockey": "安部幸夫",
+            "odds": 0.0,
+            "popularity": 6,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "ナグルスキー",
+            "bms_info": "Nijinsky"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ゴールドプルーフ",
+            "sex_age": "牡6",
+            "jockey": "河端秀俊",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "ゴールドレツト",
+            "bms_info": "ボールドアンドブレーヴ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ゲイリーイグリット",
+          "sex_age": "牝6",
+          "jockey": "松永幹夫",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "-",
+          "last_3f": 0.0,
+          "sire_info": "Storm Cat",
+          "bms_info": "Storm Bird"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

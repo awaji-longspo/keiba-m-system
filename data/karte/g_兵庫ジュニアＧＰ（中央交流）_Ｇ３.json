@@ -1035,5 +1035,312 @@
         }
       ]
     }
-  }
+  },
+  "race": {
+    "race_id": "g_兵庫ジュニアＧＰ（中央交流）_Ｇ３",
+    "date": "2001〜2004",
+    "course": "",
+    "race_num": 11,
+    "name": "兵庫ジュニアＧＰ（中央交流） Ｇ３",
+    "surface": "芝",
+    "distance": 0
+  },
+  "past_10_trend": {
+    "summary": "【兵庫ジュニアＧＰ（中央交流）Ｇ３の過去4回集計】ラップ傾向は「一貫持続」が主体。4角4番手以内の勝ち馬率は0%、1番人気の複勝率は75%。差し・中団勢の台頭も十分ある展開。",
+    "count": 4,
+    "items": [
+      {
+        "race_id": "200411245011",
+        "date": "2004-11-24",
+        "course": "",
+        "race_name": "兵庫ジュニアＧＰ（中央交流） Ｇ３",
+        "baba": "良",
+        "finish_time": "1:28.1",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "プライドキム",
+            "sex_age": "牡2",
+            "jockey": "池添謙一",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "アフリート",
+            "bms_info": "Mr. Prospector"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "レッドペガサス",
+            "sex_age": "牡2",
+            "jockey": "田中学",
+            "odds": 0.0,
+            "popularity": 5,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "オジジアン",
+            "bms_info": "Damascus"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "クロウキャニオン",
+            "sex_age": "牝2",
+            "jockey": "武豊",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "フレンチデピュティ",
+            "bms_info": "Deputy Minister"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "クロウキャニオン",
+          "sex_age": "牝2",
+          "jockey": "武豊",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "-",
+          "last_3f": 0.0,
+          "sire_info": "フレンチデピュティ",
+          "bms_info": "Deputy Minister"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "200311265011",
+        "date": "2003-11-26",
+        "course": "",
+        "race_name": "兵庫ジュニアＧＰ（中央交流） Ｇ３",
+        "baba": "良",
+        "finish_time": "1:27.8",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "タイセイブレーヴ",
+            "sex_age": "牡2",
+            "jockey": "川島信二",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "サクラバクシンオー",
+            "bms_info": "サクラユタカオー"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "アドマイヤホープ",
+            "sex_age": "牡2",
+            "jockey": "武豊",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "フォーティナイナー",
+            "bms_info": "Mr. Prospector"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "フィールドルーキー",
+            "sex_age": "牡2",
+            "jockey": "幸英明",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "ロイヤルタッチ",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "アドマイヤホープ",
+          "sex_age": "牡2",
+          "jockey": "武豊",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "-",
+          "last_3f": 0.0,
+          "sire_info": "フォーティナイナー",
+          "bms_info": "Mr. Prospector"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "200211275010",
+        "date": "2002-11-27",
+        "course": "",
+        "race_name": "兵庫ジュニアＧＰ（中央交流） Ｇ３",
+        "baba": "良",
+        "finish_time": "1:28.5",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "エースインザレース",
+            "sex_age": "牡2",
+            "jockey": "武豊",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "ディアブロ",
+            "bms_info": "Devil's Bag"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ナリタフロンテアー",
+            "sex_age": "牡2",
+            "jockey": "松永幹夫",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "ディアブロ",
+            "bms_info": "Devil's Bag"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "フジノタカネ",
+            "sex_age": "牝2",
+            "jockey": "五十嵐冬",
+            "odds": 0.0,
+            "popularity": 4,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "ブラックタイアフェアー",
+            "bms_info": "Miswaki"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "エースインザレース",
+          "sex_age": "牡2",
+          "jockey": "武豊",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "-",
+          "last_3f": 0.0,
+          "sire_info": "ディアブロ",
+          "bms_info": "Devil's Bag"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "200111285010",
+        "date": "2001-11-28",
+        "course": "",
+        "race_name": "兵庫ジュニアＧＰ（中央交流） Ｇ３",
+        "baba": "良",
+        "finish_time": "1:28.0",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ミスイロンデル",
+            "sex_age": "牝2",
+            "jockey": "武豊",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "コマンダーインチーフ",
+            "bms_info": "Dancing Brave"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ホクザンフィールド",
+            "sex_age": "牡2",
+            "jockey": "小牧太",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "ライブリマウント",
+            "bms_info": "グリーンマウント"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "マルハチストライク",
+            "sex_age": "牡2",
+            "jockey": "小嶋久輝",
+            "odds": 0.0,
+            "popularity": 4,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "サニーブライアン",
+            "bms_info": "ブライアンズタイム"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 4,
+          "horse_name": "グランドサン",
+          "sex_age": "牡2",
+          "jockey": "安田康彦",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "-",
+          "last_3f": 0.0,
+          "sire_info": "Pulpit",
+          "bms_info": "A.P. Indy"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

@@ -2681,5 +2681,241 @@
       "status": "ok",
       "rows": []
     }
-  }
+  },
+  "race": {
+    "race_id": "g_ＪＤクラシック（中央交流）_Ｊｐｎ１",
+    "date": "2024〜2026",
+    "course": "",
+    "race_num": 11,
+    "name": "ＪＤクラシック（中央交流） Ｊｐｎ１",
+    "surface": "芝",
+    "distance": 0
+  },
+  "past_10_trend": {
+    "summary": "【ＪＤクラシック（中央交流）Ｊｐｎ１の過去3回集計】ラップ傾向は「一貫持続」が主体。4角4番手以内の勝ち馬率は67%、1番人気の複勝率は67%。先行・好位勢の押し切りが優位。",
+    "count": 3,
+    "items": [
+      {
+        "race_id": "202610074411",
+        "date": "2026-10-07",
+        "course": "",
+        "race_name": "ＪＤクラシック（中央交流） Ｊｐｎ１",
+        "baba": "良",
+        "finish_time": "2:04.0",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "シルバーレシオ",
+            "sex_age": "牡3",
+            "jockey": "横山武史",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "14-14-8-7",
+            "last_3f": 0.0,
+            "sire_info": "ルヴァンスレーヴ",
+            "bms_info": "クロフネ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ワンダーディーン",
+            "sex_age": "牡3",
+            "jockey": "松山弘平",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "6-6-3-2",
+            "last_3f": 0.0,
+            "sire_info": "ディーマジェスティ",
+            "bms_info": "ワンダーアキュート"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "チェリヴェント",
+            "sex_age": "牡3",
+            "jockey": "吉村誠之",
+            "odds": 0.0,
+            "popularity": 6,
+            "pass_order": "3-5-3-4",
+            "last_3f": 0.0,
+            "sire_info": "コントレイル",
+            "bms_info": "Successful Appeal"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 16,
+          "horse_name": "イッテラッシャイ",
+          "sex_age": "牡3",
+          "jockey": "戸崎圭太",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "1-2-6-12",
+          "last_3f": 0.0,
+          "sire_info": "ミスチヴィアスアレックス",
+          "bms_info": "ディープスカイ"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "202510084411",
+        "date": "2025-10-08",
+        "course": "",
+        "race_name": "ＪＤクラシック（中央交流） Ｊｐｎ１",
+        "baba": "良",
+        "finish_time": "2:03.7",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ナルカミ",
+            "sex_age": "牡3",
+            "jockey": "戸崎圭太",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "1-1-1-1",
+            "last_3f": 0.0,
+            "sire_info": "サンダースノー",
+            "bms_info": "ディープインパクト"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ナチュラルライズ",
+            "sex_age": "牡3",
+            "jockey": "横山武史",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "4-3-2-2",
+            "last_3f": 0.0,
+            "sire_info": "キズナ",
+            "bms_info": "Distorted Humor"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ルクソールカフェ",
+            "sex_age": "牡3",
+            "jockey": "佐々木大",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "6-6-4-3",
+            "last_3f": 0.0,
+            "sire_info": "American Pharoah",
+            "bms_info": "More Than Ready"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "ナチュラルライズ",
+          "sex_age": "牡3",
+          "jockey": "横山武史",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "4-3-2-2",
+          "last_3f": 0.0,
+          "sire_info": "キズナ",
+          "bms_info": "Distorted Humor"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "202410024411",
+        "date": "2024-10-02",
+        "course": "",
+        "race_name": "ＪＤクラシック（中央交流） Ｊｐｎ１",
+        "baba": "良",
+        "finish_time": "2:04.1",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "フォーエバーヤング",
+            "sex_age": "牡3",
+            "jockey": "坂井瑠星",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "2-2-2-2",
+            "last_3f": 0.0,
+            "sire_info": "リアルスティール",
+            "bms_info": "Congrats"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ミッキーファイト",
+            "sex_age": "牡3",
+            "jockey": "戸崎圭太",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "8-8-8-7",
+            "last_3f": 0.0,
+            "sire_info": "ドレフォン",
+            "bms_info": "スペシャルウィーク"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "サンライズジパング",
+            "sex_age": "牡3",
+            "jockey": "武豊",
+            "odds": 0.0,
+            "popularity": 4,
+            "pass_order": "3-3-3-3",
+            "last_3f": 0.0,
+            "sire_info": "キズナ",
+            "bms_info": "Zoffany"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "フォーエバーヤング",
+          "sex_age": "牡3",
+          "jockey": "坂井瑠星",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "2-2-2-2",
+          "last_3f": 0.0,
+          "sire_info": "リアルスティール",
+          "bms_info": "Congrats"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

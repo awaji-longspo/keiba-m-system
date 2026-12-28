@@ -751,5 +751,99 @@
       "status": "ok",
       "rows": []
     }
-  }
+  },
+  "race": {
+    "race_id": "g_ブリーダーズＧＣ（中央交流）_Ｇ２",
+    "date": "2001〜2004",
+    "course": "",
+    "race_num": 11,
+    "name": "ブリーダーズＧＣ（中央交流） Ｇ２",
+    "surface": "芝",
+    "distance": 0
+  },
+  "past_10_trend": {
+    "summary": "【ブリーダーズＧＣ（中央交流）Ｇ２の過去1回集計】ラップ傾向は「一貫持続」が主体。4角4番手以内の勝ち馬率は0%、1番人気の複勝率は100%。差し・中団勢の台頭も十分ある展開。",
+    "count": 1,
+    "items": [
+      {
+        "race_id": "200108163410",
+        "date": "2001-08-16",
+        "course": "",
+        "race_name": "ブリーダーズＧＣ（中央交流） Ｇ２",
+        "baba": "良",
+        "finish_time": "2:29.5",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ウイングアロー",
+            "sex_age": "牡6",
+            "jockey": "岡部幸雄",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "アサティス",
+            "bms_info": "Topsider"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ハギノハイグレイド",
+            "sex_age": "牡5",
+            "jockey": "蛯名正義",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "コマンダーインチーフ",
+            "bms_info": "Dancing Brave"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "レギュラーメンバー",
+            "sex_age": "牡4",
+            "jockey": "松永幹夫",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "-",
+            "last_3f": 0.0,
+            "sire_info": "コマンダーインチーフ",
+            "bms_info": "Dancing Brave"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ウイングアロー",
+          "sex_age": "牡6",
+          "jockey": "岡部幸雄",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "-",
+          "last_3f": 0.0,
+          "sire_info": "アサティス",
+          "bms_info": "Topsider"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }

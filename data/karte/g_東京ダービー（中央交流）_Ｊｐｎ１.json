@@ -2719,5 +2719,241 @@
       "status": "ok",
       "rows": []
     }
-  }
+  },
+  "race": {
+    "race_id": "g_東京ダービー（中央交流）_Ｊｐｎ１",
+    "date": "2024〜2026",
+    "course": "東京",
+    "race_num": 11,
+    "name": "東京ダービー（中央交流） Ｊｐｎ１",
+    "surface": "芝",
+    "distance": 0
+  },
+  "past_10_trend": {
+    "summary": "【東京ダービー（中央交流）Ｊｐｎ１の過去3回集計】ラップ傾向は「一貫持続」が主体。4角4番手以内の勝ち馬率は100%、1番人気の複勝率は100%。先行・好位勢の押し切りが優位。",
+    "count": 3,
+    "items": [
+      {
+        "race_id": "202606104411",
+        "date": "2026-06-10",
+        "course": "",
+        "race_name": "東京ダービー（中央交流） Ｊｐｎ１",
+        "baba": "良",
+        "finish_time": "2:04.4",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "フィンガー",
+            "sex_age": "牡3",
+            "jockey": "戸崎圭太",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "1-1-1-1",
+            "last_3f": 0.0,
+            "sire_info": "Gun Runner",
+            "bms_info": "Maclean's Music"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "シルバーレシオ",
+            "sex_age": "牡3",
+            "jockey": "岩田望来",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "12-12-9-7",
+            "last_3f": 0.0,
+            "sire_info": "ルヴァンスレーヴ",
+            "bms_info": "クロフネ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "リアライズグリント",
+            "sex_age": "牡3",
+            "jockey": "坂井瑠星",
+            "odds": 0.0,
+            "popularity": 4,
+            "pass_order": "3-3-3-3",
+            "last_3f": 0.0,
+            "sire_info": "キタサンブラック",
+            "bms_info": "Malibu Moon"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "シルバーレシオ",
+          "sex_age": "牡3",
+          "jockey": "岩田望来",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "12-12-9-7",
+          "last_3f": 0.0,
+          "sire_info": "ルヴァンスレーヴ",
+          "bms_info": "クロフネ"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "202506114411",
+        "date": "2025-06-11",
+        "course": "",
+        "race_name": "東京ダービー（中央交流） Ｊｐｎ１",
+        "baba": "良",
+        "finish_time": "2:03.8",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ナチュラルライズ",
+            "sex_age": "牡3",
+            "jockey": "横山武史",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "1-1-1-1",
+            "last_3f": 0.0,
+            "sire_info": "キズナ",
+            "bms_info": "Distorted Humor"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "クレーキング",
+            "sex_age": "牡3",
+            "jockey": "ルメー",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "4-5-5-5",
+            "last_3f": 0.0,
+            "sire_info": "ナダル",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "シーソーゲーム",
+            "sex_age": "牡3",
+            "jockey": "御神本訓",
+            "odds": 0.0,
+            "popularity": 6,
+            "pass_order": "3-3-3-2",
+            "last_3f": 0.0,
+            "sire_info": "Daaher",
+            "bms_info": "Tiznow"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ナチュラルライズ",
+          "sex_age": "牡3",
+          "jockey": "横山武史",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "1-1-1-1",
+          "last_3f": 0.0,
+          "sire_info": "キズナ",
+          "bms_info": "Distorted Humor"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      },
+      {
+        "race_id": "202406054411",
+        "date": "2024-06-05",
+        "course": "",
+        "race_name": "東京ダービー（中央交流） Ｊｐｎ１",
+        "baba": "良",
+        "finish_time": "2:06.1",
+        "front_3f": null,
+        "front_5f": null,
+        "back_5f": null,
+        "back_3f": null,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ラムジェット",
+            "sex_age": "牡3",
+            "jockey": "三浦皇成",
+            "odds": 0.0,
+            "popularity": 1,
+            "pass_order": "3-4-3-3",
+            "last_3f": 0.0,
+            "sire_info": "マジェスティックウォリアー",
+            "bms_info": "ゴールドアリュール"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "サトノエピック",
+            "sex_age": "牡3",
+            "jockey": "横山和生",
+            "odds": 0.0,
+            "popularity": 2,
+            "pass_order": "2-2-2-2",
+            "last_3f": 0.0,
+            "sire_info": "キタサンブラック",
+            "bms_info": "Bellamy Road"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "アンモシエラ",
+            "sex_age": "牝3",
+            "jockey": "坂井瑠星",
+            "odds": 0.0,
+            "popularity": 3,
+            "pass_order": "1-1-1-1",
+            "last_3f": 0.0,
+            "sire_info": "ブリックスアンドモルタル",
+            "bms_info": "ゴールドアリュール"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "ラムジェット",
+          "sex_age": "牡3",
+          "jockey": "三浦皇成",
+          "odds": 0.0,
+          "popularity": 1,
+          "pass_order": "3-4-3-3",
+          "last_3f": 0.0,
+          "sire_info": "マジェスティックウォリアー",
+          "bms_info": "ゴールドアリュール"
+        },
+        "payouts": {
+          "win": "未取得",
+          "place": "-",
+          "quinella": "-",
+          "exacta": "-",
+          "trio": "-",
+          "trifecta": "-"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": []
 }
