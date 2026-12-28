@@ -184,6 +184,8 @@ const TICKET_LABELS: { key: string; label: string }[] = [
   { key: "sanrentan", label: "3連単" },
 ];
 
+const SHOW_RENJIKU_UI = false; // temporary hide (renjiku = honmei internally)
+
 export default function LabPage() {
   const [data, setData] = useState<LabStats | null>(null);
   const [err, setErr] = useState<string>("");
@@ -232,7 +234,7 @@ export default function LabPage() {
       </div>
 
       {/* 購入馬・本命馬・連軸馬 3カード（直近メイン／累計折りたたみ） */}
-      <section className="grid grid-cols-1 lg:grid-cols-3 gap-4">
+      <section className={`grid grid-cols-1 ${SHOW_RENJIKU_UI ? "lg:grid-cols-3" : "lg:grid-cols-2"} gap-4`}>
         <SegmentCard
           title="🔥 購入馬（GO判定）"
           accent="border-emerald-700/70"
@@ -247,12 +249,14 @@ export default function LabPage() {
             recent={data.honmei.recent}
           />
         )}
-        <SegmentCard
-          title="🧭 連軸馬（購入馬以外）"
-          accent="border-amber-700/70"
-          total={data.axis.total}
-          recent={data.axis.recent}
-        />
+        {SHOW_RENJIKU_UI && (
+  <SegmentCard
+            title="🧭 連軸馬（購入馬以外）"
+            accent="border-amber-700/70"
+            total={data.axis.total}
+            recent={data.axis.recent}
+          />
+        )}
       </section>
 
       {/* 推奨馬券 5券種成績 + 消耗消し */}

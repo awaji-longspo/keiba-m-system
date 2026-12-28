@@ -5,6 +5,8 @@ import { useParams } from "next/navigation";
 import Link from "next/link";
 import { ArrowLeft, Clock, Flame, PauseCircle } from "lucide-react";
 
+const SHOW_RENJIKU_UI = false; // temporary hide (renjiku = honmei internally)
+
 export default function RaceDetailPage() {
   const params = useParams();
   const raceId = Array.isArray(params?.id) ? params.id[0] : params?.id;
@@ -309,7 +311,9 @@ export default function RaceDetailPage() {
           </div>
           {race.strategy_banner.axis_horse && (
             <div className="pt-1.5 text-sm font-bold text-slate-100">
-              連軸: <span className="text-emerald-300">{race.strategy_banner.axis_horse}</span>
+              {SHOW_RENJIKU_UI && (
+                <span>連軸: <span className="text-emerald-300">{race.strategy_banner.axis_horse}</span></span>
+              )}
             </div>
           )}
           {Array.isArray(race.strategy_banner.wide_picks) && race.strategy_banner.wide_picks.length > 0 && (
