@@ -847,7 +847,295 @@
       "pack_tag": "枠順フラット",
       "dist_tag": "延長(+200m)",
       "rote_tag": "中2週",
-      "career_runs": 41,
+      "career_runs": [
+        {
+          "race_id": "202612200611",
+          "race_name": "ディセンバーステークス",
+          "finish_pos": 9,
+          "popularity": 2,
+          "odds": 6.4
+        },
+        {
+          "race_id": "202611140810",
+          "race_name": "アンドロメダステークス",
+          "finish_pos": 5,
+          "popularity": 12,
+          "odds": 55.6
+        },
+        {
+          "race_id": "202609120610",
+          "race_name": "レインボーステークス",
+          "finish_pos": 1,
+          "popularity": 9,
+          "odds": 19.1
+        },
+        {
+          "race_id": "202607180311",
+          "race_name": "阿武隈ステークス",
+          "finish_pos": 11,
+          "popularity": 12,
+          "odds": 28.4
+        },
+        {
+          "race_id": "202606270311",
+          "race_name": "バーデンバーデンカップ",
+          "finish_pos": 6,
+          "popularity": 8,
+          "odds": 27.0
+        },
+        {
+          "race_id": "202604050611",
+          "race_name": "美浦ステークス",
+          "finish_pos": 7,
+          "popularity": 13,
+          "odds": 56.3
+        },
+        {
+          "race_id": "202603220610",
+          "race_name": "スピカステークス",
+          "finish_pos": 9,
+          "popularity": 6,
+          "odds": 19.9
+        },
+        {
+          "race_id": "202601240611",
+          "race_name": "初富士ステークス",
+          "finish_pos": 5,
+          "popularity": 13,
+          "odds": 72.8
+        },
+        {
+          "race_id": "202512130611",
+          "race_name": "常総ステークス",
+          "finish_pos": 5,
+          "popularity": 8,
+          "odds": 15.0
+        },
+        {
+          "race_id": "202510190411",
+          "race_name": "新潟牝馬ステークス",
+          "finish_pos": 12,
+          "popularity": 10,
+          "odds": 56.7
+        },
+        {
+          "race_id": "202509140610",
+          "race_name": "レインボーステークス",
+          "finish_pos": 10,
+          "popularity": 4,
+          "odds": 11.8
+        },
+        {
+          "race_id": "202508020111",
+          "race_name": "ＳＴＶ賞",
+          "finish_pos": 6,
+          "popularity": 11,
+          "odds": 40.5
+        },
+        {
+          "race_id": "202504200311",
+          "race_name": "福島牝馬ステークス",
+          "finish_pos": 6,
+          "popularity": 13,
+          "odds": 71.8
+        },
+        {
+          "race_id": "202503160609",
+          "race_name": "房総特別",
+          "finish_pos": 1,
+          "popularity": 13,
+          "odds": 63.5
+        },
+        {
+          "race_id": "202501260607",
+          "race_name": "Nakayama 7R",
+          "finish_pos": 6,
+          "popularity": 9,
+          "odds": 60.3
+        },
+        {
+          "race_id": "202412080609",
+          "race_name": "チバテレ杯",
+          "finish_pos": 10,
+          "popularity": 7,
+          "odds": 19.6
+        },
+        {
+          "race_id": "202411170310",
+          "race_name": "五色沼特別",
+          "finish_pos": 14,
+          "popularity": 11,
+          "odds": 27.4
+        },
+        {
+          "race_id": "202408250112",
+          "race_name": "２０２４ワールドオールスタージョッキーズ第４戦",
+          "finish_pos": 3,
+          "popularity": 7,
+          "odds": 11.0
+        },
+        {
+          "race_id": "202408040109",
+          "race_name": "ＨＴＢ賞",
+          "finish_pos": 6,
+          "popularity": 4,
+          "odds": 6.3
+        },
+        {
+          "race_id": "202407130210",
+          "race_name": "かもめ島特別",
+          "finish_pos": 2,
+          "popularity": 8,
+          "odds": 28.6
+        },
+        {
+          "race_id": "202404140608",
+          "race_name": "野島崎特別",
+          "finish_pos": 7,
+          "popularity": 4,
+          "odds": 11.6
+        },
+        {
+          "race_id": "202403230608",
+          "race_name": "Nakayama 8R",
+          "finish_pos": 3,
+          "popularity": 7,
+          "odds": 33.3
+        },
+        {
+          "race_id": "202403100609",
+          "race_name": "房総特別",
+          "finish_pos": 12,
+          "popularity": 7,
+          "odds": 23.1
+        },
+        {
+          "race_id": "202312100609",
+          "race_name": "チバテレ杯",
+          "finish_pos": 8,
+          "popularity": 9,
+          "odds": 23.1
+        },
+        {
+          "race_id": "202311190310",
+          "race_name": "五色沼特別",
+          "finish_pos": 2,
+          "popularity": 9,
+          "odds": 33.6
+        },
+        {
+          "race_id": "202310070509",
+          "race_name": "ｔｖｋ賞",
+          "finish_pos": 6,
+          "popularity": 5,
+          "odds": 27.2
+        },
+        {
+          "race_id": "202309090611",
+          "race_name": "紫苑ステークス",
+          "finish_pos": 13,
+          "popularity": 14,
+          "odds": 122.7
+        },
+        {
+          "race_id": "202307010207",
+          "race_name": "Hakodate 7R",
+          "finish_pos": 1,
+          "popularity": 5,
+          "odds": 9.6
+        },
+        {
+          "race_id": "202306240209",
+          "race_name": "恵山特別",
+          "finish_pos": 5,
+          "popularity": 5,
+          "odds": 11.8
+        },
+        {
+          "race_id": "202306100207",
+          "race_name": "Hakodate 7R",
+          "finish_pos": 3,
+          "popularity": 6,
+          "odds": 13.9
+        },
+        {
+          "race_id": "202304230305",
+          "race_name": "Fukushima 5R",
+          "finish_pos": 1,
+          "popularity": 7,
+          "odds": 15.1
+        },
+        {
+          "race_id": "202301140606",
+          "race_name": "Nakayama 6R",
+          "finish_pos": 8,
+          "popularity": 7,
+          "odds": 12.1
+        },
+        {
+          "race_id": "202212180603",
+          "race_name": "Nakayama 3R",
+          "finish_pos": 6,
+          "popularity": 5,
+          "odds": 13.2
+        },
+        {
+          "race_id": "202212040603",
+          "race_name": "Nakayama 3R",
+          "finish_pos": 2,
+          "popularity": 5,
+          "odds": 23.6
+        },
+        {
+          "race_id": "202211060503",
+          "race_name": "Tokyo 3R",
+          "finish_pos": 5,
+          "popularity": 4,
+          "odds": 27.9
+        },
+        {
+          "race_id": "202210230401",
+          "race_name": "Niigata 1R",
+          "finish_pos": 4,
+          "popularity": 10,
+          "odds": 55.5
+        },
+        {
+          "race_id": "202210020602",
+          "race_name": "Nakayama 2R",
+          "finish_pos": 6,
+          "popularity": 10,
+          "odds": 55.7
+        },
+        {
+          "race_id": "202209100609",
+          "race_name": "アスター賞",
+          "finish_pos": 4,
+          "popularity": 6,
+          "odds": 69.5
+        },
+        {
+          "race_id": "202208130402",
+          "race_name": "Niigata 2R",
+          "finish_pos": 6,
+          "popularity": 10,
+          "odds": 164.2
+        },
+        {
+          "race_id": "202207240303",
+          "race_name": "Fukushima 3R",
+          "finish_pos": 5,
+          "popularity": 11,
+          "odds": 269.6
+        },
+        {
+          "race_id": "202207170305",
+          "race_name": "Fukushima 5R",
+          "finish_pos": 11,
+          "popularity": 12,
+          "odds": 107.2
+        }
+      ],
       "rank": "B",
       "m_score": 51.5,
       "top_trait": "M(安定)",
@@ -959,7 +1247,253 @@
       "pack_tag": "枠順フラット",
       "dist_tag": "延長(+200m)",
       "rote_tag": "中2週",
-      "career_runs": 35,
+      "career_runs": [
+        {
+          "race_id": "202612200611",
+          "race_name": "ディセンバーステークス",
+          "finish_pos": 13,
+          "popularity": 12,
+          "odds": 29.0
+        },
+        {
+          "race_id": "202609260911",
+          "race_name": "シリウスステークス",
+          "finish_pos": 16,
+          "popularity": 14,
+          "odds": 31.8
+        },
+        {
+          "race_id": "202608160111",
+          "race_name": "札幌記念",
+          "finish_pos": 15,
+          "popularity": 14,
+          "odds": 81.7
+        },
+        {
+          "race_id": "202607120311",
+          "race_name": "七夕賞",
+          "finish_pos": 3,
+          "popularity": 15,
+          "odds": 73.5
+        },
+        {
+          "race_id": "202606280211",
+          "race_name": "農林水産省賞典 函館記念",
+          "finish_pos": 12,
+          "popularity": 15,
+          "odds": 68.9
+        },
+        {
+          "race_id": "202605090511",
+          "race_name": "エプソムカップ",
+          "finish_pos": 15,
+          "popularity": 16,
+          "odds": 153.0
+        },
+        {
+          "race_id": "202603290911",
+          "race_name": "六甲ステークス",
+          "finish_pos": 11,
+          "popularity": 7,
+          "odds": 16.5
+        },
+        {
+          "race_id": "202603010611",
+          "race_name": "中山記念",
+          "finish_pos": 11,
+          "popularity": 10,
+          "odds": 72.2
+        },
+        {
+          "race_id": "202601120611",
+          "race_name": "ニューイヤーステークス",
+          "finish_pos": 8,
+          "popularity": 8,
+          "odds": 47.1
+        },
+        {
+          "race_id": "202512130711",
+          "race_name": "中日新聞杯",
+          "finish_pos": 10,
+          "popularity": 9,
+          "odds": 20.9
+        },
+        {
+          "race_id": "202512060911",
+          "race_name": "鳴尾記念",
+          "finish_pos": 8,
+          "popularity": 8,
+          "odds": 22.0
+        },
+        {
+          "race_id": "202509130911",
+          "race_name": "チャレンジカップ",
+          "finish_pos": 6,
+          "popularity": 12,
+          "odds": 41.1
+        },
+        {
+          "race_id": "202507130311",
+          "race_name": "七夕賞",
+          "finish_pos": 3,
+          "popularity": 11,
+          "odds": 49.8
+        },
+        {
+          "race_id": "202506140511",
+          "race_name": "ジューンステークス",
+          "finish_pos": 10,
+          "popularity": 10,
+          "odds": 74.2
+        },
+        {
+          "race_id": "202505250811",
+          "race_name": "都大路ステークス",
+          "finish_pos": 13,
+          "popularity": 10,
+          "odds": 38.8
+        },
+        {
+          "race_id": "202503160610",
+          "race_name": "東風ステークス",
+          "finish_pos": 10,
+          "popularity": 6,
+          "odds": 16.7
+        },
+        {
+          "race_id": "202411100511",
+          "race_name": "オーロカップ",
+          "finish_pos": 9,
+          "popularity": 7,
+          "odds": 12.2
+        },
+        {
+          "race_id": "202408110411",
+          "race_name": "関屋記念",
+          "finish_pos": 11,
+          "popularity": 9,
+          "odds": 22.1
+        },
+        {
+          "race_id": "202407140211",
+          "race_name": "農林水産省賞典 函館記念",
+          "finish_pos": 13,
+          "popularity": 8,
+          "odds": 13.2
+        },
+        {
+          "race_id": "202406300211",
+          "race_name": "巴賞",
+          "finish_pos": 4,
+          "popularity": 4,
+          "odds": 6.5
+        },
+        {
+          "race_id": "202405180511",
+          "race_name": "メイステークス",
+          "finish_pos": 2,
+          "popularity": 5,
+          "odds": 10.5
+        },
+        {
+          "race_id": "202403240911",
+          "race_name": "六甲ステークス",
+          "finish_pos": 9,
+          "popularity": 2,
+          "odds": 6.5
+        },
+        {
+          "race_id": "202403030911",
+          "race_name": "大阪城ステークス",
+          "finish_pos": 5,
+          "popularity": 6,
+          "odds": 12.2
+        },
+        {
+          "race_id": "202402100811",
+          "race_name": "洛陽ステークス",
+          "finish_pos": 11,
+          "popularity": 8,
+          "odds": 21.7
+        },
+        {
+          "race_id": "202303260911",
+          "race_name": "六甲ステークス",
+          "finish_pos": 2,
+          "popularity": 4,
+          "odds": 7.9
+        },
+        {
+          "race_id": "202302110911",
+          "race_name": "洛陽ステークス",
+          "finish_pos": 6,
+          "popularity": 4,
+          "odds": 5.9
+        },
+        {
+          "race_id": "202301050711",
+          "race_name": "スポーツニッポン賞京都金杯",
+          "finish_pos": 6,
+          "popularity": 6,
+          "odds": 10.4
+        },
+        {
+          "race_id": "202211130311",
+          "race_name": "福島記念",
+          "finish_pos": 4,
+          "popularity": 2,
+          "odds": 4.7
+        },
+        {
+          "race_id": "202209190611",
+          "race_name": "朝日杯セントライト記念",
+          "finish_pos": 7,
+          "popularity": 4,
+          "odds": 6.3
+        },
+        {
+          "race_id": "202205290511",
+          "race_name": "東京優駿",
+          "finish_pos": 8,
+          "popularity": 6,
+          "odds": 24.2
+        },
+        {
+          "race_id": "202204170611",
+          "race_name": "皐月賞",
+          "finish_pos": 6,
+          "popularity": 8,
+          "odds": 19.0
+        },
+        {
+          "race_id": "202201160611",
+          "race_name": "京成杯",
+          "finish_pos": 1,
+          "popularity": 6,
+          "odds": 13.2
+        },
+        {
+          "race_id": "202112280611",
+          "race_name": "ホープフルステークス",
+          "finish_pos": 11,
+          "popularity": 6,
+          "odds": 17.3
+        },
+        {
+          "race_id": "202111070509",
+          "race_name": "百日草特別",
+          "finish_pos": 1,
+          "popularity": 4,
+          "odds": 7.1
+        },
+        {
+          "race_id": "202109110605",
+          "race_name": "Nakayama 5R",
+          "finish_pos": 1,
+          "popularity": 6,
+          "odds": 32.0
+        }
+      ],
       "rank": "A",
       "m_score": 64.1,
       "top_trait": "M(安定)",
@@ -1070,7 +1604,113 @@
       "pack_tag": "枠順フラット",
       "dist_tag": "同距離(2000m)",
       "rote_tag": "中6週",
-      "career_runs": 16,
+      "career_runs": [
+        {
+          "race_id": "202611210311",
+          "race_name": "福島記念",
+          "finish_pos": 3,
+          "popularity": 4,
+          "odds": 8.1
+        },
+        {
+          "race_id": "202609120911",
+          "race_name": "チャレンジカップ",
+          "finish_pos": 2,
+          "popularity": 9,
+          "odds": 18.5
+        },
+        {
+          "race_id": "202607120311",
+          "race_name": "七夕賞",
+          "finish_pos": 7,
+          "popularity": 1,
+          "odds": 4.7
+        },
+        {
+          "race_id": "202605090511",
+          "race_name": "エプソムカップ",
+          "finish_pos": 6,
+          "popularity": 3,
+          "odds": 4.8
+        },
+        {
+          "race_id": "202603010611",
+          "race_name": "中山記念",
+          "finish_pos": 2,
+          "popularity": 4,
+          "odds": 7.6
+        },
+        {
+          "race_id": "202601040611",
+          "race_name": "日刊スポーツ賞中山金杯",
+          "finish_pos": 1,
+          "popularity": 7,
+          "odds": 14.8
+        },
+        {
+          "race_id": "202511010511",
+          "race_name": "ペルセウスステークス",
+          "finish_pos": 12,
+          "popularity": 11,
+          "odds": 18.5
+        },
+        {
+          "race_id": "202509060611",
+          "race_name": "京成杯オータムハンデキャップ",
+          "finish_pos": 10,
+          "popularity": 6,
+          "odds": 12.5
+        },
+        {
+          "race_id": "202506010511",
+          "race_name": "東京優駿",
+          "finish_pos": 12,
+          "popularity": 15,
+          "odds": 126.4
+        },
+        {
+          "race_id": "202504200611",
+          "race_name": "皐月賞",
+          "finish_pos": 10,
+          "popularity": 12,
+          "odds": 60.8
+        },
+        {
+          "race_id": "202502160511",
+          "race_name": "共同通信杯",
+          "finish_pos": 2,
+          "popularity": 6,
+          "odds": 14.1
+        },
+        {
+          "race_id": "202412010709",
+          "race_name": "こうやまき賞",
+          "finish_pos": 1,
+          "popularity": 2,
+          "odds": 4.5
+        },
+        {
+          "race_id": "202410130503",
+          "race_name": "Tokyo 3R",
+          "finish_pos": 1,
+          "popularity": 1,
+          "odds": 1.8
+        },
+        {
+          "race_id": "202409160604",
+          "race_name": "Nakayama 4R",
+          "finish_pos": 3,
+          "popularity": 1,
+          "odds": 1.5
+        },
+        {
+          "race_id": "202407280403",
+          "race_name": "Niigata 3R",
+          "finish_pos": 3,
+          "popularity": 2,
+          "odds": 3.6
+        }
+      ],
       "rank": "B",
       "m_score": 54.0,
       "top_trait": "M(安定)",
@@ -1182,7 +1822,190 @@
       "pack_tag": "枠順フラット",
       "dist_tag": "延長(+200m)",
       "rote_tag": "中2週",
-      "career_runs": 26,
+      "career_runs": [
+        {
+          "race_id": "202612200611",
+          "race_name": "ディセンバーステークス",
+          "finish_pos": 5,
+          "popularity": 1,
+          "odds": 4.6
+        },
+        {
+          "race_id": "202611210311",
+          "race_name": "福島記念",
+          "finish_pos": 6,
+          "popularity": 3,
+          "odds": 6.7
+        },
+        {
+          "race_id": "202609200612",
+          "race_name": "Nakayama 12R",
+          "finish_pos": 2,
+          "popularity": 6,
+          "odds": 12.1
+        },
+        {
+          "race_id": "202609200611",
+          "race_name": "産経賞オールカマー",
+          "finish_pos": 2,
+          "popularity": 6,
+          "odds": 12.1
+        },
+        {
+          "race_id": "202608220111",
+          "race_name": "２０２６ワールドオールスタージョッキーズ第２戦",
+          "finish_pos": 1,
+          "popularity": 4,
+          "odds": 6.2
+        },
+        {
+          "race_id": "202608010111",
+          "race_name": "ＳＴＶ賞",
+          "finish_pos": 9,
+          "popularity": 4,
+          "odds": 7.6
+        },
+        {
+          "race_id": "202606060911",
+          "race_name": "垂水ステークス",
+          "finish_pos": 5,
+          "popularity": 4,
+          "odds": 6.7
+        },
+        {
+          "race_id": "202605030509",
+          "race_name": "府中ステークス",
+          "finish_pos": 3,
+          "popularity": 14,
+          "odds": 50.6
+        },
+        {
+          "race_id": "202510250411",
+          "race_name": "魚沼ステークス",
+          "finish_pos": 8,
+          "popularity": 8,
+          "odds": 22.3
+        },
+        {
+          "race_id": "202510050809",
+          "race_name": "大原ステークス",
+          "finish_pos": 3,
+          "popularity": 5,
+          "odds": 13.7
+        },
+        {
+          "race_id": "202508300411",
+          "race_name": "日本海ステークス",
+          "finish_pos": 8,
+          "popularity": 5,
+          "odds": 17.4
+        },
+        {
+          "race_id": "202506070911",
+          "race_name": "垂水ステークス",
+          "finish_pos": 5,
+          "popularity": 8,
+          "odds": 17.0
+        },
+        {
+          "race_id": "202504270809",
+          "race_name": "比良山特別",
+          "finish_pos": 1,
+          "popularity": 2,
+          "odds": 2.9
+        },
+        {
+          "race_id": "202502081010",
+          "race_name": "ＲＫＢ賞",
+          "finish_pos": 4,
+          "popularity": 2,
+          "odds": 4.4
+        },
+        {
+          "race_id": "202501120609",
+          "race_name": "初咲賞",
+          "finish_pos": 4,
+          "popularity": 1,
+          "odds": 3.5
+        },
+        {
+          "race_id": "202412210609",
+          "race_name": "ノエル賞",
+          "finish_pos": 1,
+          "popularity": 3,
+          "odds": 5.0
+        },
+        {
+          "race_id": "202412010712",
+          "race_name": "栄特別",
+          "finish_pos": 2,
+          "popularity": 6,
+          "odds": 23.7
+        },
+        {
+          "race_id": "202407210309",
+          "race_name": "伊達特別",
+          "finish_pos": 7,
+          "popularity": 3,
+          "odds": 5.9
+        },
+        {
+          "race_id": "202407060308",
+          "race_name": "Fukushima 8R",
+          "finish_pos": 5,
+          "popularity": 3,
+          "odds": 5.7
+        },
+        {
+          "race_id": "202405040511",
+          "race_name": "プリンシパルステークス",
+          "finish_pos": 12,
+          "popularity": 10,
+          "odds": 42.0
+        },
+        {
+          "race_id": "202404060309",
+          "race_name": "ひめさゆり賞",
+          "finish_pos": 2,
+          "popularity": 6,
+          "odds": 17.3
+        },
+        {
+          "race_id": "202403090607",
+          "race_name": "Nakayama 7R",
+          "finish_pos": 6,
+          "popularity": 7,
+          "odds": 18.9
+        },
+        {
+          "race_id": "202402170509",
+          "race_name": "フリージア賞",
+          "finish_pos": 9,
+          "popularity": 7,
+          "odds": 29.2
+        },
+        {
+          "race_id": "202401210609",
+          "race_name": "若竹賞",
+          "finish_pos": 4,
+          "popularity": 3,
+          "odds": 5.4
+        },
+        {
+          "race_id": "202309300609",
+          "race_name": "芙蓉ステークス",
+          "finish_pos": 2,
+          "popularity": 5,
+          "odds": 11.2
+        },
+        {
+          "race_id": "202309020405",
+          "race_name": "Niigata 5R",
+          "finish_pos": 1,
+          "popularity": 8,
+          "odds": 39.5
+        }
+      ],
       "rank": "C",
       "m_score": 49.3,
       "top_trait": "M(安定)",
@@ -1295,7 +2118,204 @@
       "pack_tag": "枠順フラット",
       "dist_tag": "同距離(2000m)",
       "rote_tag": "中3週",
-      "career_runs": 28,
+      "career_runs": [
+        {
+          "race_id": "202612120711",
+          "race_name": "中日新聞杯",
+          "finish_pos": 13,
+          "popularity": 7,
+          "odds": 18.5
+        },
+        {
+          "race_id": "202608160111",
+          "race_name": "札幌記念",
+          "finish_pos": 5,
+          "popularity": 6,
+          "odds": 10.2
+        },
+        {
+          "race_id": "202605160411",
+          "race_name": "新潟大賞典",
+          "finish_pos": 1,
+          "popularity": 7,
+          "odds": 15.3
+        },
+        {
+          "race_id": "202603080911",
+          "race_name": "大阪城ステークス",
+          "finish_pos": 3,
+          "popularity": 2,
+          "odds": 5.3
+        },
+        {
+          "race_id": "202601040611",
+          "race_name": "日刊スポーツ賞中山金杯",
+          "finish_pos": 3,
+          "popularity": 4,
+          "odds": 7.8
+        },
+        {
+          "race_id": "202512210611",
+          "race_name": "ディセンバーステークス",
+          "finish_pos": 2,
+          "popularity": 3,
+          "odds": 6.3
+        },
+        {
+          "race_id": "202506290211",
+          "race_name": "農林水産省賞典 函館記念",
+          "finish_pos": 13,
+          "popularity": 5,
+          "odds": 8.5
+        },
+        {
+          "race_id": "202504130311",
+          "race_name": "福島民報杯",
+          "finish_pos": 5,
+          "popularity": 1,
+          "odds": 4.3
+        },
+        {
+          "race_id": "202503020611",
+          "race_name": "中山記念",
+          "finish_pos": 7,
+          "popularity": 11,
+          "odds": 66.3
+        },
+        {
+          "race_id": "202410130511",
+          "race_name": "オクトーバーステークス",
+          "finish_pos": 4,
+          "popularity": 1,
+          "odds": 4.4
+        },
+        {
+          "race_id": "202407140211",
+          "race_name": "農林水産省賞典 函館記念",
+          "finish_pos": 2,
+          "popularity": 4,
+          "odds": 8.3
+        },
+        {
+          "race_id": "202406090511",
+          "race_name": "エプソムカップ",
+          "finish_pos": 6,
+          "popularity": 5,
+          "odds": 9.9
+        },
+        {
+          "race_id": "202403170609",
+          "race_name": "スピカステークス",
+          "finish_pos": 1,
+          "popularity": 4,
+          "odds": 6.7
+        },
+        {
+          "race_id": "202312090611",
+          "race_name": "常総ステークス",
+          "finish_pos": 3,
+          "popularity": 4,
+          "odds": 5.7
+        },
+        {
+          "race_id": "202311110809",
+          "race_name": "修学院ステークス",
+          "finish_pos": 4,
+          "popularity": 2,
+          "odds": 4.9
+        },
+        {
+          "race_id": "202307300410",
+          "race_name": "佐渡ステークス",
+          "finish_pos": 8,
+          "popularity": 1,
+          "odds": 2.4
+        },
+        {
+          "race_id": "202305280510",
+          "race_name": "むらさき賞",
+          "finish_pos": 2,
+          "popularity": 5,
+          "odds": 12.2
+        },
+        {
+          "race_id": "202305140810",
+          "race_name": "錦ステークス",
+          "finish_pos": 2,
+          "popularity": 3,
+          "odds": 4.9
+        },
+        {
+          "race_id": "202302110910",
+          "race_name": "但馬ステークス",
+          "finish_pos": 6,
+          "popularity": 4,
+          "odds": 10.0
+        },
+        {
+          "race_id": "202212170612",
+          "race_name": "Nakayama 12R",
+          "finish_pos": 1,
+          "popularity": 7,
+          "odds": 15.2
+        },
+        {
+          "race_id": "202210300909",
+          "race_name": "武田尾特別",
+          "finish_pos": 5,
+          "popularity": 4,
+          "odds": 6.1
+        },
+        {
+          "race_id": "202207030311",
+          "race_name": "ラジオＮＩＫＫＥＩ賞",
+          "finish_pos": 8,
+          "popularity": 6,
+          "odds": 9.9
+        },
+        {
+          "race_id": "202205070511",
+          "race_name": "プリンシパルステークス",
+          "finish_pos": 5,
+          "popularity": 3,
+          "odds": 5.4
+        },
+        {
+          "race_id": "202201220710",
+          "race_name": "若駒ステークス",
+          "finish_pos": 4,
+          "popularity": 2,
+          "odds": 2.4
+        },
+        {
+          "race_id": "202201050706",
+          "race_name": "Chukyo 6R",
+          "finish_pos": 1,
+          "popularity": 1,
+          "odds": 1.8
+        },
+        {
+          "race_id": "202111140909",
+          "race_name": "黄菊賞",
+          "finish_pos": 3,
+          "popularity": 2,
+          "odds": 2.4
+        },
+        {
+          "race_id": "202109110703",
+          "race_name": "Chukyo 3R",
+          "finish_pos": 1,
+          "popularity": 1,
+          "odds": 1.1
+        },
+        {
+          "race_id": "202107111005",
+          "race_name": "Kokura 5R",
+          "finish_pos": 2,
+          "popularity": 1,
+          "odds": 1.5
+        }
+      ],
       "rank": "B",
       "m_score": 53.6,
       "top_trait": "M(安定)",
@@ -1408,7 +2428,78 @@
       "pack_tag": "枠順フラット",
       "dist_tag": "同距離",
       "rote_tag": "休み明け(中70週)",
-      "career_runs": 10,
+      "career_runs": [
+        {
+          "race_id": "202508310411",
+          "race_name": "農林水産省賞典 新潟記念",
+          "finish_pos": 9,
+          "popularity": 4,
+          "odds": 9.4
+        },
+        {
+          "race_id": "202507130311",
+          "race_name": "七夕賞",
+          "finish_pos": 1,
+          "popularity": 2,
+          "odds": 4.2
+        },
+        {
+          "race_id": "202504200612",
+          "race_name": "サンシャインステークス",
+          "finish_pos": 1,
+          "popularity": 2,
+          "odds": 3.0
+        },
+        {
+          "race_id": "202503230610",
+          "race_name": "スピカステークス",
+          "finish_pos": 2,
+          "popularity": 5,
+          "odds": 7.8
+        },
+        {
+          "race_id": "202405110510",
+          "race_name": "六社ステークス",
+          "finish_pos": 3,
+          "popularity": 2,
+          "odds": 4.2
+        },
+        {
+          "race_id": "202403310611",
+          "race_name": "美浦ステークス",
+          "finish_pos": 2,
+          "popularity": 2,
+          "odds": 4.2
+        },
+        {
+          "race_id": "202403030609",
+          "race_name": "湾岸ステークス",
+          "finish_pos": 4,
+          "popularity": 2,
+          "odds": 4.1
+        },
+        {
+          "race_id": "202401140607",
+          "race_name": "Nakayama 7R",
+          "finish_pos": 1,
+          "popularity": 2,
+          "odds": 4.5
+        },
+        {
+          "race_id": "202312160709",
+          "race_name": "高山特別",
+          "finish_pos": 1,
+          "popularity": 5,
+          "odds": 13.3
+        },
+        {
+          "race_id": "202303260605",
+          "race_name": "Nakayama 5R",
+          "finish_pos": 1,
+          "popularity": 8,
+          "odds": 22.7
+        }
+      ],
       "rank": "D",
       "m_score": 36.0,
       "top_trait": "C(集中)",
@@ -1519,7 +2610,71 @@
       "pack_tag": "枠順フラット",
       "dist_tag": "延長(+200m)",
       "rote_tag": "中4週",
-      "career_runs": 9,
+      "career_runs": [
+        {
+          "race_id": "202612050911",
+          "race_name": "鳴尾記念",
+          "finish_pos": 7,
+          "popularity": 2,
+          "odds": 5.5
+        },
+        {
+          "race_id": "202610040511",
+          "race_name": "毎日王冠",
+          "finish_pos": 6,
+          "popularity": 3,
+          "odds": 5.5
+        },
+        {
+          "race_id": "202608160707",
+          "race_name": "中京記念",
+          "finish_pos": 3,
+          "popularity": 1,
+          "odds": 2.7
+        },
+        {
+          "race_id": "202510050511",
+          "race_name": "毎日王冠",
+          "finish_pos": 3,
+          "popularity": 1,
+          "odds": 2.4
+        },
+        {
+          "race_id": "202506010511",
+          "race_name": "東京優駿",
+          "finish_pos": 4,
+          "popularity": 5,
+          "odds": 12.3
+        },
+        {
+          "race_id": "202504200611",
+          "race_name": "皐月賞",
+          "finish_pos": 5,
+          "popularity": 2,
+          "odds": 8.6
+        },
+        {
+          "race_id": "202502090811",
+          "race_name": "きさらぎ賞",
+          "finish_pos": 1,
+          "popularity": 1,
+          "odds": 2.7
+        },
+        {
+          "race_id": "202411160511",
+          "race_name": "東京スポーツ杯２歳ステークス",
+          "finish_pos": 2,
+          "popularity": 3,
+          "odds": 5.7
+        },
+        {
+          "race_id": "202409220705",
+          "race_name": "Chukyo 5R",
+          "finish_pos": 1,
+          "popularity": 2,
+          "odds": 3.6
+        }
+      ],
       "rank": "C",
       "m_score": 43.0,
       "top_trait": "L(持続)",
@@ -1632,7 +2787,134 @@
       "pack_tag": "枠順フラット",
       "dist_tag": "延長(+400m)",
       "rote_tag": "中9週",
-      "career_runs": 18,
+      "career_runs": [
+        {
+          "race_id": "202610310511",
+          "race_name": "ペルセウスステークス",
+          "finish_pos": 16,
+          "popularity": 13,
+          "odds": 76.4
+        },
+        {
+          "race_id": "202504130910",
+          "race_name": "大阪―ハンブルクカップ",
+          "finish_pos": 5,
+          "popularity": 10,
+          "odds": 64.9
+        },
+        {
+          "race_id": "202503090911",
+          "race_name": "大阪城ステークス",
+          "finish_pos": 9,
+          "popularity": 13,
+          "odds": 87.3
+        },
+        {
+          "race_id": "202501130611",
+          "race_name": "ニューイヤーステークス",
+          "finish_pos": 10,
+          "popularity": 15,
+          "odds": 228.4
+        },
+        {
+          "race_id": "202412070811",
+          "race_name": "リゲルステークス",
+          "finish_pos": 9,
+          "popularity": 8,
+          "odds": 65.6
+        },
+        {
+          "race_id": "202411100311",
+          "race_name": "福島記念",
+          "finish_pos": 11,
+          "popularity": 15,
+          "odds": 92.6
+        },
+        {
+          "race_id": "202410130511",
+          "race_name": "オクトーバーステークス",
+          "finish_pos": 10,
+          "popularity": 12,
+          "odds": 49.1
+        },
+        {
+          "race_id": "202405180511",
+          "race_name": "メイステークス",
+          "finish_pos": 11,
+          "popularity": 13,
+          "odds": 93.1
+        },
+        {
+          "race_id": "202405050411",
+          "race_name": "新潟大賞典",
+          "finish_pos": 13,
+          "popularity": 13,
+          "odds": 56.1
+        },
+        {
+          "race_id": "202403100711",
+          "race_name": "金鯱賞",
+          "finish_pos": 13,
+          "popularity": 7,
+          "odds": 31.6
+        },
+        {
+          "race_id": "202310220811",
+          "race_name": "菊花賞",
+          "finish_pos": 12,
+          "popularity": 16,
+          "odds": 277.7
+        },
+        {
+          "race_id": "202309240911",
+          "race_name": "神戸新聞杯",
+          "finish_pos": 10,
+          "popularity": 7,
+          "odds": 17.8
+        },
+        {
+          "race_id": "202305280511",
+          "race_name": "東京優駿",
+          "finish_pos": 7,
+          "popularity": 14,
+          "odds": 143.8
+        },
+        {
+          "race_id": "202303250911",
+          "race_name": "毎日杯",
+          "finish_pos": 1,
+          "popularity": 5,
+          "odds": 11.6
+        },
+        {
+          "race_id": "202302120511",
+          "race_name": "共同通信杯",
+          "finish_pos": 6,
+          "popularity": 11,
+          "odds": 101.5
+        },
+        {
+          "race_id": "202211060509",
+          "race_name": "百日草特別",
+          "finish_pos": 4,
+          "popularity": 1,
+          "odds": 2.8
+        },
+        {
+          "race_id": "202210100503",
+          "race_name": "Tokyo 3R",
+          "finish_pos": 1,
+          "popularity": 1,
+          "odds": 2.2
+        },
+        {
+          "race_id": "202207310405",
+          "race_name": "Niigata 5R",
+          "finish_pos": 4,
+          "popularity": 4,
+          "odds": 7.5
+        }
+      ],
       "rank": "B",
       "m_score": 51.2,
       "top_trait": "L(持続)",
@@ -1743,7 +3025,155 @@
       "pack_tag": "枠順フラット",
       "dist_tag": "延長(+400m)",
       "rote_tag": "中5週",
-      "career_runs": 21,
+      "career_runs": [
+        {
+          "race_id": "202611280511",
+          "race_name": "フランスギャロ賞キャピタルステークス",
+          "finish_pos": 11,
+          "popularity": 10,
+          "odds": 28.6
+        },
+        {
+          "race_id": "202611010511",
+          "race_name": "天皇賞（秋）",
+          "finish_pos": 13,
+          "popularity": 15,
+          "odds": 276.9
+        },
+        {
+          "race_id": "202610040511",
+          "race_name": "毎日王冠",
+          "finish_pos": 13,
+          "popularity": 14,
+          "odds": 138.8
+        },
+        {
+          "race_id": "202606070511",
+          "race_name": "安田記念",
+          "finish_pos": 12,
+          "popularity": 11,
+          "odds": 35.7
+        },
+        {
+          "race_id": "202604260811",
+          "race_name": "読売マイラーズカップ",
+          "finish_pos": 9,
+          "popularity": 11,
+          "odds": 38.9
+        },
+        {
+          "race_id": "202603010611",
+          "race_name": "中山記念",
+          "finish_pos": 10,
+          "popularity": 7,
+          "odds": 21.8
+        },
+        {
+          "race_id": "202602100511",
+          "race_name": "東京新聞杯",
+          "finish_pos": 4,
+          "popularity": 9,
+          "odds": 24.3
+        },
+        {
+          "race_id": "202511230811",
+          "race_name": "マイルチャンピオンシップ",
+          "finish_pos": 14,
+          "popularity": 14,
+          "odds": 121.9
+        },
+        {
+          "race_id": "202510180511",
+          "race_name": "富士ステークス",
+          "finish_pos": 8,
+          "popularity": 7,
+          "odds": 18.6
+        },
+        {
+          "race_id": "202506080511",
+          "race_name": "安田記念",
+          "finish_pos": 6,
+          "popularity": 14,
+          "odds": 73.9
+        },
+        {
+          "race_id": "202504050611",
+          "race_name": "ダービー卿チャレンジトロフィー",
+          "finish_pos": 6,
+          "popularity": 7,
+          "odds": 20.1
+        },
+        {
+          "race_id": "202502090511",
+          "race_name": "東京新聞杯",
+          "finish_pos": 7,
+          "popularity": 11,
+          "odds": 80.7
+        },
+        {
+          "race_id": "202412210811",
+          "race_name": "阪神カップ",
+          "finish_pos": 12,
+          "popularity": 17,
+          "odds": 166.1
+        },
+        {
+          "race_id": "202403240711",
+          "race_name": "高松宮記念",
+          "finish_pos": 17,
+          "popularity": 14,
+          "odds": 66.8
+        },
+        {
+          "race_id": "202402180511",
+          "race_name": "フェブラリーステークス",
+          "finish_pos": 16,
+          "popularity": 14,
+          "odds": 61.3
+        },
+        {
+          "race_id": "202306040511",
+          "race_name": "農林水産省賞典 安田記念",
+          "finish_pos": 14,
+          "popularity": 11,
+          "odds": 35.5
+        },
+        {
+          "race_id": "202305070511",
+          "race_name": "ＮＨＫマイルカップ",
+          "finish_pos": 1,
+          "popularity": 9,
+          "odds": 22.2
+        },
+        {
+          "race_id": "202304080611",
+          "race_name": "ニュージーランドトロフィー",
+          "finish_pos": 3,
+          "popularity": 7,
+          "odds": 22.6
+        },
+        {
+          "race_id": "202301150611",
+          "race_name": "京成杯",
+          "finish_pos": 6,
+          "popularity": 3,
+          "odds": 4.2
+        },
+        {
+          "race_id": "202211270508",
+          "race_name": "ベゴニア賞",
+          "finish_pos": 1,
+          "popularity": 3,
+          "odds": 5.8
+        },
+        {
+          "race_id": "202210290505",
+          "race_name": "Tokyo 5R",
+          "finish_pos": 1,
+          "popularity": 1,
+          "odds": 3.2
+        }
+      ],
       "rank": "C",
       "m_score": 40.9,
       "top_trait": "L(持続)",
@@ -1853,7 +3283,267 @@
       "pack_tag": "枠順フラット",
       "dist_tag": "延長(+400m)",
       "rote_tag": "中9週",
-      "career_runs": 37,
+      "career_runs": [
+        {
+          "race_id": "202611010811",
+          "race_name": "まほろばステークス",
+          "finish_pos": 11,
+          "popularity": 4,
+          "odds": 7.6
+        },
+        {
+          "race_id": "202608160707",
+          "race_name": "中京記念",
+          "finish_pos": 13,
+          "popularity": 14,
+          "odds": 107.9
+        },
+        {
+          "race_id": "202606210911",
+          "race_name": "しらさぎステークス",
+          "finish_pos": 15,
+          "popularity": 11,
+          "odds": 31.9
+        },
+        {
+          "race_id": "202604260811",
+          "race_name": "読売マイラーズカップ",
+          "finish_pos": 4,
+          "popularity": 13,
+          "odds": 84.5
+        },
+        {
+          "race_id": "202602221011",
+          "race_name": "小倉大賞典",
+          "finish_pos": 3,
+          "popularity": 10,
+          "odds": 22.3
+        },
+        {
+          "race_id": "202601040811",
+          "race_name": "スポーツニッポン賞京都金杯",
+          "finish_pos": 3,
+          "popularity": 18,
+          "odds": 137.7
+        },
+        {
+          "race_id": "202512130711",
+          "race_name": "中日新聞杯",
+          "finish_pos": 13,
+          "popularity": 16,
+          "odds": 126.1
+        },
+        {
+          "race_id": "202511090511",
+          "race_name": "アルゼンチン共和国杯",
+          "finish_pos": 17,
+          "popularity": 15,
+          "odds": 177.1
+        },
+        {
+          "race_id": "202508170111",
+          "race_name": "札幌記念",
+          "finish_pos": 16,
+          "popularity": 16,
+          "odds": 431.3
+        },
+        {
+          "race_id": "202507201011",
+          "race_name": "農林水産省賞典 小倉記念",
+          "finish_pos": 13,
+          "popularity": 7,
+          "odds": 14.2
+        },
+        {
+          "race_id": "202505170411",
+          "race_name": "新潟大賞典",
+          "finish_pos": 13,
+          "popularity": 12,
+          "odds": 28.6
+        },
+        {
+          "race_id": "202502231011",
+          "race_name": "小倉大賞典",
+          "finish_pos": 2,
+          "popularity": 7,
+          "odds": 12.7
+        },
+        {
+          "race_id": "202501050611",
+          "race_name": "日刊スポーツ賞中山金杯",
+          "finish_pos": 7,
+          "popularity": 9,
+          "odds": 19.6
+        },
+        {
+          "race_id": "202411090809",
+          "race_name": "修学院ステークス",
+          "finish_pos": 1,
+          "popularity": 6,
+          "odds": 17.3
+        },
+        {
+          "race_id": "202409280710",
+          "race_name": "高山ステークス",
+          "finish_pos": 7,
+          "popularity": 6,
+          "odds": 13.1
+        },
+        {
+          "race_id": "202407270111",
+          "race_name": "ＳＴＶ賞",
+          "finish_pos": 9,
+          "popularity": 3,
+          "odds": 6.3
+        },
+        {
+          "race_id": "202406020810",
+          "race_name": "下鴨ステークス",
+          "finish_pos": 2,
+          "popularity": 3,
+          "odds": 5.6
+        },
+        {
+          "race_id": "202404130909",
+          "race_name": "明石特別",
+          "finish_pos": 1,
+          "popularity": 3,
+          "odds": 4.4
+        },
+        {
+          "race_id": "202402110809",
+          "race_name": "春日特別",
+          "finish_pos": 3,
+          "popularity": 5,
+          "odds": 6.9
+        },
+        {
+          "race_id": "202401140809",
+          "race_name": "逢坂山特別",
+          "finish_pos": 2,
+          "popularity": 6,
+          "odds": 13.6
+        },
+        {
+          "race_id": "202312100710",
+          "race_name": "名古屋日刊スポーツ杯",
+          "finish_pos": 3,
+          "popularity": 5,
+          "odds": 7.0
+        },
+        {
+          "race_id": "202311190810",
+          "race_name": "近江特別",
+          "finish_pos": 4,
+          "popularity": 3,
+          "odds": 4.7
+        },
+        {
+          "race_id": "202310290809",
+          "race_name": "堀川特別",
+          "finish_pos": 4,
+          "popularity": 6,
+          "odds": 15.9
+        },
+        {
+          "race_id": "202310080809",
+          "race_name": "清滝特別",
+          "finish_pos": 7,
+          "popularity": 5,
+          "odds": 7.5
+        },
+        {
+          "race_id": "202308270112",
+          "race_name": "２０２３ワールドオールスタージョッキーズ第４戦",
+          "finish_pos": 4,
+          "popularity": 4,
+          "odds": 6.3
+        },
+        {
+          "race_id": "202302190912",
+          "race_name": "Hanshin 12R",
+          "finish_pos": 2,
+          "popularity": 3,
+          "odds": 8.3
+        },
+        {
+          "race_id": "202301290712",
+          "race_name": "Chukyo 12R",
+          "finish_pos": 5,
+          "popularity": 3,
+          "odds": 5.0
+        },
+        {
+          "race_id": "202301050712",
+          "race_name": "Chukyo 12R",
+          "finish_pos": 4,
+          "popularity": 4,
+          "odds": 5.8
+        },
+        {
+          "race_id": "202212110712",
+          "race_name": "Chukyo 12R",
+          "finish_pos": 1,
+          "popularity": 1,
+          "odds": 1.9
+        },
+        {
+          "race_id": "202212030712",
+          "race_name": "Chukyo 12R",
+          "finish_pos": 5,
+          "popularity": 2,
+          "odds": 3.6
+        },
+        {
+          "race_id": "202205070711",
+          "race_name": "京都新聞杯",
+          "finish_pos": 8,
+          "popularity": 9,
+          "odds": 50.8
+        },
+        {
+          "race_id": "202203190911",
+          "race_name": "若葉ステークス",
+          "finish_pos": 7,
+          "popularity": 3,
+          "odds": 5.0
+        },
+        {
+          "race_id": "202202130906",
+          "race_name": "Hanshin 6R",
+          "finish_pos": 1,
+          "popularity": 1,
+          "odds": 2.0
+        },
+        {
+          "race_id": "202201160705",
+          "race_name": "Chukyo 5R",
+          "finish_pos": 2,
+          "popularity": 2,
+          "odds": 3.9
+        },
+        {
+          "race_id": "202112260903",
+          "race_name": "Hanshin 3R",
+          "finish_pos": 2,
+          "popularity": 1,
+          "odds": 1.6
+        },
+        {
+          "race_id": "202110310903",
+          "race_name": "Hanshin 3R",
+          "finish_pos": 2,
+          "popularity": 1,
+          "odds": 1.9
+        },
+        {
+          "race_id": "202110090905",
+          "race_name": "Hanshin 5R",
+          "finish_pos": 2,
+          "popularity": 1,
+          "odds": 2.3
+        }
+      ],
       "rank": "B",
       "m_score": 52.8,
       "top_trait": "S(闘争)",
@@ -1964,7 +3654,232 @@
       "pack_tag": "枠順フラット",
       "dist_tag": "短縮(-400m)",
       "rote_tag": "中5週",
-      "career_runs": 33,
+      "career_runs": [
+        {
+          "race_id": "202611290512",
+          "race_name": "ジャパンカップ",
+          "finish_pos": 7,
+          "popularity": 12,
+          "odds": 118.0
+        },
+        {
+          "race_id": "202611010511",
+          "race_name": "天皇賞（秋）",
+          "finish_pos": 4,
+          "popularity": 14,
+          "odds": 159.7
+        },
+        {
+          "race_id": "202609120911",
+          "race_name": "チャレンジカップ",
+          "finish_pos": 11,
+          "popularity": 4,
+          "odds": 8.5
+        },
+        {
+          "race_id": "202606140911",
+          "race_name": "宝塚記念",
+          "finish_pos": 5,
+          "popularity": 10,
+          "odds": 58.8
+        },
+        {
+          "race_id": "202605030811",
+          "race_name": "天皇賞（春）",
+          "finish_pos": 6,
+          "popularity": 5,
+          "odds": 28.2
+        },
+        {
+          "race_id": "202604050911",
+          "race_name": "大阪杯",
+          "finish_pos": 4,
+          "popularity": 13,
+          "odds": 113.2
+        },
+        {
+          "race_id": "202602221011",
+          "race_name": "小倉大賞典",
+          "finish_pos": 1,
+          "popularity": 4,
+          "odds": 7.4
+        },
+        {
+          "race_id": "202601040810",
+          "race_name": "寿ステークス",
+          "finish_pos": 1,
+          "popularity": 2,
+          "odds": 3.1
+        },
+        {
+          "race_id": "202512140909",
+          "race_name": "オリオンステークス",
+          "finish_pos": 3,
+          "popularity": 3,
+          "odds": 5.4
+        },
+        {
+          "race_id": "202510250411",
+          "race_name": "魚沼ステークス",
+          "finish_pos": 3,
+          "popularity": 1,
+          "odds": 5.1
+        },
+        {
+          "race_id": "202509130911",
+          "race_name": "チャレンジカップ",
+          "finish_pos": 8,
+          "popularity": 9,
+          "odds": 17.3
+        },
+        {
+          "race_id": "202507260707",
+          "race_name": "関ケ原ステークス",
+          "finish_pos": 3,
+          "popularity": 3,
+          "odds": 3.8
+        },
+        {
+          "race_id": "202506210910",
+          "race_name": "ストークステークス",
+          "finish_pos": 4,
+          "popularity": 2,
+          "odds": 4.4
+        },
+        {
+          "race_id": "202505110809",
+          "race_name": "烏丸ステークス",
+          "finish_pos": 4,
+          "popularity": 4,
+          "odds": 8.7
+        },
+        {
+          "race_id": "202503300910",
+          "race_name": "御堂筋ステークス",
+          "finish_pos": 3,
+          "popularity": 4,
+          "odds": 6.5
+        },
+        {
+          "race_id": "202503020909",
+          "race_name": "淡路特別",
+          "finish_pos": 1,
+          "popularity": 2,
+          "odds": 3.4
+        },
+        {
+          "race_id": "202501260709",
+          "race_name": "茶臼山高原特別",
+          "finish_pos": 2,
+          "popularity": 3,
+          "odds": 3.6
+        },
+        {
+          "race_id": "202412140708",
+          "race_name": "２０２４ヤングジョッキーズシリーズファイナルラウンド中京１戦",
+          "finish_pos": 1,
+          "popularity": 1,
+          "odds": 2.7
+        },
+        {
+          "race_id": "202409160611",
+          "race_name": "朝日杯セントライト記念",
+          "finish_pos": 9,
+          "popularity": 10,
+          "odds": 84.5
+        },
+        {
+          "race_id": "202408240709",
+          "race_name": "揖斐川特別",
+          "finish_pos": 3,
+          "popularity": 4,
+          "odds": 5.5
+        },
+        {
+          "race_id": "202406010807",
+          "race_name": "Kyoto 7R",
+          "finish_pos": 4,
+          "popularity": 2,
+          "odds": 3.3
+        },
+        {
+          "race_id": "202405040811",
+          "race_name": "京都新聞杯",
+          "finish_pos": 7,
+          "popularity": 14,
+          "odds": 178.0
+        },
+        {
+          "race_id": "202404130911",
+          "race_name": "アーリントンカップ",
+          "finish_pos": 10,
+          "popularity": 9,
+          "odds": 37.4
+        },
+        {
+          "race_id": "202403170709",
+          "race_name": "フローラルウォーク賞",
+          "finish_pos": 3,
+          "popularity": 3,
+          "odds": 4.5
+        },
+        {
+          "race_id": "202402100809",
+          "race_name": "こぶし賞",
+          "finish_pos": 4,
+          "popularity": 2,
+          "odds": 3.3
+        },
+        {
+          "race_id": "202312170911",
+          "race_name": "朝日杯フューチュリティステークス",
+          "finish_pos": 5,
+          "popularity": 15,
+          "odds": 189.5
+        },
+        {
+          "race_id": "202311180803",
+          "race_name": "Kyoto 3R",
+          "finish_pos": 1,
+          "popularity": 2,
+          "odds": 4.2
+        },
+        {
+          "race_id": "202310290401",
+          "race_name": "Niigata 1R",
+          "finish_pos": 3,
+          "popularity": 3,
+          "odds": 4.5
+        },
+        {
+          "race_id": "202309230903",
+          "race_name": "Hanshin 3R",
+          "finish_pos": 2,
+          "popularity": 4,
+          "odds": 8.3
+        },
+        {
+          "race_id": "202309030102",
+          "race_name": "Sapporo 2R",
+          "finish_pos": 4,
+          "popularity": 4,
+          "odds": 7.0
+        },
+        {
+          "race_id": "202308130108",
+          "race_name": "コスモス賞",
+          "finish_pos": 3,
+          "popularity": 5,
+          "odds": 14.3
+        },
+        {
+          "race_id": "202307160205",
+          "race_name": "Hakodate 5R",
+          "finish_pos": 7,
+          "popularity": 7,
+          "odds": 28.2
+        }
+      ],
       "rank": "B",
       "m_score": 53.6,
       "top_trait": "M(安定)",
@@ -2076,7 +3991,134 @@
       "pack_tag": "枠順フラット",
       "dist_tag": "延長(+400m)",
       "rote_tag": "休み明け(中11週)",
-      "career_runs": 18,
+      "career_runs": [
+        {
+          "race_id": "202610170511",
+          "race_name": "富士ステークス",
+          "finish_pos": 12,
+          "popularity": 1,
+          "odds": 3.2
+        },
+        {
+          "race_id": "202606070511",
+          "race_name": "安田記念",
+          "finish_pos": 9,
+          "popularity": 2,
+          "odds": 4.9
+        },
+        {
+          "race_id": "202605090511",
+          "race_name": "エプソムカップ",
+          "finish_pos": 1,
+          "popularity": 2,
+          "odds": 4.1
+        },
+        {
+          "race_id": "202602100511",
+          "race_name": "東京新聞杯",
+          "finish_pos": 1,
+          "popularity": 2,
+          "odds": 5.6
+        },
+        {
+          "race_id": "202601040811",
+          "race_name": "スポーツニッポン賞京都金杯",
+          "finish_pos": 4,
+          "popularity": 6,
+          "odds": 11.6
+        },
+        {
+          "race_id": "202511010511",
+          "race_name": "ペルセウスステークス",
+          "finish_pos": 3,
+          "popularity": 4,
+          "odds": 7.6
+        },
+        {
+          "race_id": "202508090111",
+          "race_name": "エルムステークス",
+          "finish_pos": 12,
+          "popularity": 4,
+          "odds": 8.5
+        },
+        {
+          "race_id": "202506080511",
+          "race_name": "安田記念",
+          "finish_pos": 17,
+          "popularity": 8,
+          "odds": 29.6
+        },
+        {
+          "race_id": "202504050611",
+          "race_name": "ダービー卿チャレンジトロフィー",
+          "finish_pos": 1,
+          "popularity": 1,
+          "odds": 1.7
+        },
+        {
+          "race_id": "202501130611",
+          "race_name": "ニューイヤーステークス",
+          "finish_pos": 1,
+          "popularity": 1,
+          "odds": 2.5
+        },
+        {
+          "race_id": "202411230511",
+          "race_name": "キャピタルステークス",
+          "finish_pos": 2,
+          "popularity": 1,
+          "odds": 2.8
+        },
+        {
+          "race_id": "202409280611",
+          "race_name": "秋風ステークス",
+          "finish_pos": 1,
+          "popularity": 1,
+          "odds": 2.3
+        },
+        {
+          "race_id": "202408030407",
+          "race_name": "新潟日報賞",
+          "finish_pos": 2,
+          "popularity": 1,
+          "odds": 2.0
+        },
+        {
+          "race_id": "202406080509",
+          "race_name": "芦ノ湖特別",
+          "finish_pos": 1,
+          "popularity": 1,
+          "odds": 1.9
+        },
+        {
+          "race_id": "202404270511",
+          "race_name": "テレビ東京杯青葉賞",
+          "finish_pos": 11,
+          "popularity": 5,
+          "odds": 8.4
+        },
+        {
+          "race_id": "202403030611",
+          "race_name": "報知杯弥生賞ディープインパクト記念",
+          "finish_pos": 6,
+          "popularity": 1,
+          "odds": 2.8
+        },
+        {
+          "race_id": "202312020609",
+          "race_name": "葉牡丹賞",
+          "finish_pos": 1,
+          "popularity": 1,
+          "odds": 1.8
+        },
+        {
+          "race_id": "202309180606",
+          "race_name": "Nakayama 6R",
+          "finish_pos": 1,
+          "popularity": 1,
+          "odds": 1.7
+        }
+      ],
       "rank": "D",
       "m_score": 35.5,
       "top_trait": "L(持続)",
@@ -2188,7 +4230,120 @@
       "pack_tag": "枠順フラット",
       "dist_tag": "延長(+800m)",
       "rote_tag": "中7週",
-      "career_runs": 16,
+      "career_runs": [
+        {
+          "race_id": "202611140810",
+          "race_name": "アンドロメダステークス",
+          "finish_pos": 1,
+          "popularity": 4,
+          "odds": 7.8
+        },
+        {
+          "race_id": "202611140312",
+          "race_name": "Fukushima 12R",
+          "finish_pos": 1,
+          "popularity": 4,
+          "odds": 7.8
+        },
+        {
+          "race_id": "202608150707",
+          "race_name": "高山ステークス",
+          "finish_pos": 1,
+          "popularity": 2,
+          "odds": 3.4
+        },
+        {
+          "race_id": "202606060911",
+          "race_name": "垂水ステークス",
+          "finish_pos": 3,
+          "popularity": 2,
+          "odds": 3.9
+        },
+        {
+          "race_id": "202605170411",
+          "race_name": "弥彦ステークス",
+          "finish_pos": 7,
+          "popularity": 6,
+          "odds": 12.7
+        },
+        {
+          "race_id": "202604120910",
+          "race_name": "京橋ステークス",
+          "finish_pos": 3,
+          "popularity": 4,
+          "odds": 9.2
+        },
+        {
+          "race_id": "202601040810",
+          "race_name": "寿ステークス",
+          "finish_pos": 6,
+          "popularity": 3,
+          "odds": 3.7
+        },
+        {
+          "race_id": "202510050809",
+          "race_name": "大原ステークス",
+          "finish_pos": 5,
+          "popularity": 1,
+          "odds": 2.2
+        },
+        {
+          "race_id": "202507051011",
+          "race_name": "マレーシアカップ",
+          "finish_pos": 7,
+          "popularity": 1,
+          "odds": 2.1
+        },
+        {
+          "race_id": "202506070911",
+          "race_name": "垂水ステークス",
+          "finish_pos": 2,
+          "popularity": 1,
+          "odds": 4.4
+        },
+        {
+          "race_id": "202503150910",
+          "race_name": "難波ステークス",
+          "finish_pos": 5,
+          "popularity": 3,
+          "odds": 6.8
+        },
+        {
+          "race_id": "202502160809",
+          "race_name": "春日特別",
+          "finish_pos": 1,
+          "popularity": 1,
+          "odds": 2.3
+        },
+        {
+          "race_id": "202409220711",
+          "race_name": "神戸新聞杯",
+          "finish_pos": 7,
+          "popularity": 7,
+          "odds": 12.0
+        },
+        {
+          "race_id": "202408180410",
+          "race_name": "阿賀野川特別",
+          "finish_pos": 2,
+          "popularity": 1,
+          "odds": 2.4
+        },
+        {
+          "race_id": "202406230808",
+          "race_name": "木屋町特別",
+          "finish_pos": 1,
+          "popularity": 2,
+          "odds": 2.9
+        },
+        {
+          "race_id": "202405040805",
+          "race_name": "Kyoto 5R",
+          "finish_pos": 1,
+          "popularity": 5,
+          "odds": 10.9
+        }
+      ],
       "rank": "D",
       "m_score": 32.4,
       "top_trait": "C(集中)",
@@ -2301,7 +4456,246 @@
       "pack_tag": "枠順フラット",
       "dist_tag": "延長(+200m)",
       "rote_tag": "中2週",
-      "career_runs": 34,
+      "career_runs": [
+        {
+          "race_id": "202612200611",
+          "race_name": "ディセンバーステークス",
+          "finish_pos": 14,
+          "popularity": 16,
+          "odds": 251.6
+        },
+        {
+          "race_id": "202610040511",
+          "race_name": "毎日王冠",
+          "finish_pos": 15,
+          "popularity": 16,
+          "odds": 383.3
+        },
+        {
+          "race_id": "202608220407",
+          "race_name": "朱鷺ステークス",
+          "finish_pos": 13,
+          "popularity": 18,
+          "odds": 317.2
+        },
+        {
+          "race_id": "202605310810",
+          "race_name": "安土城ステークス",
+          "finish_pos": 16,
+          "popularity": 17,
+          "odds": 118.8
+        },
+        {
+          "race_id": "202605100411",
+          "race_name": "谷川岳ステークス",
+          "finish_pos": 7,
+          "popularity": 14,
+          "odds": 171.0
+        },
+        {
+          "race_id": "202602221011",
+          "race_name": "小倉大賞典",
+          "finish_pos": 13,
+          "popularity": 15,
+          "odds": 126.5
+        },
+        {
+          "race_id": "202512210611",
+          "race_name": "ディセンバーステークス",
+          "finish_pos": 7,
+          "popularity": 13,
+          "odds": 133.7
+        },
+        {
+          "race_id": "202509280911",
+          "race_name": "ポートアイランドステークス",
+          "finish_pos": 11,
+          "popularity": 11,
+          "odds": 50.9
+        },
+        {
+          "race_id": "202505100511",
+          "race_name": "エプソムカップ",
+          "finish_pos": 17,
+          "popularity": 18,
+          "odds": 387.2
+        },
+        {
+          "race_id": "202504270811",
+          "race_name": "読売マイラーズカップ",
+          "finish_pos": 9,
+          "popularity": 8,
+          "odds": 35.9
+        },
+        {
+          "race_id": "202503160610",
+          "race_name": "東風ステークス",
+          "finish_pos": 8,
+          "popularity": 7,
+          "odds": 22.6
+        },
+        {
+          "race_id": "202501130611",
+          "race_name": "ニューイヤーステークス",
+          "finish_pos": 9,
+          "popularity": 11,
+          "odds": 58.8
+        },
+        {
+          "race_id": "202412150611",
+          "race_name": "ディセンバーステークス",
+          "finish_pos": 6,
+          "popularity": 12,
+          "odds": 67.8
+        },
+        {
+          "race_id": "202406150811",
+          "race_name": "米子ステークス",
+          "finish_pos": 12,
+          "popularity": 12,
+          "odds": 70.8
+        },
+        {
+          "race_id": "202405260810",
+          "race_name": "安土城ステークス",
+          "finish_pos": 17,
+          "popularity": 3,
+          "odds": 5.7
+        },
+        {
+          "race_id": "202404210811",
+          "race_name": "読売マイラーズカップ",
+          "finish_pos": 6,
+          "popularity": 16,
+          "odds": 158.2
+        },
+        {
+          "race_id": "202403240911",
+          "race_name": "六甲ステークス",
+          "finish_pos": 12,
+          "popularity": 7,
+          "odds": 15.0
+        },
+        {
+          "race_id": "202403090911",
+          "race_name": "コーラルステークス",
+          "finish_pos": 9,
+          "popularity": 8,
+          "odds": 22.6
+        },
+        {
+          "race_id": "202312090911",
+          "race_name": "リゲルステークス",
+          "finish_pos": 5,
+          "popularity": 5,
+          "odds": 11.7
+        },
+        {
+          "race_id": "202311190811",
+          "race_name": "マイルチャンピオンシップ",
+          "finish_pos": 11,
+          "popularity": 16,
+          "odds": 299.8
+        },
+        {
+          "race_id": "202310290811",
+          "race_name": "カシオペアステークス",
+          "finish_pos": 10,
+          "popularity": 9,
+          "odds": 15.0
+        },
+        {
+          "race_id": "202305280810",
+          "race_name": "安土城ステークス",
+          "finish_pos": 2,
+          "popularity": 2,
+          "odds": 3.8
+        },
+        {
+          "race_id": "202304230811",
+          "race_name": "読売マイラーズカップ",
+          "finish_pos": 6,
+          "popularity": 10,
+          "odds": 53.5
+        },
+        {
+          "race_id": "202212030911",
+          "race_name": "チャレンジカップ",
+          "finish_pos": 8,
+          "popularity": 6,
+          "odds": 11.3
+        },
+        {
+          "race_id": "202210230911",
+          "race_name": "菊花賞",
+          "finish_pos": 13,
+          "popularity": 15,
+          "odds": 123.7
+        },
+        {
+          "race_id": "202209250711",
+          "race_name": "神戸新聞杯",
+          "finish_pos": 9,
+          "popularity": 10,
+          "odds": 27.0
+        },
+        {
+          "race_id": "202205290511",
+          "race_name": "東京優駿",
+          "finish_pos": 10,
+          "popularity": 17,
+          "odds": 182.3
+        },
+        {
+          "race_id": "202204170611",
+          "race_name": "皐月賞",
+          "finish_pos": 11,
+          "popularity": 13,
+          "odds": 72.7
+        },
+        {
+          "race_id": "202203200611",
+          "race_name": "フジテレビ賞スプリングステークス",
+          "finish_pos": 1,
+          "popularity": 5,
+          "odds": 7.0
+        },
+        {
+          "race_id": "202202130511",
+          "race_name": "共同通信杯",
+          "finish_pos": 3,
+          "popularity": 8,
+          "odds": 29.8
+        },
+        {
+          "race_id": "202201090711",
+          "race_name": "日刊スポーツ賞シンザン記念",
+          "finish_pos": 4,
+          "popularity": 5,
+          "odds": 12.2
+        },
+        {
+          "race_id": "202111270911",
+          "race_name": "ラジオＮＩＫＫＥＩ杯京都２歳ステークス",
+          "finish_pos": 2,
+          "popularity": 9,
+          "odds": 70.7
+        },
+        {
+          "race_id": "202110300902",
+          "race_name": "Hanshin 2R",
+          "finish_pos": 1,
+          "popularity": 5,
+          "odds": 17.1
+        },
+        {
+          "race_id": "202110030705",
+          "race_name": "Chukyo 5R",
+          "finish_pos": 3,
+          "popularity": 10,
+          "odds": 34.4
+        }
+      ],
       "rank": "B",
       "m_score": 54.3,
       "top_trait": "C(集中)",
@@ -2411,7 +4805,120 @@
       "pack_tag": "枠順フラット",
       "dist_tag": "同距離",
       "rote_tag": "休み明け(中16週)",
-      "career_runs": 17,
+      "career_runs": [
+        {
+          "race_id": "202609120911",
+          "race_name": "チャレンジカップ",
+          "finish_pos": 10,
+          "popularity": 14,
+          "odds": 51.1
+        },
+        {
+          "race_id": "202606280211",
+          "race_name": "農林水産省賞典 函館記念",
+          "finish_pos": 13,
+          "popularity": 2,
+          "odds": 6.9
+        },
+        {
+          "race_id": "202603220610",
+          "race_name": "スピカステークス",
+          "finish_pos": 1,
+          "popularity": 3,
+          "odds": 4.2
+        },
+        {
+          "race_id": "202601180607",
+          "race_name": "Nakayama 7R",
+          "finish_pos": 1,
+          "popularity": 5,
+          "odds": 15.4
+        },
+        {
+          "race_id": "202512280609",
+          "race_name": "グッドラックハンデキャップ",
+          "finish_pos": 4,
+          "popularity": 3,
+          "odds": 4.3
+        },
+        {
+          "race_id": "202512070607",
+          "race_name": "Nakayama 7R",
+          "finish_pos": 2,
+          "popularity": 1,
+          "odds": 2.8
+        },
+        {
+          "race_id": "202509150611",
+          "race_name": "朝日杯セントライト記念",
+          "finish_pos": 8,
+          "popularity": 10,
+          "odds": 119.4
+        },
+        {
+          "race_id": "202508170112",
+          "race_name": "阿寒湖特別",
+          "finish_pos": 3,
+          "popularity": 7,
+          "odds": 15.7
+        },
+        {
+          "race_id": "202507190309",
+          "race_name": "開成山特別",
+          "finish_pos": 1,
+          "popularity": 1,
+          "odds": 2.6
+        },
+        {
+          "race_id": "202504260511",
+          "race_name": "テレビ東京杯青葉賞",
+          "finish_pos": 10,
+          "popularity": 12,
+          "odds": 151.3
+        },
+        {
+          "race_id": "202504050609",
+          "race_name": "山吹賞",
+          "finish_pos": 3,
+          "popularity": 3,
+          "odds": 8.9
+        },
+        {
+          "race_id": "202503010609",
+          "race_name": "水仙賞",
+          "finish_pos": 3,
+          "popularity": 12,
+          "odds": 144.8
+        },
+        {
+          "race_id": "202501050602",
+          "race_name": "Nakayama 2R",
+          "finish_pos": 1,
+          "popularity": 3,
+          "odds": 7.3
+        },
+        {
+          "race_id": "202412140602",
+          "race_name": "Nakayama 2R",
+          "finish_pos": 2,
+          "popularity": 6,
+          "odds": 14.5
+        },
+        {
+          "race_id": "202410260502",
+          "race_name": "Tokyo 2R",
+          "finish_pos": 7,
+          "popularity": 7,
+          "odds": 64.1
+        },
+        {
+          "race_id": "202410050505",
+          "race_name": "Tokyo 5R",
+          "finish_pos": 10,
+          "popularity": 5,
+          "odds": 17.6
+        }
+      ],
       "rank": "D",
       "m_score": 36.0,
       "top_trait": "C(集中)",
@@ -2522,7 +5029,92 @@
       "pack_tag": "枠順フラット",
       "dist_tag": "延長(+200m)",
       "rote_tag": "休み明け(中11週)",
-      "career_runs": 12,
+      "career_runs": [
+        {
+          "race_id": "202610180512",
+          "race_name": "甲斐路ステークス",
+          "finish_pos": 1,
+          "popularity": 1,
+          "odds": 3.8
+        },
+        {
+          "race_id": "202607050310",
+          "race_name": "白河特別",
+          "finish_pos": 1,
+          "popularity": 1,
+          "odds": 1.3
+        },
+        {
+          "race_id": "202602100507",
+          "race_name": "Tokyo 7R",
+          "finish_pos": 2,
+          "popularity": 1,
+          "odds": 1.8
+        },
+        {
+          "race_id": "202511010512",
+          "race_name": "Tokyo 12R",
+          "finish_pos": 1,
+          "popularity": 1,
+          "odds": 2.2
+        },
+        {
+          "race_id": "202508310408",
+          "race_name": "Niigata 8R",
+          "finish_pos": 2,
+          "popularity": 1,
+          "odds": 1.7
+        },
+        {
+          "race_id": "202505030506",
+          "race_name": "Tokyo 6R",
+          "finish_pos": 2,
+          "popularity": 1,
+          "odds": 1.8
+        },
+        {
+          "race_id": "202502230506",
+          "race_name": "Tokyo 6R",
+          "finish_pos": 3,
+          "popularity": 2,
+          "odds": 3.5
+        },
+        {
+          "race_id": "202406230507",
+          "race_name": "Tokyo 7R",
+          "finish_pos": 2,
+          "popularity": 2,
+          "odds": 3.9
+        },
+        {
+          "race_id": "202404280511",
+          "race_name": "スイートピーステークス",
+          "finish_pos": 3,
+          "popularity": 4,
+          "odds": 5.7
+        },
+        {
+          "race_id": "202402180504",
+          "race_name": "Tokyo 4R",
+          "finish_pos": 1,
+          "popularity": 1,
+          "odds": 2.7
+        },
+        {
+          "race_id": "202310090503",
+          "race_name": "Tokyo 3R",
+          "finish_pos": 3,
+          "popularity": 1,
+          "odds": 1.5
+        },
+        {
+          "race_id": "202308200405",
+          "race_name": "Niigata 5R",
+          "finish_pos": 2,
+          "popularity": 3,
+          "odds": 6.6
+        }
+      ],
       "rank": "B",
       "m_score": 51.3,
       "top_trait": "L(持続)",
@@ -2633,7 +5225,288 @@
       "pack_tag": "枠順フラット",
       "dist_tag": "同距離(2000m)",
       "rote_tag": "中6週",
-      "career_runs": 40,
+      "career_runs": [
+        {
+          "race_id": "202611210311",
+          "race_name": "福島記念",
+          "finish_pos": 5,
+          "popularity": 15,
+          "odds": 94.1
+        },
+        {
+          "race_id": "202611080511",
+          "race_name": "アルゼンチン共和国杯",
+          "finish_pos": 15,
+          "popularity": 17,
+          "odds": 105.1
+        },
+        {
+          "race_id": "202611080202",
+          "race_name": "アルゼンチン共和国杯",
+          "finish_pos": 15,
+          "popularity": 17,
+          "odds": 105.1
+        },
+        {
+          "race_id": "202610120511",
+          "race_name": "オクトーバーステークス",
+          "finish_pos": 9,
+          "popularity": 6,
+          "odds": 13.8
+        },
+        {
+          "race_id": "202608300408",
+          "race_name": "農林水産省賞典 新潟記念",
+          "finish_pos": 7,
+          "popularity": 11,
+          "odds": 85.1
+        },
+        {
+          "race_id": "202607120311",
+          "race_name": "七夕賞",
+          "finish_pos": 5,
+          "popularity": 14,
+          "odds": 45.6
+        },
+        {
+          "race_id": "202605310512",
+          "race_name": "目黒記念",
+          "finish_pos": 11,
+          "popularity": 13,
+          "odds": 129.7
+        },
+        {
+          "race_id": "202604110910",
+          "race_name": "大阪―ハンブルクカップ",
+          "finish_pos": 6,
+          "popularity": 6,
+          "odds": 19.3
+        },
+        {
+          "race_id": "202602210511",
+          "race_name": "ダイヤモンドステークス",
+          "finish_pos": 9,
+          "popularity": 10,
+          "odds": 23.9
+        },
+        {
+          "race_id": "202511090511",
+          "race_name": "アルゼンチン共和国杯",
+          "finish_pos": 8,
+          "popularity": 12,
+          "odds": 41.0
+        },
+        {
+          "race_id": "202510130511",
+          "race_name": "オクトーバーステークス",
+          "finish_pos": 3,
+          "popularity": 4,
+          "odds": 8.6
+        },
+        {
+          "race_id": "202508170111",
+          "race_name": "札幌記念",
+          "finish_pos": 9,
+          "popularity": 14,
+          "odds": 139.3
+        },
+        {
+          "race_id": "202506290211",
+          "race_name": "農林水産省賞典 函館記念",
+          "finish_pos": 8,
+          "popularity": 7,
+          "odds": 10.7
+        },
+        {
+          "race_id": "202505170411",
+          "race_name": "新潟大賞典",
+          "finish_pos": 5,
+          "popularity": 6,
+          "odds": 11.7
+        },
+        {
+          "race_id": "202503020611",
+          "race_name": "中山記念",
+          "finish_pos": 8,
+          "popularity": 6,
+          "odds": 13.5
+        },
+        {
+          "race_id": "202501260611",
+          "race_name": "アメリカジョッキークラブカップ",
+          "finish_pos": 7,
+          "popularity": 10,
+          "odds": 41.0
+        },
+        {
+          "race_id": "202501050611",
+          "race_name": "日刊スポーツ賞中山金杯",
+          "finish_pos": 3,
+          "popularity": 8,
+          "odds": 16.5
+        },
+        {
+          "race_id": "202410130511",
+          "race_name": "オクトーバーステークス",
+          "finish_pos": 1,
+          "popularity": 6,
+          "odds": 7.7
+        },
+        {
+          "race_id": "202407070311",
+          "race_name": "七夕賞",
+          "finish_pos": 9,
+          "popularity": 4,
+          "odds": 7.3
+        },
+        {
+          "race_id": "202404140311",
+          "race_name": "福島民報杯",
+          "finish_pos": 2,
+          "popularity": 5,
+          "odds": 8.0
+        },
+        {
+          "race_id": "202402250611",
+          "race_name": "中山記念",
+          "finish_pos": 10,
+          "popularity": 11,
+          "odds": 35.7
+        },
+        {
+          "race_id": "202401060611",
+          "race_name": "日刊スポーツ賞中山金杯",
+          "finish_pos": 4,
+          "popularity": 2,
+          "odds": 4.8
+        },
+        {
+          "race_id": "202312090611",
+          "race_name": "常総ステークス",
+          "finish_pos": 1,
+          "popularity": 6,
+          "odds": 15.4
+        },
+        {
+          "race_id": "202310090510",
+          "race_name": "六社ステークス",
+          "finish_pos": 8,
+          "popularity": 8,
+          "odds": 21.8
+        },
+        {
+          "race_id": "202309170610",
+          "race_name": "レインボーステークス",
+          "finish_pos": 10,
+          "popularity": 3,
+          "odds": 7.2
+        },
+        {
+          "race_id": "202305280510",
+          "race_name": "むらさき賞",
+          "finish_pos": 8,
+          "popularity": 6,
+          "odds": 12.3
+        },
+        {
+          "race_id": "202305060509",
+          "race_name": "秩父特別",
+          "finish_pos": 1,
+          "popularity": 2,
+          "odds": 2.4
+        },
+        {
+          "race_id": "202302250610",
+          "race_name": "富里特別",
+          "finish_pos": 2,
+          "popularity": 1,
+          "odds": 1.9
+        },
+        {
+          "race_id": "202301290512",
+          "race_name": "Tokyo 12R",
+          "finish_pos": 3,
+          "popularity": 2,
+          "odds": 3.0
+        },
+        {
+          "race_id": "202301050612",
+          "race_name": "Nakayama 12R",
+          "finish_pos": 2,
+          "popularity": 3,
+          "odds": 8.2
+        },
+        {
+          "race_id": "202210300508",
+          "race_name": "本栖湖特別",
+          "finish_pos": 6,
+          "popularity": 1,
+          "odds": 2.7
+        },
+        {
+          "race_id": "202209190611",
+          "race_name": "朝日杯セントライト記念",
+          "finish_pos": 6,
+          "popularity": 10,
+          "odds": 46.9
+        },
+        {
+          "race_id": "202207030311",
+          "race_name": "ラジオＮＩＫＫＥＩ賞",
+          "finish_pos": 6,
+          "popularity": 1,
+          "odds": 4.2
+        },
+        {
+          "race_id": "202204170611",
+          "race_name": "皐月賞",
+          "finish_pos": 14,
+          "popularity": 12,
+          "odds": 49.3
+        },
+        {
+          "race_id": "202203060611",
+          "race_name": "報知杯弥生賞ディープインパクト記念",
+          "finish_pos": 3,
+          "popularity": 9,
+          "odds": 25.5
+        },
+        {
+          "race_id": "202112280611",
+          "race_name": "ホープフルステークス",
+          "finish_pos": 5,
+          "popularity": 10,
+          "odds": 39.2
+        },
+        {
+          "race_id": "202112040609",
+          "race_name": "葉牡丹賞",
+          "finish_pos": 1,
+          "popularity": 4,
+          "odds": 5.9
+        },
+        {
+          "race_id": "202109190602",
+          "race_name": "Nakayama 2R",
+          "finish_pos": 1,
+          "popularity": 3,
+          "odds": 7.5
+        },
+        {
+          "race_id": "202107180302",
+          "race_name": "Fukushima 2R",
+          "finish_pos": 3,
+          "popularity": 3,
+          "odds": 5.8
+        },
+        {
+          "race_id": "202107040305",
+          "race_name": "Fukushima 5R",
+          "finish_pos": 2,
+          "popularity": 5,
+          "odds": 10.7
+        }
+      ],
       "rank": "B",
       "m_score": 53.2,
       "top_trait": "M(安定)",
@@ -2744,7 +5617,197 @@
       "pack_tag": "枠順フラット",
       "dist_tag": "同距離",
       "rote_tag": "休み明け(中20週)",
-      "career_runs": 27,
+      "career_runs": [
+        {
+          "race_id": "202608160111",
+          "race_name": "札幌記念",
+          "finish_pos": 8,
+          "popularity": 12,
+          "odds": 76.5
+        },
+        {
+          "race_id": "202607120311",
+          "race_name": "七夕賞",
+          "finish_pos": 2,
+          "popularity": 6,
+          "odds": 13.2
+        },
+        {
+          "race_id": "202605090511",
+          "race_name": "エプソムカップ",
+          "finish_pos": 12,
+          "popularity": 14,
+          "odds": 62.1
+        },
+        {
+          "race_id": "202604120311",
+          "race_name": "福島民報杯",
+          "finish_pos": 4,
+          "popularity": 4,
+          "odds": 7.4
+        },
+        {
+          "race_id": "202603010611",
+          "race_name": "中山記念",
+          "finish_pos": 4,
+          "popularity": 9,
+          "odds": 58.8
+        },
+        {
+          "race_id": "202601310511",
+          "race_name": "白富士ステークス",
+          "finish_pos": 8,
+          "popularity": 10,
+          "odds": 62.8
+        },
+        {
+          "race_id": "202601040611",
+          "race_name": "日刊スポーツ賞中山金杯",
+          "finish_pos": 8,
+          "popularity": 11,
+          "odds": 25.7
+        },
+        {
+          "race_id": "202512130711",
+          "race_name": "中日新聞杯",
+          "finish_pos": 8,
+          "popularity": 8,
+          "odds": 17.6
+        },
+        {
+          "race_id": "202510130511",
+          "race_name": "オクトーバーステークス",
+          "finish_pos": 5,
+          "popularity": 7,
+          "odds": 12.3
+        },
+        {
+          "race_id": "202506290211",
+          "race_name": "農林水産省賞典 函館記念",
+          "finish_pos": 12,
+          "popularity": 3,
+          "odds": 7.4
+        },
+        {
+          "race_id": "202503160711",
+          "race_name": "東海テレビ杯金鯱賞",
+          "finish_pos": 7,
+          "popularity": 8,
+          "odds": 32.6
+        },
+        {
+          "race_id": "202502010511",
+          "race_name": "白富士ステークス",
+          "finish_pos": 2,
+          "popularity": 4,
+          "odds": 6.6
+        },
+        {
+          "race_id": "202501050611",
+          "race_name": "日刊スポーツ賞中山金杯",
+          "finish_pos": 2,
+          "popularity": 6,
+          "odds": 10.2
+        },
+        {
+          "race_id": "202411300811",
+          "race_name": "チャレンジカップ",
+          "finish_pos": 6,
+          "popularity": 12,
+          "odds": 43.6
+        },
+        {
+          "race_id": "202406220511",
+          "race_name": "江の島ステークス",
+          "finish_pos": 1,
+          "popularity": 5,
+          "odds": 15.7
+        },
+        {
+          "race_id": "202404270510",
+          "race_name": "府中市市制施行７０周年記念",
+          "finish_pos": 8,
+          "popularity": 3,
+          "odds": 5.2
+        },
+        {
+          "race_id": "202403170609",
+          "race_name": "スピカステークス",
+          "finish_pos": 2,
+          "popularity": 3,
+          "odds": 5.1
+        },
+        {
+          "race_id": "202402180510",
+          "race_name": "ＪＲＡウルトラプレミアム コパノリッキーカップ",
+          "finish_pos": 3,
+          "popularity": 1,
+          "odds": 2.6
+        },
+        {
+          "race_id": "202311260511",
+          "race_name": "ウェルカムステークス",
+          "finish_pos": 2,
+          "popularity": 5,
+          "odds": 18.2
+        },
+        {
+          "race_id": "202310280411",
+          "race_name": "魚沼ステークス",
+          "finish_pos": 4,
+          "popularity": 1,
+          "odds": 2.9
+        },
+        {
+          "race_id": "202310010610",
+          "race_name": "茨城新聞杯",
+          "finish_pos": 1,
+          "popularity": 2,
+          "odds": 2.9
+        },
+        {
+          "race_id": "202308050409",
+          "race_name": "月岡温泉特別",
+          "finish_pos": 2,
+          "popularity": 1,
+          "odds": 3.1
+        },
+        {
+          "race_id": "202307020311",
+          "race_name": "ラジオＮＩＫＫＥＩ賞",
+          "finish_pos": 11,
+          "popularity": 7,
+          "odds": 20.5
+        },
+        {
+          "race_id": "202306180507",
+          "race_name": "Tokyo 7R",
+          "finish_pos": 1,
+          "popularity": 4,
+          "odds": 7.8
+        },
+        {
+          "race_id": "202212040603",
+          "race_name": "Nakayama 3R",
+          "finish_pos": 1,
+          "popularity": 1,
+          "odds": 1.4
+        },
+        {
+          "race_id": "202209110602",
+          "race_name": "Nakayama 2R",
+          "finish_pos": 2,
+          "popularity": 1,
+          "odds": 1.7
+        },
+        {
+          "race_id": "202208140405",
+          "race_name": "Niigata 5R",
+          "finish_pos": 2,
+          "popularity": 2,
+          "odds": 3.7
+        }
+      ],
       "rank": "B",
       "m_score": 57.0,
       "top_trait": "C(集中)",
@@ -2854,7 +5917,106 @@
       "pack_tag": "枠順フラット",
       "dist_tag": "同距離(2000m)",
       "rote_tag": "中3週",
-      "career_runs": 14,
+      "career_runs": [
+        {
+          "race_id": "202612120711",
+          "race_name": "中日新聞杯",
+          "finish_pos": 4,
+          "popularity": 6,
+          "odds": 10.1
+        },
+        {
+          "race_id": "202610120511",
+          "race_name": "オクトーバーステークス",
+          "finish_pos": 2,
+          "popularity": 4,
+          "odds": 7.9
+        },
+        {
+          "race_id": "202609120911",
+          "race_name": "チャレンジカップ",
+          "finish_pos": 8,
+          "popularity": 10,
+          "odds": 21.0
+        },
+        {
+          "race_id": "202607250707",
+          "race_name": "関ケ原ステークス",
+          "finish_pos": 1,
+          "popularity": 2,
+          "odds": 3.3
+        },
+        {
+          "race_id": "202605030509",
+          "race_name": "府中ステークス",
+          "finish_pos": 10,
+          "popularity": 3,
+          "odds": 5.5
+        },
+        {
+          "race_id": "202603290910",
+          "race_name": "御堂筋ステークス",
+          "finish_pos": 10,
+          "popularity": 4,
+          "odds": 5.2
+        },
+        {
+          "race_id": "202603011011",
+          "race_name": "関門橋ステークス",
+          "finish_pos": 3,
+          "popularity": 1,
+          "odds": 2.3
+        },
+        {
+          "race_id": "202512140909",
+          "race_name": "オリオンステークス",
+          "finish_pos": 5,
+          "popularity": 1,
+          "odds": 2.8
+        },
+        {
+          "race_id": "202511220812",
+          "race_name": "Kyoto 12R",
+          "finish_pos": 1,
+          "popularity": 2,
+          "odds": 2.8
+        },
+        {
+          "race_id": "202506281010",
+          "race_name": "柳川特別",
+          "finish_pos": 2,
+          "popularity": 1,
+          "odds": 1.7
+        },
+        {
+          "race_id": "202503220911",
+          "race_name": "若葉ステークス",
+          "finish_pos": 3,
+          "popularity": 2,
+          "odds": 4.0
+        },
+        {
+          "race_id": "202501250709",
+          "race_name": "若駒ステークス",
+          "finish_pos": 2,
+          "popularity": 2,
+          "odds": 4.1
+        },
+        {
+          "race_id": "202501050707",
+          "race_name": "Chukyo 7R",
+          "finish_pos": 1,
+          "popularity": 4,
+          "odds": 5.7
+        },
+        {
+          "race_id": "202410260805",
+          "race_name": "Kyoto 5R",
+          "finish_pos": 1,
+          "popularity": 3,
+          "odds": 5.0
+        }
+      ],
       "rank": "B",
       "m_score": 54.5,
       "top_trait": "M(安定)",
@@ -2966,7 +6128,155 @@
       "pack_tag": "枠順フラット",
       "dist_tag": "同距離",
       "rote_tag": "休み明け(中25週)",
-      "career_runs": 21,
+      "career_runs": [
+        {
+          "race_id": "202607120311",
+          "race_name": "七夕賞",
+          "finish_pos": 13,
+          "popularity": 10,
+          "odds": 23.1
+        },
+        {
+          "race_id": "202602221011",
+          "race_name": "小倉大賞典",
+          "finish_pos": 6,
+          "popularity": 9,
+          "odds": 21.4
+        },
+        {
+          "race_id": "202601040611",
+          "race_name": "日刊スポーツ賞中山金杯",
+          "finish_pos": 6,
+          "popularity": 12,
+          "odds": 39.1
+        },
+        {
+          "race_id": "202511220311",
+          "race_name": "福島記念",
+          "finish_pos": 7,
+          "popularity": 11,
+          "odds": 33.7
+        },
+        {
+          "race_id": "202509210611",
+          "race_name": "産経賞オールカマー",
+          "finish_pos": 6,
+          "popularity": 10,
+          "odds": 92.3
+        },
+        {
+          "race_id": "202507201011",
+          "race_name": "農林水産省賞典 小倉記念",
+          "finish_pos": 11,
+          "popularity": 12,
+          "odds": 26.4
+        },
+        {
+          "race_id": "202502091011",
+          "race_name": "小倉日経賞",
+          "finish_pos": 5,
+          "popularity": 5,
+          "odds": 7.1
+        },
+        {
+          "race_id": "202501050611",
+          "race_name": "日刊スポーツ賞中山金杯",
+          "finish_pos": 15,
+          "popularity": 5,
+          "odds": 8.5
+        },
+        {
+          "race_id": "202409220611",
+          "race_name": "産経賞オールカマー",
+          "finish_pos": 3,
+          "popularity": 12,
+          "odds": 59.8
+        },
+        {
+          "race_id": "202407140211",
+          "race_name": "農林水産省賞典 函館記念",
+          "finish_pos": 8,
+          "popularity": 11,
+          "odds": 20.7
+        },
+        {
+          "race_id": "202403310911",
+          "race_name": "大阪杯",
+          "finish_pos": 16,
+          "popularity": 12,
+          "odds": 48.7
+        },
+        {
+          "race_id": "202401060611",
+          "race_name": "日刊スポーツ賞中山金杯",
+          "finish_pos": 1,
+          "popularity": 5,
+          "odds": 7.8
+        },
+        {
+          "race_id": "202312020911",
+          "race_name": "チャレンジカップ",
+          "finish_pos": 7,
+          "popularity": 7,
+          "odds": 30.2
+        },
+        {
+          "race_id": "202309300910",
+          "race_name": "西宮ステークス",
+          "finish_pos": 1,
+          "popularity": 4,
+          "odds": 6.6
+        },
+        {
+          "race_id": "202303180609",
+          "race_name": "館山特別",
+          "finish_pos": 1,
+          "popularity": 2,
+          "odds": 4.4
+        },
+        {
+          "race_id": "202212280910",
+          "race_name": "フォーチュンカップ",
+          "finish_pos": 2,
+          "popularity": 2,
+          "odds": 4.4
+        },
+        {
+          "race_id": "202209250711",
+          "race_name": "神戸新聞杯",
+          "finish_pos": 6,
+          "popularity": 11,
+          "odds": 37.4
+        },
+        {
+          "race_id": "202208201009",
+          "race_name": "足立山特別",
+          "finish_pos": 1,
+          "popularity": 1,
+          "odds": 2.5
+        },
+        {
+          "race_id": "202205070711",
+          "race_name": "京都新聞杯",
+          "finish_pos": 4,
+          "popularity": 12,
+          "odds": 156.6
+        },
+        {
+          "race_id": "202202051006",
+          "race_name": "Kokura 6R",
+          "finish_pos": 1,
+          "popularity": 4,
+          "odds": 7.5
+        },
+        {
+          "race_id": "202110160905",
+          "race_name": "Hanshin 5R",
+          "finish_pos": 6,
+          "popularity": 5,
+          "odds": 14.5
+        }
+      ],
       "rank": "C",
       "m_score": 40.0,
       "top_trait": "C(集中)",
@@ -3076,7 +6386,106 @@
       "pack_tag": "枠順フラット",
       "dist_tag": "同距離(2000m)",
       "rote_tag": "中3週",
-      "career_runs": 14,
+      "career_runs": [
+        {
+          "race_id": "202612120711",
+          "race_name": "中日新聞杯",
+          "finish_pos": 15,
+          "popularity": 13,
+          "odds": 61.1
+        },
+        {
+          "race_id": "202508310411",
+          "race_name": "農林水産省賞典 新潟記念",
+          "finish_pos": 5,
+          "popularity": 9,
+          "odds": 25.8
+        },
+        {
+          "race_id": "202508170111",
+          "race_name": "札幌記念",
+          "finish_pos": 5,
+          "popularity": 4,
+          "odds": 7.0
+        },
+        {
+          "race_id": "202506290211",
+          "race_name": "農林水産省賞典 函館記念",
+          "finish_pos": 1,
+          "popularity": 10,
+          "odds": 13.0
+        },
+        {
+          "race_id": "202504130910",
+          "race_name": "大阪―ハンブルクカップ",
+          "finish_pos": 6,
+          "popularity": 2,
+          "odds": 2.7
+        },
+        {
+          "race_id": "202503230911",
+          "race_name": "阪神大賞典",
+          "finish_pos": 5,
+          "popularity": 2,
+          "odds": 4.8
+        },
+        {
+          "race_id": "202501190711",
+          "race_name": "日経新春杯",
+          "finish_pos": 4,
+          "popularity": 1,
+          "odds": 4.9
+        },
+        {
+          "race_id": "202411170809",
+          "race_name": "比叡ステークス",
+          "finish_pos": 1,
+          "popularity": 1,
+          "odds": 2.6
+        },
+        {
+          "race_id": "202410050808",
+          "race_name": "Kyoto 8R",
+          "finish_pos": 1,
+          "popularity": 1,
+          "odds": 1.1
+        },
+        {
+          "race_id": "202408240109",
+          "race_name": "ルスツ特別",
+          "finish_pos": 1,
+          "popularity": 1,
+          "odds": 1.5
+        },
+        {
+          "race_id": "202405040811",
+          "race_name": "京都新聞杯",
+          "finish_pos": 3,
+          "popularity": 2,
+          "odds": 4.4
+        },
+        {
+          "race_id": "202403090909",
+          "race_name": "ゆきやなぎ賞",
+          "finish_pos": 2,
+          "popularity": 2,
+          "odds": 2.8
+        },
+        {
+          "race_id": "202402040806",
+          "race_name": "Kyoto 6R",
+          "finish_pos": 1,
+          "popularity": 1,
+          "odds": 1.5
+        },
+        {
+          "race_id": "202309020405",
+          "race_name": "Niigata 5R",
+          "finish_pos": 2,
+          "popularity": 3,
+          "odds": 3.6
+        }
+      ],
       "rank": "B",
       "m_score": 53.6,
       "top_trait": "C(集中)",
