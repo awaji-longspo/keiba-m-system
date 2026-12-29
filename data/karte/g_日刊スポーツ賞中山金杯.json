@@ -732,5 +732,13 @@
     "oikomi": []
   },
   "danger_horses": [],
-  "horses": []
+  "horses": [],
+  "past_races": [],
+  "highlights": {
+    "win": [],
+    "partner": [],
+    "danger": [],
+    "buy": [],
+    "fade": []
+  }
 }
