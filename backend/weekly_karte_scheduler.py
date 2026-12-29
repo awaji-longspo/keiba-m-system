@@ -11,6 +11,57 @@ STATE_FILE = BASE_DIR / "data" / "weekly_karte_state.json"
 sys.path.insert(0, str(BASE_DIR))
 sys.path.insert(0, str(BASE_DIR / "src"))
 
+
+# === KINPAI_KEEP_HELPER ===
+
+def _write_json_utf8_atomic(path, payload):
+    from pathlib import Path as _P
+    import json as _j, os as _o, tempfile as _t
+    target = _P(path)
+    target.parent.mkdir(parents=True, exist_ok=True)
+    text = _j.dumps(payload, ensure_ascii=False)
+    # 自己検証: UTF-8 BOMなし・再パース可能であること
+    _j.loads(text)
+    fd, tmp_name = _t.mkstemp(prefix=".tmp_", suffix=".json", dir=str(target.parent))
+    try:
+        with _o.fdopen(fd, "w", encoding="utf-8", newline="\n") as f:
+            f.write(text)
+        _o.replace(tmp_name, str(target))
+    except Exception:
+        try:
+            _o.unlink(tmp_name)
+        except OSError:
+            pass
+        raise
+
+def _merge_kinpai_karte_races(items, k_dir):
+    if not isinstance(items, list):
+        items = []
+    seen = {str(x.get("race_id") or x.get("id") or "") for x in items if isinstance(x, dict)}
+    specs = [
+        ("g_日刊スポーツ賞中山金杯", "2027-01-05", "中山", "日刊スポーツ賞中山金杯"),
+        ("g_スポーツニッポン賞京都金杯", "2027-01-05", "京都", "スポーツニッポン賞京都金杯"),
+    ]
+    for rid, dt, venue_jp, label in specs:
+        if rid in seen:
+            continue
+        fp = Path(k_dir) / f"{rid}.json"
+        doc = json.loads(fp.read_text(encoding="utf-8-sig")) if fp.exists() else {}
+        name = str(doc.get("race_name") or doc.get("title") or doc.get("name") or label)
+        items.append({
+            "race_id": str(doc.get("race_id") or rid),
+            "date": str(doc.get("date") or dt),
+            "venue": str(doc.get("venue") or venue_jp),
+            "course": str(doc.get("course") or venue_jp),
+            "race_num": doc.get("race_num") or 11,
+            "race_name": name,
+            "name": name,
+            "surface": str(doc.get("surface") or ""),
+            "distance": doc.get("distance") or "",
+        })
+        seen.add(rid)
+    return items
+
 def _load_state() -> dict:
     if STATE_FILE.exists():
         try:
@@ -55,6 +106,26 @@ def run_jravan_special_entry():
     except Exception as e:
         print(f"[JRA-VAN スキップ] {e}", flush=True)
 
+def _merge_preserve_karte_meta(existing_path: Path, new_data: dict) -> dict:
+    if not existing_path.exists() or not isinstance(new_data, dict):
+        return new_data
+    try:
+        import json as _json
+        base = _json.loads(existing_path.read_text(encoding='utf-8'))
+    except Exception:
+        return new_data
+    if not isinstance(base, dict):
+        return new_data
+    merged = dict(base)
+    for k in ('race', 'formation', 'danger_horses', 'horses', 'updated_at'):
+        if k in new_data and new_data[k] is not None:
+            merged[k] = new_data[k]
+    old_p10 = ((base.get('past_10_trend') or {}).get('items') if isinstance(base.get('past_10_trend'), dict) else None) or []
+    new_p10 = ((new_data.get('past_10_trend') or {}).get('items') if isinstance(new_data.get('past_10_trend'), dict) else None) or []
+    if len(new_p10) >= len(old_p10) and len(new_p10) > 0:
+        merged['past_10_trend'] = new_data['past_10_trend']
+    return merged
+
 def export_and_publish_karte(target_dates: list[str]):
     """重賞カルテ JSON と一覧を更新し、ローカル＆GitHub Pages へ反映"""
     import site_publisher
@@ -64,7 +135,8 @@ def export_and_publish_karte(target_dates: list[str]):
     (data_dir / "karte").mkdir(parents=True, exist_ok=True)
 
     karte_races = list_karte_races()
-    (data_dir / "karte_races.json").write_text(json.dumps(karte_races, ensure_ascii=False), encoding="utf-8")
+    karte_races = _merge_kinpai_karte_races(karte_races, Path(__file__).resolve().parent.parent / 'frontend' / 'public' / 'data' / 'karte')
+    _write_json_utf8_atomic(data_dir / "karte_races.json", karte_races)
 
     today_str = datetime.now().strftime("%Y-%m-%d")
     pub_dates = set(target_dates)
@@ -75,9 +147,28 @@ def export_and_publish_karte(target_dates: list[str]):
     for kr in karte_races:
         if str(kr.get("date", "")) in pub_dates:
             kid = kr["race_id"]
-            (data_dir / "karte" / f"{kid}.json").write_text(
-                json.dumps(get_race_karte(kid), ensure_ascii=False), encoding="utf-8"
-            )
+            out_path = data_dir / "karte" / f"{kid}.json"
+            new_data = get_race_karte(kid)
+            if isinstance(new_data, dict) and not new_data.get("error"):
+                if out_path.exists():
+                    try:
+                        old_data = json.loads(out_path.read_text(encoding="utf-8"))
+                        if isinstance(old_data, dict):
+                            old_p10 = (old_data.get("past_10_trend") or {}).get("items") or []
+                            new_p10 = (new_data.get("past_10_trend") or {}).get("items") or []
+                            if old_p10 and not new_p10:
+                                new_data["past_10_trend"] = old_data["past_10_trend"]
+                                print(f"[ガード] {kid}: past_10_trend の空上書きを防止", flush=True)
+                            if old_data.get("sections") and not new_data.get("sections"):
+                                new_data["sections"] = old_data["sections"]
+                                print(f"[ガード] {kid}: sections の空上書きを防止", flush=True)
+                            # highlights (win/partner/danger/buy/fade) はロジック変更時に更新できるようガードしない
+                    except Exception as _ge:
+                        print(f"[ガード警告] {kid}: 既存JSON読込スキップ ({_ge})", flush=True)
+                new_data = _merge_preserve_karte_meta(out_path, new_data)
+                _write_json_utf8_atomic(out_path, new_data)
+            else:
+                print(f"[ガード] {kid}: error または無効データのため上書きスキップ", flush=True)
             print(f"[重賞カルテ出力] {kr['date']} {kr['name']} ({kid})", flush=True)
 
     out_data = ROOT_DIR / "frontend" / "out" / "data"
@@ -85,7 +176,20 @@ def export_and_publish_karte(target_dates: list[str]):
         import shutil
         shutil.copytree(data_dir, out_data, dirs_exist_ok=True)
 
-    site_publisher.push_data_to_gh_pages(rebuild=False)
+    try:
+        from validate_karte_schema import validate_file as _validate_karte_file
+        _gate_targets = [p for p in (data_dir / 'karte').glob('g_*金杯.json')]
+        _gate_errs = []
+        for _gp in _gate_targets:
+            _errs = _validate_karte_file(_gp, min_horses=10, require_p10=True)
+            if _errs:
+                _gate_errs.append(f'{_gp.name}: ' + ', '.join(_errs))
+        if _gate_errs:
+            print('[GATE_BLOCK] gh-pages push aborted:', ' | '.join(_gate_errs))
+        else:
+            site_publisher.push_data_to_gh_pages(rebuild=False)
+    except Exception as _ge:
+        print(f'[GATE_WARN] {_ge}; skipping push for safety')
 
 def run_sunday_karte():
     """日曜 20:00: JRA-VAN 特別登録取得 -> 重賞カルテ初回作成 -> netkeiba予想オッズ初期補完"""

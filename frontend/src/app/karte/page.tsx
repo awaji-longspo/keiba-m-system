@@ -1,9 +1,75 @@
-﻿"use client";
-import { useMemo } from "react";
+"use client";
+import { useRef, useMemo } from "react";
 import CourseDiagram from "@/components/CourseDiagram";
 import { shortenRaceName } from "@/lib/raceName";
 import React, { useEffect, useState } from "react";
 import { FileSpreadsheet, Compass, Activity, ArrowUpDown, AlertTriangle, Gauge, UserCheck, History, ChevronDown, ChevronUp } from "lucide-react";
+
+const VENUE_JP_MAP: Record<string, string> = {
+  "01": "札幌", "02": "函館", "03": "福島", "04": "新潟", "05": "東京",
+  "06": "中山", "07": "中京", "08": "京都", "09": "阪神", "10": "小倉",
+  "SAPPORO": "札幌", "HAKODATE": "函館", "FUKUSHIMA": "福島", "NIIGATA": "新潟",
+  "TOKYO": "東京", "NAKAYAMA": "中山", "CHUKYO": "中京", "KYOTO": "京都",
+  "HANSHIN": "阪神", "KOKURA": "小倉",
+};
+function formatPastRaceLabel(venue?: string, raceName?: string): string {
+  const v = toVenueJp(venue || "");
+  const r = String(raceName || "").trim();
+  if (!v) return r;
+  if (!r) return v;
+  if (String(r ?? '').startsWith(v + " ")) return r;
+  if (r === v) return v;
+  return `${v} ${r}`;
+}
+
+function toVenueJp(v?: string | null): string {
+  if (!v) return "";
+  const s = String(v).trim();
+  return VENUE_JP_MAP[s.toUpperCase()] || VENUE_JP_MAP[s] || s;
+}
+const WEIGHT_BUCKETS_9 = [
+  "~399kg", "400-419kg", "420-439kg", "440-459kg", "460-479kg",
+  "480-499kg", "500-519kg", "520-539kg", "540kg~",
+] as const;
+
+function parseRecordCounts(rec?: string): [number, number, number, number] {
+  if (!rec) return [0, 0, 0, 0];
+  const parts = String(rec).split("-").map((n) => parseInt(n.trim(), 10) || 0);
+  return [parts[0] || 0, parts[1] || 0, parts[2] || 0, parts[3] || 0];
+}
+function sortJockeyDescWinsAscTotal(rows: any[]): any[] {
+  return [...rows].sort((a, b) => {
+    const [aw, a2, a3, a4] = parseRecordCounts(a.record);
+    const [bw, b2, b3, b4] = parseRecordCounts(b.record);
+    const winsA = Number(a.wins ?? aw);
+    const winsB = Number(b.wins ?? bw);
+    if (winsB !== winsA) return winsB - winsA;
+    const totA = Number(a.total ?? (aw + a2 + a3 + a4));
+    const totB = Number(b.total ?? (bw + b2 + b3 + b4));
+    return totA - totB;
+  });
+}
+function sortJockeyLowerAscTotal(rows: any[]): any[] {
+  return [...rows].sort((a, b) => {
+    const [aw, a2, a3, a4] = parseRecordCounts(a.record);
+    const [bw, b2, b3, b4] = parseRecordCounts(b.record);
+    const totA = Number(a.total ?? (aw + a2 + a3 + a4));
+    const totB = Number(b.total ?? (bw + b2 + b3 + b4));
+    if (totA !== totB) return totA - totB;
+    return Number(b.wins ?? bw) - Number(a.wins ?? aw);
+  });
+}
+function buildWeightBucketRows9(rows: any[]): any[] {
+  const byLabel = new Map<string, any>();
+  for (const r of rows || []) {
+    const key = String(r.label || "").replace(/\s+/g, "");
+    byLabel.set(key, r);
+  }
+  return WEIGHT_BUCKETS_9.map((bucket) => {
+    const hit = byLabel.get(bucket.replace(/\s+/g, ""));
+    return hit ?? { label: bucket, record: "0-0-0-0", win_roi: 0, place_roi: 0, top3_rate: 0 };
+  });
+}
 
 interface RaceOption {
   race_id: string;
@@ -194,7 +260,7 @@ interface KarteV2Mining {
 // --- アワジの部屋 6点修正用ヘルパー ---
 
 const matchHorsesForCond = (cond: any, horses: any[]): any[] => {
-  if (!cond || !Array.isArray(horses) || horses.length === 0) return [];
+  if (!cond || !Array.isArray(horses) || horses?.length === 0) return [];
   const lbl = String(cond?.label || "");
   const sec = String(cond?.section || "");
   if (!lbl) return [];
@@ -204,7 +270,7 @@ const matchHorsesForCond = (cond: any, horses: any[]): any[] => {
     const sexAgeStr = String(h.sex_age ?? "");
     const ageFromSa = sexAgeStr.match(/(\d+)/);
     const age = Number(h.age || (ageFromSa ? ageFromSa[1] : 0) || 0);
-    const pr0 = Array.isArray(h.past_runs) && h.past_runs.length > 0 ? h.past_runs[0] : null;
+    const pr0 = Array.isArray(h.past_runs) && h.past_runs?.length > 0 ? h.past_runs[0] : null;
     const prevRank = Number(h.prev_rank ?? h.last_rank ?? pr0?.finish_pos ?? 0);
     const sire = String(h.sire ?? h.father ?? "").toLowerCase();
     const bms = String(h.bms ?? h.broodmare_sire ?? h.mother_father ?? "").toLowerCase();
@@ -388,7 +454,7 @@ const aggregateByKey = (rows: any[], keyFn: (label: string) => { order: number; 
     const n = Number(r.n || 0);
     cur.n += n;
     const _recParts = String(r.record || "").split("-").map((v: string) => parseInt(v, 10));
-    if (_recParts.length === 4 && _recParts.every((v: number) => !isNaN(v))) {
+    if (_recParts?.length === 4 && _recParts.every((v: number) => !isNaN(v))) {
       cur.c1 += _recParts[0];
       cur.c2 += _recParts[1];
       cur.c3 += _recParts[2];
@@ -421,27 +487,28 @@ export default function SpecialKartePage() {
   const [loading, setLoading] = useState<boolean>(true);
   const [mining, setMining] = useState<KarteV2Mining | null>(null);
 
+  const karteReqSeqRef = useRef(0);
   useEffect(() => {
     const loadRaces = async () => {
       try {
-        const res = await fetch("/api/karte/races");
+        const res = window.location.hostname.endsWith("github.io") ? ({ ok: false } as Response) : await fetch("/api/karte/races");
         if (res.ok) {
           const data = await res.json();
-          if (Array.isArray(data) && data.length > 0) {
-            const _sortedRL = [...(data)].sort((a: any, b: any) => String(b.date || "").localeCompare(String(a.date || "")) || String(b.race_id || "").localeCompare(String(a.race_id || ""))); setRaceList(_sortedRL);
+          if (Array.isArray(data) && data?.length > 0) {
+            const _sortedRL = [...(data)].sort((a: any, b: any) => String(b?.date || "").localeCompare(String(a?.date || "")) || String(b.race_id || "").localeCompare(String(a.race_id || ""))); setRaceList(_sortedRL);
             setSelectedId(data[0].race_id);
             return;
           }
         }
       } catch {}
       try {
-        const base = window.location.pathname.startsWith("/keiba-m-system") ? "/keiba-m-system" : "";
+        const base = String(window.location.pathname ?? '').startsWith("/keiba-m-system") ? "/keiba-m-system" : "";
         const res2 = await fetch(`${base}/data/karte_races.json?t=${Date.now()}`, { cache: "no-store" });
         if (res2.ok) {
           const data2 = await res2.json();
-          if (Array.isArray(data2) && data2.length > 0) {
-            const _sortedRL = [...(data2)].sort((a: any, b: any) => String(b.date || "").localeCompare(String(a.date || "")) || String(b.race_id || "").localeCompare(String(a.race_id || ""))); setRaceList(_sortedRL);
-            setSelectedId(data2[0].race_id);
+          if (Array.isArray(data2) && data2?.length > 0) {
+            const _sortedRL = [...(data2)].sort((a: any, b: any) => String(b?.date || "").localeCompare(String(a?.date || "")) || String(b.race_id || "").localeCompare(String(a.race_id || ""))); setRaceList(_sortedRL);
+            setSelectedId(_sortedRL[0].race_id);
             return;
           }
         }
@@ -453,14 +520,18 @@ export default function SpecialKartePage() {
 
   useEffect(() => {
     if (!selectedId) return;
+    const reqSeq = ++karteReqSeqRef.current;
+    let cancelled = false;
+    const controller = new AbortController();
     setLoading(true);
     setShowAllHist(false);
     const loadKarte = async () => {
       try {
-        const res = await fetch(`/api/karte/${selectedId}`);
+        const res = window.location.hostname.endsWith("github.io") ? ({ ok: false } as Response) : await fetch(`/api/karte/${encodeURIComponent(selectedId)}`);
         if (res.ok) {
           const data = await res.json();
-          if (data && !("error" in data)) {
+          if (data && !data.error) {
+            if (cancelled || reqSeq !== karteReqSeqRef.current) return;
             setKarte(data);
             setLoading(false);
             return;
@@ -468,28 +539,107 @@ export default function SpecialKartePage() {
         }
       } catch {}
       try {
-        const base = window.location.pathname.startsWith("/keiba-m-system") ? "/keiba-m-system" : "";
-        const res2 = await fetch(`${base}/data/karte/${selectedId}.json?t=${Date.now()}`, { cache: "no-store" });
+        const base = String(window.location.pathname ?? '').startsWith("/keiba-m-system") ? "/keiba-m-system" : "";
+        const res2 = await fetch(`${base}/data/karte/${encodeURIComponent(selectedId)}.json?t=${Date.now()}`, { cache: "no-store", signal: controller.signal });
         if (res2.ok) {
           const data2 = await res2.json();
-          if (data2 && !("error" in data2)) {
-            setKarte(data2);
+          if (data2 && !data2.error) {
+            if (data2?.sections && (String(selectedId || '').startsWith('g_') || !data2.race)) {
+              const rawSecsForHist = data2?.sections;
+              const secArrForHist = Array.isArray(rawSecsForHist)
+                ? rawSecsForHist
+                : (rawSecsForHist && typeof rawSecsForHist === "object" ? Object.values(rawSecsForHist) : []);
+              const linkedItems: any[] = [];
+              const seenLabels = new Set<string>();
+              for (const s of secArrForHist as any[]) {
+                const lrs = Array.isArray(s?.linked_races) ? s.linked_races : [];
+                for (const lr of lrs) {
+                  const lbl = String(lr?.label || lr?.race_name || "");
+                  if (!lbl || seenLabels.has(lbl)) continue;
+                  seenLabels.add(lbl);
+                  linkedItems.push(lr);
+                }
+              }
+              const hasFullP10 = Array.isArray(data2?.past_10_trend?.items) && data2.past_10_trend.items.length > 0;
+              const mergedP10 = hasFullP10
+                ? data2.past_10_trend
+                : {
+                    summary: data2?.years
+                      ? `${data2.years} / 過去${data2.sample_races ?? 10}回データ集計`
+                      : `過去${data2?.sample_races ?? 10}回データ集計`,
+                    count: Number(data2?.sample_races ?? 10),
+                    items: linkedItems,
+                  };
+              const mergedRace = {
+                race_id: selectedId,
+                date: String(data2?.years || ""),
+                course: "",
+                race_num: 11,
+                name: data2.race_name || String(selectedId).replace(/^g_/, ""),
+                surface: "",
+                distance: data2.distance || 0,
+                ...(data2?.race && typeof data2.race === "object" ? data2.race : {}),
+              };
+              if (cancelled || reqSeq !== karteReqSeqRef.current) return;
+              setKarte({
+                ...data2,
+                race: mergedRace,
+                horses: Array.isArray(data2?.horses) ? data2.horses : [],
+                past_races: Array.isArray(data2?.past_races) ? data2.past_races : [],
+                danger_horses: Array.isArray(data2?.danger_horses) ? data2.danger_horses : [],
+                formation: data2?.formation || { nige: [], senko: [], sashi: [], oikomi: [] },
+                past_10_trend: mergedP10,
+              } as any);
+              (() => {
+                const rawSecs = data2?.sections;
+                const normSecs = Array.isArray(rawSecs)
+                  ? rawSecs
+                  : (rawSecs && typeof rawSecs === "object"
+                      ? Object.entries(rawSecs ?? {}).map(([k, v]: [string, any]) => ({
+                          key: k,
+                          title: (v && v.title) || k,
+                          linked_races: [],
+                          summary_rows: [],
+                          hidden_rows: [],
+                          ...(v && typeof v === "object" ? v : {}),
+                        }))
+                      : []);
+                if (cancelled || reqSeq !== karteReqSeqRef.current) return;
+                setMining({
+                  sections: normSecs,
+                  highlights: { win: [], partner: [], danger: [], buy: [], fade: [], ...(data2?.highlights || {}) },
+                  ...(data2 || {}),
+                  sections_normalized: normSecs,
+                });
+              })();
+            } else {
+              if (cancelled || reqSeq !== karteReqSeqRef.current) return;
+              setKarte(data2);
+              if (data2?.sections) {
+                if (!cancelled && reqSeq === karteReqSeqRef.current) setMining(data2);
+              }
+            }
           }
         }
       } catch {}
       setLoading(false);
     };
-    loadKarte();
+    loadKarte().catch(() => {});
+    return () => { cancelled = true; controller.abort(); };
   }, [selectedId]);
 
 
   useEffect(() => {
+    if (String(selectedId || "").startsWith("g_")) {
+      return;
+    }
     if (!karte?.race?.name) {
-      setMining(null);
+      if (!String(selectedId || "").startsWith("g_")) {
+          }
       return;
     }
     const rname = String(karte.race.name || "");
-    const base = window.location.pathname.startsWith("/keiba-m-system") ? "/keiba-m-system" : "";
+    const base = String(window.location.pathname ?? '').startsWith("/keiba-m-system") ? "/keiba-m-system" : "";
     const prefixes = [
       "\u65e5\u520a\u30b9\u30dd\u30fc\u30c4\u8cde",
       "\u30b9\u30dd\u30fc\u30c4\u30cb\u30c3\u30dd\u30f3\u8cde",
@@ -500,17 +650,19 @@ export default function SpecialKartePage() {
     ];
     const norm = (s: string) => {
       let t = String(s || "").replace(/[\s\u3000]/g, "");
-      for (const pre of prefixes) { if (t.startsWith(pre)) { t = t.slice(pre.length); break; } }
+      for (const pre of prefixes) { if (String(t ?? '').startsWith(pre)) { t = t.slice(pre?.length); break; } }
       return t;
     };
+    let cancelled = false;
     fetch(`${base}/data/karte/mining_index.json?t=${Date.now()}`, { cache: "no-store" })
       .then((r) => (r.ok ? r.json() : {}))
       .then((idx: Record<string, string>) => {
+        if (cancelled) return null;
         let key = idx[rname] || "";
         if (!key) {
           const nr = norm(rname);
           for (const [k, v] of Object.entries(idx || {})) {
-            if (k === rname || norm(k) === nr || (nr.length >= 3 && (k.includes(nr) || nr.includes(norm(k))))) {
+            if (k === rname || norm(k) === nr || (nr?.length >= 3 && (k.includes(nr) || nr.includes(norm(k))))) {
               key = v;
               break;
             }
@@ -518,12 +670,13 @@ export default function SpecialKartePage() {
         }
         if (!key && rname.includes("\u6709\u99ac\u8a18\u5ff5")) key = "arima_kinen";
         if (!key && rname.includes("\u30db\u30fc\u30d7\u30d5\u30eb")) key = "hopeful_s";
-        if (!key) { setMining(null); return null; }
+        if (!key) { if (!cancelled) setMining(null); return null; }
         return fetch(`${base}/data/karte/${key}.json?t=${Date.now()}`, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null));
       })
-      .then((d) => setMining(d))
-      .catch(() => setMining(null));
-  }, [karte?.race?.name]);
+      .then((d) => { if (!cancelled && d) setMining(d); })
+      .catch(() => { if (!cancelled) setMining(null); });
+    return () => { cancelled = true; };
+  }, [karte?.race?.name, selectedId]);
 
   // 冒頭ブリーフィング用：当日の出走馬 × マイニング3区分け（勝ち馬/相手/危険）自動突合
   const autoHorsePicks = useMemo(() => {
@@ -531,7 +684,7 @@ export default function SpecialKartePage() {
       return { win: [], partner: [], danger: [] };
     }
     const horses = karte.horses;
-    const winConds = mining.highlights.win ?? mining.highlights.buy ?? [];
+    const winConds = mining.highlights?.win ?? mining.highlights.buy ?? [];
     const partnerConds = mining.highlights.partner ?? [];
     const dangerConds = mining.highlights.danger ?? mining.highlights.fade ?? [];
 
@@ -540,7 +693,7 @@ export default function SpecialKartePage() {
       for (const c of conds) {
         const lbl = String(c?.label || "");
         if (!lbl) continue;
-        if (matchHorsesForCond(c, [h]).length > 0 && !hits.includes(lbl)) {
+        if (matchHorsesForCond(c, [h])?.length > 0 && !hits.includes(lbl)) {
           hits.push(lbl);
         }
       }
@@ -555,27 +708,27 @@ export default function SpecialKartePage() {
     }));
 
     const winRanked = [...scored]
-      .filter((x) => x.winHits.length > 0)
-      .sort((a, b) => b.winHits.length - a.winHits.length || Number(b.horse.m_score || 0) - Number(a.horse.m_score || 0));
+      .filter((x) => x.winHits?.length > 0)
+      .sort((a, b) => b.winHits?.length - a.winHits?.length || Number(b.horse.m_score || 0) - Number(a.horse.m_score || 0));
 
     // 勝ち馬候補は1頭のみ厳選。2頭目がいれば相手の1番手へ回す
     const win = winRanked.slice(0, 1);
-    const runnerUp = winRanked.length > 1 ? winRanked[1] : null;
+    const runnerUp = winRanked?.length > 1 ? winRanked[1] : null;
     const winIds = new Set(win.map((x) => x.horse.horse_id || x.horse.horse_name));
 
     const basePartners = [...scored]
-      .filter((x) => x.partnerHits.length > 0 && !winIds.has(x.horse.horse_id || x.horse.horse_name))
-      .sort((a, b) => b.partnerHits.length - a.partnerHits.length || Number(b.horse.m_score || 0) - Number(a.horse.m_score || 0));
+      .filter((x) => x.partnerHits?.length > 0 && !winIds.has(x.horse.horse_id || x.horse.horse_name))
+      .sort((a, b) => b.partnerHits?.length - a.partnerHits?.length || Number(b.horse.m_score || 0) - Number(a.horse.m_score || 0));
 
     const partner: typeof scored = [];
     const partnerIds = new Set<string>();
     if (runnerUp) {
       const rid = String(runnerUp.horse.horse_id || runnerUp.horse.horse_name);
-      partner.push({ ...runnerUp, partnerHits: runnerUp.partnerHits.length > 0 ? runnerUp.partnerHits : runnerUp.winHits });
+      partner.push({ ...runnerUp, partnerHits: runnerUp.partnerHits?.length > 0 ? runnerUp.partnerHits : runnerUp.winHits });
       partnerIds.add(rid);
     }
     for (const bp of basePartners) {
-      if (partner.length >= 2) break;
+      if (partner?.length >= 2) break;
       const bid = String(bp.horse.horse_id || bp.horse.horse_name);
       if (!partnerIds.has(bid)) {
         partner.push(bp);
@@ -584,15 +737,14 @@ export default function SpecialKartePage() {
     }
 
     const danger = [...scored]
-      .filter((x) => x.dangerHits.length > 0)
-      .sort((a, b) => b.dangerHits.length - a.dangerHits.length || (Number(a.horse.popularity || 99) - Number(b.horse.popularity || 99)))
+      .filter((x) => x.dangerHits?.length > 0)
+      .sort((a, b) => b.dangerHits?.length - a.dangerHits?.length || (Number(a.horse.popularity || 99) - Number(b.horse.popularity || 99)))
       .slice(0, 2);
 
     return { win, partner, danger };
   }, [karte?.horses, mining?.highlights]);
 
-  const sortedHorses = karte
-    ? [...karte.horses].sort((a, b) =>
+  const sortedHorses = Array.isArray(karte?.horses) ? [...karte.horses].sort((a, b) =>
         sortBy === "score" ? ((b.m_score - a.m_score) || ((b.popularity || 0) - (a.popularity || 0)) || ((b.odds || 0) - (a.odds || 0))) : a.horse_num - b.horse_num
       )
     : [];
@@ -608,17 +760,17 @@ export default function SpecialKartePage() {
   };
 
   const lapBadge = (lap: string) => {
-    if (lap.startsWith("万能")) return "bg-emerald-950 text-emerald-300 border-emerald-600";
-    if (lap.startsWith("前傾")) return "bg-rose-950 text-rose-300 border-rose-600";
-    if (lap.startsWith("一貫")) return "bg-amber-950 text-amber-300 border-amber-600";
-    if (lap.startsWith("後傾")) return "bg-sky-950 text-sky-300 border-sky-600";
+    if (String(lap ?? '').startsWith("万能")) return "bg-emerald-950 text-emerald-300 border-emerald-600";
+    if (String(lap ?? '').startsWith("前傾")) return "bg-rose-950 text-rose-300 border-rose-600";
+    if (String(lap ?? '').startsWith("一貫")) return "bg-amber-950 text-amber-300 border-amber-600";
+    if (String(lap ?? '').startsWith("後傾")) return "bg-sky-950 text-sky-300 border-sky-600";
     return "bg-slate-900 text-slate-400 border-slate-700";
   };
 
   const visibleHistory = karte
     ? showAllHist
-      ? karte.past_10_trend.items
-      : karte.past_10_trend.items.slice(0, 5)
+      ? karte?.past_10_trend?.items
+      : (karte?.past_10_trend?.items ?? []).slice(0, 5)
     : [];
 
   return (
@@ -640,9 +792,9 @@ export default function SpecialKartePage() {
           onChange={(e) => setSelectedId(e.target.value)}
           className="w-full bg-slate-900 text-slate-100 text-sm rounded-lg px-3 py-2.5 border border-slate-600 focus:outline-none focus:border-sky-500"
         >
-          {[...raceList].sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")) || String(b.race_id || "").localeCompare(String(a.race_id || ""))).map((r) => (
+          {[...raceList].sort((a, b) => String(b?.date || "").localeCompare(String(a?.date || "")) || String(b.race_id || "").localeCompare(String(a.race_id || ""))).map((r) => (
             <option key={r.race_id} value={r.race_id}>
-              {r.date} {(r as any).venue || r.course}{r.race_num}R {shortenRaceName((r as any).race_name || r.name)} ({r.surface === 'Turf' ? '芝' : r.surface === 'Dirt' ? 'ダ' : r.surface}{r.distance ? `${r.distance}m` : ''})
+              {r?.date} {r.race_num}R {shortenRaceName((r as any).race_name || r.name)} ({r.surface === 'Turf' ? '芝' : r.surface === 'Dirt' ? 'ダ' : r.surface}{r.distance ? `${r.distance}m` : ''})
             </option>
           ))}
         </select>
@@ -666,16 +818,16 @@ export default function SpecialKartePage() {
             </div>
 
             <div className="bg-sky-950/50 border border-sky-700/60 rounded-lg p-3 text-xs text-sky-100 leading-relaxed">
-              {karte.past_10_trend.summary}
+              {karte.past_10_trend?.summary}
             </div>
 
-            {visibleHistory.length > 0 && (
+            {visibleHistory?.length > 0 && (
               <div className="space-y-2.5">
-                {visibleHistory.map((item) => (
+                {(Array.isArray(visibleHistory) ? visibleHistory : []).map((item) => (
                   <div key={item.race_id} className="bg-slate-900/90 p-3 rounded-lg border border-slate-700/80 space-y-2 text-xs">
                     <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-1.5">
                       <div className="font-bold text-slate-200">
-                        {item.date} {shortenRaceName(item.race_name)}
+                        {item?.date} {shortenRaceName(item.race_name)}
                         <span className="ml-2 px-1.5 py-0.5 rounded bg-slate-800 text-amber-300 text-[11px]">
                           馬場: {item.baba}
                         </span>
@@ -712,14 +864,14 @@ export default function SpecialKartePage() {
                           </tr>
                         </thead>
                         <tbody>
-                          {item.top3.map((r) => (
+                          {(Array.isArray(item.top3) ? item.top3 : []).map((r) => (
                             <tr key={`${item.race_id}-${r.finish_pos}`} className="border-b border-slate-800/50">
                               <td className="py-1 pr-2 font-bold text-amber-300">{r.finish_pos}着</td>
                               <td className="py-1 pr-2 font-bold text-white">{r.horse_name} ({r.sex_age})</td>
                               <td className="py-1 pr-2">{r.jockey}</td>
-                              <td className="py-1 pr-2">{r.odds.toFixed(1)}倍 ({r.popularity}人)</td>
+                              <td className="py-1 pr-2">{Number(r?.odds ?? 0).toFixed(1)}倍 ({r.popularity}人)</td>
                               <td className="py-1 pr-2 font-mono">{r.pass_order}</td>
-                              <td className="py-1 pr-2 font-mono text-emerald-300">{r.last_3f && r.last_3f > 0 ? r.last_3f.toFixed(1) : "-"}</td>
+                              <td className="py-1 pr-2 font-mono text-emerald-300">{r.last_3f && r.last_3f > 0 ? Number(r?.last_3f ?? 0).toFixed(1) : "-"}</td>
                               <td className="py-1 pr-2 text-slate-400">{r.sire_info}</td>
                               <td className="py-1 text-slate-400">{r.bms_info}</td>
                             </tr>
@@ -729,9 +881,9 @@ export default function SpecialKartePage() {
                               <td className="py-1 pr-2 font-bold">{item.pop1.finish_pos}着(1人気)</td>
                               <td className="py-1 pr-2 font-bold">{item.pop1.horse_name} ({item.pop1.sex_age})</td>
                               <td className="py-1 pr-2">{item.pop1.jockey}</td>
-                              <td className="py-1 pr-2">{item.pop1.odds.toFixed(1)}倍 (1人)</td>
+                              <td className="py-1 pr-2">{Number(item?.pop1?.odds ?? 0).toFixed(1)}倍 (1人)</td>
                               <td className="py-1 pr-2 font-mono">{item.pop1.pass_order}</td>
-                              <td className="py-1 pr-2 font-mono text-slate-300">{item.pop1.last_3f && item.pop1.last_3f > 0 ? item.pop1.last_3f.toFixed(1) : "-"}</td>
+                              <td className="py-1 pr-2 font-mono text-slate-300">{item.pop1.last_3f && item.pop1.last_3f > 0 ? Number(item?.pop1?.last_3f ?? 0).toFixed(1) : "-"}</td>
                               <td className="py-1 pr-2">{item.pop1.sire_info}</td>
                               <td className="py-1">{item.pop1.bms_info}</td>
                             </tr>
@@ -742,17 +894,17 @@ export default function SpecialKartePage() {
 
                     {/* 配当欄 */}
                     <div className="flex flex-wrap gap-2 text-[11px] text-slate-400 pt-1">
-                      <span>単勝: {item.payouts.win}</span>
-                      <span>複勝: {item.payouts.place}</span>
-                      <span>馬連: {item.payouts.quinella}</span>
-                      <span>馬単: {item.payouts.exacta}</span>
-                      <span>3連複: {item.payouts.trio}</span>
-                      <span>3連単: {item.payouts.trifecta}</span>
+                      <span>単勝: {item?.payouts?.win ?? '-'}</span>
+                      <span>複勝: {item?.payouts?.place ?? '-'}</span>
+                      <span>馬連: {item?.payouts?.quinella ?? '-'}</span>
+                      <span>馬単: {item?.payouts?.exacta ?? '-'}</span>
+                      <span>3連複: {item?.payouts?.trio ?? '-'}</span>
+                      <span>3連単: {item?.payouts?.trifecta ?? '-'}</span>
                     </div>
                   </div>
                 ))}
 
-                {karte.past_10_trend.items.length > 5 && (
+                {Array.isArray(karte?.past_10_trend?.items) && karte.past_10_trend.items?.length > 5 && (
                   <button
                     onClick={() => setShowAllHist(!showAllHist)}
                     className="w-full py-2 rounded-lg bg-slate-900 hover:bg-slate-700 border border-slate-600 text-xs text-slate-300 flex items-center justify-center gap-1.5"
@@ -763,7 +915,7 @@ export default function SpecialKartePage() {
                       </>
                     ) : (
                       <>
-                        <ChevronDown size={14} /> 過去の開催（残り{karte.past_10_trend.items.length - 5}回）を表示する
+                        <ChevronDown size={14} /> 過去の開催（残り{(karte?.past_10_trend?.items?.length ?? 0) - 5}回）を表示する
                       </>
                     )}
                   </button>
@@ -802,20 +954,20 @@ export default function SpecialKartePage() {
               </div>
 
               {/* 冒頭ブリーフィング：最重要チェックポイント3選 */}
-              {mining.briefing?.check_points && mining.briefing.check_points.length > 0 && (
+              {mining.briefing?.check_points && mining.briefing.check_points?.length > 0 && (
                 <div className="bg-indigo-950/40 border border-indigo-600/60 rounded-lg p-3 space-y-1.5">
                   <div className="text-xs font-bold text-indigo-300">📋 今週の最重要チェックポイント（3選）</div>
                   <ul className="space-y-1 text-xs text-slate-100">
-                    {mining.briefing.check_points.map((cp, idx) => (
+                    {(Array.isArray(mining?.briefing?.check_points) ? mining.briefing.check_points : []).map((cp, idx) => (
                       <li key={idx} className="leading-relaxed">・{fixCheckPointLabel(cp)}</li>
                     ))}
                   </ul>
 
-                  {(autoHorsePicks.win.length > 0 || autoHorsePicks.partner.length > 0 || autoHorsePicks.danger.length > 0) && (
+                  {(autoHorsePicks.win?.length > 0 || autoHorsePicks.partner?.length > 0 || autoHorsePicks.danger?.length > 0) && (
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-2 pt-2 border-t border-indigo-700/50">
                       <div className="bg-amber-950/40 border border-amber-600/50 rounded p-2">
                         <div className="text-[10px] font-bold text-amber-300 mb-1">👑 勝ち馬候補（自動突合）</div>
-                        {autoHorsePicks.win.length > 0 ? autoHorsePicks.win.map((x, idx) => (
+                        {autoHorsePicks.win?.length > 0 ? autoHorsePicks?.win.map((x, idx) => (
                           <div key={idx} className="text-[11px] text-slate-100 leading-snug mb-1">
                             <span className="font-bold">{x.horse.horse_num ? `${x.horse.horse_num}. ` : ""}{x.horse.horse_name}</span>
                             <span className="text-[10px] text-amber-200/80 ml-1">({x.horse.popularity ? `${x.horse.popularity}人気` : "-"} / {x.horse.style_label || "-"})</span>
@@ -826,7 +978,7 @@ export default function SpecialKartePage() {
 
                       <div className="bg-emerald-950/40 border border-emerald-700/50 rounded p-2">
                         <div className="text-[10px] font-bold text-emerald-300 mb-1">🎯 相手候補（自動突合）</div>
-                        {autoHorsePicks.partner.length > 0 ? autoHorsePicks.partner.map((x, idx) => (
+                        {autoHorsePicks.partner?.length > 0 ? autoHorsePicks.partner.map((x, idx) => (
                           <div key={idx} className="text-[11px] text-slate-100 leading-snug mb-1">
                             <span className="font-bold">{x.horse.horse_num ? `${x.horse.horse_num}. ` : ""}{x.horse.horse_name}</span>
                             <span className="text-[10px] text-emerald-200/80 ml-1">({x.horse.popularity ? `${x.horse.popularity}人気` : "-"} / {x.horse.style_label || "-"})</span>
@@ -837,7 +989,7 @@ export default function SpecialKartePage() {
 
                       <div className="bg-rose-950/40 border border-rose-700/50 rounded p-2">
                         <div className="text-[10px] font-bold text-rose-300 mb-1">⚠ 危険候補（自動突合）</div>
-                        {autoHorsePicks.danger.length > 0 ? autoHorsePicks.danger.map((x, idx) => (
+                        {autoHorsePicks.danger?.length > 0 ? autoHorsePicks.danger.map((x, idx) => (
                           <div key={idx} className="text-[11px] text-slate-100 leading-snug mb-1">
                             <span className="font-bold">{x.horse.horse_num ? `${x.horse.horse_num}. ` : ""}{x.horse.horse_name}</span>
                             <span className="text-[10px] text-rose-200/80 ml-1">({x.horse.popularity ? `${x.horse.popularity}人気` : "-"} / {x.horse.style_label || "-"})</span>
@@ -855,10 +1007,10 @@ export default function SpecialKartePage() {
                 <div className="bg-amber-950/30 border border-amber-600/60 rounded-lg p-3 space-y-2">
                   <div className="text-xs font-bold text-amber-300">👑 勝ち馬ピック（頭候補）</div>
                   {(() => {
-                    const items = (mining.highlights.win ?? mining.highlights.buy)
+                    const items = (mining.highlights?.win ?? mining.highlights.buy)
                       .map((b) => ({ item: b, matched: matchHorsesForCond(b, karte?.horses ?? []) }))
-                      .filter((x) => x.matched.length > 0);
-                    return items.length > 0 ? (
+                      .filter((x) => x.matched?.length > 0);
+                    return items?.length > 0 ? (
                       <div className="space-y-1.5">
                         {items.map(({ item: b, matched }, i) => (
                           <div key={i} className="text-xs bg-slate-900/70 px-2.5 py-1.5 rounded border border-amber-700/50">
@@ -874,7 +1026,7 @@ export default function SpecialKartePage() {
                           <div className="font-mono text-[11px] text-amber-300 mt-0.5">
                             {b.record ?? `n=${b.n}`} ｜ 単回{fmtPct(b.win_roi)} / 複回{fmtPct(b.place_roi)}
                           </div>
-                          {b.examples && b.examples.length > 0 && (
+                          {b.examples && b.examples?.length > 0 && (
                             <div className="text-[10px] text-slate-300 mt-0.5 leading-snug">
                               例: {b.examples.slice(0, 4).join(" / ")}
                             </div>
@@ -893,8 +1045,8 @@ export default function SpecialKartePage() {
                   {(() => {
                     const items = (mining.highlights.partner ?? [])
                       .map((b) => ({ item: b, matched: matchHorsesForCond(b, karte?.horses ?? []) }))
-                      .filter((x) => x.matched.length > 0);
-                    return items.length > 0 ? (
+                      .filter((x) => x.matched?.length > 0);
+                    return items?.length > 0 ? (
                       <div className="space-y-1.5">
                         {items.map(({ item: b, matched }, i) => (
                           <div key={i} className="text-xs bg-slate-900/70 px-2.5 py-1.5 rounded border border-emerald-800/50">
@@ -910,7 +1062,7 @@ export default function SpecialKartePage() {
                           <div className="font-mono text-[11px] text-emerald-300 mt-0.5">
                             {b.record ?? `n=${b.n}`} ｜ 複勝率{fmtPct(b.top3_rate)} / 複回{fmtPct(b.place_roi)}
                           </div>
-                          {b.examples && b.examples.length > 0 && (
+                          {b.examples && b.examples?.length > 0 && (
                             <div className="text-[10px] text-slate-300 mt-0.5 leading-snug">
                               例: {b.examples.slice(0, 4).join(" / ")}
                             </div>
@@ -929,8 +1081,8 @@ export default function SpecialKartePage() {
                   {(() => {
                     const items = (mining.highlights.danger ?? mining.highlights.fade)
                       .map((f) => ({ item: f, matched: matchHorsesForCond(f, karte?.horses ?? []) }))
-                      .filter((x) => x.matched.length > 0);
-                    return items.length > 0 ? (
+                      .filter((x) => x.matched?.length > 0);
+                    return items?.length > 0 ? (
                       <div className="space-y-1.5">
                         {items.map(({ item: f, matched }, i) => (
                           <div key={i} className="text-xs bg-slate-900/70 px-2.5 py-1.5 rounded border border-rose-800/50">
@@ -968,22 +1120,22 @@ export default function SpecialKartePage() {
                 </div>
               </div>
               <div className="grid grid-cols-1 lg:grid-cols-2 print:grid-cols-2 gap-3">
-                {Object.entries(mining.sections).map(([skey, sec]) => (
+                {Object.entries((Array.isArray(mining?.sections) ? mining.sections : Object.values(mining?.sections || {}))).map(([skey, sec]) => (
                   <div key={skey} className="bg-slate-900/70 border border-slate-700/80 rounded-lg p-3 space-y-2">
                     <div className="text-xs font-bold text-sky-300">{sec.title}</div>
                     {sec.point && <div className="text-[11px] text-amber-200/90 leading-snug">💡 {sec.point}</div>}
                     {sec.note && <div className="text-[11px] text-slate-400">{sec.note}</div>}
 
-                    {sec.summary && (
+                    {sec?.summary && (
                       <div className="flex flex-wrap gap-2 text-xs">
                         <span className="px-2 py-0.5 rounded bg-amber-950/70 border border-amber-700/60 text-amber-200 font-bold">
-                          {sec.summary.wave}
+                          {sec?.summary.wave}
                         </span>
                         <span className="font-mono text-slate-200">
-                          前5F {sec.summary.front_5f} / 後5F {sec.summary.back_5f} (差 {sec.summary.diff_5f >= 0 ? "+" : ""}{sec.summary.diff_5f}s)
+                          前5F {sec?.summary.front_5f} / 後5F {sec?.summary.back_5f} (差 {sec?.summary.diff_5f >= 0 ? "+" : ""}{sec?.summary.diff_5f}s)
                         </span>
                         <span className="font-mono text-slate-400">
-                          前3F {sec.summary.front_3f} / 後3F {sec.summary.back_3f} (差 {sec.summary.diff_3f >= 0 ? "+" : ""}{sec.summary.diff_3f}s)
+                          前3F {sec?.summary.front_3f} / 後3F {sec?.summary.back_3f} (差 {sec?.summary.diff_3f >= 0 ? "+" : ""}{sec?.summary.diff_3f}s)
                         </span>
                       </div>
                     )}
@@ -991,21 +1143,21 @@ export default function SpecialKartePage() {
                     {sec.linked_races && (
                       <div className="space-y-1 pt-1">
                         <div className="text-[11px] font-bold text-amber-300">個別重賞リンク（連対経験）</div>
-                        {sec.linked_races.length > 0 ? (
+                        {Array.isArray(sec.linked_races) && sec.linked_races.length > 0 ? (
                           <>
-                          {sec.linked_races.slice(0, 5).map((lr, idx) => (
+                          {sec.linked_races?.slice(0, 5).map((lr: any, idx: number) => (
                             <div key={idx} className="flex items-center justify-between text-[11px] px-2 py-1 rounded bg-slate-800/80 border border-slate-700">
                               <span className="text-slate-100 font-medium">{shortenRaceName(lr.label)}</span>
                               <span className="font-mono text-amber-300">{lr.record ?? `n=${lr.n}`} ｜ 単回{fmtPct(lr.win_roi)} / 複回{fmtPct(lr.place_roi)}</span>
                             </div>
                           ))}
-                          {sec.linked_races.length > 5 && (
+                          {sec.linked_races?.length > 5 && (
                             <details className="pt-1">
                               <summary className="cursor-pointer text-[10px] text-slate-400 hover:text-slate-200 select-none">
-                                残り{sec.linked_races.length - 5}件を表示
+                                残り{sec.linked_races?.length - 5}件を表示
                               </summary>
                               <div className="space-y-1 mt-1">
-                                {sec.linked_races.slice(5).map((lr, idx) => (
+                                {(Array.isArray(sec?.linked_races) ? sec.linked_races.slice(5) : []).map((lr: any, idx: number) => (
                                   <div key={idx} className="flex items-center justify-between text-[11px] px-2 py-1 rounded bg-slate-800/60 border border-slate-700/70">
                                     <span className="text-slate-200 font-medium">{shortenRaceName(lr.label)}</span>
                                     <span className="font-mono text-slate-300">{lr.record} / 複回{fmtPct(lr.place_roi)}</span>
@@ -1025,8 +1177,15 @@ export default function SpecialKartePage() {
                       const isDistSec = (sec.title || "").includes("②") || (sec.title || "").includes("距離");
                       const isAgePopSec = (sec.title || "").includes("⑥") || ((sec.title || "").includes("人気") && (sec.title || "").includes("馬齢"));
                       const allRows = [...(sec.rows || []), ...(sec.hidden_rows || [])];
-                      const displayRows = isDistSec ? sortDistRows(sec.rows || []) : (sec.rows || []);
-                      if (isDistSec && sec.summary_rows && sec.summary_rows.length > 0) {
+                      const isWeightSec = (sec.title || "").includes("馬体重");
+                      const isJockeySec = (sec.title || "").includes("騎手");
+                      const rawRows = [...(sec.rows || []), ...(isWeightSec ? (sec.hidden_rows || []) : [])];
+                      const displayRows = isWeightSec
+                        ? buildWeightBucketRows9(rawRows)
+                        : isJockeySec
+                          ? sortJockeyDescWinsAscTotal(sec.rows || [])
+                          : (isDistSec ? sortDistRows(sec.rows || []) : (sec.rows || []));
+                      if (isDistSec && sec.summary_rows && sec.summary_rows?.length > 0) {
                         return (
                           <div className="space-y-2">
                             {/* __DIST_SUMMARY_ADDED__ */}
@@ -1035,7 +1194,7 @@ export default function SpecialKartePage() {
                               <table className="w-full text-[11px] border-collapse">
                                 <thead><tr className="text-slate-400 border-b border-slate-700"><th className="py-1 text-left">区分</th><th className="py-1 text-right">着順内訳</th><th className="py-1 text-right">単回</th><th className="py-1 text-right">複回</th></tr></thead>
                                 <tbody>
-                                  {sec.summary_rows.map((r: any, i: number) => (
+                                  {(Array.isArray(sec?.summary_rows) ? sec.summary_rows : []).map((r: any, i: number) => (
                                     <tr key={i} className="border-b border-slate-800/60">
                                       <td className="py-1 pr-2 font-bold text-slate-100">{r.label}</td>
                                       <td className="py-1 text-right font-mono text-slate-300">{r.record}</td>
@@ -1046,7 +1205,7 @@ export default function SpecialKartePage() {
                                 </tbody>
                               </table>
                             </div>
-                            {displayRows.length > 0 && (
+                            {displayRows?.length > 0 && (
                               <details className="pt-1 border-t border-slate-800/80">
                                 <summary className="cursor-pointer text-[11px] text-slate-400 hover:text-slate-200 select-none">
                                   クロス集計（距離幅 × 前走4角）を表示
@@ -1055,7 +1214,7 @@ export default function SpecialKartePage() {
                                   <table className="w-full text-[11px] border-collapse opacity-90">
                                     <thead><tr className="text-slate-400 border-b border-slate-700"><th className="py-1 text-left">条件</th><th className="py-1 text-right">着順内訳</th><th className="py-1 text-right">単回</th><th className="py-1 text-right">複回</th></tr></thead>
                                     <tbody>
-                                      {displayRows.map((r: any, i: number) => (
+                                      {(Array.isArray(displayRows) ? displayRows : []).map((r: any, i: number) => (
                                         <tr key={i} className="border-b border-slate-800/50">
                                           <td className="py-1 pr-2 text-slate-200">{r.label}</td>
                                           <td className="py-1 text-right font-mono text-slate-300">{r.record}</td>
@@ -1071,7 +1230,7 @@ export default function SpecialKartePage() {
                           </div>
                         );
                       }
-                      if (isAgePopSec && allRows.length > 0) {
+                      if (isAgePopSec && allRows?.length > 0) {
                         const byPop = aggregateByKey(allRows, (l) => {
                           const p = parseAgePop(l);
                           return { order: p.pop, key: p.popKey };
@@ -1088,14 +1247,14 @@ export default function SpecialKartePage() {
                                 <div className="text-[10px] font-bold text-slate-300 mb-0.5">人気別（単体）</div>
                                 <table className="w-full text-[11px] border-collapse">
                                   <thead><tr className="text-slate-400 border-b border-slate-700"><th className="py-1 text-left">人気</th><th className="py-1 text-right">着順内訳</th><th className="py-1 text-right">単回</th><th className="py-1 text-right">複回</th></tr></thead>
-                                  <tbody>{(sec.summary_rows && sec.summary_rows.length > 0 ? [...sec.summary_rows].sort((a: any, b: any) => { const n = (s: string) => s.includes("10") ? 10 : (parseInt(s) || 99); return n(String(a.label || "")) - n(String(b.label || "")); }) : byPop).map((r: any, i: number) => (<tr key={i} className="border-b border-slate-800/60"><td className="py-1 pr-2 text-slate-200">{r.label}</td><td className="py-1 text-right font-mono text-slate-300">{r.record}</td><td className={`py-1 text-right font-mono ${r.win_roi >= 100 ? "text-amber-300 font-bold" : "text-slate-300"}`}>{fmtPct(r.win_roi)}</td><td className={`py-1 text-right font-mono font-bold ${r.place_roi >= 100 ? "text-emerald-300" : "text-slate-200"}`}>{fmtPct(r.place_roi)}</td></tr>))}</tbody>
+                                  <tbody>{(sec.summary_rows && sec.summary_rows?.length > 0 ? [...sec.summary_rows].sort((a: any, b: any) => { const n = (s: string) => s.includes("10") ? 10 : (parseInt(s) || 99); return n(String(a.label || "")) - n(String(b.label || "")); }) : byPop).map((r: any, i: number) => (<tr key={i} className="border-b border-slate-800/60"><td className="py-1 pr-2 text-slate-200">{r.label}</td><td className="py-1 text-right font-mono text-slate-300">{r.record}</td><td className={`py-1 text-right font-mono ${r.win_roi >= 100 ? "text-amber-300 font-bold" : "text-slate-300"}`}>{fmtPct(r.win_roi)}</td><td className={`py-1 text-right font-mono font-bold ${r.place_roi >= 100 ? "text-emerald-300" : "text-slate-200"}`}>{fmtPct(r.place_roi)}</td></tr>))}</tbody>
                                 </table>
                               </div>
                               <div className="overflow-x-auto">
                                 <div className="text-[10px] font-bold text-slate-300 mb-0.5">馬齢別（単体）</div>
                                 <table className="w-full text-[11px] border-collapse">
                                   <thead><tr className="text-slate-400 border-b border-slate-700"><th className="py-1 text-left">馬齢</th><th className="py-1 text-right">着順内訳</th><th className="py-1 text-right">単回</th><th className="py-1 text-right">複回</th></tr></thead>
-                                  <tbody>{byAge.map((r, i) => (<tr key={i} className="border-b border-slate-800/60"><td className="py-1 pr-2 text-slate-200">{r.label}</td><td className="py-1 text-right font-mono text-slate-300">{r.record}</td><td className={`py-1 text-right font-mono ${r.win_roi >= 100 ? "text-amber-300 font-bold" : "text-slate-300"}`}>{fmtPct(r.win_roi)}</td><td className={`py-1 text-right font-mono font-bold ${r.place_roi >= 100 ? "text-emerald-300" : "text-slate-200"}`}>{fmtPct(r.place_roi)}</td></tr>))}</tbody>
+                                  <tbody>{(Array.isArray(byAge) ? byAge : []).map((r, i) => (<tr key={i} className="border-b border-slate-800/60"><td className="py-1 pr-2 text-slate-200">{r.label}</td><td className="py-1 text-right font-mono text-slate-300">{r.record}</td><td className={`py-1 text-right font-mono ${r.win_roi >= 100 ? "text-amber-300 font-bold" : "text-slate-300"}`}>{fmtPct(r.win_roi)}</td><td className={`py-1 text-right font-mono font-bold ${r.place_roi >= 100 ? "text-emerald-300" : "text-slate-200"}`}>{fmtPct(r.place_roi)}</td></tr>))}</tbody>
                                 </table>
                               </div>
                             </div>
@@ -1106,14 +1265,14 @@ export default function SpecialKartePage() {
                               <div className="overflow-x-auto mt-1.5">
                                 <table className="w-full text-[11px] border-collapse opacity-90">
                                   <thead><tr className="text-slate-500 border-b border-slate-800"><th className="py-1 text-left">条件</th><th className="py-1 text-right">着順内訳</th><th className="py-1 text-right">単回</th><th className="py-1 text-right">複回</th></tr></thead>
-                                  <tbody>{crossSorted.map((row, idx) => (<tr key={idx} className="border-b border-slate-800/50"><td className="py-1 pr-2 text-slate-300">{shortenRaceName(row.label)}</td><td className="py-1 text-right font-mono text-slate-400 whitespace-nowrap">{row.record ?? row.n}</td><td className={`py-1 text-right font-mono ${row.win_roi >= 100 ? "text-amber-300 font-bold" : "text-slate-400"}`}>{fmtPct(row.win_roi)}</td><td className={`py-1 text-right font-mono ${(row.place_roi ?? 0) >= 100 ? "text-emerald-300" : "text-rose-300/90"}`}>{fmtPct(row.place_roi)}</td></tr>))}</tbody>
+                                  <tbody>{(Array.isArray(crossSorted) ? crossSorted : []).map((row: any, idx: number) => (<tr key={idx} className="border-b border-slate-800/50"><td className="py-1 pr-2 text-slate-300">{shortenRaceName(row.label)}</td><td className="py-1 text-right font-mono text-slate-400 whitespace-nowrap">{row.record ?? row.n}</td><td className={`py-1 text-right font-mono ${row.win_roi >= 100 ? "text-amber-300 font-bold" : "text-slate-400"}`}>{fmtPct(row.win_roi)}</td><td className={`py-1 text-right font-mono ${(row.place_roi ?? 0) >= 100 ? "text-emerald-300" : "text-rose-300/90"}`}>{fmtPct(row.place_roi)}</td></tr>))}</tbody>
                                 </table>
                               </div>
                             </details>
                           </div>
                         );
                       }
-                      if (displayRows.length === 0) return null;
+                      if (displayRows?.length === 0) return null;
                       return (
                         <div className="overflow-x-auto">
                           <table className="w-full text-[11px] border-collapse">
@@ -1126,7 +1285,7 @@ export default function SpecialKartePage() {
                               </tr>
                             </thead>
                             <tbody>
-                              {displayRows.map((row, idx) => (
+                              {displayRows?.map((row: any, idx: number) => (
                                 <tr key={idx} className="border-b border-slate-800/60">
                                   <td className="py-1 pr-2 text-slate-200">{shortenRaceName(row.label)}</td>
                                   <td className="py-1 text-right font-mono text-slate-300 whitespace-nowrap">{row.record ?? row.n}</td>
@@ -1144,10 +1303,10 @@ export default function SpecialKartePage() {
                       );
                     })()}
 
-                    {sec.hidden_rows && sec.hidden_rows.length > 0 && (
+                    {!(sec.title || "").includes("馬体重") && sec.hidden_rows && sec.hidden_rows?.length > 0 && (
                       <details className="pt-1 border-t border-slate-800/80">
                         <summary className="cursor-pointer text-[11px] text-slate-400 hover:text-slate-200 select-none">
-                          下位{sec.hidden_rows.length}件を表示
+                          下位{sec.hidden_rows?.length}件を表示
                         </summary>
                         <div className="overflow-x-auto mt-1.5">
                           <table className="w-full text-[11px] border-collapse opacity-90">
@@ -1160,7 +1319,7 @@ export default function SpecialKartePage() {
                               </tr>
                             </thead>
                             <tbody>
-                              {sec.hidden_rows.map((row, idx) => (
+                              {(Array.isArray(sec?.hidden_rows) ? sec.hidden_rows : []).map((row: any, idx: number) => (
                                 <tr key={idx} className="border-b border-slate-800/50">
                                   <td className="py-1 pr-2 text-slate-300">{shortenRaceName(row.label)}</td>
                                   <td className="py-1 text-right font-mono text-slate-400 whitespace-nowrap">{row.record ?? row.n}</td>
@@ -1184,7 +1343,7 @@ export default function SpecialKartePage() {
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div>
                 <div className="text-xs text-slate-400">
-                  {karte.race.date} {karte.race.course} {karte.race.race_num}R / {karte.race.surface}{karte.race.distance}m
+                  {karte.race?.date} {toVenueJp(karte.race.course)} {karte.race.race_num}R / {karte.race.surface}{karte.race.distance}m
                 </div>
                 <h2 className="text-lg font-bold text-white">{shortenRaceName(karte.race.name)}</h2>
               </div>
@@ -1218,18 +1377,18 @@ export default function SpecialKartePage() {
               </div>
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
                 {[
-                  { label: "逃げ", items: karte.formation.nige, color: "border-rose-600/60 bg-rose-950/30" },
-                  { label: "先行", items: karte.formation.senko, color: "border-amber-600/60 bg-amber-950/30" },
-                  { label: "差し", items: karte.formation.sashi, color: "border-sky-600/60 bg-sky-950/30" },
-                  { label: "追込", items: karte.formation.oikomi, color: "border-indigo-600/60 bg-indigo-950/30" },
+                  { label: "逃げ", items: karte?.formation?.nige, color: "border-rose-600/60 bg-rose-950/30" },
+                  { label: "先行", items: karte?.formation?.senko, color: "border-amber-600/60 bg-amber-950/30" },
+                  { label: "差し", items: karte?.formation?.sashi, color: "border-sky-600/60 bg-sky-950/30" },
+                  { label: "追込", items: karte?.formation?.oikomi, color: "border-indigo-600/60 bg-indigo-950/30" },
                 ].map((grp) => (
                   <div key={grp.label} className={`p-2 rounded-lg border ${grp.color}`}>
                     <div className="font-bold text-slate-200 mb-1">
-                      {grp.label} ({grp.items.length}頭)
+                      {grp.label} ({grp?.items?.length}頭)
                     </div>
                     <div className="flex flex-wrap gap-1">
-                      {grp.items.length > 0 ? (
-                        grp.items.map((h) => (
+                      {grp?.items?.length > 0 ? (
+                        grp?.items.map((h) => (
                           <span key={h.horse_num} className="px-1.5 py-0.5 bg-slate-900 rounded text-[11px] text-slate-200">
                             {h.horse_num}.{h.horse_name.slice(0, 6)}
                           </span>
@@ -1245,13 +1404,13 @@ export default function SpecialKartePage() {
           </section>
 
           {/* Block 3: 危険な人気馬アラート */}
-          {karte.danger_horses.length > 0 && (
+          {karte.danger_horses?.length > 0 && (
             <section className="bg-rose-950/40 p-3.5 rounded-xl border border-rose-700/70 space-y-2">
               <div className="text-xs font-bold text-rose-300 flex items-center gap-1.5">
                 <AlertTriangle size={15} /> 危険な人気馬アラート（1〜2人気敗退ラップ不適・馬群ストレス・反動）
               </div>
               <div className="space-y-1.5">
-                {karte.danger_horses.map((d) => (
+                {(Array.isArray(karte.danger_horses) ? karte.danger_horses : []).map((d) => (
                   <div key={d.horse_num} className="text-xs bg-slate-900/80 px-3 py-2 rounded border border-rose-800/60 text-slate-200">
                     <span className="font-bold text-rose-300">[{d.horse_num}番 {d.horse_name} ({d.popularity}人気)]</span>
                     <span className="ml-2 text-slate-300">{d.reason}</span>
@@ -1263,7 +1422,7 @@ export default function SpecialKartePage() {
 
           {/* ソート切り替え */}
           <div className="flex items-center justify-between">
-            <span className="text-xs text-slate-400">全{sortedHorses.length}頭 個別深掘りカルテ（2勝クラス以上実績でラップ判定）</span>
+            <span className="text-xs text-slate-400">全{sortedHorses?.length}頭 個別深掘りカルテ（2勝クラス以上実績でラップ判定）</span>
             <button
               onClick={() => setSortBy(sortBy === "score" ? "num" : "score")}
               className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800 border border-slate-600 text-xs text-slate-200 hover:bg-slate-700"
@@ -1275,7 +1434,7 @@ export default function SpecialKartePage() {
 
           {/* Block 4 & 5: 出走馬カルテカード一覧 */}
           <div className="space-y-3">
-            {sortedHorses.map((h) => (
+            {(Array.isArray(sortedHorses) ? sortedHorses : []).map((h) => (
               <div key={h.horse_num} className="bg-slate-800 p-4 rounded-xl border border-slate-700 space-y-3">
                 <div className="flex items-start justify-between gap-2">
                   <div className="flex items-center gap-2.5">
@@ -1319,7 +1478,7 @@ export default function SpecialKartePage() {
                     <div className="text-xs text-slate-400">M指数</div>
                     <div className="text-lg font-black text-emerald-400">{h.m_score}</div>
                     {h.odds > 0 && (
-                      <div className="text-[11px] text-slate-400">{h.odds.toFixed(1)}倍 ({h.popularity}人気)</div>
+                      <div className="text-[11px] text-slate-400">{Number(h?.odds ?? 0).toFixed(1)}倍 ({h.popularity}人気)</div>
                     )}
                   </div>
                 </div>
@@ -1332,10 +1491,10 @@ export default function SpecialKartePage() {
                       <span className="text-slate-400">DB収録{h.career_runs}戦</span>
                     </div>
                     <div className="grid grid-cols-4 gap-1.5 text-center text-[11px]">
-                      <div className="bg-slate-800 p-1.5 rounded"><div className="text-slate-400">C(集中)</div><div className="font-bold text-sky-300">{h.traits.c}</div></div>
-                      <div className="bg-slate-800 p-1.5 rounded"><div className="text-slate-400">S(闘争)</div><div className="font-bold text-rose-300">{h.traits.s}</div></div>
-                      <div className="bg-slate-800 p-1.5 rounded"><div className="text-slate-400">L(持続)</div><div className="font-bold text-amber-300">{h.traits.l}</div></div>
-                      <div className="bg-slate-800 p-1.5 rounded"><div className="text-slate-400">M(安定)</div><div className="font-bold text-emerald-300">{h.traits.m}</div></div>
+                      <div className="bg-slate-800 p-1.5 rounded"><div className="text-slate-400">C(集中)</div><div className="font-bold text-sky-300">{(h?.traits?.c ?? 0)}</div></div>
+                      <div className="bg-slate-800 p-1.5 rounded"><div className="text-slate-400">S(闘争)</div><div className="font-bold text-rose-300">{(h?.traits?.s ?? 0)}</div></div>
+                      <div className="bg-slate-800 p-1.5 rounded"><div className="text-slate-400">L(持続)</div><div className="font-bold text-amber-300">{(h?.traits?.l ?? 0)}</div></div>
+                      <div className="bg-slate-800 p-1.5 rounded"><div className="text-slate-400">M(安定)</div><div className="font-bold text-emerald-300">{(h?.traits?.m ?? 0)}</div></div>
                     </div>
                     <div className="text-[11px] text-slate-400 flex items-center gap-1 pt-0.5">
                       <UserCheck size={12} className="text-sky-400" />
@@ -1346,7 +1505,7 @@ export default function SpecialKartePage() {
                   <div className="space-y-1.5 text-xs">
                     <div className="text-[11px] font-bold text-slate-300">ラップ合致・馬群ストレス診断</div>
                     <div className="flex flex-wrap gap-1">
-                      {h.stress_notes.map((n, idx) => (
+                      {(Array.isArray(h?.stress_notes) ? h.stress_notes : []).map((n, idx) => (
                         <span key={idx} className="px-2 py-0.5 rounded bg-slate-800 text-slate-200 border border-slate-600/80 text-[11px]">
                           {n}
                         </span>
@@ -1360,7 +1519,7 @@ export default function SpecialKartePage() {
                 </div>
 
                 {/* 過去走ラップ経験履歴 */}
-                {h.past_runs.length > 0 && (
+                {h.past_runs?.length > 0 && (
                   <div className="overflow-x-auto">
                     <table className="w-full text-[11px] text-left text-slate-300">
                       <thead className="text-slate-400 border-b border-slate-700">
@@ -1375,11 +1534,11 @@ export default function SpecialKartePage() {
                         </tr>
                       </thead>
                       <tbody>
-                        {h.past_runs.map((p, idx) => (
+                        {(Array.isArray(h?.past_runs) ? h.past_runs : []).map((p, idx) => (
                           <tr key={idx} className={`border-b border-slate-700/40 ${p.is_2win_plus === 0 ? "opacity-50" : ""}`}>
-                            <td className="py-1 pr-2 font-mono text-slate-400">{p.date}</td>
+                            <td className="py-1 pr-2 font-mono text-slate-400">{p?.date}</td>
                             <td className="py-1 pr-2">
-                              {p.course} {shortenRaceName(p.race_name)}
+                              {formatPastRaceLabel(p.course, shortenRaceName(p.race_name))}
                               {p.is_2win_plus === 0 && <span className="ml-1 text-[10px] text-slate-500">[1勝以下除外]</span>}
                             </td>
                             <td className="py-1 pr-2">{p.surface}{p.distance}({p.baba})</td>

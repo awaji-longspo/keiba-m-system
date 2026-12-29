@@ -22,6 +22,30 @@ COURSE_MAP = {
     "09": "Hanshin", "10": "Kokura"
 }
 
+_KETTO_RE = re.compile(r"^(19|20)\d{8}$")
+
+def _normalize_tk_ketto(raw_k: str, raw_name: str, conn, race_ymd: str = "") -> tuple[str, str]:
+    k = re.sub(r"\D", "", str(raw_k or ""))
+    name = str(raw_name or "").replace("\u3000", " ").strip()
+    if len(k) > 10:
+        m = re.search(r"(19|20)\d{8}", k)
+        if m:
+            k = m.group(0)
+    if _KETTO_RE.match(k):
+        return k, name
+    if name and conn is not None:
+        try:
+            row = conn.execute(
+                "SELECT horse_id_10 FROM horse_full_results WHERE REPLACE(horse_name, ' ', '') = ? AND horse_id_10 ~ '^(19|20)[0-9]{8}$' ORDER BY race_id DESC LIMIT 1",
+                [name.replace(" ", "")]
+            ).fetchone()
+            if row and _KETTO_RE.match(str(row[0] or "")):
+                return str(row[0]), name
+        except Exception:
+            pass
+    return "", name
+
+
 
 def s_sub(b: bytes, start_1based: int, length: int) -> str:
     return b[start_1based - 1 : start_1based - 1 + length].decode("cp932", errors="replace").strip()
@@ -68,7 +92,7 @@ def import_rt_data(target_yyyymmdd: str):
     rids = [r[0] for r in tmp_con.execute(f"SELECT race_id FROM races WHERE race_id LIKE '{target_yyyymmdd}%'").fetchall()]
     tmp_con.close()
     rt_key = ",".join(rids) if rids else target_yyyymmdd
-    subprocess.run(["py", "-3.12-32", str(base_dir / "jv_worker_32bit.py"), str(rt_file), "rt", rt_key], check=True)
+    subprocess.run([r"C:\Users\awaji\AppData\Local\Programs\Python\Python312-32\python.exe", str(base_dir / "jv_worker_32bit.py"), str(rt_file), "rt", rt_key], check=True)
 
     conn = duckdb.connect(str(base_dir / "data" / "keiba.duckdb"))
     ensure_tables(conn)
@@ -144,7 +168,7 @@ def main():
 
     print("1. Launching 32-bit Python JV-Link worker...")
     jv_mode = "toku" if "--toku-only" in sys.argv else "batch"
-    subprocess.run(["py", "-3.12-32", str(base_dir / "jv_worker_32bit.py"), str(dump_file), jv_mode], check=True)
+    subprocess.run([r"C:\Users\awaji\AppData\Local\Programs\Python\Python312-32\python.exe", str(base_dir / "jv_worker_32bit.py"), str(dump_file), jv_mode], check=True)
 
     db_path = str(base_dir / "data" / "keiba.duckdb")
     conn = duckdb.connect(db_path)
@@ -216,8 +240,12 @@ def main():
                         while pos_ptr + 53 <= len(b):
                             k_num = s_sub(b, pos_ptr + 3, 10)
                             b_mei = s_sub(b, pos_ptr + 13, 36)
-                            if k_num.isdigit() and len(k_num) == 10 and b_mei:
-                                h_lbl = f"{b_mei} ({k_num})"
+                            k_norm, name_norm = _normalize_tk_ketto(k_num, b_mei, conn, ymd)
+                            if not k_norm and name_norm:
+                                k_alt = s_sub(b, pos_ptr + 1, 10)
+                                k_norm, name_norm = _normalize_tk_ketto(k_alt, b_mei, conn, ymd)
+                            if k_norm and name_norm:
+                                h_lbl = f"{name_norm} ({k_norm})"
                                 conn.execute(
                                     "INSERT OR REPLACE INTO race_entries (race_id, horse_id, bracket_num, horse_num, weight) VALUES (?, ?, 0, ?, 0)",
                                     (race_id, h_lbl, seq_no)
