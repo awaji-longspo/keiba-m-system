@@ -853,14 +853,18 @@
           "race_name": "ディセンバーステークス",
           "finish_pos": 9,
           "popularity": 2,
-          "odds": 6.4
+          "odds": 6.4,
+          "surface": "芝",
+          "distance": 1800
         },
         {
           "race_id": "202611140810",
           "race_name": "アンドロメダステークス",
           "finish_pos": 5,
           "popularity": 12,
-          "odds": 55.6
+          "odds": 55.6,
+          "surface": "芝",
+          "distance": 2000
         },
         {
           "race_id": "202609120610",
@@ -1159,7 +1163,7 @@
           "date": "2026-12-20",
           "course": "Nakayama",
           "race_name": "ディセンバーステークス",
-          "surface": "Turf",
+          "surface": "芝",
           "distance": 1800,
           "baba": "良",
           "finish_pos": 9,
@@ -1173,7 +1177,7 @@
           "date": "2026-11-14",
           "course": "Kyoto",
           "race_name": "アンドロメダステークス",
-          "surface": "Turf",
+          "surface": "芝",
           "distance": 2000,
           "baba": "不良",
           "finish_pos": 5,
@@ -1253,14 +1257,18 @@
           "race_name": "ディセンバーステークス",
           "finish_pos": 13,
           "popularity": 12,
-          "odds": 29.0
+          "odds": 29.0,
+          "surface": "芝",
+          "distance": 1800
         },
         {
           "race_id": "202609260911",
           "race_name": "シリウスステークス",
           "finish_pos": 16,
           "popularity": 14,
-          "odds": 31.8
+          "odds": 31.8,
+          "surface": "ダ",
+          "distance": 2000
         },
         {
           "race_id": "202608160111",
@@ -1516,7 +1524,7 @@
           "date": "2026-12-20",
           "course": "Nakayama",
           "race_name": "ディセンバーステークス",
-          "surface": "Turf",
+          "surface": "芝",
           "distance": 1800,
           "baba": "良",
           "finish_pos": 13,
@@ -1530,7 +1538,7 @@
           "date": "2026-09-26",
           "course": "Hanshin",
           "race_name": "シリウスステークス",
-          "surface": "Dirt",
+          "surface": "ダ",
           "distance": 2000,
           "baba": "重",
           "finish_pos": 16,
@@ -1610,7 +1618,9 @@
           "race_name": "福島記念",
           "finish_pos": 3,
           "popularity": 4,
-          "odds": 8.1
+          "odds": 8.1,
+          "surface": "芝",
+          "distance": 2000
         },
         {
           "race_id": "202609120911",
@@ -1734,7 +1744,7 @@
           "date": "2026-11-21",
           "course": "Fukushima",
           "race_name": "福島記念",
-          "surface": "Turf",
+          "surface": "芝",
           "distance": 2000,
           "baba": "良",
           "finish_pos": 3,
@@ -1828,14 +1838,18 @@
           "race_name": "ディセンバーステークス",
           "finish_pos": 5,
           "popularity": 1,
-          "odds": 4.6
+          "odds": 4.6,
+          "surface": "芝",
+          "distance": 1800
         },
         {
           "race_id": "202611210311",
           "race_name": "福島記念",
           "finish_pos": 6,
           "popularity": 3,
-          "odds": 6.7
+          "odds": 6.7,
+          "surface": "芝",
+          "distance": 2000
         },
         {
           "race_id": "202609200612",
@@ -2030,7 +2044,7 @@
           "date": "2026-12-20",
           "course": "Nakayama",
           "race_name": "ディセンバーステークス",
-          "surface": "Turf",
+          "surface": "芝",
           "distance": 1800,
           "baba": "良",
           "finish_pos": 5,
@@ -2044,7 +2058,7 @@
           "date": "2026-11-21",
           "course": "Fukushima",
           "race_name": "福島記念",
-          "surface": "Turf",
+          "surface": "芝",
           "distance": 2000,
           "baba": "良",
           "finish_pos": 6,
@@ -2124,7 +2138,9 @@
           "race_name": "中日新聞杯",
           "finish_pos": 13,
           "popularity": 7,
-          "odds": 18.5
+          "odds": 18.5,
+          "surface": "芝",
+          "distance": 2000
         },
         {
           "race_id": "202608160111",
@@ -2340,7 +2356,7 @@
           "date": "2026-12-12",
           "course": "Chukyo",
           "race_name": "中日新聞杯",
-          "surface": "Turf",
+          "surface": "芝",
           "distance": 2000,
           "baba": "良",
           "finish_pos": 13,
@@ -2616,14 +2632,18 @@
           "race_name": "鳴尾記念",
           "finish_pos": 7,
           "popularity": 2,
-          "odds": 5.5
+          "odds": 5.5,
+          "surface": "芝",
+          "distance": 1800
         },
         {
           "race_id": "202610040511",
           "race_name": "毎日王冠",
           "finish_pos": 6,
           "popularity": 3,
-          "odds": 5.5
+          "odds": 5.5,
+          "surface": "芝",
+          "distance": 1800
         },
         {
           "race_id": "202608160707",
@@ -2699,7 +2719,7 @@
           "date": "2026-12-05",
           "course": "Hanshin",
           "race_name": "鳴尾記念",
-          "surface": "Turf",
+          "surface": "芝",
           "distance": 1800,
           "baba": "良",
           "finish_pos": 7,
@@ -2713,7 +2733,7 @@
           "date": "2026-10-04",
           "course": "Tokyo",
           "race_name": "毎日王冠",
-          "surface": "Turf",
+          "surface": "芝",
           "distance": 1800,
           "baba": "良",
           "finish_pos": 6,
@@ -2793,7 +2813,9 @@
           "race_name": "ペルセウスステークス",
           "finish_pos": 16,
           "popularity": 13,
-          "odds": 76.4
+          "odds": 76.4,
+          "surface": "ダ",
+          "distance": 1600
         },
         {
           "race_id": "202504130910",
@@ -2937,7 +2959,7 @@
           "date": "2026-10-31",
           "course": "Tokyo",
           "race_name": "ペルセウスステークス",
-          "surface": "Dirt",
+          "surface": "ダ",
           "distance": 1600,
           "baba": "良",
           "finish_pos": 16,
@@ -3031,21 +3053,27 @@
           "race_name": "フランスギャロ賞キャピタルステークス",
           "finish_pos": 11,
           "popularity": 10,
-          "odds": 28.6
+          "odds": 28.6,
+          "surface": "芝",
+          "distance": 1600
         },
         {
           "race_id": "202611010511",
           "race_name": "天皇賞（秋）",
           "finish_pos": 13,
           "popularity": 15,
-          "odds": 276.9
+          "odds": 276.9,
+          "surface": "芝",
+          "distance": 2000
         },
         {
           "race_id": "202610040511",
           "race_name": "毎日王冠",
           "finish_pos": 13,
           "popularity": 14,
-          "odds": 138.8
+          "odds": 138.8,
+          "surface": "芝",
+          "distance": 1800
         },
         {
           "race_id": "202606070511",
@@ -3195,7 +3223,7 @@
           "date": "2026-11-28",
           "course": "Tokyo",
           "race_name": "フランスギャロ賞キャピタルステークス",
-          "surface": "Turf",
+          "surface": "芝",
           "distance": 1600,
           "baba": "良",
           "finish_pos": 11,
@@ -3209,7 +3237,7 @@
           "date": "2026-11-01",
           "course": "Tokyo",
           "race_name": "天皇賞（秋）",
-          "surface": "Turf",
+          "surface": "芝",
           "distance": 2000,
           "baba": "良",
           "finish_pos": 13,
@@ -3223,7 +3251,7 @@
           "date": "2026-10-04",
           "course": "Tokyo",
           "race_name": "毎日王冠",
-          "surface": "Turf",
+          "surface": "芝",
           "distance": 1800,
           "baba": "良",
           "finish_pos": 13,
@@ -3289,7 +3317,9 @@
           "race_name": "まほろばステークス",
           "finish_pos": 11,
           "popularity": 4,
-          "odds": 7.6
+          "odds": 7.6,
+          "surface": "芝",
+          "distance": 1600
         },
         {
           "race_id": "202608160707",
@@ -3566,7 +3596,7 @@
           "date": "2026-11-01",
           "course": "Kyoto",
           "race_name": "まほろばステークス",
-          "surface": "Turf",
+          "surface": "芝",
           "distance": 1600,
           "baba": "重",
           "finish_pos": 11,
@@ -3660,14 +3690,18 @@
           "race_name": "ジャパンカップ",
           "finish_pos": 7,
           "popularity": 12,
-          "odds": 118.0
+          "odds": 118.0,
+          "surface": "芝",
+          "distance": 2400
         },
         {
           "race_id": "202611010511",
           "race_name": "天皇賞（秋）",
           "finish_pos": 4,
           "popularity": 14,
-          "odds": 159.7
+          "odds": 159.7,
+          "surface": "芝",
+          "distance": 2000
         },
         {
           "race_id": "202609120911",
@@ -3903,7 +3937,7 @@
           "date": "2026-11-29",
           "course": "Tokyo",
           "race_name": "ジャパンカップ",
-          "surface": "Turf",
+          "surface": "芝",
           "distance": 2400,
           "baba": "良",
           "finish_pos": 7,
@@ -3917,7 +3951,7 @@
           "date": "2026-11-01",
           "course": "Tokyo",
           "race_name": "天皇賞（秋）",
-          "surface": "Turf",
+          "surface": "芝",
           "distance": 2000,
           "baba": "良",
           "finish_pos": 4,
@@ -3997,7 +4031,9 @@
           "race_name": "富士ステークス",
           "finish_pos": 12,
           "popularity": 1,
-          "odds": 3.2
+          "odds": 3.2,
+          "surface": "芝",
+          "distance": 1600
         },
         {
           "race_id": "202606070511",
@@ -4142,7 +4178,7 @@
           "date": "2026-10-17",
           "course": "Tokyo",
           "race_name": "富士ステークス",
-          "surface": "Turf",
+          "surface": "芝",
           "distance": 1600,
           "baba": "不良",
           "finish_pos": 12,
@@ -4236,14 +4272,18 @@
           "race_name": "アンドロメダステークス",
           "finish_pos": 1,
           "popularity": 4,
-          "odds": 7.8
+          "odds": 7.8,
+          "surface": "芝",
+          "distance": 2000
         },
         {
           "race_id": "202611140312",
           "race_name": "Fukushima 12R",
           "finish_pos": 1,
           "popularity": 4,
-          "odds": 7.8
+          "odds": 7.8,
+          "surface": "芝",
+          "distance": 1200
         },
         {
           "race_id": "202608150707",
@@ -4368,7 +4408,7 @@
           "date": "2026-11-14",
           "course": "Fukushima",
           "race_name": "Fukushima 12R",
-          "surface": "Turf",
+          "surface": "芝",
           "distance": 1200,
           "baba": "良",
           "finish_pos": 1,
@@ -4462,14 +4502,18 @@
           "race_name": "ディセンバーステークス",
           "finish_pos": 14,
           "popularity": 16,
-          "odds": 251.6
+          "odds": 251.6,
+          "surface": "芝",
+          "distance": 1800
         },
         {
           "race_id": "202610040511",
           "race_name": "毎日王冠",
           "finish_pos": 15,
           "popularity": 16,
-          "odds": 383.3
+          "odds": 383.3,
+          "surface": "芝",
+          "distance": 1800
         },
         {
           "race_id": "202608220407",
@@ -4717,7 +4761,7 @@
           "date": "2026-12-20",
           "course": "Nakayama",
           "race_name": "ディセンバーステークス",
-          "surface": "Turf",
+          "surface": "芝",
           "distance": 1800,
           "baba": "良",
           "finish_pos": 14,
@@ -4731,7 +4775,7 @@
           "date": "2026-10-04",
           "course": "Tokyo",
           "race_name": "毎日王冠",
-          "surface": "Turf",
+          "surface": "芝",
           "distance": 1800,
           "baba": "良",
           "finish_pos": 15,
@@ -5035,7 +5079,9 @@
           "race_name": "甲斐路ステークス",
           "finish_pos": 1,
           "popularity": 1,
-          "odds": 3.8
+          "odds": 3.8,
+          "surface": "芝",
+          "distance": 1800
         },
         {
           "race_id": "202607050310",
@@ -5137,7 +5183,7 @@
           "date": "2026-10-18",
           "course": "Tokyo",
           "race_name": "甲斐路ステークス",
-          "surface": "Turf",
+          "surface": "芝",
           "distance": 1800,
           "baba": "良",
           "finish_pos": 1,
@@ -5231,14 +5277,18 @@
           "race_name": "福島記念",
           "finish_pos": 5,
           "popularity": 15,
-          "odds": 94.1
+          "odds": 94.1,
+          "surface": "芝",
+          "distance": 2000
         },
         {
           "race_id": "202611080511",
           "race_name": "アルゼンチン共和国杯",
           "finish_pos": 15,
           "popularity": 17,
-          "odds": 105.1
+          "odds": 105.1,
+          "surface": "芝",
+          "distance": 2500
         },
         {
           "race_id": "202611080202",
@@ -5252,7 +5302,9 @@
           "race_name": "オクトーバーステークス",
           "finish_pos": 9,
           "popularity": 6,
-          "odds": 13.8
+          "odds": 13.8,
+          "surface": "芝",
+          "distance": 2000
         },
         {
           "race_id": "202608300408",
@@ -5529,7 +5581,7 @@
           "date": "2026-11-21",
           "course": "Fukushima",
           "race_name": "福島記念",
-          "surface": "Turf",
+          "surface": "芝",
           "distance": 2000,
           "baba": "良",
           "finish_pos": 5,
@@ -5557,7 +5609,7 @@
           "date": "2026-10-12",
           "course": "Tokyo",
           "race_name": "オクトーバーステークス",
-          "surface": "Turf",
+          "surface": "芝",
           "distance": 2000,
           "baba": "良",
           "finish_pos": 9,
@@ -5923,14 +5975,18 @@
           "race_name": "中日新聞杯",
           "finish_pos": 4,
           "popularity": 6,
-          "odds": 10.1
+          "odds": 10.1,
+          "surface": "芝",
+          "distance": 2000
         },
         {
           "race_id": "202610120511",
           "race_name": "オクトーバーステークス",
           "finish_pos": 2,
           "popularity": 4,
-          "odds": 7.9
+          "odds": 7.9,
+          "surface": "芝",
+          "distance": 2000
         },
         {
           "race_id": "202609120911",
@@ -6040,7 +6096,7 @@
           "date": "2026-12-12",
           "course": "Chukyo",
           "race_name": "中日新聞杯",
-          "surface": "Turf",
+          "surface": "芝",
           "distance": 2000,
           "baba": "良",
           "finish_pos": 4,
@@ -6054,7 +6110,7 @@
           "date": "2026-10-12",
           "course": "Tokyo",
           "race_name": "オクトーバーステークス",
-          "surface": "Turf",
+          "surface": "芝",
           "distance": 2000,
           "baba": "良",
           "finish_pos": 2,
@@ -6392,7 +6448,9 @@
           "race_name": "中日新聞杯",
           "finish_pos": 15,
           "popularity": 13,
-          "odds": 61.1
+          "odds": 61.1,
+          "surface": "芝",
+          "distance": 2000
         },
         {
           "race_id": "202508310411",
@@ -6510,7 +6568,7 @@
           "date": "2026-12-12",
           "course": "Chukyo",
           "race_name": "中日新聞杯",
-          "surface": "Turf",
+          "surface": "芝",
           "distance": 2000,
           "baba": "良",
           "finish_pos": 15,
