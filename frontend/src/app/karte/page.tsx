@@ -741,8 +741,42 @@ export default function SpecialKartePage() {
       .sort((a, b) => b.dangerHits?.length - a.dangerHits?.length || (Number(a.horse.popularity || 99) - Number(b.horse.popularity || 99)))
       .slice(0, 2);
 
-    return { win, partner, danger };
-  }, [karte?.horses, mining?.highlights]);
+    const forcedWin = Array.isArray((mining as any)?.forced_winner_picks) ? (mining as any).forced_winner_picks : [];
+    const forcedPartner = Array.isArray((mining as any)?.forced_opponent_picks) ? (mining as any).forced_opponent_picks : [];
+    const forcedDanger = Array.isArray((mining as any)?.forced_danger_picks) ? (mining as any).forced_danger_picks : [];
+
+    const toPickEntries = (arr: any[], tag: string) =>
+      arr.map((item: any) => {
+        const name = typeof item === "string" ? item : item?.name || "";
+        const reason = typeof item === "string" ? "強制指定" : item?.reason || "強制指定";
+        const found = horses.find((h: any) => String(h.horse_name || "").trim() === String(name).trim());
+        return {
+          horse: found || { horse_num: 0, horse_name: name, popularity: 0, style_label: "-" },
+          winHits: tag === "win" ? [reason] : [],
+          partnerHits: tag === "partner" ? [reason] : [],
+          dangerHits: tag === "danger" ? [reason] : [],
+          forced: true,
+        };
+      });
+
+    const mergePickEntries = (autoArr: any[], forcedArr: any[]) => {
+      const seen = new Set<string>();
+      const out: any[] = [];
+      for (const x of [...forcedArr, ...(autoArr || [])]) {
+        const key = String(x?.horse?.horse_name || "").trim();
+        if (!key || seen.has(key)) continue;
+        seen.add(key);
+        out.push(x);
+      }
+      return out;
+    };
+
+    return {
+      win: mergePickEntries(win, toPickEntries(forcedWin, "win")),
+      partner: mergePickEntries(partner, toPickEntries(forcedPartner, "partner")),
+      danger: mergePickEntries(danger, toPickEntries(forcedDanger, "danger")),
+    };
+  }, [karte?.horses, mining?.highlights, (mining as any)?.forced_winner_picks, (mining as any)?.forced_opponent_picks, (mining as any)?.forced_danger_picks]); // FORCED_PICKS_UI_FALLBACK
 
   const sortedHorses = Array.isArray(karte?.horses) ? [...karte.horses].sort((a, b) =>
         sortBy === "score" ? ((b.m_score - a.m_score) || ((b.popularity || 0) - (a.popularity || 0)) || ((b.odds || 0) - (a.odds || 0))) : a.horse_num - b.horse_num
@@ -963,7 +997,7 @@ export default function SpecialKartePage() {
                     ))}
                   </ul>
 
-                  {(autoHorsePicks.win?.length > 0 || autoHorsePicks.partner?.length > 0 || autoHorsePicks.danger?.length > 0) && (
+                  {(autoHorsePicks.win?.length > 0 || autoHorsePicks.partner?.length > 0 || autoHorsePicks.danger?.length > 0 || ((mining as any)?.forced_winner_picks?.length ?? 0) > 0 || ((mining as any)?.forced_opponent_picks?.length ?? 0) > 0 || ((mining as any)?.forced_danger_picks?.length ?? 0) > 0) && (
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-2 pt-2 border-t border-indigo-700/50">
                       <div className="bg-amber-950/40 border border-amber-600/50 rounded p-2">
                         <div className="text-[10px] font-bold text-amber-300 mb-1">👑 勝ち馬候補（自動突合）</div>
