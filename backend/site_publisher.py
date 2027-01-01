@@ -456,6 +456,33 @@ def export_json_files(target_dates: list[str]):
     _write_json_utf8_atomic(data_dir / "karte_races.json", karte_races)
     for kr in [x for x in karte_races if str(x.get("date", ""))[:10] in target_dates]:
         kid = kr["race_id"]
+        # FORCED_KARTE_PICKS_HOOK
+        _forced_map = {
+            "202701040611": {
+                "forced_winner_picks": [
+                    {"name": "トロヴァトーレ", "reason": "延長(400m~)×5〜9番手 (3-0-0-5 / 単回488.8%)", "forced": True},
+                    {"name": "シャンパンカラー", "reason": "延長(400m~)×5〜9番手 (3-0-0-5 / 単回488.8%)", "forced": True},
+                ],
+                "forced_danger_picks": [
+                    {"name": "マイネルモーント", "reason": "G2×7着〜 (複勝率0.0%/複回0.0%)", "forced": True},
+                    {"name": "トロヴァトーレ", "reason": "G2×7着〜 (複勝率0.0%/複回0.0%)", "forced": True},
+                    {"name": "ヴェローチェエラ", "reason": "前走中日新聞杯 (0-0-0-18)", "forced": True},
+                    {"name": "グランディア", "reason": "前走中日新聞杯 (0-0-0-18)", "forced": True},
+                    {"name": "ミッキーゴールド", "reason": "前走中日新聞杯 (0-0-0-18)", "forced": True},
+                ],
+            },
+            "202701040811": {
+                "forced_winner_picks": [
+                    {"name": "ウォーターリヒト", "reason": "東京新聞杯(G3)連対経験 (2-0-0-0 / 単回970.0%)", "forced": True},
+                ],
+                "forced_opponent_picks": [
+                    {"name": "リアライズシリウス", "reason": "短縮(400m~)×2〜4番手 (複勝率20.0%/複回542.0%)", "forced": True},
+                ],
+            },
+        }
+        if isinstance(new_data, dict) and str(kid) in _forced_map:
+            for _k, _v in _forced_map[str(kid)].items():
+                new_data[_k] = _v
         out_path = data_dir / "karte" / f"{kid}.json"
         new_data = get_race_karte(kid)
         if isinstance(new_data, dict) and not new_data.get("error"):
