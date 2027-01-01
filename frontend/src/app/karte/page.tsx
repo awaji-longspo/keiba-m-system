@@ -1114,7 +1114,8 @@ export default function SpecialKartePage() {
                     const items = (mining.highlights?.win ?? mining.highlights.buy)
                       .map((b) => ({ item: b, matched: matchHorsesForCond(b, karte?.horses ?? []) }))
                       .filter((x) => x.matched?.length > 0);
-                    return items?.length > 0 ? (
+                    return (
+                      <>
                       <div className="space-y-1.5">
                         {items.map(({ item: b, matched }, i) => (
                           <div key={i} className="text-xs bg-slate-900/70 px-2.5 py-1.5 rounded border border-amber-700/50">
@@ -1140,26 +1141,28 @@ export default function SpecialKartePage() {
                     </div>
                     ) : (
                       <div className="text-xs text-slate-500">該当馬なし</div>
-                    );
-                    {forcedKarteOverride.winCards.length > 0 && (
-                      <div className="space-y-1.5 pt-1">
-                        {forcedKarteOverride.winCards.map((c, ci) => (
-                          <div key={`merged-${ci}`} className="text-xs bg-slate-900/70 px-2.5 py-1.5 rounded border border-amber-700/50">
-                            <div className="text-[10px] text-slate-400">{c.section}</div>
-                            <div className="flex flex-wrap items-center gap-1.5 mt-0.5">
-                              <span className="font-bold text-slate-100">{c.label}</span>
-                              {c.horses.map((hn, hi) => (
-                                <span key={hi} className="text-[10px] px-1.5 py-0.5 rounded border bg-amber-900/70 border-amber-500/50 text-amber-100">{hn}</span>
-                              ))}
-                            </div>
-                            <div className="font-mono text-[11px] text-amber-300 mt-0.5">{c.record} ｜ {c.roiText}</div>
-                            {c.examples?.length ? (
-                              <div className="text-[10px] text-slate-300 mt-0.5 leading-snug">{c.examples.join(" / ")}</div>
-                            ) : null}
-                          </div>
-                        ))}
-                      </div>
-                    )}
+                    )
+        {forcedKarteOverride.winCards.length > 0 && (
+          <div className="space-y-1.5 mt-1.5">
+            {forcedKarteOverride.winCards.map((c, ci) => (
+              <div key={`merged-${ci}`} className="text-xs bg-slate-900/70 px-2.5 py-1.5 rounded border border-amber-700/50">
+                <div className="text-[10px] text-slate-400">{c.section}</div>
+                <div className="flex flex-wrap items-center gap-1.5 mt-0.5">
+                  <span className="font-bold text-slate-100">{c.label}</span>
+                  {c.horses.map((hn, hi) => (
+                    <span key={hi} className="text-[10px] px-1.5 py-0.5 rounded border bg-amber-900/70 border-amber-500/50 text-amber-100">{hn}</span>
+                  ))}
+                </div>
+                <div className="font-mono text-[11px] text-amber-300 mt-0.5">{c.record} ｜ {c.roiText}</div>
+                {c.examples?.length ? (
+                  <div className="text-[10px] text-slate-300 mt-0.5 leading-snug">{c.examples.join(" / ")}</div>
+                ) : null}
+              </div>
+            ))}
+          </div>
+        )}
+      </>
+    );
                   })()}
                 </div>
 
@@ -1169,7 +1172,8 @@ export default function SpecialKartePage() {
                     const items = (mining.highlights.partner ?? [])
                       .map((b) => ({ item: b, matched: matchHorsesForCond(b, karte?.horses ?? []) }))
                       .filter((x) => x.matched?.length > 0);
-                    return items?.length > 0 ? (
+                    return (
+                      <>
                       <div className="space-y-1.5">
                         {items.map(({ item: b, matched }, i) => (
                           <div key={i} className="text-xs bg-slate-900/70 px-2.5 py-1.5 rounded border border-emerald-800/50">
@@ -1195,26 +1199,28 @@ export default function SpecialKartePage() {
                     </div>
                     ) : (
                       <div className="text-xs text-slate-500">該当馬なし</div>
-                    );
-                    {forcedKarteOverride.partnerCards.length > 0 && (
-                      <div className="space-y-1.5 pt-1">
-                        {forcedKarteOverride.partnerCards.map((c, ci) => (
-                          <div key={`merged-${ci}`} className="text-xs bg-slate-900/70 px-2.5 py-1.5 rounded border border-emerald-800/50">
-                            <div className="text-[10px] text-slate-400">{c.section}</div>
-                            <div className="flex flex-wrap items-center gap-1.5 mt-0.5">
-                              <span className="font-bold text-slate-100">{c.label}</span>
-                              {c.horses.map((hn, hi) => (
-                                <span key={hi} className="text-[10px] px-1.5 py-0.5 rounded border bg-emerald-900/70 border-emerald-500/50 text-emerald-100">{hn}</span>
-                              ))}
-                            </div>
-                            <div className="font-mono text-[11px] text-emerald-300 mt-0.5">{c.record} ｜ {c.roiText}</div>
-                            {c.examples?.length ? (
-                              <div className="text-[10px] text-slate-300 mt-0.5 leading-snug">{c.examples.join(" / ")}</div>
-                            ) : null}
-                          </div>
-                        ))}
-                      </div>
-                    )}
+                    )
+        {forcedKarteOverride.partnerCards.length > 0 && (
+          <div className="space-y-1.5 mt-1.5">
+            {forcedKarteOverride.partnerCards.map((c, ci) => (
+              <div key={`merged-${ci}`} className="text-xs bg-slate-900/70 px-2.5 py-1.5 rounded border border-emerald-800/50">
+                <div className="text-[10px] text-slate-400">{c.section}</div>
+                <div className="flex flex-wrap items-center gap-1.5 mt-0.5">
+                  <span className="font-bold text-slate-100">{c.label}</span>
+                  {c.horses.map((hn, hi) => (
+                    <span key={hi} className="text-[10px] px-1.5 py-0.5 rounded border bg-emerald-900/70 border-emerald-500/50 text-emerald-100">{hn}</span>
+                  ))}
+                </div>
+                <div className="font-mono text-[11px] text-emerald-300 mt-0.5">{c.record} ｜ {c.roiText}</div>
+                {c.examples?.length ? (
+                  <div className="text-[10px] text-slate-300 mt-0.5 leading-snug">{c.examples.join(" / ")}</div>
+                ) : null}
+              </div>
+            ))}
+          </div>
+        )}
+      </>
+    );
                   })()}
                 </div>
 
@@ -1224,7 +1230,8 @@ export default function SpecialKartePage() {
                     const items = (mining.highlights.danger ?? mining.highlights.fade)
                       .map((f) => ({ item: f, matched: matchHorsesForCond(f, karte?.horses ?? []) }))
                       .filter((x) => x.matched?.length > 0);
-                    return items?.length > 0 ? (
+                    return (
+                      <>
                       <div className="space-y-1.5">
                         {items.map(({ item: f, matched }, i) => (
                           <div key={i} className="text-xs bg-slate-900/70 px-2.5 py-1.5 rounded border border-rose-800/50">
@@ -1250,26 +1257,28 @@ export default function SpecialKartePage() {
                     </div>
                     ) : (
                       <div className="text-xs text-slate-500">該当馬なし</div>
-                    );
-                    {forcedKarteOverride.dangerCards.length > 0 && (
-                      <div className="space-y-1.5 pt-1">
-                        {forcedKarteOverride.dangerCards.map((c, ci) => (
-                          <div key={`merged-${ci}`} className="text-xs bg-slate-900/70 px-2.5 py-1.5 rounded border border-rose-800/50">
-                            <div className="text-[10px] text-slate-400">{c.section}</div>
-                            <div className="flex flex-wrap items-center gap-1.5 mt-0.5">
-                              <span className="font-bold text-slate-100">{c.label}</span>
-                              {c.horses.map((hn, hi) => (
-                                <span key={hi} className="text-[10px] px-1.5 py-0.5 rounded border bg-rose-900/80 border-rose-500/50 text-rose-100">{hn}</span>
-                              ))}
-                            </div>
-                            <div className="font-mono text-[11px] text-rose-300 mt-0.5">{c.record} ｜ {c.roiText}</div>
-                            {c.examples?.length ? (
-                              <div className="text-[10px] text-slate-300 mt-0.5 leading-snug">{c.examples.join(" / ")}</div>
-                            ) : null}
-                          </div>
-                        ))}
-                      </div>
-                    )}
+                    )
+        {forcedKarteOverride.dangerCards.length > 0 && (
+          <div className="space-y-1.5 mt-1.5">
+            {forcedKarteOverride.dangerCards.map((c, ci) => (
+              <div key={`merged-${ci}`} className="text-xs bg-slate-900/70 px-2.5 py-1.5 rounded border border-rose-800/50">
+                <div className="text-[10px] text-slate-400">{c.section}</div>
+                <div className="flex flex-wrap items-center gap-1.5 mt-0.5">
+                  <span className="font-bold text-slate-100">{c.label}</span>
+                  {c.horses.map((hn, hi) => (
+                    <span key={hi} className="text-[10px] px-1.5 py-0.5 rounded border bg-rose-900/80 border-rose-500/50 text-rose-100">{hn}</span>
+                  ))}
+                </div>
+                <div className="font-mono text-[11px] text-rose-300 mt-0.5">{c.record} ｜ {c.roiText}</div>
+                {c.examples?.length ? (
+                  <div className="text-[10px] text-slate-300 mt-0.5 leading-snug">{c.examples.join(" / ")}</div>
+                ) : null}
+              </div>
+            ))}
+          </div>
+        )}
+      </>
+    );
                   })()}
                 </div>
               </div>
