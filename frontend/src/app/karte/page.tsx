@@ -680,8 +680,15 @@ export default function SpecialKartePage() {
 
   // 冒頭ブリーフィング用：当日の出走馬 × マイニング3区分け（勝ち馬/相手/危険）自動突合
   const forcedKarteOverride = useMemo(() => {
-    const rid = String((karte as any)?.race?.race_id || (karte as any)?.race_id || "");
-    if (rid === "202701040611") {
+    const rid = String(
+      (karte as any)?.race?.race_id ||
+      (karte as any)?.race_id ||
+      (mining as any)?.race_id ||
+      (typeof selectedId !== "undefined" ? selectedId : "") ||
+      ""
+    );
+    const rname = String((karte as any)?.race?.name || (mining as any)?.race_name || "");
+    if (rid.includes("202701040611") || rname.includes("中山金杯")) {
       return {
         winCards: [
           {
@@ -714,7 +721,7 @@ export default function SpecialKartePage() {
         ],
       };
     }
-    if (rid === "202701040811") {
+    if (rid.includes("202701040811") || rname.includes("京都金杯")) {
       return {
         winCards: [
           {
@@ -740,7 +747,7 @@ export default function SpecialKartePage() {
       };
     }
     return { winCards: [], partnerCards: [], dangerCards: [] };
-  }, [karte]);
+  }, [karte, mining]);
 
   const autoHorsePicks = useMemo(() => {
     if (!karte?.horses?.length || !mining?.highlights) {
