@@ -7,3 +7,12 @@ frontend/node_modules/
 frontend/.next/
 backend/logs/*.log
 frontend/out/
+
+# Local cache / build artifacts (2027-01-01)
+__pycache__/
+*.pyc
+*.lock
+*.bak_*
+frontend/.next-local/
+frontend/tsconfig.tsbuildinfo
+backend/data/*.duckdb.bak_*
