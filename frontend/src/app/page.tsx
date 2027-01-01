@@ -215,7 +215,7 @@ export default function DashboardPage() {
 
         <div className="lg:col-span-2 bg-slate-800 p-5 rounded-xl border border-slate-700">
           <div className="flex items-center justify-between mb-2">
-            <span className="text-xs font-bold text-slate-400">運用残高推移グラフ（初期資金 ¥100,000）</span>
+            <span className="text-xs font-bold text-slate-400">運用残高推移グラフ（初期資金 ¥{(portfolio.initial_balance ?? 300000).toLocaleString()}）</span>
             <span className="text-xs text-slate-500">30秒ごとに画面自動同期</span>
           </div>
           <div className="h-40 w-full">

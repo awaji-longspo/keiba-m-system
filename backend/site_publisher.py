@@ -379,11 +379,18 @@ def export_shadow_portfolio_json(data_dir: Path, db_path: Path | None = None) ->
             "current_balance": int(bankroll),
             "peak_balance": int(peak),
             "net_profit": net_profit,
+            "total_bets": 0,
+            "settled_bets": 0,
+            "pending_bets": 0,
+            "win_count": 0,
+            "win_rate": 0.0,
+            "total_stake": 0,
+            "total_payout": 0,
+            "roi_pct": 0.0,
+            "bets": [],
+            "chart": [{"name": "2027/01/01 (Reset)", "balance": int(bankroll), "profit": net_profit}],
             "updated_at": str(updated_at),
         })
-        chart = existing.get("chart")
-        if not isinstance(chart, list) or not chart:
-            existing["chart"] = [{"name": "2027-01-01 (Reset)", "balance": int(bankroll)}]
         _write_json_utf8_atomic(p_path, existing)
         out_fe = Path(r"C:\Users\awaji\keiba-m-system\frontend\public\data\portfolio.json")
         if out_fe.parent.exists():
