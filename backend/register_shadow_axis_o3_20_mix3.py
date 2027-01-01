@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 import argparse
 from datetime import date, datetime
@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 
 DEFAULT_DB = r"C:\Users\awaji\keiba-m-system\backend\data\keiba.duckdb"
-RULE_VERSION = "AXIS_O3_20_MIX3_v1"
+RULE_VERSION = "C_HYBRID_MIX_v1"
 
 STAGES = {
     0: 100,
@@ -77,41 +77,66 @@ def load_prev_features(con: duckdb.DuckDBPyConnection, hid_list: list[str], cuto
     if not hid_list:
         return pd.DataFrame(columns=["hid10", "prev_runs", "fin_delta", "c4_delta", "prev_top3"])
 
+    tables = list_tables(con)
     placeholders = ",".join(["?"] * len(hid_list))
-    hist = con.execute(f"""
-        SELECT
-            CAST(race_id AS VARCHAR) AS race_id,
-            REGEXP_EXTRACT(CAST(horse_id AS VARCHAR), '(\\d{{10}})', 1) AS hid10,
-            TRY_CAST(finish_pos AS INT) AS finish_pos,
-            TRY_CAST(corner4_pos AS DOUBLE) AS c4
-        FROM race_results
-        WHERE REGEXP_EXTRACT(CAST(horse_id AS VARCHAR), '(\\d{{10}})', 1) IN ({placeholders})
-          AND SUBSTR(CAST(race_id AS VARCHAR), 1, 8) < ?
-          AND TRY_CAST(finish_pos AS INT) BETWEEN 1 AND 18
-        ORDER BY hid10 ASC, race_id DESC
-    """, hid_list + [cutoff_date_compact]).df()
+    frames = []
 
-    if hist.empty:
+    if "race_results" in tables:
+        rr_cols = {str(r[1]).lower() for r in con.execute("PRAGMA table_info('race_results')").fetchall()}
+        c4_expr = "TRY_CAST(corner4_pos AS DOUBLE)" if "corner4_pos" in rr_cols else ("TRY_CAST(c4 AS DOUBLE)" if "c4" in rr_cols else "NULL")
+        hid_expr = "REGEXP_EXTRACT(CAST(horse_id AS VARCHAR), '(\\d{10})', 1)" if "horse_id" in rr_cols else "CAST(horse_id_10 AS VARCHAR)"
+        rr_df = con.execute(f"""
+            SELECT
+                CAST(race_id AS VARCHAR) AS race_id,
+                {hid_expr} AS hid10,
+                TRY_CAST(finish_pos AS INT) AS finish_pos,
+                {c4_expr} AS c4
+            FROM race_results
+            WHERE {hid_expr} IN ({placeholders})
+              AND SUBSTR(CAST(race_id AS VARCHAR), 1, 8) < ?
+              AND TRY_CAST(finish_pos AS INT) BETWEEN 1 AND 18
+        """, [*hid_list, cutoff_date_compact]).df()
+        if not rr_df.empty:
+            frames.append(rr_df)
+
+    covered_hids = set(frames[0]["hid10"].dropna().unique()) if frames else set()
+    missing_hids = [h for h in hid_list if h not in covered_hids]
+    if missing_hids and "horse_full_results" in tables:
+        ph2 = ",".join(["?"] * len(missing_hids))
+        hfr_df = con.execute(f"""
+            SELECT
+                CAST(race_id AS VARCHAR) AS race_id,
+                REGEXP_EXTRACT(CAST(horse_id_10 AS VARCHAR), '(\\d{10})', 1) AS hid10,
+                TRY_CAST(finish_pos AS INT) AS finish_pos,
+                TRY_CAST(c4 AS DOUBLE) AS c4
+            FROM horse_full_results
+            WHERE REGEXP_EXTRACT(CAST(horse_id_10 AS VARCHAR), '(\\d{10})', 1) IN ({ph2})
+              AND SUBSTR(CAST(race_id AS VARCHAR), 1, 8) < ?
+              AND TRY_CAST(finish_pos AS INT) BETWEEN 1 AND 18
+        """, [*missing_hids, cutoff_date_compact]).df()
+        if not hfr_df.empty:
+            frames.append(hfr_df)
+
+    if not frames:
         return pd.DataFrame(columns=["hid10", "prev_runs", "fin_delta", "c4_delta", "prev_top3"])
 
-    rows = []
-    for hid, g in hist.groupby("hid10", sort=False):
-        n = len(g)
-        if n < 2:
-            continue
-        p1 = g.iloc[0]
-        p2 = g.iloc[1]
-        fin_delta = float(p2["finish_pos"] - p1["finish_pos"]) if pd.notna(p1["finish_pos"]) and pd.notna(p2["finish_pos"]) else 0.0
-        c4_delta = float(p2["c4"] - p1["c4"]) if pd.notna(p1["c4"]) and pd.notna(p2["c4"]) else 0.0
-        prev_top3 = 1.0 if (pd.notna(p1["finish_pos"]) and int(p1["finish_pos"]) <= 3) else 0.0
-        rows.append({
-            "hid10": str(hid),
-            "prev_runs": int(n),
-            "fin_delta": fin_delta,
-            "c4_delta": c4_delta,
-            "prev_top3": prev_top3,
-        })
-    return pd.DataFrame(rows)
+    hist = pd.concat(frames, ignore_index=True).drop_duplicates(subset=["race_id", "hid10"], keep="first")
+    hist = hist.sort_values(["hid10", "race_id"]).reset_index(drop=True)
+    grp = hist.groupby("hid10", sort=False)
+    prev1_fin = grp["finish_pos"].shift(1)
+    prev2_fin = grp["finish_pos"].shift(2)
+    prev1_c4 = grp["c4"].shift(1)
+    prev2_c4 = grp["c4"].shift(2)
+
+    out = pd.DataFrame({
+        "hid10": hist["hid10"],
+        "prev_runs": grp["finish_pos"].cumcount() + 1,
+        "fin_delta": (prev2_fin - prev1_fin).fillna(0.0),
+        "c4_delta": (prev2_c4 - prev1_c4).fillna(0.0),
+        "prev_top3": (prev1_fin <= 3).astype(float),
+    })
+    return out.groupby("hid10", as_index=False).last()
+
 
 def zscore_series(s: pd.Series) -> pd.Series:
     std = s.std()

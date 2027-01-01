@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 import argparse
 import re
@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 
 DEFAULT_DB = r"C:\Users\awaji\keiba-m-system\backend\data\keiba.duckdb"
-RULE_VERSION = "AXIS_O3_20_MIX3_v1"
+RULE_VERSION = "C_HYBRID_MIX_v1"
 INIT_BANKROLL = 300_000
 
 # (stage, stake_per_pt, promote_at, demote_below)
@@ -23,7 +23,7 @@ DDL_SHADOW = """
 CREATE TABLE IF NOT EXISTS shadow_axis_o3_20_mix3 (
     run_date            DATE,
     race_id             VARCHAR PRIMARY KEY,
-    rule_version        VARCHAR DEFAULT 'AXIS_O3_20_MIX3_v1',
+    rule_version        VARCHAR DEFAULT 'C_HYBRID_MIX_v1',
     stage               INTEGER DEFAULT 0,
     odds_snapshot_at    TIMESTAMP,
     axis_hid10          VARCHAR,
@@ -268,3 +268,30 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+
+def load_results_with_hfr_fallback(con: duckdb.DuckDBPyConnection, race_ids: list[str]) -> pd.DataFrame:
+    """rt_race_results / race_results を優先し、欠損分を horse_full_results で補完する。"""
+    if not race_ids:
+        return pd.DataFrame(columns=["race_id", "hid10", "finish_pos"])
+    tables = {str(r[0]) for r in con.execute("SHOW TABLES").fetchall()}
+    ph = ",".join(["?"] * len(race_ids))
+    frames = []
+    for tbl, hid_col in [("rt_race_results", "horse_id"), ("race_results", "horse_id"), ("horse_full_results", "horse_id_10")]:
+        if tbl not in tables:
+            continue
+        cols = {str(r[1]).lower() for r in con.execute(f"PRAGMA table_info('{tbl}')").fetchall()}
+        hcol = hid_col if hid_col in cols else ("horse_id_10" if "horse_id_10" in cols else "horse_id")
+        df = con.execute(f"""
+            SELECT CAST(race_id AS VARCHAR) AS race_id,
+                   REGEXP_EXTRACT(CAST({hcol} AS VARCHAR), '(\\d{{10}})', 1) AS hid10,
+                   TRY_CAST(finish_pos AS INT) AS finish_pos
+            FROM {tbl}
+            WHERE CAST(race_id AS VARCHAR) IN ({ph})
+              AND TRY_CAST(finish_pos AS INT) BETWEEN 1 AND 18
+        """, race_ids).df()
+        if not df.empty:
+            frames.append(df)
+    if not frames:
+        return pd.DataFrame(columns=["race_id", "hid10", "finish_pos"])
+    return pd.concat(frames, ignore_index=True).drop_duplicates(subset=["race_id", "hid10"], keep="first")
