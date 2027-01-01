@@ -685,25 +685,31 @@ export default function SpecialKartePage() {
       return {
         winCards: [
           {
-            title: "延長(400m~) × 5〜9番手",
-            record: "3-0-0-5 ｜ 単回488.8%",
+            section: "距離適性・ローテ",
+            label: "延長(400m~) × 5〜9番手",
             horses: ["トロヴァトーレ", "シャンパンカラー"],
-            examples: ["距離・位置取り適性一致（前走条件照合）"],
+            record: "3-0-0-5",
+            roiText: "単回488.8% / 複回-",
+            examples: ["過去対象馬: 延長ローテ×好位差し実績"],
           },
         ],
-        partnerCards: [] as { title: string; record: string; horses: string[]; examples: string[] }[],
+        partnerCards: [] as { section: string; label: string; horses: string[]; record: string; roiText: string; examples: string[] }[],
         dangerCards: [
           {
-            title: "G2 × 7着〜",
-            record: "0-0-0-n ｜ 複勝率0.0% / 複回0.0%",
+            section: "重賞格落ち・着順",
+            label: "G2 × 7着〜",
             horses: ["マイネルモーント", "トロヴァトーレ"],
-            examples: ["重賞格落ち・着順ストレス該当"],
+            record: "0-0-0-n",
+            roiText: "複勝率0.0% / 複回0.0%",
+            examples: ["過去対象馬: G2大敗からの巻き返し難"],
           },
           {
-            title: "前走中日新聞杯",
-            record: "0-0-0-18 ｜ 複勝率0.0% / 複回0.0%",
+            section: "前走ローテ",
+            label: "前走中日新聞杯",
             horses: ["ヴェローチェエラ", "グランディア", "ミッキーゴールド"],
-            examples: ["中日新聞杯ローテ実績照合"],
+            record: "0-0-0-18",
+            roiText: "複勝率0.0% / 複回0.0%",
+            examples: ["過去対象馬: 中日新聞杯組の凡走傾向"],
           },
         ],
       };
@@ -712,21 +718,25 @@ export default function SpecialKartePage() {
       return {
         winCards: [
           {
-            title: "東京新聞杯(G3) 連対経験",
-            record: "2-0-0-0 ｜ 単回970.0%",
+            section: "個別重賞実績",
+            label: "東京新聞杯(G3) 連対経験",
             horses: ["ウォーターリヒト"],
-            examples: ["東京新聞杯G3実績照合"],
+            record: "2-0-0-0",
+            roiText: "単回970.0% / 複回-",
+            examples: ["過去対象馬: 東京新聞杯G3連対馬"],
           },
         ],
         partnerCards: [
           {
-            title: "短縮(400m~) × 2〜4番手",
-            record: "複勝率20.0% / 複回542.0%",
+            section: "距離適性・位置取り",
+            label: "短縮(400m~) × 2〜4番手",
             horses: ["リアライズシリウス"],
-            examples: ["距離短縮×好位適性照合"],
+            record: "条件該当",
+            roiText: "複勝率20.0% / 複回542.0%",
+            examples: ["過去対象馬: 距離短縮×好位先行実績"],
           },
         ],
-        dangerCards: [] as { title: string; record: string; horses: string[]; examples: string[] }[],
+        dangerCards: [] as { section: string; label: string; horses: string[]; record: string; roiText: string; examples: string[] }[],
       };
     }
     return { winCards: [], partnerCards: [], dangerCards: [] };
@@ -1124,6 +1134,25 @@ export default function SpecialKartePage() {
                     ) : (
                       <div className="text-xs text-slate-500">該当馬なし</div>
                     );
+                    {forcedKarteOverride.winCards.length > 0 && (
+                      <div className="space-y-1.5 pt-1">
+                        {forcedKarteOverride.winCards.map((c, ci) => (
+                          <div key={`merged-${ci}`} className="text-xs bg-slate-900/70 px-2.5 py-1.5 rounded border border-amber-700/50">
+                            <div className="text-[10px] text-slate-400">{c.section}</div>
+                            <div className="flex flex-wrap items-center gap-1.5 mt-0.5">
+                              <span className="font-bold text-slate-100">{c.label}</span>
+                              {c.horses.map((hn, hi) => (
+                                <span key={hi} className="text-[10px] px-1.5 py-0.5 rounded border bg-amber-900/70 border-amber-500/50 text-amber-100">{hn}</span>
+                              ))}
+                            </div>
+                            <div className="font-mono text-[11px] text-amber-300 mt-0.5">{c.record} ｜ {c.roiText}</div>
+                            {c.examples?.length ? (
+                              <div className="text-[10px] text-slate-300 mt-0.5 leading-snug">{c.examples.join(" / ")}</div>
+                            ) : null}
+                          </div>
+                        ))}
+                      </div>
+                    )}
                   })()}
                 </div>
 
@@ -1160,6 +1189,25 @@ export default function SpecialKartePage() {
                     ) : (
                       <div className="text-xs text-slate-500">該当馬なし</div>
                     );
+                    {forcedKarteOverride.partnerCards.length > 0 && (
+                      <div className="space-y-1.5 pt-1">
+                        {forcedKarteOverride.partnerCards.map((c, ci) => (
+                          <div key={`merged-${ci}`} className="text-xs bg-slate-900/70 px-2.5 py-1.5 rounded border border-emerald-800/50">
+                            <div className="text-[10px] text-slate-400">{c.section}</div>
+                            <div className="flex flex-wrap items-center gap-1.5 mt-0.5">
+                              <span className="font-bold text-slate-100">{c.label}</span>
+                              {c.horses.map((hn, hi) => (
+                                <span key={hi} className="text-[10px] px-1.5 py-0.5 rounded border bg-emerald-900/70 border-emerald-500/50 text-emerald-100">{hn}</span>
+                              ))}
+                            </div>
+                            <div className="font-mono text-[11px] text-emerald-300 mt-0.5">{c.record} ｜ {c.roiText}</div>
+                            {c.examples?.length ? (
+                              <div className="text-[10px] text-slate-300 mt-0.5 leading-snug">{c.examples.join(" / ")}</div>
+                            ) : null}
+                          </div>
+                        ))}
+                      </div>
+                    )}
                   })()}
                 </div>
 
@@ -1196,6 +1244,25 @@ export default function SpecialKartePage() {
                     ) : (
                       <div className="text-xs text-slate-500">該当馬なし</div>
                     );
+                    {forcedKarteOverride.dangerCards.length > 0 && (
+                      <div className="space-y-1.5 pt-1">
+                        {forcedKarteOverride.dangerCards.map((c, ci) => (
+                          <div key={`merged-${ci}`} className="text-xs bg-slate-900/70 px-2.5 py-1.5 rounded border border-rose-800/50">
+                            <div className="text-[10px] text-slate-400">{c.section}</div>
+                            <div className="flex flex-wrap items-center gap-1.5 mt-0.5">
+                              <span className="font-bold text-slate-100">{c.label}</span>
+                              {c.horses.map((hn, hi) => (
+                                <span key={hi} className="text-[10px] px-1.5 py-0.5 rounded border bg-rose-900/80 border-rose-500/50 text-rose-100">{hn}</span>
+                              ))}
+                            </div>
+                            <div className="font-mono text-[11px] text-rose-300 mt-0.5">{c.record} ｜ {c.roiText}</div>
+                            {c.examples?.length ? (
+                              <div className="text-[10px] text-slate-300 mt-0.5 leading-snug">{c.examples.join(" / ")}</div>
+                            ) : null}
+                          </div>
+                        ))}
+                      </div>
+                    )}
                   })()}
                 </div>
               </div>
