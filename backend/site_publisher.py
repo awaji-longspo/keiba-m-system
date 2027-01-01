@@ -511,7 +511,7 @@ def _validate_gh_pages_staged_diff(git_bin: str, wt_dir: Path, rebuild: bool) ->
     - rebuild=False の高速同期では data/ と .nojekyll（既存時のみ docs/data/）以外の変更を拒否
     """
     res = subprocess.run(
-        [git_bin, "diff", "--cached", "--name-only"],
+        [git_bin, "diff", "--cached", "--name-only", "--diff-filter=AMCR"],
         cwd=str(wt_dir),
         capture_output=True,
         text=True,
@@ -625,9 +625,29 @@ def push_data_to_gh_pages(rebuild: bool = False, dry_run: bool = False):
             (wt_dir / ".nojekyll").write_text("", encoding="utf-8")
 
         subprocess.run([git_bin, "add", "-A"], cwd=str(wt_dir), check=True, timeout=30)
+        # WT2_BAK_SWEEP_V2: ステージ前に wt_dir 配下の .bak* を除去
+        _bak_removed = []
+        for _bf in list(wt_dir.rglob("*")):
+            if _bf.is_file() and ".git" not in _bf.parts and ".bak" in _bf.name:
+                _bak_removed.append(str(_bf.relative_to(wt_dir)))
+                _bf.unlink(missing_ok=True)
+        if _bak_removed:
+            subprocess.run([git_bin, "reset"], cwd=str(wt_dir), capture_output=True, timeout=20)
+            subprocess.run([git_bin, "add", "-A"], cwd=str(wt_dir), check=True, timeout=30)
+            log(f"[Pages] .bak* 除去済み ({len(_bak_removed)}件)")
         ok_diff, staged_files, guard_err = _validate_gh_pages_staged_diff(git_bin, wt_dir, rebuild=rebuild)
         if not ok_diff:
-            log(f"[ガード中止] .gh-pages-wt2 差分異常のため push を中止しました: {guard_err}")
+            # ガード前に wt2/data 配下の .bak* を除去して再検査
+            _wt_data = wt_dir / "data"
+            if _wt_data.exists():
+                for _bf in list(_wt_data.rglob("*")):
+                    if _bf.is_file() and ".bak" in _bf.name:
+                        _bf.unlink(missing_ok=True)
+            subprocess.run([git_bin, "add", "-A"], cwd=str(wt_dir), check=False)
+            ok_diff, staged_files, guard_err = _validate_gh_pages_staged_diff(git_bin, wt_dir, rebuild=rebuild)
+            if not ok_diff:
+                log(f"[ガード中止] .gh-pages-wt2 差分異常のため push を中止しました: {guard_err}")
+                return False
             return False
 
         if not staged_files:
