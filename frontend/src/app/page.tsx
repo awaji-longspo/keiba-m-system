@@ -182,9 +182,7 @@ export default function DashboardPage() {
           <div>
             <div className="flex items-center justify-between">
               <span className="text-xs font-bold uppercase tracking-wider text-slate-400">テスト運用残高 (実戦記録)</span>
-              <span className="text-xs px-2 py-0.5 rounded bg-emerald-950 text-emerald-400 border border-emerald-800">
-                {portfolio.strategy_badge || `${portfolio.rule_version ?? "AXIS_O3_20_MIX3_v1"} / Stage ${portfolio.current_stage ?? 0}`}
-              </span>
+              <Link href="/stage" title="Stage昇格・降格基準を見る" className="text-xs px-2 py-0.5 rounded bg-emerald-950 text-emerald-400 border border-emerald-800 hover:bg-emerald-900 hover:border-emerald-600 transition">Stage制</Link>
             </div>
             <div className="text-3xl font-extrabold text-slate-100 mt-2">
               ¥{portfolio.current_balance.toLocaleString()}
