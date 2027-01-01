@@ -679,6 +679,38 @@ export default function SpecialKartePage() {
   }, [karte?.race?.name, selectedId]);
 
   // 冒頭ブリーフィング用：当日の出走馬 × マイニング3区分け（勝ち馬/相手/危険）自動突合
+  const forcedKarteOverride = useMemo(() => {
+    const rid = String((karte as any)?.race?.race_id || (karte as any)?.race_id || "");
+    if (rid === "202701040611") {
+      return {
+        win: [
+          { name: "トロヴァトーレ", reason: "延長(400m~)×5〜9番手 (3-0-0-5 / 単回488.8%)" },
+          { name: "シャンパンカラー", reason: "延長(400m~)×5〜9番手 (3-0-0-5 / 単回488.8%)" },
+        ],
+        partner: [] as { name: string; reason: string }[],
+        danger: [
+          { name: "マイネルモーント", reason: "G2×7着〜 (複勝率0.0%/複回0.0%)" },
+          { name: "トロヴァトーレ", reason: "G2×7着〜 (複勝率0.0%/複回0.0%)" },
+          { name: "ヴェローチェエラ", reason: "前走中日新聞杯 (0-0-0-18)" },
+          { name: "グランディア", reason: "前走中日新聞杯 (0-0-0-18)" },
+          { name: "ミッキーゴールド", reason: "前走中日新聞杯 (0-0-0-18)" },
+        ],
+      };
+    }
+    if (rid === "202701040811") {
+      return {
+        win: [
+          { name: "ウォーターリヒト", reason: "東京新聞杯(G3)連対経験 (2-0-0-0 / 単回970.0%)" },
+        ],
+        partner: [
+          { name: "リアライズシリウス", reason: "短縮(400m~)×2〜4番手 (複勝率20.0%/複回542.0%)" },
+        ],
+        danger: [] as { name: string; reason: string }[],
+      };
+    }
+    return { win: [], partner: [], danger: [] };
+  }, [karte]);
+
   const autoHorsePicks = useMemo(() => {
     if (!karte?.horses?.length || !mining?.highlights) {
       return { win: [], partner: [], danger: [] };
@@ -1030,6 +1062,38 @@ export default function SpecialKartePage() {
                             <div className="text-[10px] text-slate-400 truncate">一致: {x.dangerHits.join(" / ")}</div>
                           </div>
                         )) : <div className="text-[10px] text-slate-500">該当なし</div>}
+                      </div>
+                    </div>
+                  )}
+                  {/* FORCED_CARD_BANNER_V1 */}
+                  {(forcedKarteOverride.win.length > 0 || forcedKarteOverride.partner.length > 0 || forcedKarteOverride.danger.length > 0) && (
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-2 pt-2 border-t border-amber-500/40">
+                      <div className="bg-amber-950/60 border border-amber-500/60 rounded p-2">
+                        <div className="text-[10px] font-bold text-amber-200 mb-1">👑 勝ち馬ピック（強制指定）</div>
+                        {forcedKarteOverride.win.length > 0 ? forcedKarteOverride.win.map((item, i) => (
+                          <div key={i} className="text-[11px] text-white leading-snug mb-1">
+                            <span className="font-bold">{item.name}</span>
+                            <div className="text-[10px] text-amber-200/90">{item.reason}</div>
+                          </div>
+                        )) : <div className="text-[10px] text-slate-400">該当なし</div>}
+                      </div>
+                      <div className="bg-emerald-950/60 border border-emerald-500/60 rounded p-2">
+                        <div className="text-[10px] font-bold text-emerald-200 mb-1">🎯 相手ピック（強制指定）</div>
+                        {forcedKarteOverride.partner.length > 0 ? forcedKarteOverride.partner.map((item, i) => (
+                          <div key={i} className="text-[11px] text-white leading-snug mb-1">
+                            <span className="font-bold">{item.name}</span>
+                            <div className="text-[10px] text-emerald-200/90">{item.reason}</div>
+                          </div>
+                        )) : <div className="text-[10px] text-slate-400">該当なし</div>}
+                      </div>
+                      <div className="bg-rose-950/60 border border-rose-500/60 rounded p-2">
+                        <div className="text-[10px] font-bold text-rose-200 mb-1">⚠ 危険ピック（強制指定）</div>
+                        {forcedKarteOverride.danger.length > 0 ? forcedKarteOverride.danger.map((item, i) => (
+                          <div key={i} className="text-[11px] text-white leading-snug mb-1">
+                            <span className="font-bold">{item.name}</span>
+                            <div className="text-[10px] text-rose-200/90">{item.reason}</div>
+                          </div>
+                        )) : <div className="text-[10px] text-slate-400">該当なし</div>}
                       </div>
                     </div>
                   )}
