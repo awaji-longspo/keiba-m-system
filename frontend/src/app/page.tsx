@@ -59,8 +59,8 @@ function normalizeStatusAndCount(race: any): { cleanStatus: string; headCount: n
 
 export default function DashboardPage() {
   const [portfolio, setPortfolio] = useState<any>({
-    initial_balance: 100000,
-    current_balance: 100000,
+    initial_balance: 300000,
+    current_balance: 300000,
     net_profit: 0,
     total_bets: 0,
     settled_bets: 0,
@@ -183,7 +183,7 @@ export default function DashboardPage() {
             <div className="flex items-center justify-between">
               <span className="text-xs font-bold uppercase tracking-wider text-slate-400">テスト運用残高 (実戦記録)</span>
               <span className="text-xs px-2 py-0.5 rounded bg-emerald-950 text-emerald-400 border border-emerald-800">
-                1/4ケリー動的配分
+                {portfolio.strategy_badge || `${portfolio.rule_version ?? "AXIS_O3_20_MIX3_v1"} / Stage ${portfolio.current_stage ?? 0}`}
               </span>
             </div>
             <div className="text-3xl font-extrabold text-slate-100 mt-2">
