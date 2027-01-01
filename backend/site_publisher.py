@@ -249,32 +249,21 @@ def _write_json_utf8_atomic(path, payload):
         raise
 
 def _merge_kinpai_karte_races(items, k_dir):
-    if not isinstance(items, list):
-        items = []
-    seen = {str(x.get("race_id") or x.get("id") or "") for x in items if isinstance(x, dict)}
-    specs = [
-        ("g_日刊スポーツ賞中山金杯", "2027-01-05", "中山", "日刊スポーツ賞中山金杯"),
-        ("g_スポーツニッポン賞京都金杯", "2027-01-05", "京都", "スポーツニッポン賞京都金杯"),
-    ]
-    for rid, dt, venue_jp, label in specs:
-        if rid in seen:
+    cleaned = []
+    for r in items:
+        if not isinstance(r, dict):
             continue
-        fp = Path(k_dir) / f"{rid}.json"
-        doc = json.loads(fp.read_text(encoding="utf-8-sig")) if fp.exists() else {}
-        name = str(doc.get("race_name") or doc.get("title") or doc.get("name") or label)
-        items.append({
-            "race_id": str(doc.get("race_id") or rid),
-            "date": str(doc.get("date") or dt),
-            "venue": str(doc.get("venue") or venue_jp),
-            "course": str(doc.get("course") or venue_jp),
-            "race_num": doc.get("race_num") or 11,
-            "race_name": name,
-            "name": name,
-            "surface": str(doc.get("surface") or ""),
-            "distance": doc.get("distance") or "",
-        })
-        seen.add(rid)
-    return items
+        rid = str(r.get("race_id") or "")
+        if rid.startswith("g_"):
+            continue
+        r = dict(r)
+        if rid == "202701040611":
+            r["distance"] = 2000
+        if rid == "202612050611":
+            r["surface"] = "Turf"
+        cleaned.append(r)
+    return cleaned
+
 
 def log(msg: str):
     line = f"[{datetime.now().strftime('%Y-%m-%d %H:%M:%S')}] {msg}"
