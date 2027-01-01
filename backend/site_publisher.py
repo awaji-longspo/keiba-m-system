@@ -456,6 +456,8 @@ def export_json_files(target_dates: list[str]):
     _write_json_utf8_atomic(data_dir / "karte_races.json", karte_races)
     for kr in [x for x in karte_races if str(x.get("date", ""))[:10] in target_dates]:
         kid = kr["race_id"]
+        out_path = data_dir / "karte" / f"{kid}.json"
+        new_data = get_race_karte(kid)
         # FORCED_KARTE_PICKS_HOOK
         _forced_map = {
             "202701040611": {
@@ -480,11 +482,12 @@ def export_json_files(target_dates: list[str]):
                 ],
             },
         }
-        if isinstance(new_data, dict) and str(kid) in _forced_map:
+        if str(kid) in _forced_map:
+            if not isinstance(new_data, dict):
+                new_data = {"race_id": str(kid)}
             for _k, _v in _forced_map[str(kid)].items():
                 new_data[_k] = _v
-        out_path = data_dir / "karte" / f"{kid}.json"
-        new_data = get_race_karte(kid)
+
         if isinstance(new_data, dict) and not new_data.get("error"):
             if out_path.exists():
                 try:
