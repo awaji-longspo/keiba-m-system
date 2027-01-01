@@ -336,6 +336,63 @@ def release_lock():
         pass
 
 
+def export_shadow_portfolio_json(data_dir: Path, db_path: Path | None = None) -> None:
+    import duckdb
+    """shadow_axis_o3_20_mix3_state (300k Stage制) を portfolio.json に反映する。"""
+    db = db_path or (Path(__file__).resolve().parent / "data" / "keiba.duckdb")
+    if not db.exists():
+        return
+    con = duckdb.connect(str(db), read_only=True)
+    try:
+        tables = {r[0] for r in con.execute("SHOW TABLES").fetchall()}
+        if "shadow_axis_o3_20_mix3_state" not in tables:
+            return
+        row = con.execute("""
+            SELECT rule_version, current_stage, bankroll, peak_bankroll, updated_at
+            FROM shadow_axis_o3_20_mix3_state
+            ORDER BY updated_at DESC
+            LIMIT 1
+        """).fetchone()
+        if not row:
+            return
+        rule_ver, stage, bankroll, peak, updated_at = row
+        init_bal = 300_000
+        net_profit = int(bankroll) - init_bal
+
+        p_path = data_dir / "portfolio.json"
+        existing = {}
+        if p_path.exists():
+            try:
+                existing = json.loads(p_path.read_text(encoding="utf-8"))
+            except Exception:
+                existing = {}
+        if not isinstance(existing, dict):
+            existing = {}
+
+        stage_stake = {0: 100, 1: 100, 2: 200, 3: 300, 4: 500}.get(int(stage), 100)
+        existing.update({
+            "rule_version": str(rule_ver),
+            "bet_mode": "STAGE_MIX3",
+            "strategy_badge": f"{rule_ver} / Stage {int(stage)} ({stage_stake}pt)",
+            "current_stage": int(stage),
+            "initial_balance": init_bal,
+            "current_balance": int(bankroll),
+            "peak_balance": int(peak),
+            "net_profit": net_profit,
+            "updated_at": str(updated_at),
+        })
+        chart = existing.get("chart")
+        if not isinstance(chart, list) or not chart:
+            existing["chart"] = [{"name": "2027-01-01 (Reset)", "balance": int(bankroll)}]
+        _write_json_utf8_atomic(p_path, existing)
+        out_fe = Path(r"C:\Users\awaji\keiba-m-system\frontend\public\data\portfolio.json")
+        if out_fe.parent.exists():
+            _write_json_utf8_atomic(out_fe, existing)
+        print(f"[Export] portfolio.json synced to {rule_ver} Stage {stage} bankroll={bankroll}")
+    finally:
+        con.close()
+
+
 def export_ev_m_v2_summary(data_dir: Path | None = None) -> Path | None:
     """ev_m_v2 シャドウ並走サマリー（3枠ROI/損益 + SKIP/NO_ODDS分離カバレッジ）を data/ev_m_v2_summary.json へ出力"""
     target_dir = Path(data_dir) if data_dir else (ROOT_DIR / "frontend" / "public" / "data")
@@ -610,58 +667,3 @@ if __name__ == "__main__":
 
 
 
-def export_shadow_portfolio_json(data_dir: Path, db_path: Path | None = None) -> None:
-    import duckdb
-    """shadow_axis_o3_20_mix3_state (300k Stage制) を portfolio.json に反映する。"""
-    db = db_path or (Path(__file__).resolve().parent / "data" / "keiba.duckdb")
-    if not db.exists():
-        return
-    con = duckdb.connect(str(db), read_only=True)
-    try:
-        tables = {r[0] for r in con.execute("SHOW TABLES").fetchall()}
-        if "shadow_axis_o3_20_mix3_state" not in tables:
-            return
-        row = con.execute("""
-            SELECT rule_version, current_stage, bankroll, peak_bankroll, updated_at
-            FROM shadow_axis_o3_20_mix3_state
-            ORDER BY updated_at DESC
-            LIMIT 1
-        """).fetchone()
-        if not row:
-            return
-        rule_ver, stage, bankroll, peak, updated_at = row
-        init_bal = 300_000
-        net_profit = int(bankroll) - init_bal
-
-        p_path = data_dir / "portfolio.json"
-        existing = {}
-        if p_path.exists():
-            try:
-                existing = json.loads(p_path.read_text(encoding="utf-8"))
-            except Exception:
-                existing = {}
-        if not isinstance(existing, dict):
-            existing = {}
-
-        stage_stake = {0: 100, 1: 100, 2: 200, 3: 300, 4: 500}.get(int(stage), 100)
-        existing.update({
-            "rule_version": str(rule_ver),
-            "bet_mode": "STAGE_MIX3",
-            "strategy_badge": f"{rule_ver} / Stage {int(stage)} ({stage_stake}pt)",
-            "current_stage": int(stage),
-            "initial_balance": init_bal,
-            "current_balance": int(bankroll),
-            "peak_balance": int(peak),
-            "net_profit": net_profit,
-            "updated_at": str(updated_at),
-        })
-        chart = existing.get("chart")
-        if not isinstance(chart, list) or not chart:
-            existing["chart"] = [{"name": "2027-01-01 (Reset)", "balance": int(bankroll)}]
-        _write_json_utf8_atomic(p_path, existing)
-        out_fe = Path(r"C:\Users\awaji\keiba-m-system\frontend\public\data\portfolio.json")
-        if out_fe.parent.exists():
-            _write_json_utf8_atomic(out_fe, existing)
-        print(f"[Export] portfolio.json synced to {rule_ver} Stage {stage} bankroll={bankroll}")
-    finally:
-        con.close()
