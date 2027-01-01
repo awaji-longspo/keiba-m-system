@@ -1,4 +1,4 @@
-﻿def _sync_all_with_paper_trader(_unused_con=None, race_list=None, rid=None, detail_obj=None):
+def _sync_all_with_paper_trader(_unused_con=None, race_list=None, rid=None, detail_obj=None):
     import duckdb, pathlib as _pl
     import sys as _sys
     _backend_dir = str(_pl.Path(__file__).resolve().parent)
@@ -225,6 +225,57 @@ sys.path.insert(0, str(BASE_DIR))
 sys.path.insert(0, str(BASE_DIR / "src"))
 
 
+
+# === KINPAI_KEEP_HELPER ===
+
+def _write_json_utf8_atomic(path, payload):
+    from pathlib import Path as _P
+    import json as _j, os as _o, tempfile as _t
+    target = _P(path)
+    target.parent.mkdir(parents=True, exist_ok=True)
+    text = _j.dumps(payload, ensure_ascii=False)
+    # 自己検証: UTF-8 BOMなし・再パース可能であること
+    _j.loads(text)
+    fd, tmp_name = _t.mkstemp(prefix=".tmp_", suffix=".json", dir=str(target.parent))
+    try:
+        with _o.fdopen(fd, "w", encoding="utf-8", newline="\n") as f:
+            f.write(text)
+        _o.replace(tmp_name, str(target))
+    except Exception:
+        try:
+            _o.unlink(tmp_name)
+        except OSError:
+            pass
+        raise
+
+def _merge_kinpai_karte_races(items, k_dir):
+    if not isinstance(items, list):
+        items = []
+    seen = {str(x.get("race_id") or x.get("id") or "") for x in items if isinstance(x, dict)}
+    specs = [
+        ("g_日刊スポーツ賞中山金杯", "2027-01-05", "中山", "日刊スポーツ賞中山金杯"),
+        ("g_スポーツニッポン賞京都金杯", "2027-01-05", "京都", "スポーツニッポン賞京都金杯"),
+    ]
+    for rid, dt, venue_jp, label in specs:
+        if rid in seen:
+            continue
+        fp = Path(k_dir) / f"{rid}.json"
+        doc = json.loads(fp.read_text(encoding="utf-8-sig")) if fp.exists() else {}
+        name = str(doc.get("race_name") or doc.get("title") or doc.get("name") or label)
+        items.append({
+            "race_id": str(doc.get("race_id") or rid),
+            "date": str(doc.get("date") or dt),
+            "venue": str(doc.get("venue") or venue_jp),
+            "course": str(doc.get("course") or venue_jp),
+            "race_num": doc.get("race_num") or 11,
+            "race_name": name,
+            "name": name,
+            "surface": str(doc.get("surface") or ""),
+            "distance": doc.get("distance") or "",
+        })
+        seen.add(rid)
+    return items
+
 def log(msg: str):
     line = f"[{datetime.now().strftime('%Y-%m-%d %H:%M:%S')}] {msg}"
     print(line, flush=True)
@@ -285,6 +336,45 @@ def release_lock():
         pass
 
 
+def export_ev_m_v2_summary(data_dir: Path | None = None) -> Path | None:
+    """ev_m_v2 シャドウ並走サマリー（3枠ROI/損益 + SKIP/NO_ODDS分離カバレッジ）を data/ev_m_v2_summary.json へ出力"""
+    target_dir = Path(data_dir) if data_dir else (ROOT_DIR / "frontend" / "public" / "data")
+    target_dir.mkdir(parents=True, exist_ok=True)
+    out_path = target_dir / "ev_m_v2_summary.json"
+    try:
+        import ev_m_v2 as _ev2
+        summary = _ev2.build_ev_m_v2_summary()
+        if not isinstance(summary, dict) or "coverage" not in summary:
+            log("[WARN] ev_m_v2_summary 生成結果が不正のためスキップ")
+            return None
+        # 縮小上書き防止ガード: 既存に精算済件数があるのに新規が0件なら上書きしない
+        if out_path.exists():
+            try:
+                old_obj = json.loads(out_path.read_text(encoding="utf-8"))
+                old_settled = int((old_obj.get("overall") or {}).get("settled") or 0)
+                new_settled = int((summary.get("overall") or {}).get("settled") or 0)
+                if old_settled > 0 and new_settled == 0:
+                    log(f"[ガード] ev_m_v2_summary.json 空上書きを防止 (old_settled={old_settled}, new_settled=0)")
+                    return out_path
+            except Exception as _ge:
+                log(f"[ガード警告] ev_m_v2_summary.json 既存読込スキップ: {_ge}")
+        _write_json_utf8_atomic(out_path, summary)
+        out_fe_data = ROOT_DIR / "frontend" / "out" / "data"
+        if (ROOT_DIR / "frontend" / "out").exists():
+            _write_json_utf8_atomic(out_fe_data / "ev_m_v2_summary.json", summary)
+        cov = summary.get("coverage") or {}
+        ov = summary.get("overall") or {}
+        log(
+            f"[Export] ev_m_v2_summary.json 書き出し完了 "
+            f"(settled={ov.get('settled', 0)}, roi={ov.get('roi', 0.0)}%, "
+            f"SKIP={cov.get('skip_horses', 0)}, NO_ODDS={cov.get('no_odds_horses', 0)}/{cov.get('total_horses', 0)})"
+        )
+        return out_path
+    except Exception as e:
+        log(f"[WARN] ev_m_v2_summary.json 書き出し失敗: {e}")
+        return None
+
+
 def export_json_files(target_dates: list[str]):
     import sync_netlify as sn
     from api.karte_router import list_karte_races, get_race_karte
@@ -309,78 +399,188 @@ def export_json_files(target_dates: list[str]):
         log(f"[Export] 対象日 {target_dates} のレースJSON {len(target_r)}件 書き出し完了")
 
     karte_races = list_karte_races()
-    (data_dir / "karte_races.json").write_text(json.dumps(karte_races, ensure_ascii=False), encoding="utf-8")
+    karte_races = _merge_kinpai_karte_races(karte_races, Path(__file__).resolve().parent.parent / 'frontend' / 'public' / 'data' / 'karte')
+    _write_json_utf8_atomic(data_dir / "karte_races.json", karte_races)
     for kr in [x for x in karte_races if str(x.get("date", ""))[:10] in target_dates]:
         kid = kr["race_id"]
-        (data_dir / "karte" / f"{kid}.json").write_text(
-            json.dumps(get_race_karte(kid), ensure_ascii=False), encoding="utf-8"
-        )
+        out_path = data_dir / "karte" / f"{kid}.json"
+        new_data = get_race_karte(kid)
+        if isinstance(new_data, dict) and not new_data.get("error"):
+            if out_path.exists():
+                try:
+                    old_data = json.loads(out_path.read_text(encoding="utf-8"))
+                    if isinstance(old_data, dict):
+                        old_p10 = (old_data.get("past_10_trend") or {}).get("items") or []
+                        new_p10 = (new_data.get("past_10_trend") or {}).get("items") or []
+                        if old_p10 and not new_p10:
+                            new_data["past_10_trend"] = old_data["past_10_trend"]
+                            print(f"[ガード] {kid}: past_10_trend の空上書きを防止", flush=True)
+                        if old_data.get("sections") and not new_data.get("sections"):
+                            new_data["sections"] = old_data["sections"]
+                            print(f"[ガード] {kid}: sections の空上書きを防止", flush=True)
+                        # highlights (win/partner/danger/buy/fade) はロジック変更時に更新できるようガードしない
+                except Exception as _ge:
+                    print(f"[ガード警告] {kid}: 既存JSON読込スキップ ({_ge})", flush=True)
+            _write_json_utf8_atomic(out_path, new_data)
+        else:
+            print(f"[ガード] {kid}: error または無効データのため上書きスキップ", flush=True)
+
+    # ev_m_v2 サマリーJSONも同期出力
+    export_ev_m_v2_summary(data_dir)
 
     # ローカル配信用 out/data にも即コピー
     out_data = ROOT_DIR / "frontend" / "out" / "data"
     if (ROOT_DIR / "frontend" / "out").exists():
-        shutil.copytree(data_dir, out_data, dirs_exist_ok=True)
+        shutil.copytree(
+            data_dir,
+            out_data,
+            dirs_exist_ok=True,
+            ignore=shutil.ignore_patterns("*.bak*", "*.tmp*", "*.log", "__pycache__"),
+        )
 
 
-def push_data_to_gh_pages(rebuild: bool = False):
+def _validate_gh_pages_staged_diff(git_bin: str, wt_dir: Path, rebuild: bool) -> tuple[bool, list[str], str]:
+    """
+    .gh-pages-wt2 のステージ差分を検査するガード:
+    - *.bak* / *.tmp* / *.log など不要ファイル混入を拒否
+    - rebuild=False の高速同期では data/ と .nojekyll（既存時のみ docs/data/）以外の変更を拒否
+    """
+    res = subprocess.run(
+        [git_bin, "diff", "--cached", "--name-only"],
+        cwd=str(wt_dir),
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        errors="ignore",
+        timeout=20,
+    )
+    files = [ln.strip() for ln in res.stdout.splitlines() if ln.strip()]
+    if not files:
+        return True, [], ""
+
+    bad_ext = [f for f in files if ".bak" in Path(f).name or ".tmp" in Path(f).name or f.endswith(".log")]
+    if bad_ext:
+        return False, files, f"不要バックアップ/一時ファイル混入を検出: {bad_ext[:5]}"
+
+    if not rebuild:
+        unexpected = [
+            f for f in files
+            if not (f.startswith("data/") or f.startswith("docs/data/") or f == ".nojekyll")
+        ]
+        if unexpected:
+            return False, files, f"rebuild=False 時に data/ 以外の変更を検出: {unexpected[:5]}"
+
+    return True, files, ""
+
+
+def push_data_to_gh_pages(rebuild: bool = False, dry_run: bool = False):
     fe_dir = ROOT_DIR / "frontend"
     data_dir = fe_dir / "public" / "data"
     out_dir = fe_dir / "out"
     npm_bin = "npm.cmd" if os.name == "nt" else "npm"
+    git_bin = shutil.which("git")
+    if not git_bin:
+        for cand in (
+            r"C:\Program Files\Git\cmd\git.exe",
+            r"C:\Program Files\Git\bin\git.exe",
+        ):
+            if os.path.exists(cand):
+                git_bin = cand
+                break
+    if not git_bin:
+        log("[Pages エラー] git.exe が見つかりません")
+        return False
+
+    # 公開直前に最新の ev_m_v2_summary.json を生成
+    export_ev_m_v2_summary(data_dir)
 
     if rebuild or not out_dir.exists():
         log("[Pages] フロントエンド完全ビルド (npm run build) 実行中...")
-        b_res = subprocess.run([npm_bin, "run", "build"], cwd=str(fe_dir), timeout=180, capture_output=True, text=True, encoding="utf-8", errors="ignore")
+        build_env = os.environ.copy()
+        fe_bin = str(fe_dir / "node_modules" / ".bin")
+        build_env["PATH"] = fe_bin + os.pathsep + build_env.get("PATH", "")
+        b_res = subprocess.run([npm_bin, "run", "build"], cwd=str(fe_dir), env=build_env, timeout=180, capture_output=True, text=True, encoding="utf-8", errors="ignore")
         if b_res.returncode != 0:
             log(f"[Pages エラー] npm run build 失敗: {b_res.stderr[-300:]}")
             return False
 
+    ignore_junk = shutil.ignore_patterns("*.bak*", "*.tmp*", "*.log", "__pycache__")
     if out_dir.exists() and data_dir.exists():
-        shutil.copytree(data_dir, out_dir / "data", dirs_exist_ok=True)
+        shutil.copytree(data_dir, out_dir / "data", dirs_exist_ok=True, ignore=ignore_junk)
     (out_dir / ".nojekyll").write_text("", encoding="utf-8")
 
     wt_dir = ROOT_DIR / ".gh-pages-wt2"
-    subprocess.run(["git", "worktree", "remove", "-f", str(wt_dir)], cwd=str(ROOT_DIR), capture_output=True, timeout=20)
+    subprocess.run([git_bin, "worktree", "remove", "-f", str(wt_dir)], cwd=str(ROOT_DIR), capture_output=True, timeout=20)
     if wt_dir.exists():
         shutil.rmtree(wt_dir, ignore_errors=True)
 
-    subprocess.run(["git", "fetch", "origin", "gh-pages"], cwd=str(ROOT_DIR), capture_output=True, timeout=30)
-    wt_add = subprocess.run(["git", "worktree", "add", "-B", "gh-pages", str(wt_dir), "origin/gh-pages"], cwd=str(ROOT_DIR), capture_output=True, timeout=30)
-    if wt_add.returncode != 0:
-        subprocess.run(["git", "worktree", "add", "--orphan", "-b", "gh-pages", str(wt_dir)], cwd=str(ROOT_DIR), check=True, timeout=30)
+    try:
+        subprocess.run([git_bin, "fetch", "origin", "gh-pages"], cwd=str(ROOT_DIR), capture_output=True, timeout=30)
+        wt_add = subprocess.run([git_bin, "worktree", "add", "-B", "gh-pages", str(wt_dir), "origin/gh-pages"], cwd=str(ROOT_DIR), capture_output=True, timeout=30)
+        if wt_add.returncode != 0:
+            subprocess.run([git_bin, "worktree", "add", "--orphan", "-b", "gh-pages", str(wt_dir)], cwd=str(ROOT_DIR), check=True, timeout=30)
 
-    if rebuild:
-        shutil.rmtree(ROOT_DIR / 'frontend' / '.next', ignore_errors=True)
-        for item in wt_dir.iterdir():
-            if item.name == ".git":
-                continue
-            if item.is_dir():
-                shutil.rmtree(item, ignore_errors=True)
-            else:
-                item.unlink(missing_ok=True)
-        for item in out_dir.iterdir():
-            dest = wt_dir / item.name
-            if item.is_dir():
-                shutil.copytree(item, dest, dirs_exist_ok=True)
-            else:
-                shutil.copy2(item, dest)
-    else:
-        # 高速モード：data フォルダのみを上書き同期（数秒で完了）
-        if data_dir.exists():
-            shutil.copytree(data_dir, wt_dir / "data", dirs_exist_ok=True)
-        (wt_dir / ".nojekyll").write_text("", encoding="utf-8")
+        if rebuild:
+            shutil.rmtree(ROOT_DIR / 'frontend' / '.next', ignore_errors=True)
+            for item in wt_dir.iterdir():
+                if item.name == ".git":
+                    continue
+                if item.is_dir():
+                    shutil.rmtree(item, ignore_errors=True)
+                else:
+                    item.unlink(missing_ok=True)
+            for item in out_dir.iterdir():
+                dest = wt_dir / item.name
+                if item.is_dir():
+                    shutil.copytree(item, dest, dirs_exist_ok=True, ignore=ignore_junk)
+                else:
+                    shutil.copy2(item, dest)
+        else:
+            # 高速モード：data フォルダのみを上書き同期（.bak*/.tmp* は除外）
+            if data_dir.exists():
+                dst_mining = wt_dir / "data" / "karte" / "mining_index.json"
+                src_mining = data_dir / "karte" / "mining_index.json"
+                backup_mining = None
+                if dst_mining.exists() and src_mining.exists():
+                    try:
+                        dst_obj = json.loads(dst_mining.read_text(encoding="utf-8"))
+                        src_obj = json.loads(src_mining.read_text(encoding="utf-8"))
+                        if isinstance(dst_obj, dict) and isinstance(src_obj, dict):
+                            if len(dst_obj) >= 10 and len(src_obj) < 10:
+                                backup_mining = dst_mining.read_text(encoding="utf-8")
+                                print(f"[ガード] mining_index.json 縮小上書きを防止 ({len(src_obj)} < {len(dst_obj)})", flush=True)
+                    except Exception as _me:
+                        print(f"[ガード警告] mining_index.json 判定スキップ ({_me})", flush=True)
+                shutil.copytree(data_dir, wt_dir / "data", dirs_exist_ok=True, ignore=ignore_junk)
+                if backup_mining is not None:
+                    dst_mining.write_text(backup_mining, encoding="utf-8")
+                # もし docs/data が既存する場合のみミラー出力（通常は gh-pages ルート data/ のみ）
+                if (wt_dir / "docs" / "data").exists() and (data_dir / "ev_m_v2_summary.json").exists():
+                    shutil.copy2(data_dir / "ev_m_v2_summary.json", wt_dir / "docs" / "data" / "ev_m_v2_summary.json")
+            (wt_dir / ".nojekyll").write_text("", encoding="utf-8")
 
-    subprocess.run(["git", "add", "-A"], cwd=str(wt_dir), check=True, timeout=30)
-    diff = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=str(wt_dir), timeout=20)
-    if diff.returncode != 0:
-        subprocess.run(["git", "commit", "-m", f"deploy(data): sync live odds {datetime.now().strftime('%H:%M:%S')}"], cwd=str(wt_dir), check=True, timeout=30)
-        subprocess.run(["git", "push", "-f", "origin", "gh-pages"], cwd=str(wt_dir), check=True, timeout=45)
-        log("[Pages] gh-pages への高速デプロイ完了")
-    else:
-        log("[Pages] 差分なし（最新状態）")
+        subprocess.run([git_bin, "add", "-A"], cwd=str(wt_dir), check=True, timeout=30)
+        ok_diff, staged_files, guard_err = _validate_gh_pages_staged_diff(git_bin, wt_dir, rebuild=rebuild)
+        if not ok_diff:
+            log(f"[ガード中止] .gh-pages-wt2 差分異常のため push を中止しました: {guard_err}")
+            return False
 
-    subprocess.run(["git", "worktree", "remove", "-f", str(wt_dir)], cwd=str(ROOT_DIR), capture_output=True, timeout=20)
-    return True
+        if not staged_files:
+            log("[Pages] 差分なし（最新状態）")
+            return True
+
+        if dry_run:
+            log(f"[Pages DRY-RUN] 差分ガード通過 ({len(staged_files)}件): {staged_files[:15]}")
+            return True
+
+        subprocess.run([git_bin, "commit", "-m", f"deploy(data): sync live odds {datetime.now().strftime('%H:%M:%S')}"], cwd=str(wt_dir), check=True, timeout=30)
+        subprocess.run([git_bin, "push", "-f", "origin", "gh-pages"], cwd=str(wt_dir), check=True, timeout=45)
+        log(f"[Pages] gh-pages への高速デプロイ完了 ({len(staged_files)}件)")
+        return True
+    finally:
+        subprocess.run([git_bin, "worktree", "remove", "-f", str(wt_dir)], cwd=str(ROOT_DIR), capture_output=True, timeout=20)
+        if wt_dir.exists():
+            shutil.rmtree(wt_dir, ignore_errors=True)
 
 
 def main():
@@ -406,3 +606,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

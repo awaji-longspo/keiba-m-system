@@ -146,7 +146,7 @@ def run_prediction(target_date=None, target_race_id=None, stage="eve", as_of_dat
                    COALESCE(NULLIF(res.finish_time, 0), f.finish_time, 0.0) AS ftime,
                    COALESCE(res.weight_diff, 0) AS prev_wdiff,
                    CASE
-                       WHEN f.finish_pos = 1 AND wm.real_win_margin IS NOT NULL AND wm.real_win_margin > 0 THEN ROUND(wm.real_win_margin, 2)
+                       WHEN f.finish_pos = 1 THEN ROUND(COALESCE(wm.real_win_margin, 0.0), 2)
                        WHEN res.time_diff IS NOT NULL THEN res.time_diff
                        ELSE 0.0
                    END AS prev_tdiff,
@@ -453,7 +453,11 @@ def run_prediction(target_date=None, target_race_id=None, stage="eve", as_of_dat
         if cnt >= 2 and r["avg_c3"] <= 4.5 and r["c3"] >= 8:
             add_sig("f_front_hold", f"逃げ先行控えガス抜き(3角{int(r['c3'])}番手)", 8.0)
         if cnt >= 1 and r["dist_diff"] <= -200:
-            add_sig("f_dist_shorten", f"距離短縮ローテ({int(r['dist_diff'])}m)", 7.0)
+            _sc_cands = _build_shorten_candidates(cnt, str(r.get("surf", "")), int(r.get("dist", 0) or 0), int(r["dist_diff"]))
+            if _sc_cands:
+                _sc_pts, _sc_code, _sc_lbl = max(_sc_cands, key=lambda x: x[0])
+                if _sc_code == "f_dist_shorten":
+                    add_sig(_sc_code, _sc_lbl, _sc_pts)
 
         ft = str(r["fail_type"])
         if ft == "POS_SHOCK" and r["c3"] > 0:
@@ -468,11 +472,11 @@ def run_prediction(target_date=None, target_race_id=None, stage="eve", as_of_dat
         _max_pcls = int(r.get("max_prev_cls") or 0)
         _p_op_g = int(r.get("prev_op_graded_runs") or 0)
         _is_step_up = (cnt >= 1 and _max_pcls >= 1 and _cur_cls > _max_pcls)
-        _is_dom_win = (cnt >= 1 and int(r["finish_pos"]) == 1 and abs(float(r["prev_tdiff"])) >= 0.3)
+        _is_dom_win = (cnt >= 1 and int(r["finish_pos"]) == 1 and float(r["prev_tdiff"]) >= 0.5)
 
         if _is_step_up and int(r["finish_pos"]) == 1:
             if _is_dom_win:
-                add_sig("f_stepup_dom", "昇級初戦×圧勝(0.3s差以上)", 14.0)
+                add_sig("f_stepup_dom", "昇級初戦×圧勝(0.5s差以上)", 14.0)
             else:
                 add_sig("f_stepup_win", "昇級初戦(前走1着勝ち上がり)", 11.0)
         elif _is_dom_win:
@@ -505,21 +509,29 @@ def run_prediction(target_date=None, target_race_id=None, stage="eve", as_of_dat
         elif _ew_g == "N" and wt > 0 and ((wt >= 480 and -10 <= wdiff <= -2) or (wt < 460 and 2 <= wdiff <= 10) or (460 <= wt < 480 and -4 <= wdiff <= 6)):
             m_plus += 3.0
 
-        m_minus, s_notes = cat_minus, list(cat_notes)
+        _pen_items = [(float(pts), str(lbl)) for pts, lbl in zip([5.0]*len(cat_notes), cat_notes)] if False else []
+        if _is_step_up and int(r["finish_pos"]) >= 2:
+            _pen_items.append((5.0, "格上挑戦ストレス"))
+        if (cnt >= 1 and int(r.get("cur_age") or 0) == 3 and int(r.get("cur_month") or 1) >= 6
+                and int(r.get("cur_is_old_op") or 0) == 1 and _p_op_g == 0
+                and int(r["finish_pos"]) >= 2):
+            _pen_items.append((5.0, "3歳古馬OP・重賞初挑戦ストレス"))
         _us_pen, _us_note = _fetch_prev_upset_stress(con, str(r["race_id"]), str(r["horse_id"]))
         if _us_pen > 0:
-            m_minus += _us_pen; s_notes.append(_us_note)
+            _pen_items.append((float(_us_pen), _us_note or "前走激走消耗"))
         elif cnt >= 1 and r["finish_pos"] <= 2 and r["diff_3f"] <= 0.1 and r["c3"] <= 3:
-            m_minus += 7.0; s_notes.append("前走激走消耗")
+            _pen_items.append((7.0, "前走激走消耗"))
         if _ew_g == "D":
-            m_minus += 10.0; s_notes.append(_ew_res.get("tag") or f"馬体警告({wdiff:+d}kg)")
+            _pen_items.append((10.0, _ew_res.get("tag") or f"馬体警告({wdiff:+d}kg)"))
         elif _ew_g == "N":
             if pwdiff <= -10 and wdiff <= -6:
-                m_minus += 10.0; s_notes.append(f"連続馬体減({pwdiff:+d}→{wdiff:+d}kg)")
+                _pen_items.append((10.0, f"連続馬体減({pwdiff:+d}→{wdiff:+d}kg)"))
             elif wdiff <= -12:
-                m_minus += 8.0; s_notes.append(f"大幅馬体減({wdiff:+d}kg)")
+                _pen_items.append((8.0, f"大幅馬体減({wdiff:+d}kg)"))
         if int(r["is_danger_next"]) == 1:
-            m_minus += 12.0; s_notes.append("⚠️前走人気完敗")
+            _pen_items.append((12.0, "⚠️前走人気完敗"))
+        m_minus, _pen_tag = _pick_penalty_max(_pen_items)
+        s_notes = [_pen_tag] if _pen_tag else []
 
         matched_3 = [(roi, -8.0 if roi < 80.0 else 10.0, title) for roi, title in matched]
         hyb = apply_hybrid_m_rules(
@@ -635,12 +647,44 @@ def run_prediction(target_date=None, target_race_id=None, stage="eve", as_of_dat
         con.execute("DELETE FROM predictions WHERE SUBSTR(CAST(race_date AS VARCHAR), 1, 10) = ?", [target_date])
     else:
         con.execute("DELETE FROM predictions")
+    import re as _re_hid
+    def _norm_pred_hid(val):
+        s = str(val or "").strip()
+        if _re_hid.match(r"^[^\s\(]+\s+\(\d{10}\)$", s):
+            return s
+        m = _re_hid.search(r"(20\d{8})([ぁ-んァ-ヶ一-龠々ー・A-Za-z0-9]+)\s*\(\d+\)\s*$", s)
+        if m:
+            return f"{m.group(2)} ({m.group(1)})"
+        return s
+    if "horse_id" in pred_df.columns:
+        pred_df["horse_id"] = pred_df["horse_id"].map(_norm_pred_hid)
     con.execute("INSERT INTO predictions SELECT * FROM pred_df")
     con.close()
     print(f"=== 全頭評価完了: 全{len(pred_df)}頭 ===")
     return pred_df
 
 
+
+
+
+def _build_shorten_candidates(cnt: int, surf: str, dist: int, dist_diff: int):
+    if cnt < 1 or dist_diff > -200:
+        return []
+    cands = [(7.0, "f_dist_shorten", f"距離短縮ローテ({dist_diff}m)")]
+    if surf == "Turf" and 1200 <= dist <= 1400:
+        cands.append((11.0, "f_turf_sprint_shorten", f"芝スプリント短縮({dist_diff}m)"))
+    if dist <= 1600 and dist_diff <= -400:
+        cands.append((12.0, "f_sharp_shorten", f"急短縮ショック({dist_diff}m)"))
+    return cands
+
+def _pick_penalty_max(items):
+    valid = [(float(pts), str(lbl)) for pts, lbl in items if pts and float(pts) > 0]
+    if not valid:
+        return 0.0, ""
+    top_pts, top_lbl = max(valid, key=lambda x: x[0])
+    other_cnt = len(valid) - 1
+    suffix = f" / 他{other_cnt}件" if other_cnt > 0 else ""
+    return top_pts, f"max:{top_lbl} (-{top_pts:.1f}{suffix})"
 
 
 def apply_hybrid_m_rules(
@@ -674,12 +718,12 @@ def apply_hybrid_m_rules(
     matched = [(r_v, p, t) for r_v, p, t in (matched or []) if float(r_v) >= 80.0]
     """最終ハイブリッド版：短距離S・ダート→芝・中距離内枠逃げ再現・危険な人気馬(1.2-9.9倍)を統合評価"""
     # 1. 短距離パターンS（厳選3シグナル：1000-1600m）
-    if cnt >= 1 and surf == "Turf" and 1200 <= int(dist) <= 1400 and dist_diff <= -200:
-        if not any("芝スプリント短縮" in x[2] for x in matched):
-            matched.append((119.1, 11.0, f"芝スプリント短縮({dist_diff}m)"))
-    if cnt >= 1 and int(dist) <= 1600 and dist_diff <= -400:
-        if not any("急短縮ショック" in x[2] for x in matched):
-            matched.append((119.3, 12.0, f"急短縮ショック({dist_diff}m)"))
+    _sc_cands = _build_shorten_candidates(cnt, surf, int(dist), int(dist_diff))
+    _sc_hi = [x for x in _sc_cands if x[1] != "f_dist_shorten"]
+    if _sc_hi and not any(k in x[2] for x in matched for k in ("芝スプリント短縮", "急短縮ショック")):
+        _pts, _code, _lbl = max(_sc_hi, key=lambda x: x[0])
+        _prio = 119.3 if _code == "f_sharp_shorten" else 119.1
+        matched.append((_prio, _pts, _lbl))
     if cnt >= 1 and prev_surf == "Turf" and surf == "Dirt" and int(dist) <= 1400:
         if not any("砂替わりショック" in x[2] for x in matched):
             matched.append((101.6, 10.0, "砂替わりショック(芝→ダート1400m以下)"))
@@ -785,12 +829,12 @@ def apply_hybrid_m_rules(
     reason = ""
     """最終ハイブリッド版：短距離S・ダート→芝・中距離内枠逃げ再現・危険な人気馬(1.2-9.9倍)を統合評価"""
     # 1. 短距離パターンS（厳選3シグナル：1000-1600m）
-    if cnt >= 1 and surf == "Turf" and 1200 <= int(dist) <= 1400 and dist_diff <= -200:
-        if not any("芝スプリント短縮" in x[2] for x in matched):
-            matched.append((119.1, 11.0, f"芝スプリント短縮({dist_diff}m)"))
-    if cnt >= 1 and int(dist) <= 1600 and dist_diff <= -400:
-        if not any("急短縮ショック" in x[2] for x in matched):
-            matched.append((119.3, 12.0, f"急短縮ショック({dist_diff}m)"))
+    _sc_cands = _build_shorten_candidates(cnt, surf, int(dist), int(dist_diff))
+    _sc_hi = [x for x in _sc_cands if x[1] != "f_dist_shorten"]
+    if _sc_hi and not any(k in x[2] for x in matched for k in ("芝スプリント短縮", "急短縮ショック")):
+        _pts, _code, _lbl = max(_sc_hi, key=lambda x: x[0])
+        _prio = 119.3 if _code == "f_sharp_shorten" else 119.1
+        matched.append((_prio, _pts, _lbl))
     if cnt >= 1 and prev_surf == "Turf" and surf == "Dirt" and int(dist) <= 1400:
         if not any("砂替わりショック" in x[2] for x in matched):
             matched.append((101.6, 10.0, "砂替わりショック(芝→ダート1400m以下)"))

@@ -1,4 +1,4 @@
-﻿import re
+import re
 import duckdb
 from datetime import datetime
 from pathlib import Path
@@ -28,6 +28,50 @@ def _fmt_sec(sec: float) -> str:
     s = sec % 60
     return f"{m}:{s:04.1f}" if m > 0 else f"{s:.1f}"
 
+# === WEIGHTED_LAP_APTITUDE_START ===
+_POS_WEIGHTS = {1: 1.0, 2: 0.55, 3: 0.30, 4: 0.10, 5: 0.05}
+
+def _calc_weighted_lap_aptitude(past_rows, fallback_scores: dict, is_low_career: bool) -> tuple[str, dict]:
+    pos_w = {1: 1.0, 2: 0.55, 3: 0.30, 4: 0.10, 5: 0.05}
+    weighted = {}
+    win_cnt = {}
+    total_cnt = 0
+    for row in (past_rows or []):
+        if not row:
+            continue
+        if len(row) >= 19:
+            raw_pos, raw_lap = row[6], row[18]
+        elif len(row) >= 2:
+            raw_pos, raw_lap = row[0], row[1]
+        else:
+            continue
+        try:
+            pos = int(raw_pos or 0)
+        except (ValueError, TypeError):
+            pos = 0
+        lap = str(raw_lap or "").strip()
+        if not lap or lap == "不明":
+            continue
+        total_cnt += 1
+        w = pos_w.get(pos, 0.0)
+        if w > 0:
+            weighted[lap] = round(weighted.get(lap, 0.0) + w, 3)
+            if pos == 1:
+                win_cnt[lap] = win_cnt.get(lap, 0) + 1
+    scores = dict(fallback_scores or {})
+    for k, v in weighted.items():
+        scores[k] = round(float(scores.get(k, 0.0)) + v, 3)
+    if not weighted:
+        fallback_label = max(scores.items(), key=lambda x: x[1])[0] if scores else "不明"
+        return fallback_label, scores
+    best_lap = max(
+        weighted.keys(),
+        key=lambda k: (weighted[k], win_cnt.get(k, 0), k == "一貫持続")
+    )
+    label = f"{best_lap}(仮)" if (is_low_career or total_cnt < 5) else best_lap
+    if weighted[best_lap] >= 1.8 and win_cnt.get(best_lap, 0) >= 2:
+        label = f"{best_lap}◎"
+    return label, scores
 def _classify_lap_from_metrics(f3: float, f5: float, b5: float, b3: float, avg_3f: float, top3_c4: float, dist: int, surface: str) -> str:
     # ハロンラップ（前後半3F/5F）が実測されている場合は直接比較
     if f3 > 0 and b3 > 0:
@@ -415,7 +459,8 @@ def get_race_karte(race_id: str):
                            ELSE 0
                        END AS is_2w_eff,
                        COALESCE(ld.front_3f, 0.0), COALESCE(ld.back_3f, 0.0),
-                       COALESCE(ld.baba, '\u826f')
+                       COALESCE(ld.baba, '\u826f'),
+                       COALESCE(r.lap_type, '') AS r_lap_type
                 FROM horse_full_results f
                 LEFT JOIN races r ON f.race_id = r.race_id
                 LEFT JOIN race_lap_details ld ON f.race_id = ld.race_id
@@ -451,7 +496,7 @@ def get_race_karte(race_id: str):
 
             for idx_p, p in enumerate(past):
                 (p_rid, p_dt, p_crs, p_cls, p_surf, p_dist, p_pos, p_ft,
-                 p_c1, p_c2, p_c3, p_c4, p_3f, p_pop, is_2w, pf3, pb3, pbaba) = p
+                 p_c1, p_c2, p_c3, p_c4, p_3f, p_pop, is_2w, pf3, pb3, pbaba, p_rlap) = p
 
                 lap_cat = _classify_lap_from_metrics(
                     float(pf3), 0.0, 0.0, float(pb3), float(p_3f), float(p_c4 or 5), int(p_dist or 0), p_surf
@@ -496,17 +541,15 @@ def get_race_karte(race_id: str):
                         is_low_career = True
                         break
 
-            if len(good_lap_scores) >= 3 or (
-                len(good_lap_scores) == 2
-                and sum(good_lap_scores.values()) >= 3.0
-                and min(good_lap_scores.values()) >= 1.0
-            ):
-                lap_aptitude = "\u4e07\u80fd"
-            elif len(good_lap_scores) >= 1:
-                best_k, best_v = max(good_lap_scores.items(), key=lambda x: x[1])
-                lap_aptitude = f"{best_k}\u25ce" if best_v >= 2.0 else best_k
-            else:
-                lap_aptitude = "\u4e0d\u660e"
+            _src_rows = past if 'past' in locals() and past else (past_rows if 'past_rows' in locals() else (past_runs if 'past_runs' in locals() else []))
+            _past_for_lap = [
+                (
+                    r.get('finish_pos') if isinstance(r, dict) else (r[1] if isinstance(r, (list, tuple)) and len(r) > 1 else 0),
+                    (r.get('r_lap_type') or r.get('lap_type') or r.get('lap_quality')) if isinstance(r, dict) else (r[-1] if isinstance(r, (list, tuple)) and len(r) > 0 else '')
+                )
+                for r in _src_rows
+            ]
+            lap_aptitude, good_lap_scores = _calc_weighted_lap_aptitude(_past_for_lap, good_lap_scores, is_low_career)
 
             if is_low_career and lap_aptitude != "\u4e0d\u660e":
                 lap_aptitude = f"{lap_aptitude}(\u4eee)"
@@ -533,7 +576,7 @@ def get_race_karte(race_id: str):
                     iv = (d_curr - d_prev).days
                     if iv >= 70:
                         rote_tag = f"\u4f11\u307f\u660e\u3051(\u4e2d{iv // 7}\u9031)"
-                        m_score -= 8
+                        m_score -= 5
                     elif iv <= 14:
                         rote_tag = f"\u9023\u95d8\u30fb\u4e2d1\u9031({iv}\u65e5)"
                     else:
@@ -591,8 +634,9 @@ def get_race_karte(race_id: str):
                 m_score -= 7
                 stress_notes.append(f"\u904e\u53bb\u597d\u8d70\u306f\u300c{clean_apt}\u300d\u5bc4\u308a\u3067\u30e9\u30c3\u30d7\u8cea\u4e56\u96e2")
 
-            for mn in mismatch_notes[:2]:
-                m_score -= 6
+            for _idx_mn, mn in enumerate(mismatch_notes[:2]):
+                if _idx_mn == 0:
+                    m_score -= 4
                 stress_notes.append(mn)
 
             # 1) 距離適性・距離適正化ショック（ヤブサメ型：不適距離で凡走後に得意距離へ短縮/延長戻り）
@@ -752,7 +796,8 @@ def get_race_karte(race_id: str):
             pred_ms = float(pred_ms or 0.0)
             pred_rs = str(pred_rs or "")
             pred_jg = str(pred_jg or "")
-            if pred_ms > 0:
+            # predictions に該当レース行が存在し、算出 m_score と大きく乖離しない場合のみ同期
+            if pred_ms > 0 and abs(pred_ms - m_score) <= 25.0:
                 m_score = round(pred_ms, 1)
             if pred_rs and not pred_rs.startswith("基礎能力:"):
                 stress_notes = [
@@ -821,6 +866,15 @@ def get_race_karte(race_id: str):
                 "past_runs": past_list,
             })
 
+        # === PERMANENT_KARTE_SCHEMA_GUARD ===
+        if 'past_10_trend' not in locals() or not isinstance(past_10_trend, dict):
+            past_10_trend = {'items': []}
+        else:
+            past_10_trend.setdefault('items', [])
+        if 'danger_horses' not in locals() or not isinstance(danger_horses, list):
+            danger_horses = []
+        if 'horses_karte' not in locals() or not isinstance(horses_karte, list):
+            horses_karte = []
         return {
             "race": {
                 "race_id": str(r_row[0]),

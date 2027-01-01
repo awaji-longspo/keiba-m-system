@@ -1,4 +1,4 @@
-﻿import json, shutil, subprocess, sys
+import json, shutil, subprocess, sys
 from datetime import datetime
 from pathlib import Path
 
@@ -7,6 +7,36 @@ fe_dir, gh_dir = base_dir.parent / "frontend", base_dir.parent / ".gh-pages-depl
 sys.path.insert(0, str(base_dir / "src"))
 from api.main import list_races, get_race_detail, get_portfolio
 from api.karte_router import list_karte_races, get_race_karte
+
+
+# === KINPAI_KEEP_HELPER ===
+def _merge_kinpai_karte_races(items, k_dir):
+    if not isinstance(items, list):
+        items = []
+    seen = {str(x.get("race_id") or x.get("id") or "") for x in items if isinstance(x, dict)}
+    specs = [
+        ("g_日刊スポーツ賞中山金杯", "2027-01-05", "中山", "日刊スポーツ賞中山金杯"),
+        ("g_スポーツニッポン賞京都金杯", "2027-01-05", "京都", "スポーツニッポン賞京都金杯"),
+    ]
+    for rid, dt, venue_jp, label in specs:
+        if rid in seen:
+            continue
+        fp = Path(k_dir) / f"{rid}.json"
+        doc = json.loads(fp.read_text(encoding="utf-8-sig")) if fp.exists() else {}
+        name = str(doc.get("race_name") or doc.get("title") or doc.get("name") or label)
+        items.append({
+            "race_id": str(doc.get("race_id") or rid),
+            "date": str(doc.get("date") or dt),
+            "venue": str(doc.get("venue") or venue_jp),
+            "course": str(doc.get("course") or venue_jp),
+            "race_num": doc.get("race_num") or 11,
+            "race_name": name,
+            "name": name,
+            "surface": str(doc.get("surface") or ""),
+            "distance": doc.get("distance") or "",
+        })
+        seen.add(rid)
+    return items
 
 def export_json():
     d = fe_dir / "public" / "data"
@@ -24,6 +54,7 @@ def export_json():
 
     karte_races = list_karte_races()
     if karte_races:
+        karte_races = _merge_kinpai_karte_races(karte_races, Path(__file__).resolve().parent.parent / 'frontend' / 'public' / 'data' / 'karte')
         (d / "karte_races.json").write_text(json.dumps(karte_races, ensure_ascii=False), encoding="utf-8")
     else:
         print("[WARN] list_karte_races() returned empty; preserving existing karte_races.json", flush=True)

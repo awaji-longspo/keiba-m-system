@@ -64,12 +64,15 @@ def _format_discord_payload(text: str) -> str:
             text = "\n".join(lines)
     return text
 
-def send_discord(content: str):
+def send_discord(content: str, channel: str = "picks", suppress_startup: bool = False):
+    if suppress_startup and os.environ.get("KEIBA_SUPPRESS_STARTUP_DISCORD", "1") == "1":
+        return
     content = _format_discord_payload(content)
     if not cfg_file.exists():
         print("[エラー] config_notify.json が見つかりません")
         return
-    url = json.loads(cfg_file.read_text(encoding="utf-8-sig")).get("discord_webhook_url", "").strip()
+    cfg = json.loads(cfg_file.read_text(encoding="utf-8-sig"))
+    url = (cfg.get("discord_admin_webhook_url", "") if channel == "admin" else cfg.get("discord_webhook_url", "")).strip() or cfg.get("discord_webhook_url", "").strip()
     if not url:
         print("[エラー] Webhook URLが未設定です")
         return
@@ -297,7 +300,7 @@ def has_races_on(date_str: str) -> bool:
 
 def daemon_loop():
     try:
-        send_discord("🟢 **【常駐デーモン稼働開始】** 発走30分前（馬体重・オッズ予測修正）・発走5分前（最終オッズ判断・自動投票・Discord通知）・確定精算・サイト同時更新の監視を開始しました。")
+        send_discord("🟢 **【常駐デーモン稼働開始】** 発走30分前（馬体重・オッズ予測修正）・発走5分前（最終オッズ判断・自動投票・Discord通知）・確定精算・サイト同時更新の監視を開始しました。", channel="admin", suppress_startup=True)
     except Exception:
         pass
     print("=== Mの法則 リアルタイム監視＆テスト運用デーモン起動 ===")

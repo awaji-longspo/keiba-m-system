@@ -39,41 +39,133 @@ def ensure_ledger_table(con=None):
     if c: con.close()
 
 def ensure_shadow_table(con=None):
+    import shutil as _shutil
     c = con is None
-    if c: con = duckdb.connect(str(db_path))
-    con.execute('''
-        CREATE TABLE IF NOT EXISTS shadow_recommendations (
-            race_id VARCHAR PRIMARY KEY,
-            race_date VARCHAR,
-            race_label VARCHAR,
-            tier_code VARCHAR,
-            tier_label VARCHAR,
-            horse_num INT,
-            horse_id VARCHAR,
-            horse_name VARCHAR,
-            odds_5m DOUBLE,
-            m_score DOUBLE,
-            base_ability DOUBLE,
-            bet_type VARCHAR,
-            virtual_stake INT,
-            fav_hnum INT,
-            fav_name VARCHAR,
-            fav_odds DOUBLE,
-            fav_danger_type VARCHAR,
-            rentan_umaren_opps VARCHAR,
-            rentan_sanrentan_opps VARCHAR,
-            reason VARCHAR,
-            status VARCHAR,
-            finish_rank INT,
-            win_payout INT,
-            place_payout INT,
-            virtual_payout INT,
-            virtual_profit INT,
-            created_at VARCHAR,
-            settled_at VARCHAR
-        )
-    ''')
-    if c: con.close()
+    if c:
+        con = duckdb.connect(str(db_path))
+    exists = con.execute(
+        "SELECT COUNT(*) FROM duckdb_tables() WHERE table_name = 'shadow_recommendations'"
+    ).fetchone()[0]
+    if not exists:
+        con.execute('''
+            CREATE TABLE shadow_recommendations (
+                race_id VARCHAR NOT NULL,
+                race_date VARCHAR,
+                race_label VARCHAR,
+                tier_code VARCHAR,
+                tier_label VARCHAR,
+                horse_num INT NOT NULL DEFAULT 0,
+                horse_id VARCHAR,
+                horse_name VARCHAR,
+                odds_5m DOUBLE,
+                m_score DOUBLE,
+                base_ability DOUBLE,
+                bet_type VARCHAR,
+                virtual_stake INT,
+                fav_hnum INT,
+                fav_name VARCHAR,
+                fav_odds DOUBLE,
+                fav_danger_type VARCHAR,
+                rentan_umaren_opps VARCHAR,
+                rentan_sanrentan_opps VARCHAR,
+                reason VARCHAR,
+                status VARCHAR,
+                finish_rank INT,
+                win_payout INT,
+                place_payout INT,
+                virtual_payout DOUBLE,
+                virtual_profit DOUBLE,
+                created_at VARCHAR,
+                settled_at VARCHAR,
+                rule_ver VARCHAR NOT NULL DEFAULT 'legacy',
+                p_cal DOUBLE,
+                ev_win DOUBLE,
+                weight DOUBLE,
+                PRIMARY KEY (race_id, horse_num, rule_ver)
+            )
+        ''')
+    else:
+        cols = [r[0] for r in con.execute("DESCRIBE shadow_recommendations").fetchall()]
+        if "rule_ver" not in cols:
+            # 非破壊マイグレーション前にバックアップを取得
+            try:
+                bak_path = db_path.parent / f"keiba.duckdb.bak_shadow_mig_{datetime.now().strftime('%Y%m%d_%H%M%S')}"
+                if db_path.exists() and not bak_path.exists():
+                    _shutil.copy2(db_path, bak_path)
+            except Exception as _be:
+                print(f"[WARN] shadow移行前DBバックアップ警告: {_be}", flush=True)
+            before_cnt = con.execute("SELECT COUNT(*) FROM shadow_recommendations").fetchone()[0]
+            con.execute("BEGIN TRANSACTION")
+            try:
+                con.execute("DROP TABLE IF EXISTS shadow_recommendations__mig")
+                con.execute('''
+                    CREATE TABLE shadow_recommendations__mig (
+                        race_id VARCHAR NOT NULL,
+                        race_date VARCHAR,
+                        race_label VARCHAR,
+                        tier_code VARCHAR,
+                        tier_label VARCHAR,
+                        horse_num INT NOT NULL DEFAULT 0,
+                        horse_id VARCHAR,
+                        horse_name VARCHAR,
+                        odds_5m DOUBLE,
+                        m_score DOUBLE,
+                        base_ability DOUBLE,
+                        bet_type VARCHAR,
+                        virtual_stake INT,
+                        fav_hnum INT,
+                        fav_name VARCHAR,
+                        fav_odds DOUBLE,
+                        fav_danger_type VARCHAR,
+                        rentan_umaren_opps VARCHAR,
+                        rentan_sanrentan_opps VARCHAR,
+                        reason VARCHAR,
+                        status VARCHAR,
+                        finish_rank INT,
+                        win_payout INT,
+                        place_payout INT,
+                        virtual_payout DOUBLE,
+                        virtual_profit DOUBLE,
+                        created_at VARCHAR,
+                        settled_at VARCHAR,
+                        rule_ver VARCHAR NOT NULL DEFAULT 'legacy',
+                        p_cal DOUBLE,
+                        ev_win DOUBLE,
+                        weight DOUBLE,
+                        PRIMARY KEY (race_id, horse_num, rule_ver)
+                    )
+                ''')
+                con.execute('''
+                    INSERT INTO shadow_recommendations__mig (
+                        race_id, race_date, race_label, tier_code, tier_label,
+                        horse_num, horse_id, horse_name, odds_5m, m_score, base_ability,
+                        bet_type, virtual_stake, fav_hnum, fav_name, fav_odds, fav_danger_type,
+                        rentan_umaren_opps, rentan_sanrentan_opps, reason, status,
+                        finish_rank, win_payout, place_payout, virtual_payout, virtual_profit,
+                        created_at, settled_at, rule_ver, p_cal, ev_win, weight
+                    )
+                    SELECT
+                        race_id, race_date, race_label, tier_code, tier_label,
+                        COALESCE(horse_num, 0), horse_id, horse_name, odds_5m, m_score, base_ability,
+                        bet_type, virtual_stake, fav_hnum, fav_name, fav_odds, fav_danger_type,
+                        rentan_umaren_opps, rentan_sanrentan_opps, reason, status,
+                        finish_rank, win_payout, place_payout,
+                        CAST(virtual_payout AS DOUBLE), CAST(virtual_profit AS DOUBLE),
+                        created_at, settled_at, 'legacy', NULL, NULL, NULL
+                    FROM shadow_recommendations
+                ''')
+                after_cnt = con.execute("SELECT COUNT(*) FROM shadow_recommendations__mig").fetchone()[0]
+                if after_cnt != before_cnt:
+                    raise RuntimeError(f"shadow_recommendations migration count mismatch: {before_cnt} != {after_cnt}")
+                con.execute("DROP TABLE shadow_recommendations")
+                con.execute("ALTER TABLE shadow_recommendations__mig RENAME TO shadow_recommendations")
+                con.execute("COMMIT")
+                print(f"[MIG] shadow_recommendations 移行完了 (rows={after_cnt}, PK=(race_id, horse_num, rule_ver))", flush=True)
+            except Exception:
+                con.execute("ROLLBACK")
+                raise
+    if c:
+        con.close()
 
 def _eval_weight_vector(race_id, horse_num, horse_id=""):
     try:
@@ -409,18 +501,32 @@ def record_shadow_recommendation(race_id: str, rows: list):
 
     con = duckdb.connect(str(db_path))
     ensure_shadow_table(con)
-    # 既に確定精算済みの場合は上書きしない
-    ex = con.execute("SELECT status FROM shadow_recommendations WHERE race_id = ?", [rid]).fetchone()
+    # 既に確定精算済みの場合は上書きしない（legacy 行のみ対象）
+    ex = con.execute(
+        "SELECT status FROM shadow_recommendations WHERE race_id = ? AND rule_ver = 'legacy'",
+        [rid],
+    ).fetchone()
     if ex and ex[0] in ("WIN", "LOSE"):
         con.close()
         return st
+    con.execute(
+        "DELETE FROM shadow_recommendations WHERE race_id = ? AND rule_ver = 'legacy' AND status = 'PENDING'",
+        [rid],
+    )
     con.execute("""
-        INSERT OR REPLACE INTO shadow_recommendations VALUES (
-            ?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?, 'PENDING', 0, 0, 0, 0, 0, ?, ''
+        INSERT OR REPLACE INTO shadow_recommendations (
+            race_id, race_date, race_label, tier_code, tier_label,
+            horse_num, horse_id, horse_name, odds_5m, m_score, base_ability,
+            bet_type, virtual_stake, fav_hnum, fav_name, fav_odds, fav_danger_type,
+            rentan_umaren_opps, rentan_sanrentan_opps, reason, status,
+            finish_rank, win_payout, place_payout, virtual_payout, virtual_profit,
+            created_at, settled_at, rule_ver, p_cal, ev_win, weight
+        ) VALUES (
+            ?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?, 'PENDING', 0, 0, 0, 0.0, 0.0, ?, '', 'legacy', NULL, NULL, NULL
         )
     """, [
         rid, rdate, rlbl, sh["tier_code"], sh["tier_label"],
-        h["hnum"], h["horse_id"], h["horse_name"],
+        int(h["hnum"]), h["horse_id"], h["horse_name"],
         h["odds"], h["m_score"], h["base_ability"],
         sh["bet_type"], sh["virtual_stake"],
         fav["hnum"] if fav else 0,
@@ -434,22 +540,29 @@ def record_shadow_recommendation(race_id: str, rows: list):
     return st
 
 
-def settle_shadow_recommendations(target_ymd=None):
+def settle_shadow_recommendations(target_ymd=None, rule_ver=None):
     """rt_race_results の確定着順・払戻金を使って shadow_recommendations を一括自動精算"""
     con = duckdb.connect(str(db_path))
     ensure_shadow_table(con)
-    q = "SELECT race_id, horse_num, bet_type, virtual_stake, odds_5m FROM shadow_recommendations WHERE status = 'PENDING'"
+    q = """
+        SELECT race_id, horse_num, rule_ver, bet_type, virtual_stake, odds_5m
+        FROM shadow_recommendations
+        WHERE status = 'PENDING' AND COALESCE(virtual_stake, 0) > 0
+    """
     params = []
     if target_ymd:
         q += " AND race_id LIKE ?"
         params.append(f"{str(target_ymd).replace('-', '')}%")
+    if rule_ver:
+        q += " AND rule_ver = ?"
+        params.append(str(rule_ver))
     pends = con.execute(q, params).fetchall()
     if not pends:
         con.close()
         return 0
     ns = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     settled = 0
-    for rid, hn, btype, vstake, od5 in pends:
+    for rid, hn, rver, btype, vstake, od5 in pends:
         res = con.execute("""
             SELECT MIN(finish_rank), MAX(win_payout), MAX(place_payout)
             FROM rt_race_results WHERE race_id = ? AND horse_num = ? AND finish_rank > 0
@@ -457,23 +570,33 @@ def settle_shadow_recommendations(target_ymd=None):
         if not res or not res[0]:
             continue
         rk, wp, pp = int(res[0]), int(res[1] or 0), int(res[2] or 0)
-        vpay = 0
-        if btype == "WIN_PLACE":
-            half = vstake // 2
+        vstake_f = float(vstake or 0)
+        vpay = 0.0
+        if rver == "ev_m_v2":
+            # ev_m_v2: rt_race_results の実払戻（100円単位）* virtual_stake / 100.0 のみを使用
+            if btype == "PLACE":
+                vpay = round(pp * (vstake_f / 100.0), 4) if (1 <= rk <= 3 and pp > 0) else 0.0
+            elif btype == "WIN":
+                vpay = round(wp * (vstake_f / 100.0), 4) if (rk == 1 and wp > 0) else 0.0
+        elif btype == "WIN_PLACE":
+            half = int(vstake) // 2
             if rk == 1:
-                vpay += int((half / 100.0) * wp) if wp > 0 else int(half * max(1.1, float(od5 or 0)))
+                vpay += float(int((half / 100.0) * wp) if wp > 0 else int(half * max(1.1, float(od5 or 0))))
             if 1 <= rk <= 3:
-                vpay += int((half / 100.0) * pp) if pp > 0 else int(half * max(1.1, 1.0 + (float(od5 or 2.0) - 1.0) * 0.27))
+                vpay += float(int((half / 100.0) * pp) if pp > 0 else int(half * max(1.1, 1.0 + (float(od5 or 2.0) - 1.0) * 0.27)))
+        elif btype == "WIN":
+            if rk == 1:
+                vpay += float(int((vstake_f / 100.0) * wp) if wp > 0 else int(vstake_f * max(1.1, float(od5 or 0))))
         else:
             if 1 <= rk <= 3:
-                vpay += int((vstake / 100.0) * pp) if pp > 0 else int(vstake * max(1.1, 1.0 + (float(od5 or 2.0) - 1.0) * 0.27))
+                vpay += float(int((vstake_f / 100.0) * pp) if pp > 0 else int(vstake_f * max(1.1, 1.0 + (float(od5 or 2.0) - 1.0) * 0.27)))
         stt = "WIN" if vpay > 0 else "LOSE"
-        vprof = vpay - vstake
+        vprof = round(vpay - vstake_f, 4)
         con.execute("""
             UPDATE shadow_recommendations
             SET status=?, finish_rank=?, win_payout=?, place_payout=?, virtual_payout=?, virtual_profit=?, settled_at=?
-            WHERE race_id=?
-        """, [stt, rk, wp, pp, vpay, vprof, ns, rid])
+            WHERE race_id=? AND horse_num=? AND rule_ver=?
+        """, [stt, rk, wp, pp, vpay, vprof, ns, rid, int(hn), rver])
         settled += 1
     con.close()
     return settled

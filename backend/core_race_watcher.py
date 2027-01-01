@@ -48,6 +48,8 @@ def _connect_db(path: str, read_only: bool = False, retries: int = 20, wait_sec:
 sys.path.insert(0, str(BASE_DIR / "src"))
 
 from jv_schedule import check_jra_race_day
+from db_lock import duckdb_lock
+from odds_5m_guard import RetryPolicy, find_missing_5m_races, capture_5m_with_guard
 from paper_trader import ensure_ledger_table, ensure_shadow_table, place_race_bets, settle_pending_bets, assign_five_tier_marks, record_shadow_recommendation
 
 # 安全スイッチ：実投票を行う場合は True（検証中は False にすれば通知・スナップショット記録のみ実行）
@@ -98,8 +100,32 @@ def save_state(notified: set):
         log(f"[WARN] 状態保存失敗: {e}")
 
 
-def ensure_snapshot_table():
-    con = _connect_db(str(DB_PATH))
+def _connect_db_under_lock(path: str, retries: int = 10, wait_sec: float = 0.5):
+    """duckdb_lock 保持下でのみ呼び出す短時間リトライ付き接続（LOCK_PATH 自己待機によるデッドロックを回避）"""
+    last_err = None
+    for _ in range(retries):
+        try:
+            return duckdb.connect(path)
+        except Exception as e:
+            last_err = e
+            msg = str(e).lower()
+            if "lock" in msg or "used by another process" in msg or "io" in msg:
+                time.sleep(wait_sec)
+                continue
+            raise
+    raise last_err if last_err else RuntimeError("DuckDB connection under lock failed")
+
+
+def ensure_snapshot_table(con=None):
+    own = con is None
+    if own:
+        with duckdb_lock(owner="watcher_ensure_snap"):
+            c = _connect_db_under_lock(str(DB_PATH))
+            try:
+                ensure_snapshot_table(c)
+            finally:
+                c.close()
+        return
     con.execute("""
         CREATE TABLE IF NOT EXISTS odds_snapshots_5m (
             race_id VARCHAR,
@@ -119,42 +145,148 @@ def ensure_snapshot_table():
             PRIMARY KEY (race_id, stage, horse_num)
         )
     """)
-    con.close()
 
 
-def save_odds_snapshot(race_id: str, stage: str, rows: list, minutes_to_post: float):
-    """発走30分前・5分前時点のリアルオッズ・馬体重スナップショットを即座にDBへ永続保存"""
+def save_odds_snapshot(race_id: str, stage: str, rows: list, minutes_to_post: float) -> int:
+    """発走30分前・5分前時点のリアルオッズ・馬体重スナップショットを即座にDBへ永続保存（duckdb_lockはDB書込のみ）"""
+    if not rows:
+        return 0
     try:
-        ensure_snapshot_table()
-        con = _connect_db(str(DB_PATH))
         now_s = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+        payloads = []
+        valid_odds_cnt = 0
         for r in rows:
             hn = int(r.get("hnum") or r.get("horse_num") or 0)
             if hn <= 0:
                 continue
-            con.execute(
-                "INSERT OR REPLACE INTO odds_snapshots_5m VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
-                [
-                    str(race_id),
-                    str(stage),
-                    hn,
-                    str(r.get("horse_id") or ""),
-                    now_s,
-                    round(float(minutes_to_post), 2),
-                    float(r.get("live_odds") or 0.0),
-                    int(r.get("live_pop") or 0),
-                    int(r.get("cur_weight") or 0),
-                    int(r.get("cur_wdiff") or 0),
-                    float(r.get("m_score") or 0.0),
-                    float(r.get("ev") or 0.0),
-                    float(r.get("best_roi") or 0.0),
-                    str(r.get("_mark") or ""),
-                ],
-            )
-        con.close()
-        log(f"[Snapshot] {race_id} ({stage}) リアルオッズ {len(rows)}頭を永続保存完了")
+            wod = float(r.get("live_odds") or 0.0)
+            if wod > 0:
+                valid_odds_cnt += 1
+            payloads.append([
+                str(race_id),
+                str(stage),
+                hn,
+                str(r.get("horse_id") or ""),
+                now_s,
+                round(float(minutes_to_post), 2),
+                wod,
+                int(r.get("live_pop") or 0),
+                int(r.get("cur_weight") or 0),
+                int(r.get("cur_wdiff") or 0),
+                float(r.get("m_score") or 0.0),
+                float(r.get("ev") or 0.0),
+                float(r.get("best_roi") or 0.0),
+                str(r.get("_mark") or ""),
+            ])
+        if not payloads:
+            return 0
+        with duckdb_lock(owner=f"watcher_snap_{stage}"):
+            con = _connect_db_under_lock(str(DB_PATH))
+            try:
+                ensure_snapshot_table(con)
+                for p in payloads:
+                    con.execute(
+                        "INSERT OR REPLACE INTO odds_snapshots_5m VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                        p,
+                    )
+            finally:
+                con.close()
+        log(f"[Snapshot] {race_id} ({stage}) リアルオッズ {len(payloads)}頭 (有効オッズ{valid_odds_cnt}頭) を永続保存完了")
+        return valid_odds_cnt
     except Exception as e:
-        log(f"[WARN] スナップショット保存失敗 ({race_id}): {e}")
+        log(f"[WARN] スナップショット保存失敗 ({race_id}, {stage}): {e}")
+        return 0
+
+
+def run_5m_odds_guard(
+    target_date_str: str,
+    target_race_ids: list[str] | None = None,
+    minutes_to_post: float = 5.0,
+    policy: RetryPolicy | None = None,
+    dry_run: bool = False,
+) -> dict:
+    """
+    stage == '5m' 後に ZERO_SNAP / MISSING_5M_STAGE を検知し、欠損レースへ指数バックオフ再試行（5m_retry）を行う。
+    - duckdb_lock は save_odds_snapshot() 内の DB 書き込みのみに限定
+    - 再試行後も残る欠損レースは send_discord(..., channel='admin') で通知（起動時抑制フラグは維持）
+    """
+    missing = find_missing_5m_races(DB_PATH, target_date_str, target_race_ids=target_race_ids)
+    if not missing:
+        return {
+            "race_date": target_date_str,
+            "detected_missing": [],
+            "attempts_used": 0,
+            "saved_total": 0,
+            "remaining_missing_races": [],
+            "dry_run": dry_run,
+        }
+
+    summary_str = ", ".join(f"{m['race_id']}({m['reason']})" for m in missing[:8])
+    log(f"[odds_5m_guard] 欠損検知 {target_date_str} {len(missing)}R: {summary_str}")
+
+    eff_policy = policy or RetryPolicy(max_attempts=3, base_delay_sec=20.0, max_delay_sec=80.0)
+    missing_ids = [m["race_id"] for m in missing]
+
+    if dry_run:
+        dry_notifies: list[str] = []
+        dry_calls: list[tuple[list[str], str]] = []
+
+        def _dry_fetch_and_save(pending_ids: list[str], retry_stage: str) -> int:
+            eff_stage = "5m_retry" if retry_stage != "5m" else "5m_retry"
+            dry_calls.append((list(pending_ids), eff_stage))
+            return 0
+
+        def _dry_notify(msg: str) -> None:
+            dry_notifies.append(msg)
+
+        res = capture_5m_with_guard(
+            db_path=DB_PATH,
+            race_date=target_date_str,
+            race_ids=missing_ids,
+            fetch_and_save_fn=_dry_fetch_and_save,
+            policy=RetryPolicy(max_attempts=eff_policy.max_attempts, base_delay_sec=0.0, max_delay_sec=0.0),
+            notify_fn=_dry_notify,
+        )
+        res["detected_missing"] = missing
+        res["dry_run"] = True
+        res["dry_calls"] = dry_calls
+        res["dry_notifies"] = dry_notifies
+        return res
+
+    def _fetch_and_save(pending_ids: list[str], retry_stage: str) -> int:
+        # 既に初回 stage=='5m' 実行後の欠損救済のため、再試行時は明示的に '5m_retry' で保存
+        save_stage = "5m_retry"
+        total_saved = 0
+        for rid in pending_ids:
+            # 通信・予測計算は duckdb_lock 外で実行
+            fetch_jv_and_predict_isolated(target_date_str, race_id=rid, stage=save_stage, timeout_sec=35)
+            retry_rows = load_race_rows_with_marks(rid)
+            if retry_rows:
+                # 既存の14列 INSERT OR REPLACE 経路で保存（duckdb_lock はこの中のみ）
+                total_saved += save_odds_snapshot(rid, save_stage, retry_rows, minutes_to_post)
+        return total_saved
+
+    def _notify_admin(msg: str) -> None:
+        try:
+            send_discord(msg, channel="admin")
+        except Exception as ne:
+            log(f"[WARN] odds_5m_guard admin通知失敗: {ne}")
+
+    res = capture_5m_with_guard(
+        db_path=DB_PATH,
+        race_date=target_date_str,
+        race_ids=missing_ids,
+        fetch_and_save_fn=_fetch_and_save,
+        policy=eff_policy,
+        notify_fn=_notify_admin,
+    )
+    res["detected_missing"] = missing
+    res["dry_run"] = False
+    log(
+        f"[odds_5m_guard] 完了 {target_date_str}: attempts={res['attempts_used']} "
+        f"saved={res['saved_total']} remaining={len(res['remaining_missing_races'])}"
+    )
+    return res
 
 
 def trigger_async_site_publish(dates: list[str], rebuild: bool = False):
@@ -165,12 +297,15 @@ def trigger_async_site_publish(dates: list[str], rebuild: bool = False):
     subprocess.Popen(cmd, cwd=str(BASE_DIR), creationflags=0x08000000 if os.name == "nt" else 0)
 
 
-def send_discord(content: str):
+def send_discord(content: str, channel: str = "picks", suppress_startup: bool = False):
+    if suppress_startup and os.environ.get("KEIBA_SUPPRESS_STARTUP_DISCORD", "1") == "1":
+        return
     content = re.sub(r"\s*\(\d{8,12}\)", "", content)
     if not CFG_FILE.exists():
         log("[WARN] config_notify.json なし")
         return
-    url = json.loads(CFG_FILE.read_text(encoding="utf-8-sig")).get("discord_webhook_url", "").strip()
+    cfg = json.loads(CFG_FILE.read_text(encoding="utf-8-sig"))
+    url = (cfg.get("discord_admin_webhook_url", "") if channel == "admin" else cfg.get("discord_webhook_url", "")).strip() or cfg.get("discord_webhook_url", "").strip()
     if not url:
         return
 
@@ -351,11 +486,26 @@ def run_race_checkpoint(race_id: str, target_date_str: str, stage: str, minutes_
     log(f"チェックポイント開始 [{stage}] {race_id} (発走まで {minutes_to_post:.1f}分)")
     fetch_jv_and_predict_isolated(target_date_str, race_id=race_id, stage=stage, timeout_sec=35)
     rows = load_race_rows_with_marks(race_id)
-    if not rows:
-        return
 
     # 1. 最優先：5分前/30分前のリアルオッズスナップショットを即座に永続保存
-    save_odds_snapshot(race_id, stage, rows, minutes_to_post)
+    if rows:
+        save_odds_snapshot(race_id, stage, rows, minutes_to_post)
+
+    # 1b. stage == "5m" 処理後に欠損検知（ZERO_SNAP / MISSING_5M_STAGE）→ 指数バックオフ再試行（5m_retry）
+    if stage == "5m":
+        try:
+            guard_res = run_5m_odds_guard(
+                target_date_str=target_date_str,
+                target_race_ids=[str(race_id)],
+                minutes_to_post=minutes_to_post,
+            )
+            if guard_res.get("saved_total", 0) > 0:
+                rows = load_race_rows_with_marks(race_id)
+        except Exception as ge:
+            log(f"[WARN] odds_5m_guard 例外 ({race_id}): {ge}")
+
+    if not rows:
+        return
 
     # 2. 発走5分前かつ自動投票ONのときのみ投票実行
     placed = 0
@@ -420,7 +570,7 @@ def main():
 
     log("=== Mの法則 コア監視・5分前オッズ記録エンジン起動 (PID:" + str(os.getpid()) + ") ===")
     try:
-        send_discord("🟢 **【恒久分離コア監視エンジン起動】** サイトビルドと完全分離した軽量監視ループ（10秒周期・5分前スナップショット記録・自動復旧対応）を開始しました。")
+        send_discord("🟢 **【恒久分離コア監視エンジン起動】** サイトビルドと完全分離した軽量監視ループ（10秒周期・5分前スナップショット記録・自動復旧対応）を開始しました。", channel="admin", suppress_startup=True)
     except Exception as e:
         log(f"[WARN] 起動通知失敗: {e}")
 
@@ -605,6 +755,12 @@ def acquire_single_instance_lock(lock_name: str = "core_race_watcher.lock"):
 # ------------------------------------------------------------------
 
 if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] == "dry_run_5m_guard":
+        t_dt = sys.argv[2] if len(sys.argv) > 2 else datetime.now().strftime("%Y-%m-%d")
+        t_rids = sys.argv[3:] if len(sys.argv) > 3 else None
+        out = run_5m_odds_guard(t_dt, target_race_ids=t_rids, dry_run=True)
+        print(json.dumps(out, ensure_ascii=False, indent=2))
+        sys.exit(0)
     acquire_single_instance_lock()
     if len(sys.argv) > 1 and sys.argv[1] == "test_eve":
         t_dt = sys.argv[2] if len(sys.argv) > 2 else (datetime.now() + timedelta(days=1)).strftime("%Y-%m-%d")
