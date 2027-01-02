@@ -809,8 +809,8 @@ export default function SpecialKartePage() {
     }
     const horses = karte.horses;
     const winConds = mining.highlights?.win ?? mining.highlights?.buy ?? [];
-    const partnerConds = mining.highlights.partner ?? [];
-    const dangerConds = mining.highlights.danger ?? mining.highlights.fade ?? [];
+    const partnerConds = mining.highlights?.partner ?? [];
+    const dangerConds = mining.highlights?.danger ?? mining.highlights?.fade ?? [];
 
     const matchReasons = (h: any, conds: any[]) => {
       const hits: string[] = [];
@@ -1229,7 +1229,7 @@ export default function SpecialKartePage() {
                 <div className="bg-emerald-950/30 border border-emerald-700/60 rounded-lg p-3 space-y-2">
                   <div className="text-xs font-bold text-emerald-300">🎯 相手ピック（ヒモ・穴）</div>
                   {(() => {
-                    const items = (mining.highlights.partner ?? [])
+                    const items = (mining.highlights?.partner ?? [])
                       .map((b: any) => ({ item: b, matched: matchHorsesForCond(b, karte?.horses ?? []) }))
                       .filter((x: any) => x.matched?.length > 0);
                     const forced = forcedKarteOverride.partnerCards || [];
@@ -1284,7 +1284,7 @@ export default function SpecialKartePage() {
                 <div className="bg-rose-950/30 border border-rose-700/60 rounded-lg p-3 space-y-2">
                   <div className="text-xs font-bold text-rose-300">⚠ 危険（過信禁物）</div>
                   {(() => {
-                    const items = (mining.highlights.danger ?? mining.highlights.fade)
+                    const items = (mining.highlights?.danger ?? mining.highlights?.fade)
                       .map((b: any) => ({ item: b, matched: matchHorsesForCond(b, karte?.horses ?? []) }))
                       .filter((x: any) => x.matched?.length > 0);
                     const forced = forcedKarteOverride.dangerCards || [];
