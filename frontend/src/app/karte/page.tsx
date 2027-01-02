@@ -808,7 +808,7 @@ export default function SpecialKartePage() {
       return { win: [], partner: [], danger: [] };
     }
     const horses = karte.horses;
-    const winConds = mining.highlights?.win ?? mining.highlights.buy ?? [];
+    const winConds = mining.highlights?.win ?? mining.highlights?.buy ?? [];
     const partnerConds = mining.highlights.partner ?? [];
     const dangerConds = mining.highlights.danger ?? mining.highlights.fade ?? [];
 
@@ -1174,7 +1174,7 @@ export default function SpecialKartePage() {
                 <div className="bg-amber-950/30 border border-amber-600/60 rounded-lg p-3 space-y-2">
                   <div className="text-xs font-bold text-amber-300">👑 勝ち馬ピック（頭候補）</div>
                   {(() => {
-                    const items = (mining.highlights?.win ?? mining.highlights.buy)
+                    const items = (mining.highlights?.win ?? mining.highlights?.buy ?? [])
                       .map((b: any) => ({ item: b, matched: matchHorsesForCond(b, karte?.horses ?? []) }))
                       .filter((x: any) => x.matched?.length > 0);
                     const forced = forcedKarteOverride.winCards || [];
