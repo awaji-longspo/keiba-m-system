@@ -899,3 +899,20 @@ def get_race_karte(race_id: str):
         }
     finally:
         con.close()
+
+
+@router.post("/api/karte/export-notebooklm")
+def api_export_notebooklm(payload: dict):
+    from fastapi import HTTPException
+    import sys
+    be_dir = str(Path(__file__).resolve().parents[2])
+    if be_dir not in sys.path:
+        sys.path.insert(0, be_dir)
+    from notebooklm_exporter import export_notebooklm_md
+    rid = str(payload.get("race_id") or "").strip()
+    if not rid:
+        raise HTTPException(status_code=400, detail="race_id is required")
+    try:
+        return export_notebooklm_md(rid, payload.get("forced_override"))
+    except FileNotFoundError as e:
+        raise HTTPException(status_code=404, detail=str(e))

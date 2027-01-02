@@ -749,6 +749,60 @@ export default function SpecialKartePage() {
     return { winCards: [], partnerCards: [], dangerCards: [] };
   }, [karte, mining]);
 
+  const [notebookLmStatus, setNotebookLmStatus] = useState<string>("");
+  const isLocalHost =
+    typeof window !== "undefined" &&
+    (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1");
+
+  const handleExportNotebookLm = async () => {
+    const rid = String(
+      (karte as any)?.race?.race_id ||
+      (karte as any)?.race_id ||
+      (mining as any)?.race_id ||
+      (typeof selectedId !== "undefined" ? selectedId : "") ||
+      ""
+    );
+    if (!rid) {
+      setNotebookLmStatus("race_id 不明");
+      return;
+    }
+    setNotebookLmStatus("出力中...");
+    try {
+      const resp = await fetch("http://127.0.0.1:8000/api/karte/export-notebooklm", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          race_id: rid,
+          forced_override: forcedKarteOverride,
+        }),
+      });
+      if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+      const data = await resp.json();
+      if (data.markdown && navigator.clipboard) {
+        await navigator.clipboard.writeText(data.markdown);
+      }
+      setNotebookLmStatus("保存＆コピー完了");
+      setTimeout(() => setNotebookLmStatus(""), 4000);
+    } catch {
+      const rname = String((karte as any)?.race?.name || (mining as any)?.race_name || rid);
+      const rdate = String((karte as any)?.race?.date || "").slice(0, 10);
+      const fallbackText = `# NotebookLM 作成用データ：${rname}（${rdate}）
+- race_id: ${rid}
+
+（ローカルAPI未応答のため簡易出力）
+`;
+      const blob = new Blob([fallbackText], { type: "text/markdown;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = `${rdate || "karte"}_${rid}_notebooklm.md`;
+      a.click();
+      URL.revokeObjectURL(url);
+      setNotebookLmStatus(".mdダウンロード");
+      setTimeout(() => setNotebookLmStatus(""), 4000);
+    }
+  };
+
   const autoHorsePicks = useMemo(() => {
     if (!karte?.horses?.length || !mining?.highlights) {
       return { win: [], partner: [], danger: [] };
@@ -1054,6 +1108,15 @@ export default function SpecialKartePage() {
                   >
                     PDF / 印刷
                   </button>
+                {isLocalHost && (
+                  <button
+                    type="button"
+                    onClick={handleExportNotebookLm}
+                    className="px-3 py-1.5 rounded text-xs font-bold bg-indigo-600 hover:bg-indigo-500 text-white border border-indigo-400/50 transition-colors"
+                  >
+                    {notebookLmStatus || "NotebookLM出力"}
+                  </button>
+                )}
                 </div>
               </div>
 

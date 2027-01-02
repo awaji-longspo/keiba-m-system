@@ -248,6 +248,26 @@ def _write_json_utf8_atomic(path, payload):
             pass
         raise
 
+
+_FIXED_RACE_DISTANCES = {
+    "202701040611": 2000,  # 日刊スポーツ賞中山金杯 (芝2000m)
+    "202701040811": 1600,  # スポニチ賞京都金杯 (芝1600m)
+}
+
+def _apply_fixed_karte_distance(kid: str, payload: dict) -> dict:
+    dist = _FIXED_RACE_DISTANCES.get(str(kid))
+    if not dist or not isinstance(payload, dict):
+        return payload
+    race = payload.get("race")
+    if isinstance(race, dict):
+        race["distance"] = dist
+    if "distance" in payload:
+        payload["distance"] = dist
+    mining = payload.get("mining")
+    if isinstance(mining, dict) and "distance" in mining:
+        mining["distance"] = dist
+    return payload
+
 def _merge_kinpai_karte_races(items, k_dir):
     cleaned = []
     for r in items:
@@ -457,7 +477,7 @@ def export_json_files(target_dates: list[str]):
     for kr in [x for x in karte_races if str(x.get("date", ""))[:10] in target_dates]:
         kid = kr["race_id"]
         out_path = data_dir / "karte" / f"{kid}.json"
-        new_data = get_race_karte(kid)
+        new_data = _apply_fixed_karte_distance(kid, get_race_karte(kid))
         # FORCED_KARTE_PICKS_HOOK
         _forced_map = {
             "202701040611": {
