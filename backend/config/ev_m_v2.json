@@ -1,0 +1,9 @@
+{
+  "rule_ver": "ev_m_v2",
+  "platt": { "a": 1.0024, "b": -0.0590 },
+  "thresholds": {
+    "core":   { "m_score_min": 70.0, "odds_min": 2.0,  "odds_max": 15.0, "weight": 2.0,  "mode": "PLACE" },
+    "middle": { "ev_min": 1.20,    "m_score_min": 60.0, "odds_min": 3.0, "odds_max": 25.0, "weight": 1.0, "mode": "WIN" },
+    "sniper": { "ev_min": 1.60,    "odds_min": 25.0, "weight": 0.25, "mode": "WIN" }
+  }
+}

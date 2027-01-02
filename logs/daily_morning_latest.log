@@ -1,0 +1,11 @@
+'-3.14' is not recognized as an internal or external command,
+operable program or batch file.
+C:\Users\awaji\AppData\Local\Programs\Python\Python314\python.exe: can't open file 'C:\\Users\\awaji\\keiba-m-system\\ev_m_v2.py': [Errno 2] No such file or directory
+C:\Users\awaji\AppData\Local\Programs\Python\Python314\python.exe: can't open file 'C:\\Users\\awaji\\keiba-m-system\\ev_m_v2.py': [Errno 2] No such file or directory
+C:\Users\awaji\AppData\Local\Programs\Python\Python314\python.exe: can't open file 'C:\\Users\\awaji\\keiba-m-system\\generate_lab_stats.py': [Errno 2] No such file or directory
+[2027-01-01 08:51:28] [Export] ev_m_v2_summary.json 書き出し完了 (settled=237, roi=103.6%, SKIP=287, NO_ODDS=168/708)
+[gh-pages c9c5da87] deploy(data): sync live odds 08:51:31
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+To https://github.com/awaji-longspo/keiba-m-system.git
+   4357df55..c9c5da87  gh-pages -> gh-pages
+[2027-01-01 08:51:34] [Pages] gh-pages への高速デプロイ完了 (1件)

@@ -1879,5 +1879,2374 @@
       "status": "ok",
       "rows": []
     }
-  }
+  },
+  "race": {
+    "race_id": "g_農林水産省賞典_京都大賞典",
+    "date": "2024〜2024",
+    "course": "京都",
+    "race_num": 11,
+    "name": "農林水産省賞典 京都大賞典",
+    "surface": "芝",
+    "distance": 2400
+  },
+  "past_10_trend": {
+    "summary": "【京都大賞典の過去9回集計】ラップ傾向は「一貫持続」が主体。4角4番手以内の勝ち馬率は33%、1番人気の複勝率は44%。差し・中団勢の台頭も十分ある展開。",
+    "count": 9,
+    "items": [
+      {
+        "race_id": "202610040811",
+        "date": "2026-10-04",
+        "course": "Kyoto",
+        "race_name": "京都大賞典",
+        "baba": "良",
+        "finish_time": "2:24.0",
+        "front_3f": 35.0,
+        "front_5f": 59.7,
+        "back_5f": 59.5,
+        "back_3f": 34.9,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "エコロディノス",
+            "sex_age": "牡4",
+            "jockey": "田口貫太",
+            "odds": 29.0,
+            "popularity": 11,
+            "pass_order": "2-2-2-2",
+            "last_3f": 34.9,
+            "sire_info": "キタサンブラック",
+            "bms_info": "Generous"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "マイネルエンペラー",
+            "sex_age": "牡6",
+            "jockey": "吉村誠之",
+            "odds": 21.8,
+            "popularity": 8,
+            "pass_order": "5-4-4-3",
+            "last_3f": 34.7,
+            "sire_info": "ゴールドシップ",
+            "bms_info": "ロージズインメイ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "アクアヴァーナル",
+            "sex_age": "牝5",
+            "jockey": "松山弘平",
+            "odds": 5.5,
+            "popularity": 2,
+            "pass_order": "11-11-7-3",
+            "last_3f": 34.7,
+            "sire_info": "エピファネイア",
+            "bms_info": "ディープインパクト"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 9,
+          "horse_name": "ダノンシーマ",
+          "sex_age": "牡4",
+          "jockey": "川田将雅",
+          "odds": 5.1,
+          "popularity": 1,
+          "pass_order": "6-6-7-7",
+          "last_3f": 35.2,
+          "sire_info": "キタサンブラック",
+          "bms_info": "Include"
+        },
+        "payouts": {
+          "win": "2,900円",
+          "place": "850円 / 510円 / 210円",
+          "quinella": "19,520円",
+          "exacta": "37,490円",
+          "trio": "55,890円",
+          "trifecta": "357,300円"
+        }
+      },
+      {
+        "race_id": "202510050811",
+        "date": "2025-10-05",
+        "course": "Kyoto",
+        "race_name": "京都大賞典",
+        "baba": "稍重",
+        "finish_time": "2:23.9",
+        "front_3f": 35.3,
+        "front_5f": 60.1,
+        "back_5f": 58.9,
+        "back_3f": 34.9,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ディープモンスター",
+            "sex_age": "牡7",
+            "jockey": "浜中俊",
+            "odds": 11.3,
+            "popularity": 5,
+            "pass_order": "6-5-7-7",
+            "last_3f": 34.4,
+            "sire_info": "ディープインパクト",
+            "bms_info": "Bellamy Road"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "サンライズアース",
+            "sex_age": "牡4",
+            "jockey": "池添謙一",
+            "odds": 5.3,
+            "popularity": 2,
+            "pass_order": "1-1-1-1",
+            "last_3f": 35.0,
+            "sire_info": "レイデオロ",
+            "bms_info": "マンハッタンカフェ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ヴェルミセル",
+            "sex_age": "牝5",
+            "jockey": "鮫島克駿",
+            "odds": 90.8,
+            "popularity": 15,
+            "pass_order": "12-12-11-11",
+            "last_3f": 34.3,
+            "sire_info": "ゴールドシップ",
+            "bms_info": "コンデュイット"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 4,
+          "horse_name": "アドマイヤテラ",
+          "sex_age": "牡4",
+          "jockey": "川田将雅",
+          "odds": 3.1,
+          "popularity": 1,
+          "pass_order": "6-7-6-3",
+          "last_3f": 34.8,
+          "sire_info": "レイデオロ",
+          "bms_info": "ハーツクライ"
+        },
+        "payouts": {
+          "win": "1,130円",
+          "place": "330円 / 250円 / 1,660円",
+          "quinella": "3,690円",
+          "exacta": "8,770円",
+          "trio": "99,940円",
+          "trifecta": "470,550円"
+        }
+      },
+      {
+        "race_id": "202410060811",
+        "date": "2024-10-06",
+        "course": "Kyoto",
+        "race_name": "農林水産省賞典 京都大賞典",
+        "baba": "良",
+        "finish_time": "2:22.9",
+        "front_3f": 34.4,
+        "front_5f": 58.7,
+        "back_5f": 59.7,
+        "back_3f": 35.0,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "シュヴァリエローズ",
+            "sex_age": "牡6",
+            "jockey": "北村友一",
+            "odds": 22.5,
+            "popularity": 8,
+            "pass_order": "6-6-5-5",
+            "last_3f": 34.2,
+            "sire_info": "ディープインパクト",
+            "bms_info": "Sevres Rose"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ディープボンド",
+            "sex_age": "牡7",
+            "jockey": "幸英明",
+            "odds": 9.9,
+            "popularity": 4,
+            "pass_order": "4-4-3-2",
+            "last_3f": 34.8,
+            "sire_info": "キズナ",
+            "bms_info": "ディープインパクト"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "メイショウブレゲ",
+            "sex_age": "牡5",
+            "jockey": "酒井学",
+            "odds": 154.4,
+            "popularity": 11,
+            "pass_order": "8-8-8-8",
+            "last_3f": 34.1,
+            "sire_info": "ゴールドシップ",
+            "bms_info": "パイロ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 11,
+          "horse_name": "ブローザホーン",
+          "sex_age": "牡5",
+          "jockey": "菅原明良",
+          "odds": 2.6,
+          "popularity": 1,
+          "pass_order": "10-10-10-11",
+          "last_3f": 35.9,
+          "sire_info": "エピファネイア",
+          "bms_info": "デュランダル"
+        },
+        "payouts": {
+          "win": "2,250円",
+          "place": "510円 / 340円 / 2,570円",
+          "quinella": "9,910円",
+          "exacta": "25,550円",
+          "trio": "156,730円",
+          "trifecta": "1,419,720円"
+        }
+      },
+      {
+        "race_id": "202310090811",
+        "date": "2023-10-09",
+        "course": "Kyoto",
+        "race_name": "京都大賞典",
+        "baba": "稍重",
+        "finish_time": "2:25.3",
+        "front_3f": 36.5,
+        "front_5f": 61.6,
+        "back_5f": 59.8,
+        "back_3f": 35.9,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "プラダリア",
+            "sex_age": "牡4",
+            "jockey": "池添謙一",
+            "odds": 7.6,
+            "popularity": 5,
+            "pass_order": "3-3-3-2",
+            "last_3f": 35.6,
+            "sire_info": "ディープインパクト",
+            "bms_info": "クロフネ"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ボッケリーニ",
+            "sex_age": "牡7",
+            "jockey": "浜中俊",
+            "odds": 5.3,
+            "popularity": 3,
+            "pass_order": "5-5-5-4",
+            "last_3f": 35.3,
+            "sire_info": "キングカメハメハ",
+            "bms_info": "Kingmambo"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ディープボンド",
+            "sex_age": "牡6",
+            "jockey": "和田竜二",
+            "odds": 4.0,
+            "popularity": 1,
+            "pass_order": "9-8-9-9",
+            "last_3f": 35.1,
+            "sire_info": "キズナ",
+            "bms_info": "ディープインパクト"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "ディープボンド",
+          "sex_age": "牡6",
+          "jockey": "和田竜二",
+          "odds": 4.0,
+          "popularity": 1,
+          "pass_order": "9-8-9-9",
+          "last_3f": 35.1,
+          "sire_info": "キズナ",
+          "bms_info": "ディープインパクト"
+        },
+        "payouts": {
+          "win": "760円",
+          "place": "200円 / 160円 / 150円",
+          "quinella": "1,840円",
+          "exacta": "4,170円",
+          "trio": "2,030円",
+          "trifecta": "14,210円"
+        }
+      },
+      {
+        "race_id": "202210100911",
+        "date": "2022-10-10",
+        "course": "Hanshin",
+        "race_name": "京都大賞典",
+        "baba": "稍重",
+        "finish_time": "2:24.3",
+        "front_3f": 35.8,
+        "front_5f": 60.7,
+        "back_5f": 58.2,
+        "back_3f": 33.9,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ヴェラアズール",
+            "sex_age": "牡5",
+            "jockey": "松山弘平",
+            "odds": 7.4,
+            "popularity": 2,
+            "pass_order": "10-10-11-10",
+            "last_3f": 33.2,
+            "sire_info": "エイシンフラッシュ",
+            "bms_info": "King's Best"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ボッケリーニ",
+            "sex_age": "牡6",
+            "jockey": "浜中俊",
+            "odds": 3.2,
+            "popularity": 1,
+            "pass_order": "5-5-6-7",
+            "last_3f": 33.8,
+            "sire_info": "キングカメハメハ",
+            "bms_info": "Kingmambo"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ウインマイティー",
+            "sex_age": "牝5",
+            "jockey": "和田竜二",
+            "odds": 7.8,
+            "popularity": 3,
+            "pass_order": "7-7-8-7",
+            "last_3f": 34.0,
+            "sire_info": "ゴールドシップ",
+            "bms_info": "ステイゴールド"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "ボッケリーニ",
+          "sex_age": "牡6",
+          "jockey": "浜中俊",
+          "odds": 3.2,
+          "popularity": 1,
+          "pass_order": "5-5-6-7",
+          "last_3f": 33.8,
+          "sire_info": "キングカメハメハ",
+          "bms_info": "Kingmambo"
+        },
+        "payouts": {
+          "win": "740円",
+          "place": "230円 / 140円 / 230円",
+          "quinella": "1,250円",
+          "exacta": "2,890円",
+          "trio": "3,000円",
+          "trifecta": "14,890円"
+        }
+      },
+      {
+        "race_id": "202110100911",
+        "date": "2021-10-10",
+        "course": "Hanshin",
+        "race_name": "京都大賞典",
+        "baba": "良",
+        "finish_time": "2:24.5",
+        "front_3f": 37.2,
+        "front_5f": 61.6,
+        "back_5f": 59.9,
+        "back_3f": 36.4,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "マカヒキ",
+            "sex_age": "牡8",
+            "jockey": "藤岡康太",
+            "odds": 32.1,
+            "popularity": 9,
+            "pass_order": "8-8-7-7",
+            "last_3f": 35.9,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "アリストテレス",
+            "sex_age": "牡4",
+            "jockey": "Ｍ．デム",
+            "odds": 3.6,
+            "popularity": 1,
+            "pass_order": "5-4-5-4",
+            "last_3f": 36.1,
+            "sire_info": "エピファネイア",
+            "bms_info": "シンボリクリスエス"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "キセキ",
+            "sex_age": "牡7",
+            "jockey": "和田竜二",
+            "odds": 7.4,
+            "popularity": 4,
+            "pass_order": "2-3-3-3",
+            "last_3f": 36.4,
+            "sire_info": "ルーラーシップ",
+            "bms_info": "キングカメハメハ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "アリストテレス",
+          "sex_age": "牡4",
+          "jockey": "Ｍ．デム",
+          "odds": 3.6,
+          "popularity": 1,
+          "pass_order": "5-4-5-4",
+          "last_3f": 36.1,
+          "sire_info": "エピファネイア",
+          "bms_info": "シンボリクリスエス"
+        },
+        "payouts": {
+          "win": "3,210円",
+          "place": "770円 / 190円 / 240円",
+          "quinella": "10,900円",
+          "exacta": "28,430円",
+          "trio": "18,940円",
+          "trifecta": "180,510円"
+        }
+      },
+      {
+        "race_id": "202010110811",
+        "date": "2020-10-11",
+        "course": "Kyoto",
+        "race_name": "京都大賞典",
+        "baba": "良",
+        "finish_time": "2:25.6",
+        "front_3f": 35.5,
+        "front_5f": 60.4,
+        "back_5f": 60.0,
+        "back_3f": 35.0,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "グローリーヴェイズ",
+            "sex_age": "牡5",
+            "jockey": "川田将雅",
+            "odds": 6.2,
+            "popularity": 3,
+            "pass_order": "5-5-5-5",
+            "last_3f": 34.5,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "キセキ",
+            "sex_age": "牡6",
+            "jockey": "浜中俊",
+            "odds": 3.5,
+            "popularity": 1,
+            "pass_order": "17-17-11-7",
+            "last_3f": 34.3,
+            "sire_info": "ルーラーシップ",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "キングオブコージ",
+            "sex_age": "牡4",
+            "jockey": "横山典弘",
+            "odds": 5.2,
+            "popularity": 2,
+            "pass_order": "11-9-11-12",
+            "last_3f": 34.4,
+            "sire_info": "ロードカナロア",
+            "bms_info": "キングカメハメハ"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "キセキ",
+          "sex_age": "牡6",
+          "jockey": "浜中俊",
+          "odds": 3.5,
+          "popularity": 1,
+          "pass_order": "17-17-11-7",
+          "last_3f": 34.3,
+          "sire_info": "ルーラーシップ",
+          "bms_info": "キングカメハメハ"
+        },
+        "payouts": {
+          "win": "620円",
+          "place": "240円 / 180円 / 210円",
+          "quinella": "1,170円",
+          "exacta": "2,590円",
+          "trio": "3,280円",
+          "trifecta": "17,470円"
+        }
+      },
+      {
+        "race_id": "201910060811",
+        "date": "2019-10-06",
+        "course": "Kyoto",
+        "race_name": "京都大賞典",
+        "baba": "良",
+        "finish_time": "2:23.5",
+        "front_3f": 35.4,
+        "front_5f": 59.7,
+        "back_5f": 59.3,
+        "back_3f": 35.2,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ドレッドノータス",
+            "sex_age": "セ6",
+            "jockey": "坂井瑠星",
+            "odds": 90.7,
+            "popularity": 11,
+            "pass_order": "3-3-3-3",
+            "last_3f": 34.9,
+            "sire_info": "ハービンジャー",
+            "bms_info": "Dansili"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ダンビュライト",
+            "sex_age": "牡5",
+            "jockey": "松若風馬",
+            "odds": 17.4,
+            "popularity": 6,
+            "pass_order": "1-1-1-1",
+            "last_3f": 35.4,
+            "sire_info": "ルーラーシップ",
+            "bms_info": "キングカメハメハ"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "シルヴァンシャー",
+            "sex_age": "牡4",
+            "jockey": "浜中俊",
+            "odds": 14.3,
+            "popularity": 5,
+            "pass_order": "10-11-10-7",
+            "last_3f": 35.1,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 6,
+          "horse_name": "グローリーヴェイズ",
+          "sex_age": "牡4",
+          "jockey": "Ｍ．デム",
+          "odds": 2.0,
+          "popularity": 1,
+          "pass_order": "3-3-5-6",
+          "last_3f": 35.7,
+          "sire_info": "ディープインパクト",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "9,070円",
+          "place": "1,770円 / 500円 / 450円",
+          "quinella": "53,720円",
+          "exacta": "118,010円",
+          "trio": "234,720円",
+          "trifecta": "1,811,410円"
+        }
+      },
+      {
+        "race_id": "201810080811",
+        "date": "2018-10-08",
+        "course": "Kyoto",
+        "race_name": "京都大賞典",
+        "baba": "良",
+        "finish_time": "2:25.4",
+        "front_3f": 35.7,
+        "front_5f": 61.2,
+        "back_5f": 59.7,
+        "back_3f": 35.1,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "サトノダイヤモンド",
+            "sex_age": "牡5",
+            "jockey": "川田将雅",
+            "odds": 2.3,
+            "popularity": 2,
+            "pass_order": "6-6-7-4",
+            "last_3f": 34.1,
+            "sire_info": "ディープインパクト",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "レッドジェノヴァ",
+            "sex_age": "牝4",
+            "jockey": "池添謙一",
+            "odds": 12.9,
+            "popularity": 4,
+            "pass_order": "4-4-4-9",
+            "last_3f": 34.3,
+            "sire_info": "シンボリクリスエス",
+            "bms_info": "Kris S."
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "アルバート",
+            "sex_age": "牡7",
+            "jockey": "モレイラ",
+            "odds": 12.7,
+            "popularity": 3,
+            "pass_order": "9-9-9-6",
+            "last_3f": 34.4,
+            "sire_info": "アドマイヤドン",
+            "bms_info": "ティンバーカントリー"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 4,
+          "horse_name": "シュヴァルグラン",
+          "sex_age": "牡6",
+          "jockey": "福永祐一",
+          "odds": 2.2,
+          "popularity": 1,
+          "pass_order": "5-5-4-2",
+          "last_3f": 34.9,
+          "sire_info": "ハーツクライ",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "230円",
+          "place": "160円 / 340円 / 340円",
+          "quinella": "1,730円",
+          "exacta": "2,400円",
+          "trio": "5,900円",
+          "trifecta": "19,420円"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": [],
+  "past_races": [],
+  "sections_normalized": [
+    {
+      "key": "1_category_stress",
+      "title": "① カテゴリー＆ストレス（前走格 × 前走着順）",
+      "linked_races": [],
+      "summary_rows": [
+        {
+          "label": "G2",
+          "record": "1-0-1-1",
+          "n": 3,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 66.7,
+          "win_roi": 750.0,
+          "place_roi": 1026.7,
+          "examples": [
+            "シュヴァリエローズ(8人1着)",
+            "メイショウブレゲ(11人3着)",
+            "サトノグランツ(2人5着)"
+          ],
+          "examples_danger": [
+            "サトノグランツ(2人5着)",
+            "シュヴァリエローズ(8人1着)",
+            "メイショウブレゲ(11人3着)"
+          ]
+        },
+        {
+          "label": "G1",
+          "record": "0-1-0-3",
+          "n": 4,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 25.0,
+          "win_roi": 0.0,
+          "place_roi": 85.0,
+          "examples": [
+            "ディープボンド(4人2着)",
+            "スマートファントム(5人4着)",
+            "プラダリア(3人7着)",
+            "ブローザホーン(1人11着)"
+          ],
+          "examples_danger": [
+            "ブローザホーン(1人11着)",
+            "プラダリア(3人7着)",
+            "スマートファントム(5人4着)",
+            "ディープボンド(4人2着)"
+          ]
+        },
+        {
+          "label": "G3",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "バビット(10人8着)",
+            "ジューンアヲニヨシ(7人9着)"
+          ],
+          "examples_danger": [
+            "ジューンアヲニヨシ(7人9着)",
+            "バビット(10人8着)"
+          ]
+        },
+        {
+          "label": "OP/L",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ドクタードリトル(6人6着)",
+            "ケイアイサンデラ(9人10着)"
+          ],
+          "examples_danger": [
+            "ドクタードリトル(6人6着)",
+            "ケイアイサンデラ(9人10着)"
+          ]
+        }
+      ],
+      "hidden_rows": [],
+      "point": "格上挑戦か同格か、前走大敗からの巻き返しが可能かを見る。",
+      "status": "ok",
+      "rows": []
+    },
+    {
+      "key": "2_distance_konkan",
+      "title": "② 距離適性＆根幹・非根幹（延長/同距離/短縮 × 前走4角位置）",
+      "linked_races": [],
+      "summary_rows": [
+        {
+          "label": "短縮",
+          "record": "1-0-1-2",
+          "n": 4,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 50.0,
+          "win_roi": 562.5,
+          "place_roi": 770.0,
+          "examples": [
+            "シュヴァリエローズ(8人1着)",
+            "メイショウブレゲ(11人3着)",
+            "スマートファントム(5人4着)",
+            "サトノグランツ(2人5着)"
+          ],
+          "examples_danger": [
+            "サトノグランツ(2人5着)",
+            "スマートファントム(5人4着)",
+            "シュヴァリエローズ(8人1着)",
+            "メイショウブレゲ(11人3着)"
+          ]
+        },
+        {
+          "label": "延長",
+          "record": "0-1-0-6",
+          "n": 7,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 14.3,
+          "win_roi": 0.0,
+          "place_roi": 48.6,
+          "examples": [
+            "ディープボンド(4人2着)",
+            "ドクタードリトル(6人6着)",
+            "プラダリア(3人7着)",
+            "バビット(10人8着)",
+            "ジューンアヲニヨシ(7人9着)"
+          ],
+          "examples_danger": [
+            "ブローザホーン(1人11着)",
+            "プラダリア(3人7着)",
+            "ドクタードリトル(6人6着)",
+            "ジューンアヲニヨシ(7人9着)",
+            "ケイアイサンデラ(9人10着)"
+          ]
+        }
+      ],
+      "hidden_rows": [],
+      "point": "距離変更と前走の勝負どころ（4角位置）の相性を確認する。",
+      "status": "ok",
+      "note": "対象距離 2400m（根幹）｜前走4角（1/2〜4/5〜9/10以降）クロス付き",
+      "rows": [
+        {
+          "label": "短縮(100-300m) × 10番手以降",
+          "record": "0-0-1-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 2570.0,
+          "examples": [
+            "メイショウブレゲ(11人3着)"
+          ],
+          "examples_danger": [
+            "メイショウブレゲ(11人3着)"
+          ]
+        },
+        {
+          "label": "短縮(100-300m) × 2〜4番手",
+          "record": "1-0-0-1",
+          "n": 2,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 1125.0,
+          "place_roi": 255.0,
+          "examples": [
+            "シュヴァリエローズ(8人1着)",
+            "サトノグランツ(2人5着)"
+          ],
+          "examples_danger": [
+            "サトノグランツ(2人5着)",
+            "シュヴァリエローズ(8人1着)"
+          ]
+        },
+        {
+          "label": "延長(100-300m) × 5〜9番手",
+          "record": "0-1-0-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 170.0,
+          "examples": [
+            "ディープボンド(4人2着)",
+            "ブローザホーン(1人11着)"
+          ],
+          "examples_danger": [
+            "ブローザホーン(1人11着)",
+            "ディープボンド(4人2着)"
+          ]
+        },
+        {
+          "label": "延長(100-300m) × 1番手",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "プラダリア(3人7着)"
+          ],
+          "examples_danger": [
+            "プラダリア(3人7着)"
+          ]
+        },
+        {
+          "label": "延長(100-300m) × 2〜4番手",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ケイアイサンデラ(9人10着)"
+          ],
+          "examples_danger": [
+            "ケイアイサンデラ(9人10着)"
+          ]
+        },
+        {
+          "label": "延長(400m~) × 1番手",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "バビット(10人8着)"
+          ],
+          "examples_danger": [
+            "バビット(10人8着)"
+          ]
+        },
+        {
+          "label": "延長(400m~) × 5〜9番手",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ドクタードリトル(6人6着)",
+            "ジューンアヲニヨシ(7人9着)"
+          ],
+          "examples_danger": [
+            "ドクタードリトル(6人6着)",
+            "ジューンアヲニヨシ(7人9着)"
+          ]
+        },
+        {
+          "label": "短縮(400m~) × 10番手以降",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "スマートファントム(5人4着)"
+          ],
+          "examples_danger": [
+            "スマートファントム(5人4着)"
+          ]
+        }
+      ],
+      "detail_summary_rows": [
+        {
+          "label": "短縮(100-300m)",
+          "record": "1-0-1-1",
+          "n": 3,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 66.7,
+          "win_roi": 750.0,
+          "place_roi": 1026.7,
+          "examples": [
+            "シュヴァリエローズ(8人1着)",
+            "メイショウブレゲ(11人3着)",
+            "サトノグランツ(2人5着)"
+          ],
+          "examples_danger": [
+            "サトノグランツ(2人5着)",
+            "シュヴァリエローズ(8人1着)",
+            "メイショウブレゲ(11人3着)"
+          ]
+        },
+        {
+          "label": "延長(100-300m)",
+          "record": "0-1-0-3",
+          "n": 4,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 25.0,
+          "win_roi": 0.0,
+          "place_roi": 85.0,
+          "examples": [
+            "ディープボンド(4人2着)",
+            "プラダリア(3人7着)",
+            "ケイアイサンデラ(9人10着)",
+            "ブローザホーン(1人11着)"
+          ],
+          "examples_danger": [
+            "ブローザホーン(1人11着)",
+            "プラダリア(3人7着)",
+            "ケイアイサンデラ(9人10着)",
+            "ディープボンド(4人2着)"
+          ]
+        },
+        {
+          "label": "延長(400m~)",
+          "record": "0-0-0-3",
+          "n": 3,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ドクタードリトル(6人6着)",
+            "バビット(10人8着)",
+            "ジューンアヲニヨシ(7人9着)"
+          ],
+          "examples_danger": [
+            "ドクタードリトル(6人6着)",
+            "ジューンアヲニヨシ(7人9着)",
+            "バビット(10人8着)"
+          ]
+        },
+        {
+          "label": "短縮(400m~)",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "スマートファントム(5人4着)"
+          ],
+          "examples_danger": [
+            "スマートファントム(5人4着)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "3_lap_profile",
+      "title": "③ ラップ適性（5F＋3F二段判定）",
+      "linked_races": [],
+      "summary_rows": [],
+      "hidden_rows": [],
+      "point": "前後半のバランスから持続力戦か瞬発力戦か、レースの性格を掴む。",
+      "status": "ok",
+      "summary": {
+        "wave": "前傾消耗型",
+        "front_5f": 58.7,
+        "back_5f": 59.7,
+        "diff_5f": 1.0,
+        "front_3f": 34.4,
+        "back_3f": 35.0,
+        "diff_3f": 0.6
+      },
+      "rows": []
+    },
+    {
+      "key": "4_experience_link",
+      "title": "④ 経験リンク（個別重賞の連対実績 ＋ 同競馬場経験 あり/なし）",
+      "linked_races": [
+        {
+          "label": "天皇賞（春）(G1) 連対経験",
+          "record": "0-1-0-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 170.0
+        },
+        {
+          "label": "京都新聞杯(G2) 連対経験",
+          "record": "0-1-0-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 170.0
+        }
+      ],
+      "summary_rows": [],
+      "hidden_rows": [],
+      "point": "コース特有の坂・コーナー適性が問われる舞台か判定する。",
+      "status": "ok",
+      "note": "同競馬場での連対経験の有無と個別重賞リンクを表示",
+      "rows": [
+        {
+          "label": "同競馬場経験 あり",
+          "record": "1-1-1-6",
+          "n": 9,
+          "win": 1,
+          "top3": 3,
+          "top3_rate": 33.3,
+          "win_roi": 250.0,
+          "place_roi": 380.0,
+          "examples": [
+            "シュヴァリエローズ(8人1着)",
+            "ディープボンド(4人2着)",
+            "メイショウブレゲ(11人3着)",
+            "サトノグランツ(2人5着)",
+            "プラダリア(3人7着)"
+          ],
+          "examples_danger": [
+            "ブローザホーン(1人11着)",
+            "サトノグランツ(2人5着)",
+            "プラダリア(3人7着)",
+            "ジューンアヲニヨシ(7人9着)",
+            "ケイアイサンデラ(9人10着)"
+          ]
+        },
+        {
+          "label": "同競馬場経験 なし",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "スマートファントム(5人4着)",
+            "ドクタードリトル(6人6着)"
+          ],
+          "examples_danger": [
+            "スマートファントム(5人4着)",
+            "ドクタードリトル(6人6着)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "5_waku_style",
+      "title": "⑤ 枠順 × 脚質 × 4角位置取り",
+      "linked_races": [],
+      "summary_rows": [],
+      "hidden_rows": [],
+      "point": "実戦で4角どの位置にいれば勝負になるかの勝ちパターンを特定する。",
+      "status": "ok",
+      "note": "脚質 × 4角位置取りを表示中 ※過去10年の枠番はDuckDB未収録のため取込待ち",
+      "rows": [
+        {
+          "label": "差 × 5〜9番手",
+          "record": "1-0-1-3",
+          "n": 5,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 40.0,
+          "win_roi": 450.0,
+          "place_roi": 616.0,
+          "examples": [
+            "シュヴァリエローズ(8人1着)",
+            "メイショウブレゲ(11人3着)",
+            "サトノグランツ(2人5着)",
+            "ドクタードリトル(6人6着)",
+            "ジューンアヲニヨシ(7人9着)"
+          ],
+          "examples_danger": [
+            "サトノグランツ(2人5着)",
+            "ドクタードリトル(6人6着)",
+            "ジューンアヲニヨシ(7人9着)",
+            "シュヴァリエローズ(8人1着)",
+            "メイショウブレゲ(11人3着)"
+          ]
+        },
+        {
+          "label": "先 × 2〜4番手",
+          "record": "0-1-0-2",
+          "n": 3,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 33.3,
+          "win_roi": 0.0,
+          "place_roi": 113.3,
+          "examples": [
+            "ディープボンド(4人2着)",
+            "プラダリア(3人7着)",
+            "ケイアイサンデラ(9人10着)"
+          ],
+          "examples_danger": [
+            "プラダリア(3人7着)",
+            "ケイアイサンデラ(9人10着)",
+            "ディープボンド(4人2着)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "6_pop_age",
+      "title": "⑥ 人気帯 × 馬齢（クロス）",
+      "linked_races": [],
+      "summary_rows": [
+        {
+          "label": "10人気～",
+          "record": "0-0-1-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 1285.0,
+          "examples": [
+            "メイショウブレゲ(11人3着)",
+            "バビット(10人8着)"
+          ],
+          "examples_danger": [
+            "バビット(10人8着)",
+            "メイショウブレゲ(11人3着)"
+          ]
+        },
+        {
+          "label": "8人気",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 2250.0,
+          "place_roi": 510.0,
+          "examples": [
+            "シュヴァリエローズ(8人1着)"
+          ],
+          "examples_danger": [
+            "シュヴァリエローズ(8人1着)"
+          ]
+        },
+        {
+          "label": "4人気",
+          "record": "0-1-0-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 340.0,
+          "examples": [
+            "ディープボンド(4人2着)"
+          ],
+          "examples_danger": [
+            "ディープボンド(4人2着)"
+          ]
+        },
+        {
+          "label": "1人気",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ブローザホーン(1人11着)"
+          ],
+          "examples_danger": [
+            "ブローザホーン(1人11着)"
+          ]
+        },
+        {
+          "label": "2人気",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サトノグランツ(2人5着)"
+          ],
+          "examples_danger": [
+            "サトノグランツ(2人5着)"
+          ]
+        },
+        {
+          "label": "3人気",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "プラダリア(3人7着)"
+          ],
+          "examples_danger": [
+            "プラダリア(3人7着)"
+          ]
+        },
+        {
+          "label": "5人気",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "スマートファントム(5人4着)"
+          ],
+          "examples_danger": [
+            "スマートファントム(5人4着)"
+          ]
+        },
+        {
+          "label": "6人気",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ドクタードリトル(6人6着)"
+          ],
+          "examples_danger": [
+            "ドクタードリトル(6人6着)"
+          ]
+        },
+        {
+          "label": "7人気",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ジューンアヲニヨシ(7人9着)"
+          ],
+          "examples_danger": [
+            "ジューンアヲニヨシ(7人9着)"
+          ]
+        },
+        {
+          "label": "9人気",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ケイアイサンデラ(9人10着)"
+          ],
+          "examples_danger": [
+            "ケイアイサンデラ(9人10着)"
+          ]
+        }
+      ],
+      "hidden_rows": [],
+      "point": "1〜9人気と10人気～の着順内訳・回収率と、馬齢帯の答え合わせ。",
+      "status": "ok",
+      "rows": []
+    },
+    {
+      "key": "7_style_transition",
+      "title": "⑦ 脚質別推移（前々走 → 前走）",
+      "linked_races": [],
+      "summary_rows": [],
+      "hidden_rows": [],
+      "point": "位置取りの変化（先行化・控えて差し化）のローテ傾向を把握。",
+      "status": "ok",
+      "rows": []
+    },
+    {
+      "key": "8_rote_p1",
+      "title": "⑧-1 ローテ：前走（新馬・未勝利・条件戦集約／勝利数上位5）",
+      "linked_races": [],
+      "summary_rows": [],
+      "hidden_rows": [
+        {
+          "label": "ムーンライトハンデキャップ",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ケイアイサンデラ(9人10着)"
+          ],
+          "examples_danger": [
+            "ケイアイサンデラ(9人10着)"
+          ]
+        },
+        {
+          "label": "七夕賞",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "バビット(10人8着)"
+          ],
+          "examples_danger": [
+            "バビット(10人8着)"
+          ]
+        },
+        {
+          "label": "天皇賞（春）",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "スマートファントム(5人4着)"
+          ],
+          "examples_danger": [
+            "スマートファントム(5人4着)"
+          ]
+        },
+        {
+          "label": "農林水産省賞典 新潟記念",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ジューンアヲニヨシ(7人9着)"
+          ],
+          "examples_danger": [
+            "ジューンアヲニヨシ(7人9着)"
+          ]
+        },
+        {
+          "label": "関ケ原ステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ドクタードリトル(6人6着)"
+          ],
+          "examples_danger": [
+            "ドクタードリトル(6人6着)"
+          ]
+        },
+        {
+          "label": "宝塚記念",
+          "record": "0-1-0-2",
+          "n": 3,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 33.3,
+          "win_roi": 0.0,
+          "place_roi": 113.3,
+          "examples": [
+            "ディープボンド(4人2着)",
+            "プラダリア(3人7着)",
+            "ブローザホーン(1人11着)"
+          ],
+          "examples_danger": [
+            "ブローザホーン(1人11着)",
+            "プラダリア(3人7着)",
+            "ディープボンド(4人2着)"
+          ]
+        },
+        {
+          "label": "目黒記念",
+          "record": "1-0-1-1",
+          "n": 3,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 66.7,
+          "win_roi": 750.0,
+          "place_roi": 1026.7,
+          "examples": [
+            "シュヴァリエローズ(8人1着)",
+            "メイショウブレゲ(11人3着)",
+            "サトノグランツ(2人5着)"
+          ],
+          "examples_danger": [
+            "サトノグランツ(2人5着)",
+            "シュヴァリエローズ(8人1着)",
+            "メイショウブレゲ(11人3着)"
+          ]
+        }
+      ],
+      "point": "条件戦をクラス単位に集約して母数を確保。王道ステップを特定。",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "目黒記念",
+          "record": "1-0-1-1",
+          "n": 3,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 66.7,
+          "win_roi": 750.0,
+          "place_roi": 1026.7,
+          "examples": [
+            "シュヴァリエローズ(8人1着)",
+            "メイショウブレゲ(11人3着)",
+            "サトノグランツ(2人5着)"
+          ],
+          "examples_danger": [
+            "サトノグランツ(2人5着)",
+            "シュヴァリエローズ(8人1着)",
+            "メイショウブレゲ(11人3着)"
+          ]
+        },
+        {
+          "label": "宝塚記念",
+          "record": "0-1-0-2",
+          "n": 3,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 33.3,
+          "win_roi": 0.0,
+          "place_roi": 113.3,
+          "examples": [
+            "ディープボンド(4人2着)",
+            "プラダリア(3人7着)",
+            "ブローザホーン(1人11着)"
+          ],
+          "examples_danger": [
+            "ブローザホーン(1人11着)",
+            "プラダリア(3人7着)",
+            "ディープボンド(4人2着)"
+          ]
+        },
+        {
+          "label": "ムーンライトハンデキャップ",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ケイアイサンデラ(9人10着)"
+          ],
+          "examples_danger": [
+            "ケイアイサンデラ(9人10着)"
+          ]
+        },
+        {
+          "label": "七夕賞",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "バビット(10人8着)"
+          ],
+          "examples_danger": [
+            "バビット(10人8着)"
+          ]
+        },
+        {
+          "label": "天皇賞（春）",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "スマートファントム(5人4着)"
+          ],
+          "examples_danger": [
+            "スマートファントム(5人4着)"
+          ]
+        },
+        {
+          "label": "農林水産省賞典 新潟記念",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ジューンアヲニヨシ(7人9着)"
+          ],
+          "examples_danger": [
+            "ジューンアヲニヨシ(7人9着)"
+          ]
+        },
+        {
+          "label": "関ケ原ステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ドクタードリトル(6人6着)"
+          ],
+          "examples_danger": [
+            "ドクタードリトル(6人6着)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "8_rote_p2",
+      "title": "⑧-2 ローテ：前々走（クラス集約／勝利数上位5）",
+      "linked_races": [],
+      "summary_rows": [],
+      "hidden_rows": [
+        {
+          "label": "目黒記念",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ジューンアヲニヨシ(7人9着)",
+            "ケイアイサンデラ(9人10着)"
+          ],
+          "examples_danger": [
+            "ジューンアヲニヨシ(7人9着)",
+            "ケイアイサンデラ(9人10着)"
+          ]
+        },
+        {
+          "label": "大阪杯",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "プラダリア(3人7着)"
+          ],
+          "examples_danger": [
+            "プラダリア(3人7着)"
+          ]
+        },
+        {
+          "label": "御堂筋ステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "スマートファントム(5人4着)"
+          ],
+          "examples_danger": [
+            "スマートファントム(5人4着)"
+          ]
+        },
+        {
+          "label": "日経新春杯",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サトノグランツ(2人5着)"
+          ],
+          "examples_danger": [
+            "サトノグランツ(2人5着)"
+          ]
+        },
+        {
+          "label": "江の島ステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ドクタードリトル(6人6着)"
+          ],
+          "examples_danger": [
+            "ドクタードリトル(6人6着)"
+          ]
+        },
+        {
+          "label": "鳴尾記念",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "バビット(10人8着)"
+          ],
+          "examples_danger": [
+            "バビット(10人8着)"
+          ]
+        },
+        {
+          "label": "天皇賞（春）",
+          "record": "0-1-1-1",
+          "n": 3,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 66.7,
+          "win_roi": 0.0,
+          "place_roi": 970.0,
+          "examples": [
+            "ディープボンド(4人2着)",
+            "メイショウブレゲ(11人3着)",
+            "ブローザホーン(1人11着)"
+          ],
+          "examples_danger": [
+            "ブローザホーン(1人11着)",
+            "ディープボンド(4人2着)",
+            "メイショウブレゲ(11人3着)"
+          ]
+        },
+        {
+          "label": "メトロポリタンステークス",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 2250.0,
+          "place_roi": 510.0,
+          "examples": [
+            "シュヴァリエローズ(8人1着)"
+          ],
+          "examples_danger": [
+            "シュヴァリエローズ(8人1着)"
+          ]
+        }
+      ],
+      "point": "2走前にどの格・レースを使っていた馬が勝ち切るか確認。",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "メトロポリタンステークス",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 2250.0,
+          "place_roi": 510.0,
+          "examples": [
+            "シュヴァリエローズ(8人1着)"
+          ],
+          "examples_danger": [
+            "シュヴァリエローズ(8人1着)"
+          ]
+        },
+        {
+          "label": "天皇賞（春）",
+          "record": "0-1-1-1",
+          "n": 3,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 66.7,
+          "win_roi": 0.0,
+          "place_roi": 970.0,
+          "examples": [
+            "ディープボンド(4人2着)",
+            "メイショウブレゲ(11人3着)",
+            "ブローザホーン(1人11着)"
+          ],
+          "examples_danger": [
+            "ブローザホーン(1人11着)",
+            "ディープボンド(4人2着)",
+            "メイショウブレゲ(11人3着)"
+          ]
+        },
+        {
+          "label": "目黒記念",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ジューンアヲニヨシ(7人9着)",
+            "ケイアイサンデラ(9人10着)"
+          ],
+          "examples_danger": [
+            "ジューンアヲニヨシ(7人9着)",
+            "ケイアイサンデラ(9人10着)"
+          ]
+        },
+        {
+          "label": "大阪杯",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "プラダリア(3人7着)"
+          ],
+          "examples_danger": [
+            "プラダリア(3人7着)"
+          ]
+        },
+        {
+          "label": "御堂筋ステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "スマートファントム(5人4着)"
+          ],
+          "examples_danger": [
+            "スマートファントム(5人4着)"
+          ]
+        },
+        {
+          "label": "日経新春杯",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サトノグランツ(2人5着)"
+          ],
+          "examples_danger": [
+            "サトノグランツ(2人5着)"
+          ]
+        },
+        {
+          "label": "江の島ステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ドクタードリトル(6人6着)"
+          ],
+          "examples_danger": [
+            "ドクタードリトル(6人6着)"
+          ]
+        },
+        {
+          "label": "鳴尾記念",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "バビット(10人8着)"
+          ],
+          "examples_danger": [
+            "バビット(10人8着)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "8_rote_cross",
+      "title": "⑧-3 ローテ：前々走 × 前走クロス（勝利数上位5）",
+      "linked_races": [],
+      "summary_rows": [],
+      "hidden_rows": [
+        {
+          "label": "大阪杯 → 宝塚記念",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "プラダリア(3人7着)"
+          ],
+          "examples_danger": [
+            "プラダリア(3人7着)"
+          ]
+        },
+        {
+          "label": "御堂筋ステークス → 天皇賞（春）",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "スマートファントム(5人4着)"
+          ],
+          "examples_danger": [
+            "スマートファントム(5人4着)"
+          ]
+        },
+        {
+          "label": "日経新春杯 → 目黒記念",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サトノグランツ(2人5着)"
+          ],
+          "examples_danger": [
+            "サトノグランツ(2人5着)"
+          ]
+        },
+        {
+          "label": "江の島ステークス → 関ケ原ステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ドクタードリトル(6人6着)"
+          ],
+          "examples_danger": [
+            "ドクタードリトル(6人6着)"
+          ]
+        },
+        {
+          "label": "目黒記念 → ムーンライトハンデキャップ",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ケイアイサンデラ(9人10着)"
+          ],
+          "examples_danger": [
+            "ケイアイサンデラ(9人10着)"
+          ]
+        },
+        {
+          "label": "目黒記念 → 農林水産省賞典 新潟記念",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ジューンアヲニヨシ(7人9着)"
+          ],
+          "examples_danger": [
+            "ジューンアヲニヨシ(7人9着)"
+          ]
+        },
+        {
+          "label": "鳴尾記念 → 七夕賞",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "バビット(10人8着)"
+          ],
+          "examples_danger": [
+            "バビット(10人8着)"
+          ]
+        },
+        {
+          "label": "天皇賞（春） → 宝塚記念",
+          "record": "0-1-0-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 170.0,
+          "examples": [
+            "ディープボンド(4人2着)",
+            "ブローザホーン(1人11着)"
+          ],
+          "examples_danger": [
+            "ブローザホーン(1人11着)",
+            "ディープボンド(4人2着)"
+          ]
+        },
+        {
+          "label": "天皇賞（春） → 目黒記念",
+          "record": "0-0-1-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 2570.0,
+          "examples": [
+            "メイショウブレゲ(11人3着)"
+          ],
+          "examples_danger": [
+            "メイショウブレゲ(11人3着)"
+          ]
+        },
+        {
+          "label": "メトロポリタンステークス → 目黒記念",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 2250.0,
+          "place_roi": 510.0,
+          "examples": [
+            "シュヴァリエローズ(8人1着)"
+          ],
+          "examples_danger": [
+            "シュヴァリエローズ(8人1着)"
+          ]
+        }
+      ],
+      "point": "王道の2戦ローテ（ステップの組み合わせ）を一覧化。",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "メトロポリタンステークス → 目黒記念",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 2250.0,
+          "place_roi": 510.0,
+          "examples": [
+            "シュヴァリエローズ(8人1着)"
+          ],
+          "examples_danger": [
+            "シュヴァリエローズ(8人1着)"
+          ]
+        },
+        {
+          "label": "天皇賞（春） → 宝塚記念",
+          "record": "0-1-0-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 170.0,
+          "examples": [
+            "ディープボンド(4人2着)",
+            "ブローザホーン(1人11着)"
+          ],
+          "examples_danger": [
+            "ブローザホーン(1人11着)",
+            "ディープボンド(4人2着)"
+          ]
+        },
+        {
+          "label": "天皇賞（春） → 目黒記念",
+          "record": "0-0-1-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 2570.0,
+          "examples": [
+            "メイショウブレゲ(11人3着)"
+          ],
+          "examples_danger": [
+            "メイショウブレゲ(11人3着)"
+          ]
+        },
+        {
+          "label": "大阪杯 → 宝塚記念",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "プラダリア(3人7着)"
+          ],
+          "examples_danger": [
+            "プラダリア(3人7着)"
+          ]
+        },
+        {
+          "label": "御堂筋ステークス → 天皇賞（春）",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "スマートファントム(5人4着)"
+          ],
+          "examples_danger": [
+            "スマートファントム(5人4着)"
+          ]
+        },
+        {
+          "label": "日経新春杯 → 目黒記念",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サトノグランツ(2人5着)"
+          ],
+          "examples_danger": [
+            "サトノグランツ(2人5着)"
+          ]
+        },
+        {
+          "label": "江の島ステークス → 関ケ原ステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ドクタードリトル(6人6着)"
+          ],
+          "examples_danger": [
+            "ドクタードリトル(6人6着)"
+          ]
+        },
+        {
+          "label": "目黒記念 → ムーンライトハンデキャップ",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ケイアイサンデラ(9人10着)"
+          ],
+          "examples_danger": [
+            "ケイアイサンデラ(9人10着)"
+          ]
+        },
+        {
+          "label": "目黒記念 → 農林水産省賞典 新潟記念",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ジューンアヲニヨシ(7人9着)"
+          ],
+          "examples_danger": [
+            "ジューンアヲニヨシ(7人9着)"
+          ]
+        },
+        {
+          "label": "鳴尾記念 → 七夕賞",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "バビット(10人8着)"
+          ],
+          "examples_danger": [
+            "バビット(10人8着)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "9_kinryo_sex",
+      "title": "⑨ 斤量（斤量帯 × 牡馬牝馬 × 前走比増減）",
+      "linked_races": [],
+      "summary_rows": [],
+      "hidden_rows": [],
+      "point": "ハンデ・別定の負荷や性別差による有利不利を確認。",
+      "status": "ok",
+      "note": "性別（牡/牝/セ）を表示中 ※過去10年の斤量データはDuckDB未収録のため取込待ち",
+      "rows": [
+        {
+          "label": "牡",
+          "record": "1-1-1-8",
+          "n": 11,
+          "win": 1,
+          "top3": 3,
+          "top3_rate": 27.3,
+          "win_roi": 204.5,
+          "place_roi": 310.9,
+          "examples": [
+            "シュヴァリエローズ(8人1着)",
+            "ディープボンド(4人2着)",
+            "メイショウブレゲ(11人3着)",
+            "スマートファントム(5人4着)",
+            "サトノグランツ(2人5着)"
+          ],
+          "examples_danger": [
+            "ブローザホーン(1人11着)",
+            "サトノグランツ(2人5着)",
+            "プラダリア(3人7着)",
+            "スマートファントム(5人4着)",
+            "ドクタードリトル(6人6着)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "10_age_sex",
+      "title": "⑩ 馬齢 × 牡馬牝馬（クロス）",
+      "linked_races": [],
+      "summary_rows": [],
+      "hidden_rows": [],
+      "point": "年齢の勢いか古馬の経験値か、性別とのクロスで見極める。",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "5歳 × 牡",
+          "record": "0-0-1-2",
+          "n": 3,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 33.3,
+          "win_roi": 0.0,
+          "place_roi": 856.7,
+          "examples": [
+            "メイショウブレゲ(11人3着)",
+            "プラダリア(3人7着)",
+            "ブローザホーン(1人11着)"
+          ],
+          "examples_danger": [
+            "ブローザホーン(1人11着)",
+            "プラダリア(3人7着)",
+            "メイショウブレゲ(11人3着)"
+          ]
+        },
+        {
+          "label": "6歳+ × 牡",
+          "record": "1-1-0-1",
+          "n": 3,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 66.7,
+          "win_roi": 750.0,
+          "place_roi": 283.3,
+          "examples": [
+            "シュヴァリエローズ(8人1着)",
+            "ディープボンド(4人2着)",
+            "バビット(10人8着)"
+          ],
+          "examples_danger": [
+            "バビット(10人8着)",
+            "ディープボンド(4人2着)",
+            "シュヴァリエローズ(8人1着)"
+          ]
+        },
+        {
+          "label": "4歳 × 牡",
+          "record": "0-0-0-5",
+          "n": 5,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "スマートファントム(5人4着)",
+            "サトノグランツ(2人5着)",
+            "ドクタードリトル(6人6着)",
+            "ジューンアヲニヨシ(7人9着)",
+            "ケイアイサンデラ(9人10着)"
+          ],
+          "examples_danger": [
+            "サトノグランツ(2人5着)",
+            "スマートファントム(5人4着)",
+            "ドクタードリトル(6人6着)",
+            "ジューンアヲニヨシ(7人9着)",
+            "ケイアイサンデラ(9人10着)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "11_weight_dist",
+      "title": "⑪ 馬体重分布（20kgレンジ・8区分）",
+      "linked_races": [],
+      "summary_rows": [],
+      "hidden_rows": [],
+      "point": "〜399kgから520kg〜まで8区分での好走傾向・回収率を確認。（展開で前走馬体重を表示）",
+      "status": "ok",
+      "rows": []
+    },
+    {
+      "key": "pedigree_sire",
+      "title": "血統：父 (sire)",
+      "linked_races": [],
+      "summary_rows": [],
+      "hidden_rows": [],
+      "point": "コース・距離に強い種牡馬ラインを確認。",
+      "status": "ok",
+      "rows": []
+    },
+    {
+      "key": "pedigree_bms",
+      "title": "血統：母父 (bms)",
+      "linked_races": [],
+      "summary_rows": [],
+      "hidden_rows": [],
+      "point": "底力・時計対応力を支える母父の傾向。",
+      "status": "ok",
+      "rows": []
+    }
+  ]
 }

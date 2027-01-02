@@ -1,0 +1,2717 @@
+============================================================
+RACE: スポニチ賞京都金杯 (202701040811)
+DATE/COURSE: 2027-01-04 Kyoto Turf1600m / 🔥 ハイペース / 前傾消耗
+REASON: 先行型3頭(10番,12番,15番)・短縮先行4頭で前傾ラップ・差し決着濃厚
+BENCHMARK: win=1:33.9 / 3f=34.2
+============================================================
+
+[1. PAST_10_TREND SUMMARY]
+【京都金杯の過去10回集計】ラップ傾向は「一貫持続」が主体。4角4番手以内の勝ち馬率は20%、1番人気の複勝率は40%。差し・中団勢の台頭も十分ある展開。
+
+[2. PAST_10_RESULTS_LAPS_PAYOUTS]
+- 2026-01-04 Kyoto (稍重) | time=1:33.7 | 3F=35.3 / 5F=59.1 - 58.4 / 3F=34.6 | lap=一貫持続
+  TOP3: 1着:ブエナオンダ(牡5,7.8倍,4人,通過5-5,上3F 33.8,川田将雅,リオンディーズ/ディープインパクト) / 2着:ファーヴェント(牡5,11.3倍,5人,通過3-3,上3F 34.0,松山弘平,ハーツクライ/Street Cry) / 3着:ショウナンアデイブ(牡7,137.7倍,18人,通過3-4,上3F 33.9,池添謙一,ディープインパクト/Mineshaft)
+  1人気: 5着 ランスオブカオス(2.4倍,通過8-8,上3F 33.7)
+  配当: 単勝 780円 / 複勝 260円 / 420円 / 2,710円 / 馬連 5,310円 / 馬単 9,200円 / 3連複 243,770円 / 3連単 1,096,640円
+- 2025-01-05 Chukyo (良) | time=1:33.5 | 3F=34.7 / 5F=58.1 - 58.8 / 3F=35.4 | lap=一貫持続
+  TOP3: 1着:サクラトゥジュール(セ8,12.0倍,6人,通過13-10-10,上3F 34.6,キング,ネオユニヴァース/シンボリクリスエス) / 2着:ウォーターリヒト(牡4,6.9倍,4人,通過13-12-12,上3F 34.3,田辺裕信,ドレフォン/ヴィクトワールピサ) / 3着:ロジリオン(牡4,5.2倍,2人,通過3-3-3,上3F 35.1,三浦皇成,リオンディーズ/パイロ)
+  1人気: 6着 シャドウフューリー(3.9倍,通過6-6-4,上3F 35.3)
+  配当: 単勝 1,200円 / 複勝 370円 / 240円 / 210円 / 馬連 4,870円 / 馬単 12,060円 / 3連複 8,980円 / 3連単 69,740円
+- 2024-01-06 Kyoto (良) | time=1:33.8 | 3F=33.7 / 5F=56.7 - 60.1 / 3F=37.1 | lap=前傾消耗
+  TOP3: 1着:コレペティトール(牡4,16.5倍,8人,通過7-6,上3F 35.3,岩田康誠,ジャスタウェイ/Coronado's Quest) / 2着:セッション(牡4,6.2倍,3人,通過2-2,上3F 36.4,坂井瑠星,シルバーステート/Dubawi) / 3着:トゥードジボン(牡5,5.4倍,1人,通過3-3,上3F 35.9,藤岡佑介,イスラボニータ/Yesbyjimminy)
+  1人気: 3着 トゥードジボン(5.4倍,通過3-3,上3F 35.9)
+  配当: 単勝 1,650円 / 複勝 410円 / 220円 / 210円 / 馬連 4,720円 / 馬単 9,870円 / 3連複 7,910円 / 3連単 54,810円
+- 2023-01-05 Chukyo (良) | time=1:32.7 | 3F=34.7 / 5F=57.6 - 58.0 / 3F=35.1 | lap=一貫持続
+  TOP3: 1着:イルーシヴパンサー(牡5,7.4倍,5人,通過9-9-7,上3F 34.4,岩田望来,ハーツクライ/サンデーサイレンス) / 2着:エアロロノア(牡6,5.9倍,4人,通過8-6-5,上3F 34.7,福永祐一,キングカメハメハ/Kingmambo) / 3着:プレサージュリフト(牝4,5.2倍,2人,通過4-3-3,上3F 35.0,イーガン,ハービンジャー/Dansili)
+  1人気: 13着 マテンロウオリオン(4.4倍,通過16-16-16,上3F 34.6)
+  配当: 単勝 740円 / 複勝 280円 / 220円 / 210円 / 馬連 2,280円 / 馬単 4,370円 / 3連複 4,140円 / 3連単 24,480円
+- 2022-01-05 Chukyo (良) | time=1:32.9 | 3F=34.1 / 5F=57.8 - 58.8 / 3F=35.1 | lap=前傾消耗
+  TOP3: 1着:ザダル(牡6,13.9倍,7人,通過12-12-12,上3F 34.2,松山弘平,トーセンラー/ディープインパクト) / 2着:ダイワキャグニー(セ8,26.4倍,11人,通過3-2-2,上3F 35.0,幸英明,キングカメハメハ/Kingmambo) / 3着:カイザーミノル(牡6,6.3倍,2人,通過5-4-4,上3F 34.8,横山典弘,ロードカナロア/キングカメハメハ)
+  1人気: 6着 エアロロノア(3.5倍,通過10-9-9,上3F 34.7)
+  配当: 単勝 1,390円 / 複勝 420円 / 620円 / 240円 / 馬連 14,680円 / 馬単 24,540円 / 3連複 25,310円 / 3連単 194,320円
+- 2021-01-05 Chukyo (稍重) | time=1:33.1 | 3F=35.2 / 5F=58.5 - 57.9 / 3F=34.6 | lap=一貫持続
+  TOP3: 1着:ケイデンスコール(牡5,43.3倍,12人,通過6-4-3,上3F 34.0,岩田康誠,ロードカナロア/キングカメハメハ) / 2着:ピースワンパラディ(牡5,3.6倍,2人,通過4-4-5,上3F 33.9,福永祐一,ジャングルポケット/トニービン) / 3着:エントシャイデン(牡6,93.6倍,14人,通過1-1-1,上3F 34.9,川須栄彦,ディープインパクト/サンデーサイレンス)
+  1人気: 5着 シュリ(2.2倍,通過5-4-5,上3F 34.1)
+  配当: 単勝 4,330円 / 複勝 820円 / 170円 / 1,140円 / 馬連 8,950円 / 馬単 24,740円 / 3連複 135,900円 / 3連単 1,228,010円
+- 2020-01-05 Kyoto (稍重) | time=1:34.0 | 3F=34.9 / 5F=59.0 - 59.1 / 3F=35.0 | lap=一貫持続
+  TOP3: 1着:サウンドキアラ(牝5,5.5倍,3人,通過4-5,上3F 34.6,松山弘平,ディープインパクト/サンデーサイレンス) / 2着:ダイアトニック(牡5,4.8倍,2人,通過9-9,上3F 34.3,北村友一,ロードカナロア/キングカメハメハ) / 3着:ボンセルヴィーソ(牡6,83.7倍,14人,通過2-2,上3F 35.3,太宰啓介,ダイワメジャー/サンデーサイレンス)
+  1人気: 17着 カテドラル(3.1倍,通過17-15,上3F 35.7)
+  配当: 単勝 550円 / 複勝 200円 / 210円 / 1,100円 / 馬連 1,260円 / 馬単 2,370円 / 3連複 21,910円 / 3連単 83,460円
+- 2019-01-05 Kyoto (良) | time=1:34.9 | 3F=35.3 / 5F=59.7 - 59.6 / 3F=35.2 | lap=一貫持続
+  TOP3: 1着:パクスアメリカーナ(牡4,2.2倍,1人,通過6-5,上3F 34.8,川田将雅,クロフネ/French Deputy) / 2着:マイスタイル(牡5,15.6倍,5人,通過3-3,上3F 35.0,田中勝春,ハーツクライ/サンデーサイレンス) / 3着:ミエノサクシード(牝6,86.7倍,11人,通過10-9,上3F 34.8,川島信二,ステイゴールド/サンデーサイレンス)
+  1人気: 1着 パクスアメリカーナ(2.2倍,通過6-5,上3F 34.8)
+  配当: 単勝 220円 / 複勝 140円 / 410円 / 1,130円 / 馬連 2,060円 / 馬単 2,530円 / 3連複 34,980円 / 3連単 98,580円
+- 2018-01-06 Kyoto (良) | time=1:34.3 | 3F=34.2 / 5F=59.2 - 60.1 / 3F=35.1 | lap=前傾消耗
+  TOP3: 1着:ブラックムーン(牡6,6.4倍,4人,通過12-9,上3F 33.9,武豊,アドマイヤムーン/エンドスウィープ) / 2着:クルーガー(牡6,5.7倍,3人,通過7-7,上3F 34.5,浜中俊,キングカメハメハ/Kingmambo) / 3着:レッドアンシェル(牡4,3.0倍,1人,通過5-4,上3F 34.8,幸英明,マンハッタンカフェ/サンデーサイレンス)
+  1人気: 3着 レッドアンシェル(3.0倍,通過5-4,上3F 34.8)
+  配当: 単勝 640円 / 複勝 190円 / 180円 / 130円 / 馬連 2,000円 / 馬単 3,610円 / 3連複 1,720円 / 3連単 11,480円
+- 2017-01-05 Kyoto (良) | time=1:32.8 | 3F=33.9 / 5F=57.6 - 58.9 / 3F=35.2 | lap=前傾消耗
+  TOP3: 1着:エアスピネル(牡4,1.8倍,1人,通過6-4,上3F 34.9,武豊,キングカメハメハ/Kingmambo) / 2着:ブラックスピネル(牡4,13.1倍,6人,通過6-8,上3F 34.7,福永祐一,タニノギムレット/ブライアンズタイム) / 3着:フィエロ(牡8,12.7倍,5人,通過12-11,上3F 34.6,フォーリ,ディープインパクト/サンデーサイレンス)
+  1人気: 1着 エアスピネル(1.8倍,通過6-4,上3F 34.9)
+  配当: 単勝 180円 / 複勝 110円 / 250円 / 200円 / 馬連 1,120円 / 馬単 1,390円 / 3連複 3,260円 / 3連単 11,040円
+
+[3. FORMATION]
+{
+  "nige": [
+    {
+      "horse_num": 3,
+      "horse_name": "アクセス"
+    },
+    {
+      "horse_num": 20,
+      "horse_name": "リアライズシリウス"
+    }
+  ],
+  "senko": [
+    {
+      "horse_num": 10,
+      "horse_name": "ショウナンアデイブ"
+    },
+    {
+      "horse_num": 11,
+      "horse_name": "スマートワイス"
+    },
+    {
+      "horse_num": 13,
+      "horse_name": "ディールメーカー"
+    },
+    {
+      "horse_num": 16,
+      "horse_name": "ファーヴェント"
+    },
+    {
+      "horse_num": 19,
+      "horse_name": "ランスオブカオス"
+    }
+  ],
+  "sashi": [
+    {
+      "horse_num": 1,
+      "horse_name": "オニャンコポン"
+    },
+    {
+      "horse_num": 2,
+      "horse_name": "エナオンダ            00"
+    },
+    {
+      "horse_num": 5,
+      "horse_name": "エコロブルーム"
+    },
+    {
+      "horse_num": 9,
+      "horse_name": "サトノシャイニング"
+    },
+    {
+      "horse_num": 12,
+      "horse_name": "ダノンセンチュリー"
+    },
+    {
+      "horse_num": 14,
+      "horse_name": "デンプシー"
+    },
+    {
+      "horse_num": 15,
+      "horse_name": "ファインライン"
+    },
+    {
+      "horse_num": 17,
+      "horse_name": "ブエナオンダ"
+    }
+  ],
+  "oikomi": [
+    {
+      "horse_num": 4,
+      "horse_name": "ウォーターリヒト"
+    },
+    {
+      "horse_num": 6,
+      "horse_name": "エルトンバローズ"
+    },
+    {
+      "horse_num": 7,
+      "horse_name": "オールナット"
+    },
+    {
+      "horse_num": 8,
+      "horse_name": "キープカルム"
+    },
+    {
+      "horse_num": 18,
+      "horse_name": "ミニトランザット"
+    },
+    {
+      "horse_num": 21,
+      "horse_name": "レザベーション"
+    }
+  ]
+}
+
+[4. DANGER_HORSES]
+[
+  {
+    "horse_num": 3,
+    "horse_name": "アクセス",
+    "popularity": 1,
+    "reason": "過去好走は「後傾瞬発」寄りでラップ質乖離"
+  },
+  {
+    "horse_num": 13,
+    "horse_name": "ディールメーカー",
+    "popularity": 3,
+    "reason": "過去好走は「一貫持続」寄りでラップ質乖離"
+  },
+  {
+    "horse_num": 20,
+    "horse_name": "リアライズシリウス",
+    "popularity": 2,
+    "reason": "過去好走は「後傾瞬発」寄りでラップ質乖離 / 毎日王冠(1人7着):「後傾瞬発」不適可能性 / 東京優駿(2人7着):「後傾瞬発」不適可能性"
+  }
+]
+
+[5. FORCED_PICKS]
+{
+  "forced_winner_picks": [
+    {
+      "name": "ウォーターリヒト",
+      "reason": "東京新聞杯(G3)連対経験 (2-0-0-0 / 単回970.0%)",
+      "forced": true
+    }
+  ],
+  "forced_opponent_picks": [
+    {
+      "name": "リアライズシリウス",
+      "reason": "短縮(400m~)×2〜4番手 (複勝率20.0%/複回542.0%)",
+      "forced": true
+    }
+  ]
+}
+
+[6. HORSES_DETAIL_WITH_PAST_RUNS (COUNT=21)]
+--- #1 オニャンコポン (牡8) | rank=C M=43.1 odds=223.2(20人) | 差し/前傾消耗/短縮(-200m)/中2週 ---
+  血統: 父 エイシンフラッシュ / 母父 ヴィクトワールピサ | traits={"c": 50, "s": 51, "l": 38, "m": 53}
+  notes: 【Mシグナル】距離短縮ローテ(-200m)[ROI:114%] / 想定ラップ「前傾消耗」と2勝以上好走質が合致 / 1800mからの距離短縮
+  走歴: 2026-12-20 Nakayama ディセンバーステークス Turf1800m(良) 13着(12人) 通過9-11-9-12 上3F 40.0 lap=前傾消耗
+  走歴: 2026-09-26 Hanshin シリウスステークス 0m(重) 16着(14人) 通過6-7-7-10 上3F 39.3 lap=前傾消耗
+  走歴: 2026-08-16 Sapporo 札幌記念 0m(良) 15着(14人) 通過2-2-6-12 上3F 37.2 lap=前傾消耗
+  走歴: 2026-07-12 Fukushima 七夕賞 0m(稍重) 3着(15人) 通過14-14-13-7 上3F 35.4 lap=前傾消耗
+  走歴: 2026-06-28 Hakodate 農林水産省賞典 函館記念 0m(良) 12着(15人) 通過12-12-13-13 上3F 35.0 lap=一貫持続
+{
+  "horse_num": 1,
+  "bracket_num": 0,
+  "horse_id": "2019104756",
+  "horse_name": "オニャンコポン",
+  "sex_age": "牡8",
+  "jockey": "",
+  "trainer": "",
+  "jockey_rhythm": "データ少",
+  "odds": 223.2,
+  "popularity": 20,
+  "weight": 0,
+  "weight_diff": 0,
+  "best_weight": 0,
+  "weight_grade": "B",
+  "style_label": "差し",
+  "lap_aptitude": "前傾消耗",
+  "pack_tag": "枠順フラット",
+  "dist_tag": "短縮(-200m)",
+  "rote_tag": "中2週",
+  "career_runs": 35,
+  "rank": "C",
+  "m_score": 43.1,
+  "top_trait": "M(安定)",
+  "traits": {
+    "c": 50,
+    "s": 51,
+    "l": 38,
+    "m": 53
+  },
+  "stress_notes": [
+    "【Mシグナル】距離短縮ローテ(-200m)[ROI:114%]",
+    "想定ラップ「前傾消耗」と2勝以上好走質が合致",
+    "1800mからの距離短縮"
+  ],
+  "sire": "エイシンフラッシュ",
+  "sire_line": "-",
+  "bms": "ヴィクトワールピサ",
+  "bms_line": "-",
+  "past_runs": [
+    {
+      "date": "2026-12-20",
+      "course": "Nakayama",
+      "race_name": "ディセンバーステークス",
+      "surface": "Turf",
+      "distance": 1800,
+      "baba": "良",
+      "finish_pos": 13,
+      "pass_order": "9-11-9-12",
+      "last_3f": 40.0,
+      "popularity": 12,
+      "lap_type": "前傾消耗",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-09-26",
+      "course": "Hanshin",
+      "race_name": "シリウスステークス",
+      "surface": "",
+      "distance": 0,
+      "baba": "重",
+      "finish_pos": 16,
+      "pass_order": "6-7-7-10",
+      "last_3f": 39.3,
+      "popularity": 14,
+      "lap_type": "前傾消耗",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-08-16",
+      "course": "Sapporo",
+      "race_name": "札幌記念",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 15,
+      "pass_order": "2-2-6-12",
+      "last_3f": 37.2,
+      "popularity": 14,
+      "lap_type": "前傾消耗",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-07-12",
+      "course": "Fukushima",
+      "race_name": "七夕賞",
+      "surface": "",
+      "distance": 0,
+      "baba": "稍重",
+      "finish_pos": 3,
+      "pass_order": "14-14-13-7",
+      "last_3f": 35.4,
+      "popularity": 15,
+      "lap_type": "前傾消耗",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-06-28",
+      "course": "Hakodate",
+      "race_name": "農林水産省賞典 函館記念",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 12,
+      "pass_order": "12-12-13-13",
+      "last_3f": 35.0,
+      "popularity": 15,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    }
+  ]
+}
+--- #2 エナオンダ            00 (牡6) | rank=C M=49.0 odds=0.0(99人) | 差し/一貫持続/短縮(-200m)/中4週 ---
+  血統: 父 リオンディーズ / 母父 ディープインパクト | traits={"c": 50, "s": 50, "l": 50, "m": 50}
+  notes: 過去好走は「一貫持続」寄りでラップ質乖離 / 1800mからの距離短縮
+  走歴: 2026-12-05 Hanshin 鳴尾記念 Turf1800m(良) 16着(16人) 通過11-14 上3F 33.6 lap=後傾瞬発
+  走歴: 2026-11-01 Kyoto まほろばステークス Turf1600m(重) 10着(5人) 通過7-7 上3F 33.6 lap=後傾瞬発
+  走歴: 2026-08-16 Chukyo 中京記念 0m(良) 11着(12人) 通過10-10-8 上3F 34.1 lap=一貫持続
+  走歴: 2026-07-26 Niigata 関屋記念 0m(重) 4着(14人) 通過14-14 上3F 34.4 lap=一貫持続
+  走歴: 2026-06-21 Hanshin しらさぎステークス 0m(良) 7着(13人) 通過14-14 上3F 34.1 lap=一貫持続
+{
+  "horse_num": 2,
+  "bracket_num": 0,
+  "horse_id": "2021105454",
+  "horse_name": "エナオンダ            00",
+  "sex_age": "牡6",
+  "jockey": "",
+  "trainer": "",
+  "jockey_rhythm": "データ少",
+  "odds": 0.0,
+  "popularity": 99,
+  "weight": 0,
+  "weight_diff": 0,
+  "best_weight": 0,
+  "weight_grade": "B",
+  "style_label": "差し",
+  "lap_aptitude": "一貫持続",
+  "pack_tag": "枠順フラット",
+  "dist_tag": "短縮(-200m)",
+  "rote_tag": "中4週",
+  "career_runs": 26,
+  "rank": "C",
+  "m_score": 49.0,
+  "top_trait": "C(集中)",
+  "traits": {
+    "c": 50,
+    "s": 50,
+    "l": 50,
+    "m": 50
+  },
+  "stress_notes": [
+    "過去好走は「一貫持続」寄りでラップ質乖離",
+    "1800mからの距離短縮"
+  ],
+  "sire": "リオンディーズ",
+  "sire_line": "-",
+  "bms": "ディープインパクト",
+  "bms_line": "-",
+  "past_runs": [
+    {
+      "date": "2026-12-05",
+      "course": "Hanshin",
+      "race_name": "鳴尾記念",
+      "surface": "Turf",
+      "distance": 1800,
+      "baba": "良",
+      "finish_pos": 16,
+      "pass_order": "11-14",
+      "last_3f": 33.6,
+      "popularity": 16,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-11-01",
+      "course": "Kyoto",
+      "race_name": "まほろばステークス",
+      "surface": "Turf",
+      "distance": 1600,
+      "baba": "重",
+      "finish_pos": 10,
+      "pass_order": "7-7",
+      "last_3f": 33.6,
+      "popularity": 5,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-08-16",
+      "course": "Chukyo",
+      "race_name": "中京記念",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 11,
+      "pass_order": "10-10-8",
+      "last_3f": 34.1,
+      "popularity": 12,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-07-26",
+      "course": "Niigata",
+      "race_name": "関屋記念",
+      "surface": "",
+      "distance": 0,
+      "baba": "重",
+      "finish_pos": 4,
+      "pass_order": "14-14",
+      "last_3f": 34.4,
+      "popularity": 14,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-06-21",
+      "course": "Hanshin",
+      "race_name": "しらさぎステークス",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 7,
+      "pass_order": "14-14",
+      "last_3f": 34.1,
+      "popularity": 13,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    }
+  ]
+}
+--- #3 アクセス (牡4) | rank=S M=77.9 odds=2.9(1人) | 逃げ/後傾瞬発/短縮(-200m)/中4週 ---
+  血統: 父 キセキ / 母父 マンハッタンカフェ | traits={"c": 29, "s": 45, "l": 48, "m": 32}
+  notes: 【Mシグナル】距離短縮ローテ(-200m)[ROI:114%] / 過去好走は「後傾瞬発」寄りでラップ質乖離 / 1800m短縮×前走先行(4角1番手)・好走ローテ
+  走歴: 2026-12-06 Hanshin 元町ステークス Turf1800m(良) 1着(1人) 通過1-1 上3F 34.1 lap=一貫持続
+  走歴: 2026-10-12 Kyoto 堀川特別 Turf1800m(良) 1着(1人) 通過2-2 上3F 34.7 lap=前傾消耗
+  走歴: 2026-09-12 Hanshin Hanshin 8R 0m(良) 1着(1人) 通過3-2 上3F 33.7 lap=後傾瞬発
+  走歴: 2026-08-15 Chukyo 常滑特別 0m(良) 2着(1人) 通過1-1-1-1 上3F 34.0 lap=後傾瞬発
+  走歴: 2026-05-09 Kyoto 京都新聞杯 0m(良) 10着(5人) 通過6-5-3-3 上3F 36.6 lap=一貫持続
+{
+  "horse_num": 3,
+  "bracket_num": 0,
+  "horse_id": "2023100947",
+  "horse_name": "アクセス",
+  "sex_age": "牡4",
+  "jockey": "",
+  "trainer": "",
+  "jockey_rhythm": "データ少",
+  "odds": 2.9,
+  "popularity": 1,
+  "weight": 0,
+  "weight_diff": 0,
+  "best_weight": 0,
+  "weight_grade": "B",
+  "style_label": "逃げ",
+  "lap_aptitude": "後傾瞬発",
+  "pack_tag": "枠順フラット",
+  "dist_tag": "短縮(-200m)",
+  "rote_tag": "中4週",
+  "career_runs": 7,
+  "rank": "S",
+  "m_score": 77.9,
+  "top_trait": "L(持続)",
+  "traits": {
+    "c": 29,
+    "s": 45,
+    "l": 48,
+    "m": 32
+  },
+  "stress_notes": [
+    "【Mシグナル】距離短縮ローテ(-200m)[ROI:114%]",
+    "過去好走は「後傾瞬発」寄りでラップ質乖離",
+    "1800m短縮×前走先行(4角1番手)・好走ローテ"
+  ],
+  "sire": "キセキ",
+  "sire_line": "-",
+  "bms": "マンハッタンカフェ",
+  "bms_line": "-",
+  "past_runs": [
+    {
+      "date": "2026-12-06",
+      "course": "Hanshin",
+      "race_name": "元町ステークス",
+      "surface": "Turf",
+      "distance": 1800,
+      "baba": "良",
+      "finish_pos": 1,
+      "pass_order": "1-1",
+      "last_3f": 34.1,
+      "popularity": 1,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-10-12",
+      "course": "Kyoto",
+      "race_name": "堀川特別",
+      "surface": "Turf",
+      "distance": 1800,
+      "baba": "良",
+      "finish_pos": 1,
+      "pass_order": "2-2",
+      "last_3f": 34.7,
+      "popularity": 1,
+      "lap_type": "前傾消耗",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-09-12",
+      "course": "Hanshin",
+      "race_name": "Hanshin 8R",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 1,
+      "pass_order": "3-2",
+      "last_3f": 33.7,
+      "popularity": 1,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-08-15",
+      "course": "Chukyo",
+      "race_name": "常滑特別",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 2,
+      "pass_order": "1-1-1-1",
+      "last_3f": 34.0,
+      "popularity": 1,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-05-09",
+      "course": "Kyoto",
+      "race_name": "京都新聞杯",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 10,
+      "pass_order": "6-5-3-3",
+      "last_3f": 36.6,
+      "popularity": 5,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    }
+  ]
+}
+--- #4 ウォーターリヒト (牡6) | rank=C M=46.3 odds=17.9(5人) | 追込/一貫持続/同距離/中6週 ---
+  血統: 父 ドレフォン / 母父 ヴィクトワールピサ | traits={"c": 19, "s": 24, "l": 30, "m": 23}
+  notes: 過去好走は「一貫持続」寄りでラップ質乖離
+  走歴: 2026-11-22 Nakayama  0m(良) 8着(16人) 通過13-12 上3F 33.5 lap=一貫持続
+  走歴: 2026-10-17 Tokyo 富士ステークス Turf1600m(不良) 7着(7人) 通過9-10 上3F 34.5 lap=前傾消耗
+  走歴: 2026-06-07 Tokyo 安田記念 0m(稍重) 13着(9人) 通過16-17 上3F 33.1 lap=一貫持続
+  走歴: 2026-04-26 Kyoto 読売マイラーズカップ 0m(稍重) 13着(3人) 通過12-14 上3F 33.2 lap=後傾瞬発
+  走歴: 2026-02-10 Tokyo 東京新聞杯 0m(稍重) 3着(3人) 通過10-9 上3F 33.2 lap=一貫持続
+{
+  "horse_num": 4,
+  "bracket_num": 0,
+  "horse_id": "2021100953",
+  "horse_name": "ウォーターリヒト",
+  "sex_age": "牡6",
+  "jockey": "",
+  "trainer": "",
+  "jockey_rhythm": "データ少",
+  "odds": 17.9,
+  "popularity": 5,
+  "weight": 0,
+  "weight_diff": 0,
+  "best_weight": 0,
+  "weight_grade": "B",
+  "style_label": "追込",
+  "lap_aptitude": "一貫持続",
+  "pack_tag": "枠順フラット",
+  "dist_tag": "同距離",
+  "rote_tag": "中6週",
+  "career_runs": 23,
+  "rank": "C",
+  "m_score": 46.3,
+  "top_trait": "L(持続)",
+  "traits": {
+    "c": 19,
+    "s": 24,
+    "l": 30,
+    "m": 23
+  },
+  "stress_notes": [
+    "過去好走は「一貫持続」寄りでラップ質乖離"
+  ],
+  "sire": "ドレフォン",
+  "sire_line": "-",
+  "bms": "ヴィクトワールピサ",
+  "bms_line": "-",
+  "past_runs": [
+    {
+      "date": "2026-11-22",
+      "course": "Nakayama",
+      "race_name": "",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 8,
+      "pass_order": "13-12",
+      "last_3f": 33.5,
+      "popularity": 16,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-10-17",
+      "course": "Tokyo",
+      "race_name": "富士ステークス",
+      "surface": "Turf",
+      "distance": 1600,
+      "baba": "不良",
+      "finish_pos": 7,
+      "pass_order": "9-10",
+      "last_3f": 34.5,
+      "popularity": 7,
+      "lap_type": "前傾消耗",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-06-07",
+      "course": "Tokyo",
+      "race_name": "安田記念",
+      "surface": "",
+      "distance": 0,
+      "baba": "稍重",
+      "finish_pos": 13,
+      "pass_order": "16-17",
+      "last_3f": 33.1,
+      "popularity": 9,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-04-26",
+      "course": "Kyoto",
+      "race_name": "読売マイラーズカップ",
+      "surface": "",
+      "distance": 0,
+      "baba": "稍重",
+      "finish_pos": 13,
+      "pass_order": "12-14",
+      "last_3f": 33.2,
+      "popularity": 3,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-02-10",
+      "course": "Tokyo",
+      "race_name": "東京新聞杯",
+      "surface": "",
+      "distance": 0,
+      "baba": "稍重",
+      "finish_pos": 3,
+      "pass_order": "10-9",
+      "last_3f": 33.2,
+      "popularity": 3,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    }
+  ]
+}
+--- #5 エコロブルーム (牡6) | rank=C M=40.8 odds=20.0(8人) | 差し/一貫持続/同距離/中6週 ---
+  血統: 父 ダイワメジャー / 母父 Candy Ride | traits={"c": 35, "s": 52, "l": 31, "m": 52}
+  notes: 過去好走は「一貫持続」寄りでラップ質乖離 / 谷川岳ステークス(1人4着):「前傾消耗」不適可能性
+  走歴: 2026-11-22 Kyoto マイルチャンピオンシップ Turf1600m(良) 12着(14人) 通過10-9 上3F 33.8 lap=一貫持続
+  走歴: 2026-09-05 Nakayama 京成杯オータムハンデキャップ 0m(良) 2着(5人) 通過5-5-4 上3F 33.9 lap=一貫持続
+  走歴: 2026-05-31 Kyoto 安土城ステークス 0m(良) 1着(7人) 通過2-2 上3F 33.0 lap=後傾瞬発
+  走歴: 2025-05-11 Niigata 谷川岳ステークス 0m(良) 4着(1人) 通過5-5 上3F 35.4 lap=前傾消耗
+  走歴: 2024-04-06 Nakayama ニュージーランドトロフィー 0m(稍重) 1着(3人) 通過3-4-4 上3F 35.0 lap=一貫持続
+{
+  "horse_num": 5,
+  "bracket_num": 0,
+  "horse_id": "2021105565",
+  "horse_name": "エコロブルーム",
+  "sex_age": "牡6",
+  "jockey": "",
+  "trainer": "",
+  "jockey_rhythm": "データ少",
+  "odds": 20.0,
+  "popularity": 8,
+  "weight": 0,
+  "weight_diff": 0,
+  "best_weight": 0,
+  "weight_grade": "B",
+  "style_label": "差し",
+  "lap_aptitude": "一貫持続",
+  "pack_tag": "枠順フラット",
+  "dist_tag": "同距離",
+  "rote_tag": "中6週",
+  "career_runs": 8,
+  "rank": "C",
+  "m_score": 40.8,
+  "top_trait": "S(闘争)",
+  "traits": {
+    "c": 35,
+    "s": 52,
+    "l": 31,
+    "m": 52
+  },
+  "stress_notes": [
+    "過去好走は「一貫持続」寄りでラップ質乖離",
+    "谷川岳ステークス(1人4着):「前傾消耗」不適可能性"
+  ],
+  "sire": "ダイワメジャー",
+  "sire_line": "-",
+  "bms": "Candy Ride",
+  "bms_line": "-",
+  "past_runs": [
+    {
+      "date": "2026-11-22",
+      "course": "Kyoto",
+      "race_name": "マイルチャンピオンシップ",
+      "surface": "Turf",
+      "distance": 1600,
+      "baba": "良",
+      "finish_pos": 12,
+      "pass_order": "10-9",
+      "last_3f": 33.8,
+      "popularity": 14,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-09-05",
+      "course": "Nakayama",
+      "race_name": "京成杯オータムハンデキャップ",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 2,
+      "pass_order": "5-5-4",
+      "last_3f": 33.9,
+      "popularity": 5,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-05-31",
+      "course": "Kyoto",
+      "race_name": "安土城ステークス",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 1,
+      "pass_order": "2-2",
+      "last_3f": 33.0,
+      "popularity": 7,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2025-05-11",
+      "course": "Niigata",
+      "race_name": "谷川岳ステークス",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 4,
+      "pass_order": "5-5",
+      "last_3f": 35.4,
+      "popularity": 1,
+      "lap_type": "前傾消耗",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2024-04-06",
+      "course": "Nakayama",
+      "race_name": "ニュージーランドトロフィー",
+      "surface": "",
+      "distance": 0,
+      "baba": "稍重",
+      "finish_pos": 1,
+      "pass_order": "3-4-4",
+      "last_3f": 35.0,
+      "popularity": 3,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    }
+  ]
+}
+--- #6 エルトンバローズ (牡7) | rank=C M=44.2 odds=51.0(14人) | 追込/一貫持続/短縮(-400m)/中9週 ---
+  血統: 父 ディープブリランテ / 母父 ブライアンズタイム | traits={"c": 25, "s": 23, "l": 24, "m": 27}
+  notes: 【Mシグナル】急短縮ショック(-400m) / 過去好走は「一貫持続」寄りでラップ質乖離 / 東京新聞杯(1人13着):「一貫持続」不適可能性 / 中京記念(1人8着):「後傾瞬発」不適可能性
+  走歴: 2026-11-01 Tokyo 天皇賞（秋） Turf2000m(良) 16着(17人) 通過6-7-8 上3F 35.9 lap=一貫持続
+  走歴: 2026-10-04 Hakodate 毎日王冠 0m(良) 9着(10人) 通過11-12-13 上3F 33.3 lap=後傾瞬発
+  走歴: 2026-07-26 Niigata 関屋記念 0m(重) 5着(3人) 通過12-13 上3F 34.8 lap=一貫持続
+  走歴: 2026-06-21 Hanshin しらさぎステークス 0m(良) 1着(7人) 通過8-7 上3F 34.2 lap=一貫持続
+  走歴: 2026-04-26 Kyoto 読売マイラーズカップ 0m(稍重) 8着(6人) 通過3-3 上3F 33.6 lap=後傾瞬発
+{
+  "horse_num": 6,
+  "bracket_num": 0,
+  "horse_id": "2020100680",
+  "horse_name": "エルトンバローズ",
+  "sex_age": "牡7",
+  "jockey": "",
+  "trainer": "",
+  "jockey_rhythm": "データ少",
+  "odds": 51.0,
+  "popularity": 14,
+  "weight": 0,
+  "weight_diff": 0,
+  "best_weight": 0,
+  "weight_grade": "B",
+  "style_label": "追込",
+  "lap_aptitude": "一貫持続",
+  "pack_tag": "枠順フラット",
+  "dist_tag": "短縮(-400m)",
+  "rote_tag": "中9週",
+  "career_runs": 25,
+  "rank": "C",
+  "m_score": 44.2,
+  "top_trait": "M(安定)",
+  "traits": {
+    "c": 25,
+    "s": 23,
+    "l": 24,
+    "m": 27
+  },
+  "stress_notes": [
+    "【Mシグナル】急短縮ショック(-400m)",
+    "過去好走は「一貫持続」寄りでラップ質乖離",
+    "東京新聞杯(1人13着):「一貫持続」不適可能性",
+    "中京記念(1人8着):「後傾瞬発」不適可能性"
+  ],
+  "sire": "ディープブリランテ",
+  "sire_line": "-",
+  "bms": "ブライアンズタイム",
+  "bms_line": "-",
+  "past_runs": [
+    {
+      "date": "2026-11-01",
+      "course": "Tokyo",
+      "race_name": "天皇賞（秋）",
+      "surface": "Turf",
+      "distance": 2000,
+      "baba": "良",
+      "finish_pos": 16,
+      "pass_order": "6-7-8",
+      "last_3f": 35.9,
+      "popularity": 17,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-10-04",
+      "course": "Hakodate",
+      "race_name": "毎日王冠",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 9,
+      "pass_order": "11-12-13",
+      "last_3f": 33.3,
+      "popularity": 10,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-07-26",
+      "course": "Niigata",
+      "race_name": "関屋記念",
+      "surface": "",
+      "distance": 0,
+      "baba": "重",
+      "finish_pos": 5,
+      "pass_order": "12-13",
+      "last_3f": 34.8,
+      "popularity": 3,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-06-21",
+      "course": "Hanshin",
+      "race_name": "しらさぎステークス",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 1,
+      "pass_order": "8-7",
+      "last_3f": 34.2,
+      "popularity": 7,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-04-26",
+      "course": "Kyoto",
+      "race_name": "読売マイラーズカップ",
+      "surface": "",
+      "distance": 0,
+      "baba": "稍重",
+      "finish_pos": 8,
+      "pass_order": "3-3",
+      "last_3f": 33.6,
+      "popularity": 6,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    }
+  ]
+}
+--- #7 オールナット (牡6) | rank=B M=58.3 odds=152.8(19人) | 追込/一貫持続/短縮(-200m)/休み明け(中10週) ---
+  血統: 父 サトノダイヤモンド / 母父 フレンチデピュティ | traits={"c": 55, "s": 47, "l": 45, "m": 25}
+  notes: 【Mシグナル】後方脚余し×差し展開利(4角15番手)[ROI:93%] / 【Mシグナル】距離短縮ローテ(-200m)[ROI:114%] / 過去好走は「一貫持続」寄りでラップ質乖離 / 横津岳特別(1人4着):「後傾瞬発」不適可能性 / 1800mからの距離短縮
+  走歴: 2026-10-24 Kyoto カシオペアステークス Turf1800m(良) 15着(12人) 通過14-15 上3F 33.9 lap=一貫持続
+  走歴: 2026-07-12 Fukushima 七夕賞 0m(稍重) 15着(12人) 通過11-13-11-12 上3F 38.1 lap=前傾消耗
+  走歴: 2026-01-18 Kyoto 日経新春杯 0m(良) 13着(7人) 通過7-8-8-8 上3F 34.9 lap=後傾瞬発
+  走歴: 2025-12-06 Hanshin 鳴尾記念 0m(良) 10着(4人) 通過11-7 上3F 34.6 lap=前傾消耗
+  走歴: 2025-09-13 Hanshin チャレンジカップ 0m(稍重) 1着(2人) 通過11-9-10-9 上3F 34.5 lap=一貫持続
+{
+  "horse_num": 7,
+  "bracket_num": 0,
+  "horse_id": "2021104846",
+  "horse_name": "オールナット",
+  "sex_age": "牡6",
+  "jockey": "",
+  "trainer": "",
+  "jockey_rhythm": "データ少",
+  "odds": 152.8,
+  "popularity": 19,
+  "weight": 0,
+  "weight_diff": 0,
+  "best_weight": 0,
+  "weight_grade": "B",
+  "style_label": "追込",
+  "lap_aptitude": "一貫持続",
+  "pack_tag": "枠順フラット",
+  "dist_tag": "短縮(-200m)",
+  "rote_tag": "休み明け(中10週)",
+  "career_runs": 17,
+  "rank": "B",
+  "m_score": 58.3,
+  "top_trait": "C(集中)",
+  "traits": {
+    "c": 55,
+    "s": 47,
+    "l": 45,
+    "m": 25
+  },
+  "stress_notes": [
+    "【Mシグナル】後方脚余し×差し展開利(4角15番手)[ROI:93%]",
+    "【Mシグナル】距離短縮ローテ(-200m)[ROI:114%]",
+    "過去好走は「一貫持続」寄りでラップ質乖離",
+    "横津岳特別(1人4着):「後傾瞬発」不適可能性",
+    "1800mからの距離短縮"
+  ],
+  "sire": "サトノダイヤモンド",
+  "sire_line": "-",
+  "bms": "フレンチデピュティ",
+  "bms_line": "-",
+  "past_runs": [
+    {
+      "date": "2026-10-24",
+      "course": "Kyoto",
+      "race_name": "カシオペアステークス",
+      "surface": "Turf",
+      "distance": 1800,
+      "baba": "良",
+      "finish_pos": 15,
+      "pass_order": "14-15",
+      "last_3f": 33.9,
+      "popularity": 12,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-07-12",
+      "course": "Fukushima",
+      "race_name": "七夕賞",
+      "surface": "",
+      "distance": 0,
+      "baba": "稍重",
+      "finish_pos": 15,
+      "pass_order": "11-13-11-12",
+      "last_3f": 38.1,
+      "popularity": 12,
+      "lap_type": "前傾消耗",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-01-18",
+      "course": "Kyoto",
+      "race_name": "日経新春杯",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 13,
+      "pass_order": "7-8-8-8",
+      "last_3f": 34.9,
+      "popularity": 7,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2025-12-06",
+      "course": "Hanshin",
+      "race_name": "鳴尾記念",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 10,
+      "pass_order": "11-7",
+      "last_3f": 34.6,
+      "popularity": 4,
+      "lap_type": "前傾消耗",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2025-09-13",
+      "course": "Hanshin",
+      "race_name": "チャレンジカップ",
+      "surface": "",
+      "distance": 0,
+      "baba": "稍重",
+      "finish_pos": 1,
+      "pass_order": "11-9-10-9",
+      "last_3f": 34.5,
+      "popularity": 2,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    }
+  ]
+}
+--- #8 キープカルム (牡6) | rank=C M=43.2 odds=21.0(9人) | 追込/一貫持続/短縮(-200m)/中4週 ---
+  血統: 父 ロードカナロア / 母父 サクラバクシンオー | traits={"c": 40, "s": 28, "l": 34, "m": 40}
+  notes: 【Mシグナル】距離短縮ローテ(-200m)[ROI:114%] / 過去好走は「一貫持続」寄りでラップ質乖離 / 東風ステークス(1人9着):「前傾消耗」不適可能性 / ニューイヤーステークス(2人4着):「一貫持続」不適可能性 / 1800mからの距離短縮
+  走歴: 2026-12-05 Hanshin 鳴尾記念 Turf1800m(良) 4着(11人) 通過11-11 上3F 32.9 lap=後傾瞬発
+  走歴: 2026-10-17 Tokyo 富士ステークス Turf1600m(不良) 9着(9人) 通過6-8 上3F 35.3 lap=前傾消耗
+  走歴: 2026-08-16 Chukyo 中京記念 0m(良) 9着(7人) 通過13-16-15 上3F 33.4 lap=一貫持続
+  走歴: 2026-06-21 Hanshin しらさぎステークス 0m(良) 2着(6人) 通過14-14 上3F 33.8 lap=一貫持続
+  走歴: 2026-05-02 Tokyo 京王杯スプリングカップ 0m(良) 6着(6人) 通過13-13 上3F 32.6 lap=一貫持続
+{
+  "horse_num": 8,
+  "bracket_num": 0,
+  "horse_id": "2021105119",
+  "horse_name": "キープカルム",
+  "sex_age": "牡6",
+  "jockey": "",
+  "trainer": "",
+  "jockey_rhythm": "データ少",
+  "odds": 21.0,
+  "popularity": 9,
+  "weight": 0,
+  "weight_diff": 0,
+  "best_weight": 0,
+  "weight_grade": "B",
+  "style_label": "追込",
+  "lap_aptitude": "一貫持続",
+  "pack_tag": "枠順フラット",
+  "dist_tag": "短縮(-200m)",
+  "rote_tag": "中4週",
+  "career_runs": 23,
+  "rank": "C",
+  "m_score": 43.2,
+  "top_trait": "C(集中)",
+  "traits": {
+    "c": 40,
+    "s": 28,
+    "l": 34,
+    "m": 40
+  },
+  "stress_notes": [
+    "【Mシグナル】距離短縮ローテ(-200m)[ROI:114%]",
+    "過去好走は「一貫持続」寄りでラップ質乖離",
+    "東風ステークス(1人9着):「前傾消耗」不適可能性",
+    "ニューイヤーステークス(2人4着):「一貫持続」不適可能性",
+    "1800mからの距離短縮"
+  ],
+  "sire": "ロードカナロア",
+  "sire_line": "-",
+  "bms": "サクラバクシンオー",
+  "bms_line": "-",
+  "past_runs": [
+    {
+      "date": "2026-12-05",
+      "course": "Hanshin",
+      "race_name": "鳴尾記念",
+      "surface": "Turf",
+      "distance": 1800,
+      "baba": "良",
+      "finish_pos": 4,
+      "pass_order": "11-11",
+      "last_3f": 32.9,
+      "popularity": 11,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-10-17",
+      "course": "Tokyo",
+      "race_name": "富士ステークス",
+      "surface": "Turf",
+      "distance": 1600,
+      "baba": "不良",
+      "finish_pos": 9,
+      "pass_order": "6-8",
+      "last_3f": 35.3,
+      "popularity": 9,
+      "lap_type": "前傾消耗",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-08-16",
+      "course": "Chukyo",
+      "race_name": "中京記念",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 9,
+      "pass_order": "13-16-15",
+      "last_3f": 33.4,
+      "popularity": 7,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-06-21",
+      "course": "Hanshin",
+      "race_name": "しらさぎステークス",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 2,
+      "pass_order": "14-14",
+      "last_3f": 33.8,
+      "popularity": 6,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-05-02",
+      "course": "Tokyo",
+      "race_name": "京王杯スプリングカップ",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 6,
+      "pass_order": "13-13",
+      "last_3f": 32.6,
+      "popularity": 6,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    }
+  ]
+}
+--- #9 サトノシャイニング (牡5) | rank=C M=49.5 odds=11.5(4人) | 差し/後傾瞬発/短縮(-200m)/中4週 ---
+  血統: 父 キズナ / 母父 Star Dabbler | traits={"c": 19, "s": 24, "l": 39, "m": 28}
+  notes: 【Mシグナル】距離短縮ローテ(-200m)[ROI:114%] (減点:max:⚠️前走人気完敗 (-12.0)) / 過去好走は「後傾瞬発」寄りでラップ質乖離 / 鳴尾記念(2人7着):「後傾瞬発」不適可能性 / 皐月賞(2人5着):「一貫持続」不適可能性 / 1800mからの距離短縮
+  走歴: 2026-12-05 Hanshin 鳴尾記念 Turf1800m(良) 7着(2人) 通過8-7 上3F 33.3 lap=後傾瞬発
+  走歴: 2026-10-04 Tokyo 毎日王冠 Turf1800m(良) 6着(3人) 通過10-6-6 上3F 33.6 lap=後傾瞬発
+  走歴: 2026-08-16 Chukyo 中京記念 0m(良) 3着(1人) 通過8-7-6 上3F 33.7 lap=一貫持続
+  走歴: 2025-10-05 Tokyo 毎日王冠 0m(稍重) 3着(1人) 通過2-2-2 上3F 33.7 lap=後傾瞬発
+  走歴: 2025-06-01 Tokyo 東京優駿 0m(良) 4着(5人) 通過2-2-2-2 上3F 34.7 lap=後傾瞬発
+{
+  "horse_num": 9,
+  "bracket_num": 0,
+  "horse_id": "2022101420",
+  "horse_name": "サトノシャイニング",
+  "sex_age": "牡5",
+  "jockey": "",
+  "trainer": "",
+  "jockey_rhythm": "データ少",
+  "odds": 11.5,
+  "popularity": 4,
+  "weight": 0,
+  "weight_diff": 0,
+  "best_weight": 0,
+  "weight_grade": "B",
+  "style_label": "差し",
+  "lap_aptitude": "後傾瞬発",
+  "pack_tag": "枠順フラット",
+  "dist_tag": "短縮(-200m)",
+  "rote_tag": "中4週",
+  "career_runs": 9,
+  "rank": "C",
+  "m_score": 49.5,
+  "top_trait": "L(持続)",
+  "traits": {
+    "c": 19,
+    "s": 24,
+    "l": 39,
+    "m": 28
+  },
+  "stress_notes": [
+    "【Mシグナル】距離短縮ローテ(-200m)[ROI:114%] (減点:max:⚠️前走人気完敗 (-12.0))",
+    "過去好走は「後傾瞬発」寄りでラップ質乖離",
+    "鳴尾記念(2人7着):「後傾瞬発」不適可能性",
+    "皐月賞(2人5着):「一貫持続」不適可能性",
+    "1800mからの距離短縮"
+  ],
+  "sire": "キズナ",
+  "sire_line": "-",
+  "bms": "Star Dabbler",
+  "bms_line": "-",
+  "past_runs": [
+    {
+      "date": "2026-12-05",
+      "course": "Hanshin",
+      "race_name": "鳴尾記念",
+      "surface": "Turf",
+      "distance": 1800,
+      "baba": "良",
+      "finish_pos": 7,
+      "pass_order": "8-7",
+      "last_3f": 33.3,
+      "popularity": 2,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-10-04",
+      "course": "Tokyo",
+      "race_name": "毎日王冠",
+      "surface": "Turf",
+      "distance": 1800,
+      "baba": "良",
+      "finish_pos": 6,
+      "pass_order": "10-6-6",
+      "last_3f": 33.6,
+      "popularity": 3,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-08-16",
+      "course": "Chukyo",
+      "race_name": "中京記念",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 3,
+      "pass_order": "8-7-6",
+      "last_3f": 33.7,
+      "popularity": 1,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2025-10-05",
+      "course": "Tokyo",
+      "race_name": "毎日王冠",
+      "surface": "",
+      "distance": 0,
+      "baba": "稍重",
+      "finish_pos": 3,
+      "pass_order": "2-2-2",
+      "last_3f": 33.7,
+      "popularity": 1,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2025-06-01",
+      "course": "Tokyo",
+      "race_name": "東京優駿",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 4,
+      "pass_order": "2-2-2-2",
+      "last_3f": 34.7,
+      "popularity": 5,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    }
+  ]
+}
+--- #10 ショウナンアデイブ (牡8) | rank=D M=34.7 odds=112.8(17人) | 先行/一貫持続/同距離/中9週 ---
+  血統: 父 ディープインパクト / 母父 Mineshaft | traits={"c": 40, "s": 49, "l": 39, "m": 25}
+  notes: 過去好走は「一貫持続」寄りでラップ質乖離 / マイル同距離×前走先行(4角2番手)
+  走歴: 2026-11-01 Kyoto まほろばステークス Turf1600m(重) 11着(4人) 通過2-2 上3F 34.0 lap=後傾瞬発
+  走歴: 2026-08-16 Chukyo 中京記念 0m(良) 13着(14人) 通過4-3-3 上3F 34.9 lap=一貫持続
+  走歴: 2026-06-21 Hanshin しらさぎステークス 0m(良) 15着(11人) 通過4-4 上3F 36.1 lap=一貫持続
+  走歴: 2026-04-26 Kyoto 読売マイラーズカップ 0m(稍重) 4着(13人) 通過1-1 上3F 33.6 lap=後傾瞬発
+  走歴: 2026-02-22 Kokura 小倉大賞典 0m(良) 3着(10人) 通過7-7-9-7 上3F 34.6 lap=一貫持続
+{
+  "horse_num": 10,
+  "bracket_num": 0,
+  "horse_id": "2019105239",
+  "horse_name": "ショウナンアデイブ",
+  "sex_age": "牡8",
+  "jockey": "",
+  "trainer": "",
+  "jockey_rhythm": "データ少",
+  "odds": 112.8,
+  "popularity": 17,
+  "weight": 0,
+  "weight_diff": 0,
+  "best_weight": 0,
+  "weight_grade": "B",
+  "style_label": "先行",
+  "lap_aptitude": "一貫持続",
+  "pack_tag": "枠順フラット",
+  "dist_tag": "同距離",
+  "rote_tag": "中9週",
+  "career_runs": 37,
+  "rank": "D",
+  "m_score": 34.7,
+  "top_trait": "S(闘争)",
+  "traits": {
+    "c": 40,
+    "s": 49,
+    "l": 39,
+    "m": 25
+  },
+  "stress_notes": [
+    "過去好走は「一貫持続」寄りでラップ質乖離",
+    "マイル同距離×前走先行(4角2番手)"
+  ],
+  "sire": "ディープインパクト",
+  "sire_line": "-",
+  "bms": "Mineshaft",
+  "bms_line": "-",
+  "past_runs": [
+    {
+      "date": "2026-11-01",
+      "course": "Kyoto",
+      "race_name": "まほろばステークス",
+      "surface": "Turf",
+      "distance": 1600,
+      "baba": "重",
+      "finish_pos": 11,
+      "pass_order": "2-2",
+      "last_3f": 34.0,
+      "popularity": 4,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-08-16",
+      "course": "Chukyo",
+      "race_name": "中京記念",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 13,
+      "pass_order": "4-3-3",
+      "last_3f": 34.9,
+      "popularity": 14,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-06-21",
+      "course": "Hanshin",
+      "race_name": "しらさぎステークス",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 15,
+      "pass_order": "4-4",
+      "last_3f": 36.1,
+      "popularity": 11,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-04-26",
+      "course": "Kyoto",
+      "race_name": "読売マイラーズカップ",
+      "surface": "",
+      "distance": 0,
+      "baba": "稍重",
+      "finish_pos": 4,
+      "pass_order": "1-1",
+      "last_3f": 33.6,
+      "popularity": 13,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-02-22",
+      "course": "Kokura",
+      "race_name": "小倉大賞典",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 3,
+      "pass_order": "7-7-9-7",
+      "last_3f": 34.6,
+      "popularity": 10,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    }
+  ]
+}
+--- #11 スマートワイス (牡6) | rank=B M=52.4 odds=30.6(11人) | 先行/後傾瞬発/同距離/中3週 ---
+  血統: 父 ロードカナロア / 母父 ディープインパクト | traits={"c": 32, "s": 44, "l": 32, "m": 29}
+  notes: 過去好走は「後傾瞬発」寄りでラップ質乖離 / リゲルステークス(1人7着):「一貫持続」不適可能性 / 節分ステークス(1人4着):「後傾瞬発」不適可能性 / 同距離巧者(2戦1好走)
+  走歴: 2026-12-12 Hanshin リゲルステークス Turf1600m(良) 7着(1人) 通過6-7 上3F 34.4 lap=一貫持続
+  走歴: 2026-11-01 Kyoto まほろばステークス Turf1600m(重) 2着(2人) 通過1-1 上3F 33.6 lap=後傾瞬発
+  走歴: 2026-06-21 Hanshin しらさぎステークス 0m(良) 16着(8人) 通過4-4 上3F 36.1 lap=一貫持続
+  走歴: 2026-05-31 Kyoto 渡月橋ステークス 0m(良) 1着(1人) 通過3-3 上3F 33.9 lap=一貫持続
+  走歴: 2026-03-08 Hanshin 岸和田ステークス 0m(良) 10着(3人) 通過4-7 上3F 34.4 lap=後傾瞬発
+{
+  "horse_num": 11,
+  "bracket_num": 0,
+  "horse_id": "2021105618",
+  "horse_name": "スマートワイス",
+  "sex_age": "牡6",
+  "jockey": "",
+  "trainer": "",
+  "jockey_rhythm": "データ少",
+  "odds": 30.6,
+  "popularity": 11,
+  "weight": 0,
+  "weight_diff": 0,
+  "best_weight": 0,
+  "weight_grade": "B",
+  "style_label": "先行",
+  "lap_aptitude": "後傾瞬発",
+  "pack_tag": "枠順フラット",
+  "dist_tag": "同距離",
+  "rote_tag": "中3週",
+  "career_runs": 16,
+  "rank": "B",
+  "m_score": 52.4,
+  "top_trait": "S(闘争)",
+  "traits": {
+    "c": 32,
+    "s": 44,
+    "l": 32,
+    "m": 29
+  },
+  "stress_notes": [
+    "過去好走は「後傾瞬発」寄りでラップ質乖離",
+    "リゲルステークス(1人7着):「一貫持続」不適可能性",
+    "節分ステークス(1人4着):「後傾瞬発」不適可能性",
+    "同距離巧者(2戦1好走)"
+  ],
+  "sire": "ロードカナロア",
+  "sire_line": "-",
+  "bms": "ディープインパクト",
+  "bms_line": "-",
+  "past_runs": [
+    {
+      "date": "2026-12-12",
+      "course": "Hanshin",
+      "race_name": "リゲルステークス",
+      "surface": "Turf",
+      "distance": 1600,
+      "baba": "良",
+      "finish_pos": 7,
+      "pass_order": "6-7",
+      "last_3f": 34.4,
+      "popularity": 1,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-11-01",
+      "course": "Kyoto",
+      "race_name": "まほろばステークス",
+      "surface": "Turf",
+      "distance": 1600,
+      "baba": "重",
+      "finish_pos": 2,
+      "pass_order": "1-1",
+      "last_3f": 33.6,
+      "popularity": 2,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-06-21",
+      "course": "Hanshin",
+      "race_name": "しらさぎステークス",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 16,
+      "pass_order": "4-4",
+      "last_3f": 36.1,
+      "popularity": 8,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-05-31",
+      "course": "Kyoto",
+      "race_name": "渡月橋ステークス",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 1,
+      "pass_order": "3-3",
+      "last_3f": 33.9,
+      "popularity": 1,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-03-08",
+      "course": "Hanshin",
+      "race_name": "岸和田ステークス",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 10,
+      "pass_order": "4-7",
+      "last_3f": 34.4,
+      "popularity": 3,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    }
+  ]
+}
+--- #12 ダノンセンチュリー (牡5) | rank=C M=43.8 odds=19.2(6人) | 差し/後傾瞬発/同距離/中5週 ---
+  血統: 父 フィエールマン / 母父 Lope de Vega | traits={"c": 48, "s": 47, "l": 51, "m": 26}
+  notes: 過去好走は「後傾瞬発」寄りでラップ質乖離 / フランスギャロ賞キャピタルステークス(2人10着):「前傾消耗」不適可能性 / 関屋記念(2人11着):「一貫持続」不適可能性 / マイル同距離×前走先行(4角4番手)
+  走歴: 2026-11-28 Tokyo フランスギャロ賞キャピタルステークス Turf1600m(良) 10着(2人) 通過4-4 上3F 35.4 lap=前傾消耗
+  走歴: 2026-09-27 Hanshin ポートアイランドステークス 0m(良) 1着(2人) 通過3-4 上3F 33.5 lap=後傾瞬発
+  走歴: 2026-07-26 Niigata 関屋記念 0m(重) 11着(2人) 通過9-11 上3F 37.1 lap=一貫持続
+  走歴: 2026-05-02 Tokyo 京王杯スプリングカップ 0m(良) 9着(2人) 通過11-10 上3F 33.0 lap=一貫持続
+  走歴: 2026-02-15 Tokyo 雲雀ステークス 0m(良) 1着(2人) 通過11-10 上3F 32.6 lap=後傾瞬発
+{
+  "horse_num": 12,
+  "bracket_num": 0,
+  "horse_id": "2022104814",
+  "horse_name": "ダノンセンチュリー",
+  "sex_age": "牡5",
+  "jockey": "",
+  "trainer": "",
+  "jockey_rhythm": "データ少",
+  "odds": 19.2,
+  "popularity": 6,
+  "weight": 0,
+  "weight_diff": 0,
+  "best_weight": 0,
+  "weight_grade": "B",
+  "style_label": "差し",
+  "lap_aptitude": "後傾瞬発",
+  "pack_tag": "枠順フラット",
+  "dist_tag": "同距離",
+  "rote_tag": "中5週",
+  "career_runs": 11,
+  "rank": "C",
+  "m_score": 43.8,
+  "top_trait": "L(持続)",
+  "traits": {
+    "c": 48,
+    "s": 47,
+    "l": 51,
+    "m": 26
+  },
+  "stress_notes": [
+    "過去好走は「後傾瞬発」寄りでラップ質乖離",
+    "フランスギャロ賞キャピタルステークス(2人10着):「前傾消耗」不適可能性",
+    "関屋記念(2人11着):「一貫持続」不適可能性",
+    "マイル同距離×前走先行(4角4番手)"
+  ],
+  "sire": "フィエールマン",
+  "sire_line": "-",
+  "bms": "Lope de Vega",
+  "bms_line": "-",
+  "past_runs": [
+    {
+      "date": "2026-11-28",
+      "course": "Tokyo",
+      "race_name": "フランスギャロ賞キャピタルステークス",
+      "surface": "Turf",
+      "distance": 1600,
+      "baba": "良",
+      "finish_pos": 10,
+      "pass_order": "4-4",
+      "last_3f": 35.4,
+      "popularity": 2,
+      "lap_type": "前傾消耗",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-09-27",
+      "course": "Hanshin",
+      "race_name": "ポートアイランドステークス",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 1,
+      "pass_order": "3-4",
+      "last_3f": 33.5,
+      "popularity": 2,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-07-26",
+      "course": "Niigata",
+      "race_name": "関屋記念",
+      "surface": "",
+      "distance": 0,
+      "baba": "重",
+      "finish_pos": 11,
+      "pass_order": "9-11",
+      "last_3f": 37.1,
+      "popularity": 2,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-05-02",
+      "course": "Tokyo",
+      "race_name": "京王杯スプリングカップ",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 9,
+      "pass_order": "11-10",
+      "last_3f": 33.0,
+      "popularity": 2,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-02-15",
+      "course": "Tokyo",
+      "race_name": "雲雀ステークス",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 1,
+      "pass_order": "11-10",
+      "last_3f": 32.6,
+      "popularity": 2,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    }
+  ]
+}
+--- #13 ディールメーカー (牡4) | rank=B M=52.9 odds=5.8(3人) | 先行/一貫持続/短縮(-200m)/休み明け(中10週) ---
+  血統: 父 イスラボニータ / 母父 ホワイトマズル | traits={"c": 32, "s": 57, "l": 41, "m": 66}
+  notes: 【Mシグナル】距離短縮ローテ(-200m)[ROI:114%] / 過去好走は「一貫持続」寄りでラップ質乖離 / 1800m短縮×前走先行(4角2番手)・好走ローテ
+  走歴: 2026-10-24 Kyoto カシオペアステークス Turf1800m(良) 1着(3人) 通過2-2 上3F 34.1 lap=一貫持続
+  走歴: 2026-09-05 Nakayama 京成杯オータムハンデキャップ 0m(良) 8着(7人) 通過2-5-6 上3F 34.4 lap=一貫持続
+  走歴: 2026-06-28 Fukushima ラジオＮＩＫＫＥＩ賞 0m(良) 2着(8人) 通過1-1-1-1 上3F 34.7 lap=一貫持続
+  走歴: 2026-04-11 Nakayama ニュージーランドトロフィー 0m(良) 4着(3人) 通過3-3-3 上3F 34.3 lap=後傾瞬発
+  走歴: 2026-03-08 Nakayama Nakayama 7R 0m(良) 1着(1人) 通過1-2-2 上3F 34.8 lap=一貫持続
+{
+  "horse_num": 13,
+  "bracket_num": 0,
+  "horse_id": "2023103326",
+  "horse_name": "ディールメーカー",
+  "sex_age": "牡4",
+  "jockey": "",
+  "trainer": "",
+  "jockey_rhythm": "データ少",
+  "odds": 5.8,
+  "popularity": 3,
+  "weight": 0,
+  "weight_diff": 0,
+  "best_weight": 0,
+  "weight_grade": "B",
+  "style_label": "先行",
+  "lap_aptitude": "一貫持続",
+  "pack_tag": "枠順フラット",
+  "dist_tag": "短縮(-200m)",
+  "rote_tag": "休み明け(中10週)",
+  "career_runs": 7,
+  "rank": "B",
+  "m_score": 52.9,
+  "top_trait": "M(安定)",
+  "traits": {
+    "c": 32,
+    "s": 57,
+    "l": 41,
+    "m": 66
+  },
+  "stress_notes": [
+    "【Mシグナル】距離短縮ローテ(-200m)[ROI:114%]",
+    "過去好走は「一貫持続」寄りでラップ質乖離",
+    "1800m短縮×前走先行(4角2番手)・好走ローテ"
+  ],
+  "sire": "イスラボニータ",
+  "sire_line": "-",
+  "bms": "ホワイトマズル",
+  "bms_line": "-",
+  "past_runs": [
+    {
+      "date": "2026-10-24",
+      "course": "Kyoto",
+      "race_name": "カシオペアステークス",
+      "surface": "Turf",
+      "distance": 1800,
+      "baba": "良",
+      "finish_pos": 1,
+      "pass_order": "2-2",
+      "last_3f": 34.1,
+      "popularity": 3,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-09-05",
+      "course": "Nakayama",
+      "race_name": "京成杯オータムハンデキャップ",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 8,
+      "pass_order": "2-5-6",
+      "last_3f": 34.4,
+      "popularity": 7,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-06-28",
+      "course": "Fukushima",
+      "race_name": "ラジオＮＩＫＫＥＩ賞",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 2,
+      "pass_order": "1-1-1-1",
+      "last_3f": 34.7,
+      "popularity": 8,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-04-11",
+      "course": "Nakayama",
+      "race_name": "ニュージーランドトロフィー",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 4,
+      "pass_order": "3-3-3",
+      "last_3f": 34.3,
+      "popularity": 3,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-03-08",
+      "course": "Nakayama",
+      "race_name": "Nakayama 7R",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 1,
+      "pass_order": "1-2-2",
+      "last_3f": 34.8,
+      "popularity": 1,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    }
+  ]
+}
+--- #14 デンプシー (牡4) | rank=A M=69.1 odds=51.7(15人) | 差し/一貫持続/同距離/中6週 ---
+  血統: 父 ビッグアーサー / 母父 マルカシェンク | traits={"c": 20, "s": 37, "l": 76, "m": 59}
+  notes: 過去好走は「一貫持続」寄りでラップ質乖離 / ＨＢＣ賞(1人5着):「前傾消耗」不適可能性
+  走歴: 2026-11-22 Tokyo 秋色ステークス Turf1600m(良) 1着(3人) 通過11-11 上3F 32.9 lap=後傾瞬発
+  走歴: 2026-11-08 Tokyo Tokyo 12R Turf1400m(稍重) 1着(3人) 通過6-6 上3F 33.0 lap=後傾瞬発
+  走歴: 2026-09-26 Nakayama 勝浦特別 0m(良) 4着(4人) 通過8-8 上3F 35.1 lap=前傾消耗
+  走歴: 2026-08-30 Sapporo ＨＢＣ賞 0m(良) 5着(1人) 通過2-2 上3F 35.3 lap=前傾消耗
+  走歴: 2026-08-02 Sapporo 苫小牧特別 0m(良) 2着(1人) 通過10-9 上3F 33.9 lap=一貫持続
+{
+  "horse_num": 14,
+  "bracket_num": 0,
+  "horse_id": "2023106190",
+  "horse_name": "デンプシー",
+  "sex_age": "牡4",
+  "jockey": "",
+  "trainer": "",
+  "jockey_rhythm": "データ少",
+  "odds": 51.7,
+  "popularity": 15,
+  "weight": 0,
+  "weight_diff": 0,
+  "best_weight": 0,
+  "weight_grade": "B",
+  "style_label": "差し",
+  "lap_aptitude": "一貫持続",
+  "pack_tag": "枠順フラット",
+  "dist_tag": "同距離",
+  "rote_tag": "中6週",
+  "career_runs": 11,
+  "rank": "A",
+  "m_score": 69.1,
+  "top_trait": "L(持続)",
+  "traits": {
+    "c": 20,
+    "s": 37,
+    "l": 76,
+    "m": 59
+  },
+  "stress_notes": [
+    "過去好走は「一貫持続」寄りでラップ質乖離",
+    "ＨＢＣ賞(1人5着):「前傾消耗」不適可能性"
+  ],
+  "sire": "ビッグアーサー",
+  "sire_line": "-",
+  "bms": "マルカシェンク",
+  "bms_line": "-",
+  "past_runs": [
+    {
+      "date": "2026-11-22",
+      "course": "Tokyo",
+      "race_name": "秋色ステークス",
+      "surface": "Turf",
+      "distance": 1600,
+      "baba": "良",
+      "finish_pos": 1,
+      "pass_order": "11-11",
+      "last_3f": 32.9,
+      "popularity": 3,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-11-08",
+      "course": "Tokyo",
+      "race_name": "Tokyo 12R",
+      "surface": "Turf",
+      "distance": 1400,
+      "baba": "稍重",
+      "finish_pos": 1,
+      "pass_order": "6-6",
+      "last_3f": 33.0,
+      "popularity": 3,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-09-26",
+      "course": "Nakayama",
+      "race_name": "勝浦特別",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 4,
+      "pass_order": "8-8",
+      "last_3f": 35.1,
+      "popularity": 4,
+      "lap_type": "前傾消耗",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-08-30",
+      "course": "Sapporo",
+      "race_name": "ＨＢＣ賞",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 5,
+      "pass_order": "2-2",
+      "last_3f": 35.3,
+      "popularity": 1,
+      "lap_type": "前傾消耗",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-08-02",
+      "course": "Sapporo",
+      "race_name": "苫小牧特別",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 2,
+      "pass_order": "10-9",
+      "last_3f": 33.9,
+      "popularity": 1,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    }
+  ]
+}
+--- #15 ファインライン (牡6) | rank=B M=50.4 odds=64.7(16人) | 差し/一貫持続/同距離/中3週 ---
+  血統: 父 ファインニードル / 母父 ディープインパクト | traits={"c": 23, "s": 20, "l": 28, "m": 47}
+  notes: 過去好走は「一貫持続」寄りでラップ質乖離 / マイル同距離×前走先行(4角1番手)
+  走歴: 2026-12-12 Hanshin リゲルステークス Turf1600m(良) 6着(6人) 通過1-1 上3F 34.9 lap=一貫持続
+  走歴: 2026-11-28 Tokyo フランスギャロ賞キャピタルステークス Turf1600m(良) 4着(15人) 通過10-9 上3F 34.5 lap=前傾消耗
+  走歴: 2026-09-27 Hanshin ポートアイランドステークス 0m(良) 7着(6人) 通過14-16 上3F 33.4 lap=後傾瞬発
+  走歴: 2026-06-21 Hanshin しらさぎステークス 0m(良) 11着(16人) 通過10-10 上3F 34.9 lap=一貫持続
+  走歴: 2026-04-26 Kyoto 読売マイラーズカップ 0m(稍重) 15着(15人) 通過10-10 上3F 33.3 lap=後傾瞬発
+{
+  "horse_num": 15,
+  "bracket_num": 0,
+  "horse_id": "2021102419",
+  "horse_name": "ファインライン",
+  "sex_age": "牡6",
+  "jockey": "",
+  "trainer": "",
+  "jockey_rhythm": "データ少",
+  "odds": 64.7,
+  "popularity": 16,
+  "weight": 0,
+  "weight_diff": 0,
+  "best_weight": 0,
+  "weight_grade": "B",
+  "style_label": "差し",
+  "lap_aptitude": "一貫持続",
+  "pack_tag": "枠順フラット",
+  "dist_tag": "同距離",
+  "rote_tag": "中3週",
+  "career_runs": 22,
+  "rank": "B",
+  "m_score": 50.4,
+  "top_trait": "M(安定)",
+  "traits": {
+    "c": 23,
+    "s": 20,
+    "l": 28,
+    "m": 47
+  },
+  "stress_notes": [
+    "過去好走は「一貫持続」寄りでラップ質乖離",
+    "マイル同距離×前走先行(4角1番手)"
+  ],
+  "sire": "ファインニードル",
+  "sire_line": "-",
+  "bms": "ディープインパクト",
+  "bms_line": "-",
+  "past_runs": [
+    {
+      "date": "2026-12-12",
+      "course": "Hanshin",
+      "race_name": "リゲルステークス",
+      "surface": "Turf",
+      "distance": 1600,
+      "baba": "良",
+      "finish_pos": 6,
+      "pass_order": "1-1",
+      "last_3f": 34.9,
+      "popularity": 6,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-11-28",
+      "course": "Tokyo",
+      "race_name": "フランスギャロ賞キャピタルステークス",
+      "surface": "Turf",
+      "distance": 1600,
+      "baba": "良",
+      "finish_pos": 4,
+      "pass_order": "10-9",
+      "last_3f": 34.5,
+      "popularity": 15,
+      "lap_type": "前傾消耗",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-09-27",
+      "course": "Hanshin",
+      "race_name": "ポートアイランドステークス",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 7,
+      "pass_order": "14-16",
+      "last_3f": 33.4,
+      "popularity": 6,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-06-21",
+      "course": "Hanshin",
+      "race_name": "しらさぎステークス",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 11,
+      "pass_order": "10-10",
+      "last_3f": 34.9,
+      "popularity": 16,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-04-26",
+      "course": "Kyoto",
+      "race_name": "読売マイラーズカップ",
+      "surface": "",
+      "distance": 0,
+      "baba": "稍重",
+      "finish_pos": 15,
+      "pass_order": "10-10",
+      "last_3f": 33.3,
+      "popularity": 15,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    }
+  ]
+}
+--- #16 ファーヴェント (牡6) | rank=A M=63.3 odds=30.8(12人) | 先行/一貫持続/短縮(-200m)/中4週 ---
+  血統: 父 ハーツクライ / 母父 Street Cry | traits={"c": 24, "s": 33, "l": 31, "m": 50}
+  notes: 【Mシグナル】距離短縮ローテ(-200m)[ROI:114%] / 過去好走は「一貫持続」寄りでラップ質乖離 / しらさぎステークス(2人9着):「一貫持続」不適可能性 / 弥彦ステークス(1人12着):「一貫持続」不適可能性 / 1800m短縮×前走先行(4角3番手)・好走ローテ
+  走歴: 2026-12-05 Hanshin 鳴尾記念 Turf1800m(良) 5着(7人) 通過3-3 上3F 33.6 lap=後傾瞬発
+  走歴: 2026-10-17 Tokyo 富士ステークス Turf1600m(不良) 8着(8人) 通過6-6 上3F 35.5 lap=前傾消耗
+  走歴: 2026-07-26 Niigata 関屋記念 0m(重) 3着(6人) 通過3-3 上3F 35.0 lap=一貫持続
+  走歴: 2026-06-21 Hanshin しらさぎステークス 0m(良) 9着(2人) 通過8-7 上3F 34.6 lap=一貫持続
+  走歴: 2026-04-26 Kyoto 読売マイラーズカップ 0m(稍重) 6着(7人) 通過3-3 上3F 33.5 lap=後傾瞬発
+{
+  "horse_num": 16,
+  "bracket_num": 0,
+  "horse_id": "2021104893",
+  "horse_name": "ファーヴェント",
+  "sex_age": "牡6",
+  "jockey": "",
+  "trainer": "",
+  "jockey_rhythm": "データ少",
+  "odds": 30.8,
+  "popularity": 12,
+  "weight": 0,
+  "weight_diff": 0,
+  "best_weight": 0,
+  "weight_grade": "B",
+  "style_label": "先行",
+  "lap_aptitude": "一貫持続",
+  "pack_tag": "枠順フラット",
+  "dist_tag": "短縮(-200m)",
+  "rote_tag": "中4週",
+  "career_runs": 21,
+  "rank": "A",
+  "m_score": 63.3,
+  "top_trait": "M(安定)",
+  "traits": {
+    "c": 24,
+    "s": 33,
+    "l": 31,
+    "m": 50
+  },
+  "stress_notes": [
+    "【Mシグナル】距離短縮ローテ(-200m)[ROI:114%]",
+    "過去好走は「一貫持続」寄りでラップ質乖離",
+    "しらさぎステークス(2人9着):「一貫持続」不適可能性",
+    "弥彦ステークス(1人12着):「一貫持続」不適可能性",
+    "1800m短縮×前走先行(4角3番手)・好走ローテ"
+  ],
+  "sire": "ハーツクライ",
+  "sire_line": "-",
+  "bms": "Street Cry",
+  "bms_line": "-",
+  "past_runs": [
+    {
+      "date": "2026-12-05",
+      "course": "Hanshin",
+      "race_name": "鳴尾記念",
+      "surface": "Turf",
+      "distance": 1800,
+      "baba": "良",
+      "finish_pos": 5,
+      "pass_order": "3-3",
+      "last_3f": 33.6,
+      "popularity": 7,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-10-17",
+      "course": "Tokyo",
+      "race_name": "富士ステークス",
+      "surface": "Turf",
+      "distance": 1600,
+      "baba": "不良",
+      "finish_pos": 8,
+      "pass_order": "6-6",
+      "last_3f": 35.5,
+      "popularity": 8,
+      "lap_type": "前傾消耗",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-07-26",
+      "course": "Niigata",
+      "race_name": "関屋記念",
+      "surface": "",
+      "distance": 0,
+      "baba": "重",
+      "finish_pos": 3,
+      "pass_order": "3-3",
+      "last_3f": 35.0,
+      "popularity": 6,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-06-21",
+      "course": "Hanshin",
+      "race_name": "しらさぎステークス",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 9,
+      "pass_order": "8-7",
+      "last_3f": 34.6,
+      "popularity": 2,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-04-26",
+      "course": "Kyoto",
+      "race_name": "読売マイラーズカップ",
+      "surface": "",
+      "distance": 0,
+      "baba": "稍重",
+      "finish_pos": 6,
+      "pass_order": "3-3",
+      "last_3f": 33.5,
+      "popularity": 7,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    }
+  ]
+}
+--- #17 ブエナオンダ (牡6) | rank=C M=47.5 odds=123.8(18人) | 差し/一貫持続/短縮(-200m)/中4週 ---
+  血統: 父 リオンディーズ / 母父 ディープインパクト | traits={"c": 39, "s": 29, "l": 38, "m": 29}
+  notes: 【Mシグナル】距離短縮ローテ(-200m)[ROI:114%] / 過去好走は「一貫持続」寄りでラップ質乖離 / 1800mからの距離短縮
+  走歴: 2026-12-05 Hanshin 鳴尾記念 Turf1800m(良) 16着(16人) 通過11-14 上3F 33.6 lap=後傾瞬発
+  走歴: 2026-11-01 Kyoto まほろばステークス Turf1600m(重) 10着(5人) 通過7-7 上3F 33.6 lap=後傾瞬発
+  走歴: 2026-08-16 Chukyo 中京記念 0m(良) 11着(12人) 通過10-10-8 上3F 34.1 lap=一貫持続
+  走歴: 2026-07-26 Niigata 関屋記念 0m(重) 4着(14人) 通過14-14 上3F 34.4 lap=一貫持続
+  走歴: 2026-06-21 Hanshin しらさぎステークス 0m(良) 7着(13人) 通過14-14 上3F 34.1 lap=一貫持続
+{
+  "horse_num": 17,
+  "bracket_num": 0,
+  "horse_id": "2021105454",
+  "horse_name": "ブエナオンダ",
+  "sex_age": "牡6",
+  "jockey": "",
+  "trainer": "",
+  "jockey_rhythm": "データ少",
+  "odds": 123.8,
+  "popularity": 18,
+  "weight": 0,
+  "weight_diff": 0,
+  "best_weight": 0,
+  "weight_grade": "B",
+  "style_label": "差し",
+  "lap_aptitude": "一貫持続",
+  "pack_tag": "枠順フラット",
+  "dist_tag": "短縮(-200m)",
+  "rote_tag": "中4週",
+  "career_runs": 26,
+  "rank": "C",
+  "m_score": 47.5,
+  "top_trait": "C(集中)",
+  "traits": {
+    "c": 39,
+    "s": 29,
+    "l": 38,
+    "m": 29
+  },
+  "stress_notes": [
+    "【Mシグナル】距離短縮ローテ(-200m)[ROI:114%]",
+    "過去好走は「一貫持続」寄りでラップ質乖離",
+    "1800mからの距離短縮"
+  ],
+  "sire": "リオンディーズ",
+  "sire_line": "-",
+  "bms": "ディープインパクト",
+  "bms_line": "-",
+  "past_runs": [
+    {
+      "date": "2026-12-05",
+      "course": "Hanshin",
+      "race_name": "鳴尾記念",
+      "surface": "Turf",
+      "distance": 1800,
+      "baba": "良",
+      "finish_pos": 16,
+      "pass_order": "11-14",
+      "last_3f": 33.6,
+      "popularity": 16,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-11-01",
+      "course": "Kyoto",
+      "race_name": "まほろばステークス",
+      "surface": "Turf",
+      "distance": 1600,
+      "baba": "重",
+      "finish_pos": 10,
+      "pass_order": "7-7",
+      "last_3f": 33.6,
+      "popularity": 5,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-08-16",
+      "course": "Chukyo",
+      "race_name": "中京記念",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 11,
+      "pass_order": "10-10-8",
+      "last_3f": 34.1,
+      "popularity": 12,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-07-26",
+      "course": "Niigata",
+      "race_name": "関屋記念",
+      "surface": "",
+      "distance": 0,
+      "baba": "重",
+      "finish_pos": 4,
+      "pass_order": "14-14",
+      "last_3f": 34.4,
+      "popularity": 14,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-06-21",
+      "course": "Hanshin",
+      "race_name": "しらさぎステークス",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 7,
+      "pass_order": "14-14",
+      "last_3f": 34.1,
+      "popularity": 13,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    }
+  ]
+}
+--- #18 ミニトランザット (牡5) | rank=C M=47.6 odds=19.3(7人) | 追込/一貫持続/延長(+200m)/休み明け(中12週) ---
+  血統: 父 エピファネイア / 母父 ゼンノロブロイ | traits={"c": 41, "s": 49, "l": 55, "m": 31}
+  notes: 過去好走は「一貫持続」寄りでラップ質乖離 / ダービー卿チャレンジトロフィー(2人4着):「一貫持続」不適可能性 / 新春ステークス(2人7着):「一貫持続」不適可能性 / マイル距離延長(1400m→1600m)・追走ストレス警戒
+  走歴: 2026-10-12 Kyoto ＭＢＳ賞スワンステークス Turf1400m(良) 11着(9人) 通過13-13 上3F 33.3 lap=一貫持続
+  走歴: 2026-08-16 Chukyo 中京記念 0m(良) 2着(5人) 通過13-12-12 上3F 33.1 lap=一貫持続
+  走歴: 2026-06-21 Hanshin しらさぎステークス 0m(良) 6着(3人) 通過13-10 上3F 34.2 lap=一貫持続
+  走歴: 2026-04-04 Nakayama ダービー卿チャレンジトロフィー 0m(稍重) 4着(2人) 通過4-7-5 上3F 35.0 lap=一貫持続
+  走歴: 2026-02-10 Kyoto 石清水ステークス 0m(稍重) 1着(1人) 通過7-8 上3F 33.9 lap=一貫持続
+{
+  "horse_num": 18,
+  "bracket_num": 0,
+  "horse_id": "2022105230",
+  "horse_name": "ミニトランザット",
+  "sex_age": "牡5",
+  "jockey": "",
+  "trainer": "",
+  "jockey_rhythm": "データ少",
+  "odds": 19.3,
+  "popularity": 7,
+  "weight": 0,
+  "weight_diff": 0,
+  "best_weight": 0,
+  "weight_grade": "B",
+  "style_label": "追込",
+  "lap_aptitude": "一貫持続",
+  "pack_tag": "枠順フラット",
+  "dist_tag": "延長(+200m)",
+  "rote_tag": "休み明け(中12週)",
+  "career_runs": 13,
+  "rank": "C",
+  "m_score": 47.6,
+  "top_trait": "L(持続)",
+  "traits": {
+    "c": 41,
+    "s": 49,
+    "l": 55,
+    "m": 31
+  },
+  "stress_notes": [
+    "過去好走は「一貫持続」寄りでラップ質乖離",
+    "ダービー卿チャレンジトロフィー(2人4着):「一貫持続」不適可能性",
+    "新春ステークス(2人7着):「一貫持続」不適可能性",
+    "マイル距離延長(1400m→1600m)・追走ストレス警戒"
+  ],
+  "sire": "エピファネイア",
+  "sire_line": "-",
+  "bms": "ゼンノロブロイ",
+  "bms_line": "-",
+  "past_runs": [
+    {
+      "date": "2026-10-12",
+      "course": "Kyoto",
+      "race_name": "ＭＢＳ賞スワンステークス",
+      "surface": "Turf",
+      "distance": 1400,
+      "baba": "良",
+      "finish_pos": 11,
+      "pass_order": "13-13",
+      "last_3f": 33.3,
+      "popularity": 9,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-08-16",
+      "course": "Chukyo",
+      "race_name": "中京記念",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 2,
+      "pass_order": "13-12-12",
+      "last_3f": 33.1,
+      "popularity": 5,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-06-21",
+      "course": "Hanshin",
+      "race_name": "しらさぎステークス",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 6,
+      "pass_order": "13-10",
+      "last_3f": 34.2,
+      "popularity": 3,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-04-04",
+      "course": "Nakayama",
+      "race_name": "ダービー卿チャレンジトロフィー",
+      "surface": "",
+      "distance": 0,
+      "baba": "稍重",
+      "finish_pos": 4,
+      "pass_order": "4-7-5",
+      "last_3f": 35.0,
+      "popularity": 2,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-02-10",
+      "course": "Kyoto",
+      "race_name": "石清水ステークス",
+      "surface": "",
+      "distance": 0,
+      "baba": "稍重",
+      "finish_pos": 1,
+      "pass_order": "7-8",
+      "last_3f": 33.9,
+      "popularity": 1,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    }
+  ]
+}
+--- #19 ランスオブカオス (牡5) | rank=C M=40.0 odds=35.6(13人) | 先行/後傾瞬発/同距離/休み明け(中13週) ---
+  血統: 父 シルバーステート / 母父 ローエングリン | traits={"c": 34, "s": 36, "l": 44, "m": 37}
+  notes: 【Mシグナル】距離短縮ローテ(-200m)[ROI:114%] / 過去好走は「後傾瞬発」寄りでラップ質乖離 / 東風ステークス(2人11着):「一貫持続」不適可能性 / スポーツニッポン賞京都金杯(1人5着):「一貫持続」不適可能性
+  走歴: 2026-10-04 Hakodate  0m(良) 16着(13人) 通過3-6-7 上3F 34.2 lap=一貫持続
+  走歴: 2026-07-26 Niigata 関屋記念 0m(重) 13着(5人) 通過3-5 上3F 38.8 lap=一貫持続
+  走歴: 2026-04-26 Kyoto 読売マイラーズカップ 0m(稍重) 11着(8人) 通過6-6 上3F 33.4 lap=後傾瞬発
+  走歴: 2026-03-15 Nakayama 東風ステークス 0m(良) 11着(2人) 通過2-2-2 上3F 34.9 lap=一貫持続
+  走歴: 2026-01-04 Kyoto スポーツニッポン賞京都金杯 0m(稍重) 5着(1人) 通過8-8 上3F 33.7 lap=一貫持続
+{
+  "horse_num": 19,
+  "bracket_num": 0,
+  "horse_id": "2022104401",
+  "horse_name": "ランスオブカオス",
+  "sex_age": "牡5",
+  "jockey": "",
+  "trainer": "",
+  "jockey_rhythm": "データ少",
+  "odds": 35.6,
+  "popularity": 13,
+  "weight": 0,
+  "weight_diff": 0,
+  "best_weight": 0,
+  "weight_grade": "B",
+  "style_label": "先行",
+  "lap_aptitude": "後傾瞬発",
+  "pack_tag": "枠順フラット",
+  "dist_tag": "同距離",
+  "rote_tag": "休み明け(中13週)",
+  "career_runs": 13,
+  "rank": "C",
+  "m_score": 40.0,
+  "top_trait": "L(持続)",
+  "traits": {
+    "c": 34,
+    "s": 36,
+    "l": 44,
+    "m": 37
+  },
+  "stress_notes": [
+    "【Mシグナル】距離短縮ローテ(-200m)[ROI:114%]",
+    "過去好走は「後傾瞬発」寄りでラップ質乖離",
+    "東風ステークス(2人11着):「一貫持続」不適可能性",
+    "スポーツニッポン賞京都金杯(1人5着):「一貫持続」不適可能性"
+  ],
+  "sire": "シルバーステート",
+  "sire_line": "-",
+  "bms": "ローエングリン",
+  "bms_line": "-",
+  "past_runs": [
+    {
+      "date": "2026-10-04",
+      "course": "Hakodate",
+      "race_name": "",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 16,
+      "pass_order": "3-6-7",
+      "last_3f": 34.2,
+      "popularity": 13,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-07-26",
+      "course": "Niigata",
+      "race_name": "関屋記念",
+      "surface": "",
+      "distance": 0,
+      "baba": "重",
+      "finish_pos": 13,
+      "pass_order": "3-5",
+      "last_3f": 38.8,
+      "popularity": 5,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-04-26",
+      "course": "Kyoto",
+      "race_name": "読売マイラーズカップ",
+      "surface": "",
+      "distance": 0,
+      "baba": "稍重",
+      "finish_pos": 11,
+      "pass_order": "6-6",
+      "last_3f": 33.4,
+      "popularity": 8,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-03-15",
+      "course": "Nakayama",
+      "race_name": "東風ステークス",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 11,
+      "pass_order": "2-2-2",
+      "last_3f": 34.9,
+      "popularity": 2,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-01-04",
+      "course": "Kyoto",
+      "race_name": "スポーツニッポン賞京都金杯",
+      "surface": "",
+      "distance": 0,
+      "baba": "稍重",
+      "finish_pos": 5,
+      "pass_order": "8-8",
+      "last_3f": 33.7,
+      "popularity": 1,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    }
+  ]
+}
+--- #20 リアライズシリウス (牡4) | rank=C M=45.6 odds=5.5(2人) | 逃げ/後傾瞬発/短縮(-400m)/中9週 ---
+  血統: 父 ポエティックフレア / 母父 ステイゴールド | traits={"c": 22, "s": 18, "l": 22, "m": 28}
+  notes: 【Mシグナル】急短縮ショック(-400m) / 過去好走は「後傾瞬発」寄りでラップ質乖離 / 毎日王冠(1人7着):「後傾瞬発」不適可能性 / 東京優駿(2人7着):「後傾瞬発」不適可能性 / 王道短縮(2000m→1600m)×前走先行(4角2番手)
+  走歴: 2026-11-01 Tokyo 天皇賞（秋） Turf2000m(良) 15着(7人) 通過2-2-2 上3F 36.5 lap=一貫持続
+  走歴: 2026-10-04 Tokyo 毎日王冠 Turf1800m(良) 7着(1人) 通過2-2-2 上3F 34.1 lap=後傾瞬発
+  走歴: 2026-05-31 Tokyo 東京優駿 0m(良) 7着(2人) 通過2-2-1-1 上3F 34.6 lap=後傾瞬発
+  走歴: 2026-04-19 Nakayama 皐月賞 0m(良) 2着(4人) 通過2-2-2-2 上3F 34.4 lap=後傾瞬発
+  走歴: 2026-02-15 Tokyo 共同通信杯 0m(良) 1着(2人) 通過1-2-2 上3F 34.1 lap=後傾瞬発
+{
+  "horse_num": 20,
+  "bracket_num": 0,
+  "horse_id": "2023103604",
+  "horse_name": "リアライズシリウス",
+  "sex_age": "牡4",
+  "jockey": "",
+  "trainer": "",
+  "jockey_rhythm": "データ少",
+  "odds": 5.5,
+  "popularity": 2,
+  "weight": 0,
+  "weight_diff": 0,
+  "best_weight": 0,
+  "weight_grade": "B",
+  "style_label": "逃げ",
+  "lap_aptitude": "後傾瞬発",
+  "pack_tag": "枠順フラット",
+  "dist_tag": "短縮(-400m)",
+  "rote_tag": "中9週",
+  "career_runs": 8,
+  "rank": "C",
+  "m_score": 45.6,
+  "top_trait": "M(安定)",
+  "traits": {
+    "c": 22,
+    "s": 18,
+    "l": 22,
+    "m": 28
+  },
+  "stress_notes": [
+    "【Mシグナル】急短縮ショック(-400m)",
+    "過去好走は「後傾瞬発」寄りでラップ質乖離",
+    "毎日王冠(1人7着):「後傾瞬発」不適可能性",
+    "東京優駿(2人7着):「後傾瞬発」不適可能性",
+    "王道短縮(2000m→1600m)×前走先行(4角2番手)"
+  ],
+  "sire": "ポエティックフレア",
+  "sire_line": "-",
+  "bms": "ステイゴールド",
+  "bms_line": "-",
+  "past_runs": [
+    {
+      "date": "2026-11-01",
+      "course": "Tokyo",
+      "race_name": "天皇賞（秋）",
+      "surface": "Turf",
+      "distance": 2000,
+      "baba": "良",
+      "finish_pos": 15,
+      "pass_order": "2-2-2",
+      "last_3f": 36.5,
+      "popularity": 7,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-10-04",
+      "course": "Tokyo",
+      "race_name": "毎日王冠",
+      "surface": "Turf",
+      "distance": 1800,
+      "baba": "良",
+      "finish_pos": 7,
+      "pass_order": "2-2-2",
+      "last_3f": 34.1,
+      "popularity": 1,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-05-31",
+      "course": "Tokyo",
+      "race_name": "東京優駿",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 7,
+      "pass_order": "2-2-1-1",
+      "last_3f": 34.6,
+      "popularity": 2,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-04-19",
+      "course": "Nakayama",
+      "race_name": "皐月賞",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 2,
+      "pass_order": "2-2-2-2",
+      "last_3f": 34.4,
+      "popularity": 4,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-02-15",
+      "course": "Tokyo",
+      "race_name": "共同通信杯",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 1,
+      "pass_order": "1-2-2",
+      "last_3f": 34.1,
+      "popularity": 2,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    }
+  ]
+}
+--- #21 レザベーション (牡4) | rank=C M=45.6 odds=27.8(10人) | 追込/後傾瞬発/同距離/中6週 ---
+  血統: 父 ダノンプレミアム / 母父 ジャングルポケット | traits={"c": 22, "s": 12, "l": 32, "m": 25}
+  notes: 過去好走は「後傾瞬発」寄りでラップ質乖離 / 京成杯オータムハンデキャップ(2人11着):「一貫持続」不適可能性 / 同距離巧者(2戦1好走)
+  走歴: 2026-11-22 Kyoto マイルチャンピオンシップ Turf1600m(良) 10着(15人) 通過13-13 上3F 33.6 lap=一貫持続
+  走歴: 2026-11-01 Kyoto まほろばステークス Turf1600m(重) 1着(1人) 通過5-4 上3F 33.1 lap=後傾瞬発
+  走歴: 2026-10-12 Tokyo Tokyo 12R Dirt1300m(良) 10着(12人) 通過16-16 上3F 33.0 lap=前傾消耗
+  走歴: 2026-09-05 Nakayama 京成杯オータムハンデキャップ 0m(良) 11着(2人) 通過7-7-8 上3F 34.3 lap=一貫持続
+  走歴: 2026-05-10 Tokyo ＮＨＫマイルカップ 0m(良) 6着(11人) 通過2-2 上3F 35.0 lap=前傾消耗
+{
+  "horse_num": 21,
+  "bracket_num": 0,
+  "horse_id": "2023103268",
+  "horse_name": "レザベーション",
+  "sex_age": "牡4",
+  "jockey": "",
+  "trainer": "",
+  "jockey_rhythm": "データ少",
+  "odds": 27.8,
+  "popularity": 10,
+  "weight": 0,
+  "weight_diff": 0,
+  "best_weight": 0,
+  "weight_grade": "B",
+  "style_label": "追込",
+  "lap_aptitude": "後傾瞬発",
+  "pack_tag": "枠順フラット",
+  "dist_tag": "同距離",
+  "rote_tag": "中6週",
+  "career_runs": 11,
+  "rank": "C",
+  "m_score": 45.6,
+  "top_trait": "L(持続)",
+  "traits": {
+    "c": 22,
+    "s": 12,
+    "l": 32,
+    "m": 25
+  },
+  "stress_notes": [
+    "過去好走は「後傾瞬発」寄りでラップ質乖離",
+    "京成杯オータムハンデキャップ(2人11着):「一貫持続」不適可能性",
+    "同距離巧者(2戦1好走)"
+  ],
+  "sire": "ダノンプレミアム",
+  "sire_line": "-",
+  "bms": "ジャングルポケット",
+  "bms_line": "-",
+  "past_runs": [
+    {
+      "date": "2026-11-22",
+      "course": "Kyoto",
+      "race_name": "マイルチャンピオンシップ",
+      "surface": "Turf",
+      "distance": 1600,
+      "baba": "良",
+      "finish_pos": 10,
+      "pass_order": "13-13",
+      "last_3f": 33.6,
+      "popularity": 15,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-11-01",
+      "course": "Kyoto",
+      "race_name": "まほろばステークス",
+      "surface": "Turf",
+      "distance": 1600,
+      "baba": "重",
+      "finish_pos": 1,
+      "pass_order": "5-4",
+      "last_3f": 33.1,
+      "popularity": 1,
+      "lap_type": "後傾瞬発",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-10-12",
+      "course": "Tokyo",
+      "race_name": "Tokyo 12R",
+      "surface": "Dirt",
+      "distance": 1300,
+      "baba": "良",
+      "finish_pos": 10,
+      "pass_order": "16-16",
+      "last_3f": 33.0,
+      "popularity": 12,
+      "lap_type": "前傾消耗",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-09-05",
+      "course": "Nakayama",
+      "race_name": "京成杯オータムハンデキャップ",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 11,
+      "pass_order": "7-7-8",
+      "last_3f": 34.3,
+      "popularity": 2,
+      "lap_type": "一貫持続",
+      "is_2win_plus": 1
+    },
+    {
+      "date": "2026-05-10",
+      "course": "Tokyo",
+      "race_name": "ＮＨＫマイルカップ",
+      "surface": "",
+      "distance": 0,
+      "baba": "良",
+      "finish_pos": 6,
+      "pass_order": "2-2",
+      "last_3f": 35.0,
+      "popularity": 11,
+      "lap_type": "前傾消耗",
+      "is_2win_plus": 1
+    }
+  ]
+}

@@ -21,8 +21,9 @@ import re
 import pandas as pd
 from collections import defaultdict
 from datetime import datetime
+from pathlib import Path
 
-DB_PATH = r"backend\data\keiba.duckdb"
+DB_PATH = str(Path(__file__).resolve().parent / "data" / "keiba.duckdb")
 OUT_DIR = pathlib.Path(r"frontend\public\data\karte")
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -600,107 +601,125 @@ def build_karte_json(exact_name: str, max_years: int = 10):
         "pedigree_bms": (lambda _all: {"title": "血統：母父 (bms)", "point": "上位10頭を表示。11位以降の下位は折りたたみで展開できます。", "status": "ok", "rows": _all[:10], "hidden_rows": _all[10:]})(agg_rows(["bms"], 1, 999, drop_unknown=True)),
     }
 
-    # [PATCH_11_WEIGHT_RANGE] horse_weights_history から当日馬体重レンジ(rows)と前走馬体重レンジ(hidden_rows)を直接集計
-    def _wt_bin(w):
-        try:
-            v = float(w)
-        except Exception:
-            return None
-        if v <= 0:
-            return None
-        if v <= 399: return "~399kg"
-        if v <= 419: return "400-419kg"
-        if v <= 439: return "420-439kg"
-        if v <= 459: return "440-459kg"
-        if v <= 479: return "460-479kg"
-        if v <= 499: return "480-499kg"
-        if v <= 519: return "500-519kg"
-        return "520kg~"
-
-    _WT_ORDER = ["~399kg", "400-419kg", "420-439kg", "440-459kg", "460-479kg", "480-499kg", "500-519kg", "520kg~"]
-
-    def _agg_wt_rows(sub_df, bin_col):
-        if sub_df.empty or bin_col not in sub_df.columns:
-            return []
-        tmp = sub_df.dropna(subset=[bin_col]).copy()
-        if tmp.empty:
-            return []
-        g = tmp.groupby(bin_col).agg(
-            n=("finish_pos", "count"),
-            c1=("c1", "sum"), c2=("c2", "sum"), c3=("c3", "sum"), cout=("cout", "sum"),
-            top3=("is_top3", "sum"),
-            top3_rate=("is_top3", lambda s: round(s.mean() * 100, 1)),
-            win_roi=("win_ret", lambda s: round(s.sum() / (len(s) * 100) * 100, 1)),
-            place_roi=("place_ret", lambda s: round(s.sum() / (len(s) * 100) * 100, 1)),
-        ).reset_index()
-        rows_out = []
-        for _, r in g.iterrows():
-            rows_out.append({
-                "label": str(r[bin_col]),
-                "n": int(r["n"]),
-                "win": int(r["c1"]),
-                "c1": int(r["c1"]), "c2": int(r["c2"]), "c3": int(r["c3"]), "cout": int(r["cout"]),
-                "record": f"{int(r['c1'])}-{int(r['c2'])}-{int(r['c3'])}-{int(r['cout'])}",
-                "win_rate": round(int(r["c1"]) / int(r["n"]) * 100, 1) if int(r["n"]) > 0 else 0.0,
-                "quinella_rate": round((int(r["c1"]) + int(r["c2"])) / int(r["n"]) * 100, 1) if int(r["n"]) > 0 else 0.0,
-                "top3_rate": float(r["top3_rate"]),
-                "win_roi": float(r["win_roi"]),
-                "place_roi": float(r["place_roi"]),
-            })
-        rows_out.sort(key=lambda x: _WT_ORDER.index(x["label"]) if x["label"] in _WT_ORDER else 99)
-        return rows_out
-
+    # [PATCH_11_WEIGHT_RANGE] horse_weights_history から当日馬体重(rows)と直前走馬体重(hidden_rows)を馬キー突合で集計
     try:
-        rids_wt = list(set(d["race_id"].astype(str).tolist()))
-        hids_wt = list(set(d["horse_id_10"].dropna().astype(str).tolist()))
-        wt_cur_map = {}
-        wt_prev_map = {}
-        if hids_wt:
-            ph_h = ",".join(["?"] * len(hids_wt))
-            wh_df = con.execute(
-                f"""SELECT CAST(race_id AS VARCHAR) AS race_id,
-                           CAST(horse_id_10 AS VARCHAR) AS horse_id_10,
-                           weight
-                    FROM horse_weights_history
-                    WHERE CAST(horse_id_10 AS VARCHAR) IN ({ph_h})
-                      AND weight IS NOT NULL AND weight > 0
-                    ORDER BY horse_id_10, race_id""",
-                hids_wt
-            ).df()
-            for hid, grp in wh_df.groupby("horse_id_10"):
-                rs = grp["race_id"].astype(str).tolist()
-                ws = grp["weight"].tolist()
-                for idx_w, rid_w in enumerate(rs):
-                    wt_cur_map[(str(hid), rid_w)] = ws[idx_w]
-                    if idx_w > 0:
-                        wt_prev_map[(str(hid), rid_w)] = ws[idx_w - 1]
-        d["_wt_cur_bin"] = d.apply(lambda r: _wt_bin(wt_cur_map.get((str(r.get("horse_id_10", "")), str(r.get("race_id", ""))))), axis=1)
-        d["_wt_prev_bin"] = d.apply(lambda r: _wt_bin(wt_prev_map.get((str(r.get("horse_id_10", "")), str(r.get("race_id", ""))))), axis=1)
-        _cur_wt_rows = _agg_wt_rows(d, "_wt_cur_bin")
-        _prev_wt_rows = _agg_wt_rows(d, "_wt_prev_bin")
-        sections["11_weight_dist"] = {
-            "title": "⑪ 馬体重分布（20kgレンジ・8区分）",
-            "point": "~399kgから520kg~まで8区分での好走傾向・回収率を確認。（展開で前走馬体重を表示）",
-            "status": "ok",
-            "rows": _cur_wt_rows,
-            "hidden_rows": _prev_wt_rows,
-        }
-    except Exception as _ew:
-        print("[WARN] 11_weight_dist パッチエラー:", _ew)
+        wh_df = con.execute(
+            "SELECT race_id, horse_id_10, weight FROM horse_weights_history WHERE weight BETWEEN 300 AND 700"
+        ).df()
+        if not wh_df.empty and not d.empty:
+            wh_df["race_id"] = wh_df["race_id"].astype(str)
+            wh_df["horse_id_10"] = wh_df["horse_id_10"].astype(str)
+            wh_df["weight"] = wh_df["weight"].astype(int)
 
-    sections["12_jockey_change"] = {
-        "title": "⑫-1 継続騎乗 vs 乗替",
-        "point": "前走からの継続騎乗・乗替別の着順内訳・各率・単複回収率。",
-        "status": "ok",
-        "rows": _jc_rows,
-    }
-    sections["12_jockey"] = {
-        "title": "⑫-2 騎手（現役・過去10回上位10位）",
-        "point": "現役騎手に限定。着順内訳・勝率・連対率・複勝率・単勝回収率・複勝回収率を表示（11位以降は折りたたみ）。",
-        "status": "ok",
-        "rows": _j_all[:10],
-        "hidden_rows": _j_all[10:],
-    }
+            # (race_id, horse_id_10) -> weight
+            wt_cur_map = {
+                (r.race_id, r.horse_id_10): int(r.weight)
+                for r in wh_df.itertuples(index=False)
+            }
+            # horse_id_10 -> sorted list of (race_id, weight)
+            by_horse = {}
+            for r in wh_df.itertuples(index=False):
+                by_horse.setdefault(r.horse_id_10, []).append((r.race_id, int(r.weight)))
+            for hid in by_horse:
+                by_horse[hid].sort(key=lambda x: x[0])
+
+            def to_band(w):
+                if w is None:
+                    return None
+                if w < 400:
+                    return "~399kg"
+                if w < 420:
+                    return "400-419kg"
+                if w < 440:
+                    return "420-439kg"
+                if w < 460:
+                    return "440-459kg"
+                if w < 480:
+                    return "460-479kg"
+                if w < 500:
+                    return "480-499kg"
+                if w < 520:
+                    return "500-519kg"
+                return "520kg~"
+
+            def prev_weight_for(rid, hid):
+                lst = by_horse.get(hid)
+                if not lst:
+                    return None
+                # max race_id < rid
+                lo, hi = 0, len(lst)
+                while lo < hi:
+                    mid = (lo + hi) // 2
+                    if lst[mid][0] < rid:
+                        lo = mid + 1
+                    else:
+                        hi = mid
+                return lst[lo - 1][1] if lo > 0 else None
+
+            cur_bands = []
+            prev_bands = []
+            for r in d.itertuples(index=False):
+                rid = str(getattr(r, "race_id", ""))
+                hid = str(getattr(r, "horse_id_10", ""))
+                cw = wt_cur_map.get((rid, hid))
+                pw = prev_weight_for(rid, hid)
+                cur_bands.append(to_band(cw))
+                prev_bands.append(to_band(pw))
+
+            df_tmp = d.copy()
+            df_tmp["cur_w_band"] = cur_bands
+            df_tmp["prev_w_band"] = prev_bands
+
+            def build_dist_rows(col_name, prefix=""):
+                sub = df_tmp[df_tmp[col_name].notna()]
+                if sub.empty:
+                    return []
+                order = ["~399kg","400-419kg","420-439kg","440-459kg","460-479kg","480-499kg","500-519kg","520kg~"]
+                out_rows = []
+                for b in order:
+                    g = sub[sub[col_name] == b]
+                    n = len(g)
+                    if n == 0:
+                        continue
+                    fp = pd.to_numeric(g["finish_pos"], errors="coerce")
+                    wins = int((fp == 1).sum())
+                    top3 = int((fp <= 3).sum())
+                    win_ret = float(g.loc[fp == 1, "win_pay"].sum()) if "win_pay" in g.columns else 0.0
+                    plc_ret = float(g.loc[fp <= 3, "plc_pay"].sum()) if "plc_pay" in g.columns else 0.0
+                    plc_only = max(top3 - wins, 0)
+                    out_rows.append({
+                        "label": f"{prefix}{b}",
+                        "n": n,
+                        "runs": n,
+                        "win": wins,
+                        "place": top3,
+                        "wins": wins,
+                        "top3": top3,
+                        "record": f"{wins}-{plc_only}-{max(n - top3, 0)}",
+                        "win_rate": round(wins / n * 100, 1),
+                        "top3_rate": round(top3 / n * 100, 1),
+                        "win_roi": round(win_ret / (n * 100) * 100, 1) if n else 0.0,
+                        "place_roi": round(plc_ret / (n * 100) * 100, 1) if n else 0.0,
+                        "plc_roi": round(plc_ret / (n * 100) * 100, 1) if n else 0.0,
+                    })
+                return out_rows
+
+            cur_rows = build_dist_rows("cur_w_band", "")
+            prev_rows = build_dist_rows("prev_w_band", "前走 ")
+            target_sec = None
+            if "sections" in locals() and isinstance(sections, dict) and isinstance(sections.get("11_weight_dist"), dict):
+                target_sec = sections["11_weight_dist"]
+            elif "karte" in locals() and isinstance(karte, dict) and isinstance(karte.get("11_weight_dist"), dict):
+                target_sec = karte["11_weight_dist"]
+            if target_sec is not None:
+                if cur_rows:
+                    target_sec["rows"] = cur_rows
+                if prev_rows:
+                    target_sec["hidden_rows"] = prev_rows
+                target_sec["status"] = "ok" if (target_sec.get("rows") or target_sec.get("hidden_rows")) else "empty"
+    except Exception as _e_wt:
+        print(f"[WARN] PATCH_11_WEIGHT_RANGE: {_e_wt}")
+
     # ⑫-3 同コース（直近3年・現役騎手）＆ ⑫-4 同距離（直近3年・現役騎手）
     def _agg_jockey_from_df(jdf, top_k=10):
         if jdf is None or jdf.empty:

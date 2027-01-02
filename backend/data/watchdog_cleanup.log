@@ -1,0 +1,577 @@
+﻿[2026-12-25 23:34:34] [LOCK-CLEAN] 存在しない PID=24700 のロック残骸を削除: core_race_watcher.lock
+[2026-12-26 03:20:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 03:25:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 03:30:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 03:35:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 03:40:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 03:45:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 03:50:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 03:55:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 04:00:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 04:05:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 04:10:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 04:15:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 04:20:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 04:25:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 04:30:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 04:35:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 04:40:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 04:45:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 04:50:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 04:55:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 05:00:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 05:05:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 05:10:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 05:15:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 05:20:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 05:25:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 05:30:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 05:35:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 05:40:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 05:45:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 05:50:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 05:55:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 06:00:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 06:05:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 06:10:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 06:15:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 06:20:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 06:25:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 06:30:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 06:35:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 06:40:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 06:45:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 06:50:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 06:55:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 07:00:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 07:05:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 07:10:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 07:15:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 07:20:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 07:25:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 07:30:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 07:30:02] [HANG-KILL] 30分実行中のハング疑いプロセスを停止: PID=5132 CMD=C:\Users\awaji\AppData\Local\Programs\Python\Python314\python.exe -X utf8 "C:\Users\awaji\keiba-m-system\backend\scheduled_sync_job.py" --day-odds-5m
+[2026-12-26 07:35:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 07:40:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 07:45:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 07:50:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 07:55:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 08:00:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 08:05:05] [LOCK-CLEAN] 存在しない PID=9028 のロック残骸を削除: core_race_watcher.lock
+[2026-12-26 08:10:01] [LOCK-CLEAN] 存在しない PID=7204 のロック残骸を削除: core_race_watcher.lock
+[2026-12-26 08:25:01] [LOCK-CLEAN] 存在しない PID=3516 のロック残骸を削除: core_race_watcher.lock
+[2026-12-26 08:30:02] [LOCK-CLEAN] 存在しない PID=7964 のロック残骸を削除: core_race_watcher.lock
+[2026-12-26 08:45:04] [LOCK-CLEAN] 存在しない PID=11628 のロック残骸を削除: core_race_watcher.lock
+[2026-12-26 10:45:38] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 10:50:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 10:55:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 11:00:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 11:05:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 11:10:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 11:15:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 11:20:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 11:25:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 11:30:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 11:35:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 11:40:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 11:45:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 11:50:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 11:55:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 12:00:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 12:05:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 12:10:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 12:15:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 12:20:13] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 12:20:15] [DUP-KILL] 多重起動を検知して停止: PID=884 CMD=C:\Users\awaji\AppData\Local\Programs\Python\Python314\python.exe -u -X utf8 C:\Users\awaji\keiba-m-system\backend\site_publisher.py 2026-12-26
+[2026-12-26 12:25:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 12:30:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 12:35:03] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 12:40:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 12:45:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 12:50:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 12:55:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 13:00:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 13:05:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 13:10:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 13:15:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 13:20:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 13:25:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 13:30:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 13:35:04] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 13:40:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 13:45:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 13:50:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 13:55:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 14:00:03] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 14:05:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 14:10:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 14:15:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 14:15:02] [DUP-KILL] 多重起動を検知して停止: PID=9304 CMD=C:\Users\awaji\AppData\Local\Programs\Python\Python314\python.exe -u -X utf8 C:\Users\awaji\keiba-m-system\backend\site_publisher.py 2026-12-26
+[2026-12-26 14:20:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 14:25:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 14:30:03] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 14:35:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 14:40:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 14:45:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 14:50:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 14:55:03] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 15:00:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 15:05:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 15:10:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 15:15:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 15:20:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 15:25:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 15:30:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 15:35:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 15:40:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 15:45:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 15:50:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 15:55:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 16:00:04] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 16:05:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 16:10:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 16:15:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 16:20:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 16:25:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 16:30:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 16:35:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 16:40:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 16:45:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 16:50:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 16:55:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 17:00:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 17:05:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 17:10:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 17:15:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 17:20:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 17:25:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 17:30:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 17:35:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 17:40:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 17:45:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 17:50:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 17:55:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 18:00:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 18:05:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 18:10:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 18:15:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 18:20:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 18:25:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 18:30:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 18:35:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 18:40:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 18:45:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 18:50:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 18:55:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 19:00:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 19:05:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 19:10:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 19:15:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 21:10:06] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 21:15:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 21:20:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 21:25:05] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 21:30:04] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 21:35:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 21:40:03] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 21:45:03] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 21:50:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 21:55:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 22:26:12] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 22:30:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 22:35:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 22:40:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-26 22:45:01] [LOCK-CLEAN] 存在しない PID=12884 のロック残骸を削除: core_race_watcher.lock
+[2026-12-26 22:55:02] [LOCK-CLEAN] 存在しない PID=8572 のロック残骸を削除: core_race_watcher.lock
+[2026-12-26 23:30:03] [LOCK-CLEAN] 存在しない PID=10436 のロック残骸を削除: core_race_watcher.lock
+[2026-12-27 10:40:01] [DUP-KILL] 多重起動を検知して停止: PID=13008 CMD=C:\Users\awaji\AppData\Local\Programs\Python\Python312-32\python.exe C:\Users\awaji\keiba-m-system\backend\jv_worker_32bit.py C:\Users\awaji\keiba-m-system\backend\data\jv_rt_dump.jsonl rt 202612270601,202612270602,202612270603,202612270604,202612270605,202612270606,202612270607,202612270608,202612270609,202612270610,202612270611,202612270612,202612270901,202612270902,202612270903,202612270904,202612270905,202612270906,202612270907,202612270908,202612270909,202612270910,202612270911,202612270912
+[2026-12-27 10:45:01] [DUP-KILL] 多重起動を検知して停止: PID=13964 CMD=C:\Users\awaji\AppData\Local\Programs\Python\Python312-32\python.exe C:\Users\awaji\keiba-m-system\backend\jv_worker_32bit.py C:\Users\awaji\keiba-m-system\backend\data\jv_rt_dump.jsonl rt 202612270601,202612270602,202612270603,202612270604,202612270605,202612270606,202612270607,202612270608,202612270609,202612270610,202612270611,202612270612,202612270901,202612270902,202612270903,202612270904,202612270905,202612270906,202612270907,202612270908,202612270909,202612270910,202612270911,202612270912
+[2026-12-27 10:50:01] [DUP-KILL] 多重起動を検知して停止: PID=8076 CMD=C:\Users\awaji\AppData\Local\Programs\Python\Python312-32\python.exe C:\Users\awaji\keiba-m-system\backend\jv_worker_32bit.py C:\Users\awaji\keiba-m-system\backend\data\jv_rt_dump.jsonl rt 202612270601,202612270602,202612270603,202612270604,202612270605,202612270606,202612270607,202612270608,202612270609,202612270610,202612270611,202612270612,202612270901,202612270902,202612270903,202612270904,202612270905,202612270906,202612270907,202612270908,202612270909,202612270910,202612270911,202612270912
+[2026-12-27 11:00:01] [DUP-KILL] 多重起動を検知して停止: PID=7920 CMD=C:\Users\awaji\AppData\Local\Programs\Python\Python312-32\python.exe C:\Users\awaji\keiba-m-system\backend\jv_worker_32bit.py C:\Users\awaji\keiba-m-system\backend\data\jv_rt_dump.jsonl rt 202612270601,202612270602,202612270603,202612270604,202612270605,202612270606,202612270607,202612270608,202612270609,202612270610,202612270611,202612270612,202612270901,202612270902,202612270903,202612270904,202612270905,202612270906,202612270907,202612270908,202612270909,202612270910,202612270911,202612270912
+[2026-12-27 11:05:01] [DUP-KILL] 多重起動を検知して停止: PID=14848 CMD=C:\Users\awaji\AppData\Local\Programs\Python\Python312-32\python.exe C:\Users\awaji\keiba-m-system\backend\jv_worker_32bit.py C:\Users\awaji\keiba-m-system\backend\data\jv_rt_dump.jsonl rt 202612270601,202612270602,202612270603,202612270604,202612270605,202612270606,202612270607,202612270608,202612270609,202612270610,202612270611,202612270612,202612270901,202612270902,202612270903,202612270904,202612270905,202612270906,202612270907,202612270908,202612270909,202612270910,202612270911,202612270912
+[2026-12-27 11:10:03] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-27 11:10:03] [DUP-KILL] 多重起動を検知して停止: PID=1344 CMD=C:\Users\awaji\AppData\Local\Programs\Python\Python312-32\python.exe C:\Users\awaji\keiba-m-system\backend\jv_worker_32bit.py C:\Users\awaji\keiba-m-system\backend\data\jv_rt_dump.jsonl rt 202612270601,202612270602,202612270603,202612270604,202612270605,202612270606,202612270607,202612270608,202612270609,202612270610,202612270611,202612270612,202612270901,202612270902,202612270903,202612270904,202612270905,202612270906,202612270907,202612270908,202612270909,202612270910,202612270911,202612270912
+[2026-12-27 11:15:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-27 11:15:01] [DUP-KILL] 多重起動を検知して停止: PID=7392 CMD=C:\Users\awaji\AppData\Local\Programs\Python\Python312-32\python.exe C:\Users\awaji\keiba-m-system\backend\jv_worker_32bit.py C:\Users\awaji\keiba-m-system\backend\data\jv_rt_dump.jsonl rt 202612270601,202612270602,202612270603,202612270604,202612270605,202612270606,202612270607,202612270608,202612270609,202612270610,202612270611,202612270612,202612270901,202612270902,202612270903,202612270904,202612270905,202612270906,202612270907,202612270908,202612270909,202612270910,202612270911,202612270912
+[2026-12-27 11:20:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-27 11:20:01] [DUP-KILL] 多重起動を検知して停止: PID=11084 CMD=C:\Users\awaji\AppData\Local\Programs\Python\Python312-32\python.exe C:\Users\awaji\keiba-m-system\backend\jv_worker_32bit.py C:\Users\awaji\keiba-m-system\backend\data\jv_rt_dump.jsonl rt 202612270601,202612270602,202612270603,202612270604,202612270605,202612270606,202612270607,202612270608,202612270609,202612270610,202612270611,202612270612,202612270901,202612270902,202612270903,202612270904,202612270905,202612270906,202612270907,202612270908,202612270909,202612270910,202612270911,202612270912
+[2026-12-27 11:25:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-27 11:30:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-27 11:30:01] [DUP-KILL] 多重起動を検知して停止: PID=8796 CMD=C:\Users\awaji\AppData\Local\Programs\Python\Python312-32\python.exe C:\Users\awaji\keiba-m-system\backend\jv_worker_32bit.py C:\Users\awaji\keiba-m-system\backend\data\jv_rt_dump.jsonl rt 202612270601,202612270602,202612270603,202612270604,202612270605,202612270606,202612270607,202612270608,202612270609,202612270610,202612270611,202612270612,202612270901,202612270902,202612270903,202612270904,202612270905,202612270906,202612270907,202612270908,202612270909,202612270910,202612270911,202612270912
+[2026-12-27 11:35:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-27 11:35:01] [DUP-KILL] 多重起動を検知して停止: PID=15052 CMD=C:\Users\awaji\AppData\Local\Programs\Python\Python312-32\python.exe C:\Users\awaji\keiba-m-system\backend\jv_worker_32bit.py C:\Users\awaji\keiba-m-system\backend\data\jv_rt_dump.jsonl rt 202612270601,202612270602,202612270603,202612270604,202612270605,202612270606,202612270607,202612270608,202612270609,202612270610,202612270611,202612270612,202612270901,202612270902,202612270903,202612270904,202612270905,202612270906,202612270907,202612270908,202612270909,202612270910,202612270911,202612270912
+[2026-12-27 11:40:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-27 11:40:02] [DUP-KILL] 多重起動を検知して停止: PID=8272 CMD=C:\Users\awaji\AppData\Local\Programs\Python\Python312-32\python.exe C:\Users\awaji\keiba-m-system\backend\jv_worker_32bit.py C:\Users\awaji\keiba-m-system\backend\data\jv_rt_dump.jsonl rt 202612270601,202612270602,202612270603,202612270604,202612270605,202612270606,202612270607,202612270608,202612270609,202612270610,202612270611,202612270612,202612270901,202612270902,202612270903,202612270904,202612270905,202612270906,202612270907,202612270908,202612270909,202612270910,202612270911,202612270912
+[2026-12-27 11:45:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-27 11:45:02] [DUP-KILL] 多重起動を検知して停止: PID=5236 CMD=C:\Users\awaji\AppData\Local\Programs\Python\Python312-32\python.exe C:\Users\awaji\keiba-m-system\backend\jv_worker_32bit.py C:\Users\awaji\keiba-m-system\backend\data\jv_rt_dump.jsonl rt 202612270601,202612270602,202612270603,202612270604,202612270605,202612270606,202612270607,202612270608,202612270609,202612270610,202612270611,202612270612,202612270901,202612270902,202612270903,202612270904,202612270905,202612270906,202612270907,202612270908,202612270909,202612270910,202612270911,202612270912
+[2026-12-27 11:50:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-27 11:50:01] [DUP-KILL] 多重起動を検知して停止: PID=14512 CMD=C:\Users\awaji\AppData\Local\Programs\Python\Python312-32\python.exe C:\Users\awaji\keiba-m-system\backend\jv_worker_32bit.py C:\Users\awaji\keiba-m-system\backend\data\jv_rt_dump.jsonl rt 202612270601,202612270602,202612270603,202612270604,202612270605,202612270606,202612270607,202612270608,202612270609,202612270610,202612270611,202612270612,202612270901,202612270902,202612270903,202612270904,202612270905,202612270906,202612270907,202612270908,202612270909,202612270910,202612270911,202612270912
+[2026-12-27 11:55:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-27 12:00:01] [DUP-KILL] 多重起動を検知して停止: PID=10584 CMD=C:\Users\awaji\AppData\Local\Programs\Python\Python312-32\python.exe C:\Users\awaji\keiba-m-system\backend\jv_worker_32bit.py C:\Users\awaji\keiba-m-system\backend\data\jv_rt_dump.jsonl rt 202612270601,202612270602,202612270603,202612270604,202612270605,202612270606,202612270607,202612270608,202612270609,202612270610,202612270611,202612270612,202612270901,202612270902,202612270903,202612270904,202612270905,202612270906,202612270907,202612270908,202612270909,202612270910,202612270911,202612270912
+[2026-12-27 12:05:01] [LOCK-CLEAN] 存在しない PID=3092 のロック残骸を削除: core_race_watcher.lock
+[2026-12-27 12:15:01] [DUP-KILL] 多重起動を検知して停止: PID=5200 CMD=C:\Users\awaji\AppData\Local\Programs\Python\Python312-32\python.exe C:\Users\awaji\keiba-m-system\backend\jv_worker_32bit.py C:\Users\awaji\keiba-m-system\backend\data\jv_rt_dump.jsonl rt 202612270601,202612270602,202612270603,202612270604,202612270605,202612270606,202612270607,202612270608,202612270609,202612270610,202612270611,202612270612,202612270901,202612270902,202612270903,202612270904,202612270905,202612270906,202612270907,202612270908,202612270909,202612270910,202612270911,202612270912
+[2026-12-27 12:20:01] [DUP-KILL] 多重起動を検知して停止: PID=1208 CMD=C:\Users\awaji\AppData\Local\Programs\Python\Python312-32\python.exe C:\Users\awaji\keiba-m-system\backend\jv_worker_32bit.py C:\Users\awaji\keiba-m-system\backend\data\jv_rt_dump.jsonl rt 202612270601,202612270602,202612270603,202612270604,202612270605,202612270606,202612270607,202612270608,202612270609,202612270610,202612270611,202612270612,202612270901,202612270902,202612270903,202612270904,202612270905,202612270906,202612270907,202612270908,202612270909,202612270910,202612270911,202612270912
+[2026-12-27 12:30:00] [LOCK-CLEAN] 存在しない PID=9224 のロック残骸を削除: core_race_watcher.lock
+[2026-12-27 12:35:00] [DUP-KILL] 多重起動を検知して停止: PID=12712 CMD=C:\Users\awaji\AppData\Local\Programs\Python\Python312-32\python.exe C:\Users\awaji\keiba-m-system\backend\jv_worker_32bit.py C:\Users\awaji\keiba-m-system\backend\data\jv_rt_dump.jsonl rt 202612270601,202612270602,202612270603,202612270604,202612270605,202612270606,202612270607,202612270608,202612270609,202612270610,202612270611,202612270612,202612270901,202612270902,202612270903,202612270904,202612270905,202612270906,202612270907,202612270908,202612270909,202612270910,202612270911,202612270912
+[2026-12-27 12:40:00] [DUP-KILL] 多重起動を検知して停止: PID=9612 CMD=C:\Users\awaji\AppData\Local\Programs\Python\Python312-32\python.exe C:\Users\awaji\keiba-m-system\backend\jv_worker_32bit.py C:\Users\awaji\keiba-m-system\backend\data\jv_rt_dump.jsonl rt 202612270601,202612270602,202612270603,202612270604,202612270605,202612270606,202612270607,202612270608,202612270609,202612270610,202612270611,202612270612,202612270901,202612270902,202612270903,202612270904,202612270905,202612270906,202612270907,202612270908,202612270909,202612270910,202612270911,202612270912
+[2026-12-27 12:40:00] [DUP-KILL] 多重起動を検知して停止: PID=13288 CMD=C:\Users\awaji\AppData\Local\Programs\Python\Python312-32\python.exe C:\Users\awaji\keiba-m-system\backend\jv_worker_32bit.py C:\Users\awaji\keiba-m-system\backend\data\jv_rt_dump.jsonl rt 202612270601,202612270602,202612270603,202612270604,202612270605,202612270606,202612270607,202612270608,202612270609,202612270610,202612270611,202612270612,202612270901,202612270902,202612270903,202612270904,202612270905,202612270906,202612270907,202612270908,202612270909,202612270910,202612270911,202612270912
+[2026-12-27 12:45:00] [DUP-KILL] 多重起動を検知して停止: PID=11628 CMD=C:\Users\awaji\AppData\Local\Programs\Python\Python312-32\python.exe C:\Users\awaji\keiba-m-system\backend\jv_worker_32bit.py C:\Users\awaji\keiba-m-system\backend\data\jv_rt_dump.jsonl rt 202612270601,202612270602,202612270603,202612270604,202612270605,202612270606,202612270607,202612270608,202612270609,202612270610,202612270611,202612270612,202612270901,202612270902,202612270903,202612270904,202612270905,202612270906,202612270907,202612270908,202612270909,202612270910,202612270911,202612270912
+[2026-12-27 12:45:00] [DUP-KILL] 多重起動を検知して停止: PID=11204 CMD=C:\Users\awaji\AppData\Local\Programs\Python\Python312-32\python.exe C:\Users\awaji\keiba-m-system\backend\jv_worker_32bit.py C:\Users\awaji\keiba-m-system\backend\data\jv_rt_dump.jsonl rt 202612270601,202612270602,202612270603,202612270604,202612270605,202612270606,202612270607,202612270608,202612270609,202612270610,202612270611,202612270612,202612270901,202612270902,202612270903,202612270904,202612270905,202612270906,202612270907,202612270908,202612270909,202612270910,202612270911,202612270912
+[2026-12-27 12:50:00] [DUP-KILL] 多重起動を検知して停止: PID=8140 CMD=C:\Users\awaji\AppData\Local\Programs\Python\Python312-32\python.exe C:\Users\awaji\keiba-m-system\backend\jv_worker_32bit.py C:\Users\awaji\keiba-m-system\backend\data\jv_rt_dump.jsonl rt 202612270601,202612270602,202612270603,202612270604,202612270605,202612270606,202612270607,202612270608,202612270609,202612270610,202612270611,202612270612,202612270901,202612270902,202612270903,202612270904,202612270905,202612270906,202612270907,202612270908,202612270909,202612270910,202612270911,202612270912
+[2026-12-27 12:55:04] [LOCK-CLEAN] 存在しない PID=4336 のロック残骸を削除: core_race_watcher.lock
+[2026-12-27 13:00:03] [LOCK-CLEAN] 存在しない PID=5672 のロック残骸を削除: core_race_watcher.lock
+[2026-12-27 13:05:01] [LOCK-CLEAN] 存在しない PID=12576 のロック残骸を削除: core_race_watcher.lock
+[2026-12-27 13:40:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-27 13:45:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-27 13:50:01] [LOCK-CLEAN] 存在しない PID=12372 のロック残骸を削除: core_race_watcher.lock
+[2026-12-27 14:40:01] [LOCK-CLEAN] 存在しない PID=12500 のロック残骸を削除: core_race_watcher.lock
+[2026-12-27 14:45:02] [DUP-KILL] 多重起動を検知して停止: PID=11940 CMD=C:\Users\awaji\AppData\Local\Programs\Python\Python314\python.exe -u -X utf8 C:\Users\awaji\keiba-m-system\backend\site_publisher.py 2026-12-27
+[2026-12-27 14:50:02] [LOCK-CLEAN] 存在しない PID=12936 のロック残骸を削除: core_race_watcher.lock
+[2026-12-27 15:00:02] [LOCK-CLEAN] 存在しない PID=6444 のロック残骸を削除: core_race_watcher.lock
+[2026-12-27 15:10:03] [DUP-KILL] 多重起動を検知して停止: PID=5820 CMD=C:\Users\awaji\AppData\Local\Programs\Python\Python314\python.exe -u -X utf8 C:\Users\awaji\keiba-m-system\backend\site_publisher.py 2026-12-27
+[2026-12-27 15:15:02] [LOCK-CLEAN] 存在しない PID=3168 のロック残骸を削除: core_race_watcher.lock
+[2026-12-27 15:50:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-27 15:55:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-27 16:00:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-27 16:05:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-27 16:10:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-27 16:15:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-27 16:20:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-27 16:25:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-27 16:30:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-27 16:35:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-27 16:40:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-27 16:45:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-27 16:50:00] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-28 20:15:02] [LOCK-CLEAN] 存在しない PID=23488 のロック残骸を削除: core_race_watcher.lock
+[2026-12-28 20:30:03] [LOCK-CLEAN] 存在しない PID=7292 のロック残骸を削除: core_race_watcher.lock
+[2026-12-28 20:40:03] [LOCK-CLEAN] 存在しない PID=22604 のロック残骸を削除: core_race_watcher.lock
+[2026-12-28 20:50:02] [LOCK-CLEAN] 存在しない PID=23548 のロック残骸を削除: core_race_watcher.lock
+[2026-12-28 21:00:03] [LOCK-CLEAN] 存在しない PID=16916 のロック残骸を削除: core_race_watcher.lock
+[2026-12-28 21:15:03] [LOCK-CLEAN] 存在しない PID=16080 のロック残骸を削除: core_race_watcher.lock
+[2026-12-28 21:25:03] [LOCK-CLEAN] 存在しない PID=17992 のロック残骸を削除: core_race_watcher.lock
+[2026-12-28 21:50:03] [LOCK-CLEAN] 存在しない PID=21464 のロック残骸を削除: core_race_watcher.lock
+[2026-12-28 22:05:03] [LOCK-CLEAN] 存在しない PID=9744 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 06:57:52] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-29 07:00:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-29 07:05:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-29 07:10:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-29 07:15:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-29 07:20:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-29 08:10:02] [LOCK-CLEAN] 存在しない PID=21920 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 08:20:02] [LOCK-CLEAN] 存在しない PID=1612 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 08:35:03] [LOCK-CLEAN] 存在しない PID=11628 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 08:45:02] [LOCK-CLEAN] 存在しない PID=23428 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 08:55:03] [LOCK-CLEAN] 存在しない PID=23252 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 12:55:05] [LOCK-CLEAN] 存在しない PID=2868 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 13:05:05] [LOCK-CLEAN] 存在しない PID=17136 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 13:20:04] [LOCK-CLEAN] 存在しない PID=11248 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 13:35:02] [LOCK-CLEAN] 存在しない PID=21852 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 13:45:03] [LOCK-CLEAN] 存在しない PID=10704 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 14:00:02] [LOCK-CLEAN] 存在しない PID=13560 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 14:10:02] [LOCK-CLEAN] 存在しない PID=19356 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 14:25:02] [LOCK-CLEAN] 存在しない PID=20700 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 14:35:02] [LOCK-CLEAN] 存在しない PID=12016 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 14:45:02] [LOCK-CLEAN] 存在しない PID=5264 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 15:00:02] [LOCK-CLEAN] 存在しない PID=17816 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 15:10:02] [LOCK-CLEAN] 存在しない PID=17132 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 15:25:02] [LOCK-CLEAN] 存在しない PID=15620 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 15:35:02] [LOCK-CLEAN] 存在しない PID=18344 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 15:45:02] [LOCK-CLEAN] 存在しない PID=13156 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 16:00:02] [LOCK-CLEAN] 存在しない PID=2756 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 16:10:02] [LOCK-CLEAN] 存在しない PID=21960 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 16:25:02] [LOCK-CLEAN] 存在しない PID=19600 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 16:35:02] [LOCK-CLEAN] 存在しない PID=9912 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 16:50:02] [LOCK-CLEAN] 存在しない PID=20640 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 17:00:04] [LOCK-CLEAN] 存在しない PID=1588 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 17:10:02] [LOCK-CLEAN] 存在しない PID=14464 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 18:14:36] [LOCK-CLEAN] 存在しない PID=7864 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 18:20:02] [LOCK-CLEAN] 存在しない PID=19156 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 18:25:02] [LOCK-CLEAN] 存在しない PID=5044 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 18:30:02] [LOCK-CLEAN] 存在しない PID=3564 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 18:35:03] [LOCK-CLEAN] 存在しない PID=13484 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 18:40:02] [LOCK-CLEAN] 存在しない PID=7768 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 18:45:02] [LOCK-CLEAN] 存在しない PID=12036 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 18:50:02] [LOCK-CLEAN] 存在しない PID=15280 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 18:55:02] [LOCK-CLEAN] 存在しない PID=20112 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 19:00:02] [LOCK-CLEAN] 存在しない PID=15632 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 19:05:02] [LOCK-CLEAN] 存在しない PID=16556 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 19:10:02] [LOCK-CLEAN] 存在しない PID=21532 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 19:20:04] [LOCK-CLEAN] 存在しない PID=13828 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 19:30:01] [LOCK-CLEAN] 存在しない PID=1144 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 19:45:02] [LOCK-CLEAN] 存在しない PID=19724 のロック残骸を削除: core_race_watcher.lock
+[2026-12-29 22:45:02] [LOCK-CLEAN] 存在しない PID=15848 のロック残骸を削除: core_race_watcher.lock
+[2026-12-30 07:33:22] [LOCK-CLEAN] 存在しない PID=2600 のロック残骸を削除: core_race_watcher.lock
+[2026-12-30 08:15:03] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 08:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 08:30:03] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 08:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 08:45:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 08:48:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 09:00:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 09:03:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 09:15:03] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 09:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 09:30:03] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 09:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 09:45:03] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 09:48:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 10:00:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 10:03:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 10:15:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 10:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 10:30:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 10:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 10:45:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 10:48:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 11:00:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 11:03:20] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 11:15:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 11:18:20] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 11:30:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 11:33:20] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 11:45:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 11:48:20] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 12:00:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 12:03:20] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 12:15:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 12:18:20] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 12:30:03] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 12:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 12:45:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 12:48:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 13:00:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 13:03:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 13:15:03] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 13:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 13:30:03] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 13:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 13:45:03] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 13:48:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 14:00:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 14:03:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 14:15:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 14:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 14:30:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 14:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 14:45:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 14:48:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 15:00:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 15:03:22] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 15:15:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 15:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 22:03:22] [LOCK-CLEAN] 存在しない PID=12324 のロック残骸を削除: core_race_watcher.lock
+[2026-12-30 23:33:20] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-30 23:48:20] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 00:03:20] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 00:18:20] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 00:29:27] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 01:00:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 01:03:20] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 01:15:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 01:18:20] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 01:30:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 01:33:20] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 01:45:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 01:48:20] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 02:00:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 02:03:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 02:15:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 02:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 02:30:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 02:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 02:45:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 02:48:20] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 03:00:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 03:03:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 03:15:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 03:18:20] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 03:30:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 03:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 03:45:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 03:48:20] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 04:00:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 04:03:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 04:15:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 04:18:20] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 04:30:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 04:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 04:45:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 04:48:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 05:00:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 05:03:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 05:15:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 05:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 05:30:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 05:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 05:45:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 05:48:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 06:00:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 06:03:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 06:15:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 06:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 06:30:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 06:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 06:45:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 06:48:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 07:00:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 07:03:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 07:15:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 07:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 07:30:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 08:00:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 08:03:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 08:15:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 08:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 08:30:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 08:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 08:45:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 08:48:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 09:00:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 09:03:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 09:15:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 09:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 09:30:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 09:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 09:45:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 09:48:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 10:00:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 10:03:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 10:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 11:03:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 11:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 11:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 11:48:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 12:03:22] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 12:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 12:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 12:48:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 13:03:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 13:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 13:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 13:48:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 14:03:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 14:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 14:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 14:48:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 15:03:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 15:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 15:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 15:48:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 15:59:28] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2026-12-31 16:00:10] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 05:48:57] [HANG-KILL] 553.3分実行中のハング疑いプロセスを停止: PID=1340 CMD="C:\Users\awaji\AppData\Local\Programs\Python\Python314\python.exe" -X utf8 "C:\Users\awaji\keiba-m-system\backend\scheduled_sync_job.py" --eve17
+[2027-01-01 06:33:24] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 06:48:23] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 07:14:37] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 07:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 07:33:22] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 07:48:22] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 08:03:22] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 08:10:57] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 08:15:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 08:18:22] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 08:30:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 08:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 08:45:03] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 08:48:22] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 09:00:03] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 09:03:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 09:15:03] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 09:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 09:30:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 09:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 09:45:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 09:48:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 18:15:12] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 18:18:22] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 18:33:22] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 18:48:22] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 19:01:18] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 19:03:22] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 19:15:03] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 19:18:22] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 19:30:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 19:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 19:45:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 19:48:20] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 20:00:03] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 20:03:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 20:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 20:33:24] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 20:48:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 21:03:22] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 21:18:22] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 21:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 21:48:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 22:03:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 22:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 22:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 23:03:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 23:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 23:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-01 23:48:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 00:30:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 00:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 00:45:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 00:48:20] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 01:00:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 01:03:20] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 01:15:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 01:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 01:30:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 01:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 01:45:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 01:48:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 02:00:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 02:03:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 02:15:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 02:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 02:30:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 02:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 02:45:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 02:48:20] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 03:00:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 03:03:20] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 03:15:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 03:18:20] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 03:30:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 03:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 03:45:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 03:48:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 04:00:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 04:03:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 04:15:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 04:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 04:30:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 04:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 04:45:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 04:48:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 05:00:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 05:03:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 05:15:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 05:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 05:30:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 05:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 05:45:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 05:48:22] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 06:00:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 06:03:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 06:15:02] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 06:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 06:30:04] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 06:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 06:45:01] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 06:48:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 07:00:03] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 07:03:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 10:48:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 11:03:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 11:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 11:33:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 11:48:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 12:03:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 12:18:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 12:33:20] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 12:48:21] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock
+[2027-01-02 13:33:22] [LOCK-CLEAN] 古いロックファイルを削除: core_race_watcher.lock

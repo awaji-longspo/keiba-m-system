@@ -3055,5 +3055,3182 @@
       "status": "ok",
       "rows": []
     }
-  }
+  },
+  "race": {
+    "race_id": "g_東海ステークス",
+    "date": "2025〜2026",
+    "course": "",
+    "race_num": 11,
+    "name": "東海ステークス",
+    "surface": "芝",
+    "distance": 1400
+  },
+  "past_10_trend": {
+    "summary": "【東海ステークスの過去10回集計】ラップ傾向は「前傾消耗」が主体。4角4番手以内の勝ち馬率は80%、1番人気の複勝率は90%。先行・好位勢の押し切りが優位。",
+    "count": 10,
+    "items": [
+      {
+        "race_id": "202607260707",
+        "date": "2026-07-26",
+        "course": "Chukyo",
+        "race_name": "東海ステークス",
+        "baba": "良",
+        "finish_time": "1:22.8",
+        "front_3f": 34.2,
+        "front_5f": 58.1,
+        "back_5f": 59.7,
+        "back_3f": 36.9,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "マテンロウコマンド",
+            "sex_age": "牡4",
+            "jockey": "松山弘平",
+            "odds": 16.3,
+            "popularity": 7,
+            "pass_order": "2-2",
+            "last_3f": 36.6,
+            "sire_info": "ドレフォン",
+            "bms_info": "キングヘイロー"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "メイショウハチロー",
+            "sex_age": "牡4",
+            "jockey": "団野大成",
+            "odds": 14.0,
+            "popularity": 6,
+            "pass_order": "1-1",
+            "last_3f": 37.0,
+            "sire_info": "シニスターミニスター",
+            "bms_info": "ダイワメジャー"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ドンインザムード",
+            "sex_age": "牡4",
+            "jockey": "荻野極",
+            "odds": 1.8,
+            "popularity": 1,
+            "pass_order": "2-2",
+            "last_3f": 37.2,
+            "sire_info": "アジアエクスプレス",
+            "bms_info": "アグネスタキオン"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "ドンインザムード",
+          "sex_age": "牡4",
+          "jockey": "荻野極",
+          "odds": 1.8,
+          "popularity": 1,
+          "pass_order": "2-2",
+          "last_3f": 37.2,
+          "sire_info": "アジアエクスプレス",
+          "bms_info": "アグネスタキオン"
+        },
+        "payouts": {
+          "win": "1,630円",
+          "place": "380円 / 330円 / 110円",
+          "quinella": "7,050円",
+          "exacta": "13,570円",
+          "trio": "4,180円",
+          "trifecta": "43,200円"
+        }
+      },
+      {
+        "race_id": "202507270707",
+        "date": "2025-07-27",
+        "course": "Chukyo",
+        "race_name": "東海ステークス",
+        "baba": "良",
+        "finish_time": "1:22.2",
+        "front_3f": 34.6,
+        "front_5f": 58.0,
+        "back_5f": 59.2,
+        "back_3f": 35.9,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ヤマニンウルス",
+            "sex_age": "牡5",
+            "jockey": "武豊",
+            "odds": 7.5,
+            "popularity": 4,
+            "pass_order": "2-2",
+            "last_3f": 35.7,
+            "sire_info": "ジャスタウェイ",
+            "bms_info": "スウェプトオーヴァーボード"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "インユアパレス",
+            "sex_age": "牡4",
+            "jockey": "川田将雅",
+            "odds": 6.0,
+            "popularity": 3,
+            "pass_order": "6-6",
+            "last_3f": 35.7,
+            "sire_info": "Palace Malice",
+            "bms_info": "Deep Impact"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ビダーヤ",
+            "sex_age": "牡4",
+            "jockey": "坂井瑠星",
+            "odds": 3.6,
+            "popularity": 1,
+            "pass_order": "8-7",
+            "last_3f": 35.8,
+            "sire_info": "リアルスティール",
+            "bms_info": "Singspiel"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "ビダーヤ",
+          "sex_age": "牡4",
+          "jockey": "坂井瑠星",
+          "odds": 3.6,
+          "popularity": 1,
+          "pass_order": "8-7",
+          "last_3f": 35.8,
+          "sire_info": "リアルスティール",
+          "bms_info": "Singspiel"
+        },
+        "payouts": {
+          "win": "750円",
+          "place": "270円 / 190円 / 160円",
+          "quinella": "2,920円",
+          "exacta": "5,610円",
+          "trio": "2,970円",
+          "trifecta": "19,390円"
+        }
+      },
+      {
+        "race_id": "202401210811",
+        "date": "2024-01-21",
+        "course": "Kyoto",
+        "race_name": "東海テレビ杯東海ステークス",
+        "baba": "良",
+        "finish_time": "1:49.2",
+        "front_3f": 36.5,
+        "front_5f": 61.1,
+        "back_5f": 60.3,
+        "back_3f": 36.0,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "ウィリアムバローズ",
+            "sex_age": "牡6",
+            "jockey": "坂井瑠星",
+            "odds": 5.5,
+            "popularity": 2,
+            "pass_order": "2-2-1-1",
+            "last_3f": 36.0,
+            "sire_info": "ミッキーアイル",
+            "bms_info": "シンボリクリスエス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "オメガギネス",
+            "sex_age": "牡4",
+            "jockey": "戸崎圭太",
+            "odds": 2.0,
+            "popularity": 1,
+            "pass_order": "2-3-2-2",
+            "last_3f": 36.1,
+            "sire_info": "ロゴタイプ",
+            "bms_info": "ハービンジャー"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ヴィクティファルス",
+            "sex_age": "セ6",
+            "jockey": "池添謙一",
+            "odds": 8.1,
+            "popularity": 4,
+            "pass_order": "4-3-4-3",
+            "last_3f": 36.1,
+            "sire_info": "ハーツクライ",
+            "bms_info": "Galileo"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "オメガギネス",
+          "sex_age": "牡4",
+          "jockey": "戸崎圭太",
+          "odds": 2.0,
+          "popularity": 1,
+          "pass_order": "2-3-2-2",
+          "last_3f": 36.1,
+          "sire_info": "ロゴタイプ",
+          "bms_info": "ハービンジャー"
+        },
+        "payouts": {
+          "win": "550円",
+          "place": "140円 / 120円 / 230円",
+          "quinella": "570円",
+          "exacta": "1,580円",
+          "trio": "1,680円",
+          "trifecta": "8,900円"
+        }
+      },
+      {
+        "race_id": "202301220711",
+        "date": "2023-01-22",
+        "course": "Chukyo",
+        "race_name": "東海テレビ杯東海ステークス",
+        "baba": "良",
+        "finish_time": "1:51.2",
+        "front_3f": 37.6,
+        "front_5f": 62.6,
+        "back_5f": 61.0,
+        "back_3f": 36.4,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "プロミストウォリア",
+            "sex_age": "牡6",
+            "jockey": "ムルザバ",
+            "odds": 5.1,
+            "popularity": 2,
+            "pass_order": "1-1-1-1",
+            "last_3f": 36.4,
+            "sire_info": "マジェスティックウォリアー",
+            "bms_info": "A.P. Indy"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ハギノアレグリアス",
+            "sex_age": "牡6",
+            "jockey": "川田将雅",
+            "odds": 2.7,
+            "popularity": 1,
+            "pass_order": "6-6-6-6",
+            "last_3f": 36.2,
+            "sire_info": "キズナ",
+            "bms_info": "ディープインパクト"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ハヤブサナンデクン",
+            "sex_age": "牡7",
+            "jockey": "福永祐一",
+            "odds": 6.3,
+            "popularity": 3,
+            "pass_order": "2-2-2-2",
+            "last_3f": 37.0,
+            "sire_info": "ゴールドアリュール",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "ハギノアレグリアス",
+          "sex_age": "牡6",
+          "jockey": "川田将雅",
+          "odds": 2.7,
+          "popularity": 1,
+          "pass_order": "6-6-6-6",
+          "last_3f": 36.2,
+          "sire_info": "キズナ",
+          "bms_info": "ディープインパクト"
+        },
+        "payouts": {
+          "win": "510円",
+          "place": "180円 / 120円 / 170円",
+          "quinella": "970円",
+          "exacta": "1,990円",
+          "trio": "1,750円",
+          "trifecta": "8,490円"
+        }
+      },
+      {
+        "race_id": "202201230711",
+        "date": "2022-01-23",
+        "course": "Chukyo",
+        "race_name": "東海テレビ杯東海ステークス",
+        "baba": "良",
+        "finish_time": "1:51.7",
+        "front_3f": 36.2,
+        "front_5f": 61.0,
+        "back_5f": 63.3,
+        "back_3f": 37.9,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "スワーヴアラミス",
+            "sex_age": "牡7",
+            "jockey": "松田大作",
+            "odds": 15.7,
+            "popularity": 7,
+            "pass_order": "10-10-7-8",
+            "last_3f": 37.2,
+            "sire_info": "ハーツクライ",
+            "bms_info": "Sligo Bay"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "オーヴェルニュ",
+            "sex_age": "牡6",
+            "jockey": "団野大成",
+            "odds": 3.4,
+            "popularity": 1,
+            "pass_order": "4-4-4-2",
+            "last_3f": 37.7,
+            "sire_info": "スマートファルコン",
+            "bms_info": "ゴールドアリュール"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "ブルベアイリーデ",
+            "sex_age": "牡6",
+            "jockey": "Ｍ．デム",
+            "odds": 6.2,
+            "popularity": 3,
+            "pass_order": "11-11-7-7",
+            "last_3f": 37.5,
+            "sire_info": "キンシャサノキセキ",
+            "bms_info": "Fuji Kiseki"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 2,
+          "horse_name": "オーヴェルニュ",
+          "sex_age": "牡6",
+          "jockey": "団野大成",
+          "odds": 3.4,
+          "popularity": 1,
+          "pass_order": "4-4-4-2",
+          "last_3f": 37.7,
+          "sire_info": "スマートファルコン",
+          "bms_info": "ゴールドアリュール"
+        },
+        "payouts": {
+          "win": "1,570円",
+          "place": "310円 / 150円 / 190円",
+          "quinella": "2,660円",
+          "exacta": "6,850円",
+          "trio": "4,490円",
+          "trifecta": "39,750円"
+        }
+      },
+      {
+        "race_id": "202101240711",
+        "date": "2021-01-24",
+        "course": "Chukyo",
+        "race_name": "東海テレビ杯東海ステークス",
+        "baba": "良",
+        "finish_time": "1:49.2",
+        "front_3f": 35.4,
+        "front_5f": 59.3,
+        "back_5f": 61.6,
+        "back_3f": 37.8,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "オーヴェルニュ",
+            "sex_age": "牡5",
+            "jockey": "川田将雅",
+            "odds": 6.2,
+            "popularity": 2,
+            "pass_order": "3-3-2-2",
+            "last_3f": 37.8,
+            "sire_info": "スマートファルコン",
+            "bms_info": "ゴールドアリュール"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "アナザートゥルース",
+            "sex_age": "セ7",
+            "jockey": "松山弘平",
+            "odds": 15.0,
+            "popularity": 7,
+            "pass_order": "5-6-6-6",
+            "last_3f": 37.6,
+            "sire_info": "アイルハヴアナザー",
+            "bms_info": "Flower Alley"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "メモリーコウ",
+            "sex_age": "牝6",
+            "jockey": "古川吉洋",
+            "odds": 80.0,
+            "popularity": 12,
+            "pass_order": "10-9-9-8",
+            "last_3f": 37.2,
+            "sire_info": "エスポワールシチー",
+            "bms_info": "ゴールドアリュール"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 12,
+          "horse_name": "インティ",
+          "sex_age": "牡7",
+          "jockey": "武豊",
+          "odds": 2.0,
+          "popularity": 1,
+          "pass_order": "1-1-1-2",
+          "last_3f": 40.8,
+          "sire_info": "ケイムホーム",
+          "bms_info": "Gone West"
+        },
+        "payouts": {
+          "win": "620円",
+          "place": "240円 / 360円 / 1,080円",
+          "quinella": "4,520円",
+          "exacta": "7,600円",
+          "trio": "59,670円",
+          "trifecta": "244,160円"
+        }
+      },
+      {
+        "race_id": "202001260811",
+        "date": "2020-01-26",
+        "course": "Kyoto",
+        "race_name": "東海テレビ杯東海ステークス",
+        "baba": "良",
+        "finish_time": "1:50.2",
+        "front_3f": 36.9,
+        "front_5f": 61.7,
+        "back_5f": 60.9,
+        "back_3f": 36.2,
+        "lap_type": "一貫持続",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "エアアルマス",
+            "sex_age": "牡5",
+            "jockey": "松山弘平",
+            "odds": 3.8,
+            "popularity": 2,
+            "pass_order": "3-3-2-1",
+            "last_3f": 36.0,
+            "sire_info": "Majestic Warrior",
+            "bms_info": "Empire Maker"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "ヴェンジェンス",
+            "sex_age": "牡7",
+            "jockey": "幸英明",
+            "odds": 6.4,
+            "popularity": 3,
+            "pass_order": "8-8-8-5",
+            "last_3f": 35.7,
+            "sire_info": "カジノドライヴ",
+            "bms_info": "Mineshaft"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "インティ",
+            "sex_age": "牡6",
+            "jockey": "武豊",
+            "odds": 2.3,
+            "popularity": 1,
+            "pass_order": "6-5-4-2",
+            "last_3f": 36.1,
+            "sire_info": "ケイムホーム",
+            "bms_info": "Gone West"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 3,
+          "horse_name": "インティ",
+          "sex_age": "牡6",
+          "jockey": "武豊",
+          "odds": 2.3,
+          "popularity": 1,
+          "pass_order": "6-5-4-2",
+          "last_3f": 36.1,
+          "sire_info": "ケイムホーム",
+          "bms_info": "Gone West"
+        },
+        "payouts": {
+          "win": "380円",
+          "place": "150円 / 160円 / 120円",
+          "quinella": "1,230円",
+          "exacta": "2,180円",
+          "trio": "1,390円",
+          "trifecta": "8,950円"
+        }
+      },
+      {
+        "race_id": "201901200711",
+        "date": "2019-01-20",
+        "course": "Chukyo",
+        "race_name": "東海テレビ杯東海ステークス",
+        "baba": "良",
+        "finish_time": "1:49.8",
+        "front_3f": 36.9,
+        "front_5f": 61.5,
+        "back_5f": 60.6,
+        "back_3f": 35.9,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "インティ",
+            "sex_age": "牡5",
+            "jockey": "武豊",
+            "odds": 1.5,
+            "popularity": 1,
+            "pass_order": "1-1-1-1",
+            "last_3f": 35.9,
+            "sire_info": "ケイムホーム",
+            "bms_info": "Gone West"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "チュウワウィザード",
+            "sex_age": "牡4",
+            "jockey": "川田将雅",
+            "odds": 4.8,
+            "popularity": 2,
+            "pass_order": "4-4-5-4",
+            "last_3f": 35.8,
+            "sire_info": "キングカメハメハ",
+            "bms_info": "Kingmambo"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "スマハマ",
+            "sex_age": "牡4",
+            "jockey": "藤岡佑介",
+            "odds": 7.9,
+            "popularity": 4,
+            "pass_order": "2-2-2-2",
+            "last_3f": 37.2,
+            "sire_info": "ネオユニヴァース",
+            "bms_info": "サンデーサイレンス"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "インティ",
+          "sex_age": "牡5",
+          "jockey": "武豊",
+          "odds": 1.5,
+          "popularity": 1,
+          "pass_order": "1-1-1-1",
+          "last_3f": 35.9,
+          "sire_info": "ケイムホーム",
+          "bms_info": "Gone West"
+        },
+        "payouts": {
+          "win": "150円",
+          "place": "110円 / 120円 / 180円",
+          "quinella": "310円",
+          "exacta": "400円",
+          "trio": "750円",
+          "trifecta": "1,610円"
+        }
+      },
+      {
+        "race_id": "201801210711",
+        "date": "2018-01-21",
+        "course": "Chukyo",
+        "race_name": "東海テレビ杯東海ステークス",
+        "baba": "良",
+        "finish_time": "1:51.8",
+        "front_3f": 36.7,
+        "front_5f": 61.5,
+        "back_5f": 62.3,
+        "back_3f": 38.1,
+        "lap_type": "前傾消耗",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "テイエムジンソク",
+            "sex_age": "牡6",
+            "jockey": "古川吉洋",
+            "odds": 1.3,
+            "popularity": 1,
+            "pass_order": "1-1-1-1",
+            "last_3f": 38.1,
+            "sire_info": "クロフネ",
+            "bms_info": "French Deputy"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "コスモカナディアン",
+            "sex_age": "牡5",
+            "jockey": "丹内祐次",
+            "odds": 100.7,
+            "popularity": 13,
+            "pass_order": "8-8-4-4",
+            "last_3f": 37.9,
+            "sire_info": "ロージズインメイ",
+            "bms_info": "Devil His Due"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "モルトベーネ",
+            "sex_age": "牡6",
+            "jockey": "秋山真一",
+            "odds": 22.7,
+            "popularity": 6,
+            "pass_order": "3-2-4-5",
+            "last_3f": 38.9,
+            "sire_info": "ディープスカイ",
+            "bms_info": "アグネスタキオン"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "テイエムジンソク",
+          "sex_age": "牡6",
+          "jockey": "古川吉洋",
+          "odds": 1.3,
+          "popularity": 1,
+          "pass_order": "1-1-1-1",
+          "last_3f": 38.1,
+          "sire_info": "クロフネ",
+          "bms_info": "French Deputy"
+        },
+        "payouts": {
+          "win": "130円",
+          "place": "110円 / 970円 / 320円",
+          "quinella": "4,260円",
+          "exacta": "5,530円",
+          "trio": "14,690円",
+          "trifecta": "49,170円"
+        }
+      },
+      {
+        "race_id": "201701220711",
+        "date": "2017-01-22",
+        "course": "Chukyo",
+        "race_name": "東海テレビ杯東海ステークス",
+        "baba": "良",
+        "finish_time": "1:53.2",
+        "front_3f": 38.1,
+        "front_5f": 63.7,
+        "back_5f": 62.0,
+        "back_3f": 37.1,
+        "lap_type": "後傾瞬発",
+        "top3": [
+          {
+            "finish_pos": 1,
+            "horse_name": "グレンツェント",
+            "sex_age": "牡4",
+            "jockey": "横山典弘",
+            "odds": 2.6,
+            "popularity": 1,
+            "pass_order": "7-8-6-6",
+            "last_3f": 36.7,
+            "sire_info": "ネオユニヴァース",
+            "bms_info": "サンデーサイレンス"
+          },
+          {
+            "finish_pos": 2,
+            "horse_name": "モルトベーネ",
+            "sex_age": "牡5",
+            "jockey": "秋山真一",
+            "odds": 96.3,
+            "popularity": 12,
+            "pass_order": "3-3-3-4",
+            "last_3f": 36.9,
+            "sire_info": "ディープスカイ",
+            "bms_info": "アグネスタキオン"
+          },
+          {
+            "finish_pos": 3,
+            "horse_name": "メイショウウタゲ",
+            "sex_age": "牡6",
+            "jockey": "幸英明",
+            "odds": 59.6,
+            "popularity": 10,
+            "pass_order": "14-14-9-9",
+            "last_3f": 36.7,
+            "sire_info": "プリサイスエンド",
+            "bms_info": "End Sweep"
+          }
+        ],
+        "pop1": {
+          "finish_pos": 1,
+          "horse_name": "グレンツェント",
+          "sex_age": "牡4",
+          "jockey": "横山典弘",
+          "odds": 2.6,
+          "popularity": 1,
+          "pass_order": "7-8-6-6",
+          "last_3f": 36.7,
+          "sire_info": "ネオユニヴァース",
+          "bms_info": "サンデーサイレンス"
+        },
+        "payouts": {
+          "win": "260円",
+          "place": "120円 / 1,160円 / 910円",
+          "quinella": "12,560円",
+          "exacta": "17,380円",
+          "trio": "88,830円",
+          "trifecta": "465,440円"
+        }
+      }
+    ]
+  },
+  "formation": {
+    "nige": [],
+    "senko": [],
+    "sashi": [],
+    "oikomi": []
+  },
+  "danger_horses": [],
+  "horses": [],
+  "past_races": [],
+  "sections_normalized": [
+    {
+      "key": "1_category_stress",
+      "title": "① カテゴリー＆ストレス（前走格 × 前走着順）",
+      "linked_races": [],
+      "summary_rows": [
+        {
+          "label": "G3",
+          "record": "2-0-0-5",
+          "n": 7,
+          "win": 2,
+          "top3": 2,
+          "top3_rate": 28.6,
+          "win_roi": 340.0,
+          "place_roi": 92.9,
+          "examples": [
+            "マテンロウコマンド(7人1着)",
+            "ヤマニンウルス(4人1着)",
+            "オメガギネス(5人4着)",
+            "ダノンスコーピオン(12人9着)",
+            "サンライズホーク(7人10着)"
+          ],
+          "examples_danger": [
+            "ダノンフィーゴ(2人10着)",
+            "オメガギネス(5人4着)",
+            "サンライズホーク(7人10着)",
+            "エートラックス(9人11着)",
+            "ダノンスコーピオン(12人9着)"
+          ]
+        },
+        {
+          "label": "OP/L",
+          "record": "0-2-2-11",
+          "n": 15,
+          "win": 0,
+          "top3": 4,
+          "top3_rate": 26.7,
+          "win_roi": 0.0,
+          "place_roi": 52.7,
+          "examples": [
+            "メイショウハチロー(6人2着)",
+            "インユアパレス(3人2着)",
+            "ドンインザムード(1人3着)",
+            "ビダーヤ(1人3着)",
+            "コンクイスタ(6人6着)"
+          ],
+          "examples_danger": [
+            "ドラゴンテイラー(3人14着)",
+            "ベルジュロネット(4人9着)",
+            "コンクイスタ(6人6着)",
+            "ノーブルロジャー(9人7着)",
+            "ロードエクレール(10人14着)"
+          ]
+        },
+        {
+          "label": "条件/他",
+          "record": "0-0-0-8",
+          "n": 8,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "インユアパレス(5人4着)",
+            "バトルクライ(8人5着)",
+            "サンライズフレイム(2人5着)",
+            "トリリオンボーイ(13人6着)",
+            "ハッピーマン(10人8着)"
+          ],
+          "examples_danger": [
+            "サンライズフレイム(2人5着)",
+            "インユアパレス(5人4着)",
+            "バトルクライ(8人5着)",
+            "アルファマム(8人8着)",
+            "ハッピーマン(10人8着)"
+          ]
+        }
+      ],
+      "hidden_rows": [],
+      "point": "格上挑戦か同格か、前走大敗からの巻き返しが可能かを見る。",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "G3 × 1-3着",
+          "record": "1-0-0-3",
+          "n": 4,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 25.0,
+          "win_roi": 407.5,
+          "place_roi": 95.0,
+          "examples": [
+            "マテンロウコマンド(7人1着)",
+            "サンライズホーク(7人10着)",
+            "ダノンフィーゴ(2人10着)",
+            "エートラックス(9人11着)"
+          ],
+          "examples_danger": [
+            "ダノンフィーゴ(2人10着)",
+            "サンライズホーク(7人10着)",
+            "エートラックス(9人11着)",
+            "マテンロウコマンド(7人1着)"
+          ]
+        },
+        {
+          "label": "OP/L × 1-3着",
+          "record": "0-1-2-4",
+          "n": 7,
+          "win": 0,
+          "top3": 3,
+          "top3_rate": 42.9,
+          "win_roi": 0.0,
+          "place_roi": 85.7,
+          "examples": [
+            "メイショウハチロー(6人2着)",
+            "ドンインザムード(1人3着)",
+            "ビダーヤ(1人3着)",
+            "コンクイスタ(6人6着)",
+            "ベルジュロネット(4人9着)"
+          ],
+          "examples_danger": [
+            "ドラゴンテイラー(3人14着)",
+            "ベルジュロネット(4人9着)",
+            "コンクイスタ(6人6着)",
+            "イグザルト(15人12着)",
+            "ドンインザムード(1人3着)"
+          ]
+        },
+        {
+          "label": "OP/L × 7着~",
+          "record": "0-0-0-5",
+          "n": 5,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "リジル(13人7着)",
+            "モンドプリューム(12人11着)",
+            "ジュンウィンダム(11人12着)",
+            "ケイアイドリー(14人13着)",
+            "ロードエクレール(10人14着)"
+          ],
+          "examples_danger": [
+            "ロードエクレール(10人14着)",
+            "ジュンウィンダム(11人12着)",
+            "モンドプリューム(12人11着)",
+            "リジル(13人7着)",
+            "ケイアイドリー(14人13着)"
+          ]
+        },
+        {
+          "label": "条件/他 × 7着~",
+          "record": "0-0-0-4",
+          "n": 4,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "トリリオンボーイ(13人6着)",
+            "ハッピーマン(10人8着)",
+            "アルファマム(8人8着)",
+            "ヴィクティファルス(16人13着)"
+          ],
+          "examples_danger": [
+            "アルファマム(8人8着)",
+            "ハッピーマン(10人8着)",
+            "トリリオンボーイ(13人6着)",
+            "ヴィクティファルス(16人13着)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "2_distance_konkan",
+      "title": "② 距離適性＆根幹・非根幹（延長/同距離/短縮 × 前走4角位置）",
+      "linked_races": [],
+      "summary_rows": [
+        {
+          "label": "短縮",
+          "record": "1-1-0-2",
+          "n": 4,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 50.0,
+          "win_roi": 187.5,
+          "place_roi": 150.0,
+          "examples": [
+            "ヤマニンウルス(4人1着)",
+            "メイショウハチロー(6人2着)",
+            "オメガギネス(5人4着)",
+            "バトルクライ(8人5着)"
+          ],
+          "examples_danger": [
+            "オメガギネス(5人4着)",
+            "バトルクライ(8人5着)",
+            "ヤマニンウルス(4人1着)",
+            "メイショウハチロー(6人2着)"
+          ]
+        },
+        {
+          "label": "同距離",
+          "record": "0-1-2-14",
+          "n": 17,
+          "win": 0,
+          "top3": 3,
+          "top3_rate": 17.6,
+          "win_roi": 0.0,
+          "place_roi": 27.1,
+          "examples": [
+            "インユアパレス(3人2着)",
+            "ドンインザムード(1人3着)",
+            "ビダーヤ(1人3着)",
+            "サンライズフレイム(2人5着)",
+            "トリリオンボーイ(13人6着)"
+          ],
+          "examples_danger": [
+            "サンライズフレイム(2人5着)",
+            "ドラゴンテイラー(3人14着)",
+            "ベルジュロネット(4人9着)",
+            "インユアパレス(5人4着)",
+            "コンクイスタ(6人6着)"
+          ]
+        },
+        {
+          "label": "延長",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ジュンウィンダム(11人12着)",
+            "ケイアイドリー(14人13着)"
+          ],
+          "examples_danger": [
+            "ジュンウィンダム(11人12着)",
+            "ケイアイドリー(14人13着)"
+          ]
+        }
+      ],
+      "hidden_rows": [],
+      "point": "距離変更と前走の勝負どころ（4角位置）の相性を確認する。",
+      "status": "ok",
+      "note": "対象距離 1400m（非根幹）｜前走4角（1/2〜4/5〜9/10以降）クロス付き",
+      "rows": [
+        {
+          "label": "短縮(100-300m) × 2〜4番手",
+          "record": "0-1-0-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 330.0,
+          "examples": [
+            "メイショウハチロー(6人2着)"
+          ],
+          "examples_danger": [
+            "メイショウハチロー(6人2着)"
+          ]
+        },
+        {
+          "label": "短縮(400m~) × 2〜4番手",
+          "record": "1-0-0-1",
+          "n": 2,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 375.0,
+          "place_roi": 135.0,
+          "examples": [
+            "ヤマニンウルス(4人1着)",
+            "オメガギネス(5人4着)"
+          ],
+          "examples_danger": [
+            "オメガギネス(5人4着)",
+            "ヤマニンウルス(4人1着)"
+          ]
+        },
+        {
+          "label": "同距離 × 5〜9番手",
+          "record": "0-1-1-4",
+          "n": 6,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 33.3,
+          "win_roi": 0.0,
+          "place_roi": 58.3,
+          "examples": [
+            "インユアパレス(3人2着)",
+            "ビダーヤ(1人3着)",
+            "コンクイスタ(6人6着)",
+            "リジル(13人7着)",
+            "ハッピーマン(10人8着)"
+          ],
+          "examples_danger": [
+            "コンクイスタ(6人6着)",
+            "ハッピーマン(10人8着)",
+            "モンドプリューム(12人11着)",
+            "リジル(13人7着)",
+            "ビダーヤ(1人3着)"
+          ]
+        },
+        {
+          "label": "同距離 × 2〜4番手",
+          "record": "0-0-1-5",
+          "n": 6,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 16.7,
+          "win_roi": 0.0,
+          "place_roi": 18.3,
+          "examples": [
+            "ドンインザムード(1人3着)",
+            "インユアパレス(5人4着)",
+            "ベルジュロネット(4人9着)",
+            "ドラゴンテイラー(3人14着)",
+            "ライツフォル(11人15着)"
+          ],
+          "examples_danger": [
+            "ドラゴンテイラー(3人14着)",
+            "ベルジュロネット(4人9着)",
+            "インユアパレス(5人4着)",
+            "ライツフォル(11人15着)",
+            "アドバンスファラオ(14人16着)"
+          ]
+        },
+        {
+          "label": "同距離 × 10番手以降",
+          "record": "0-0-0-4",
+          "n": 4,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サンライズフレイム(2人5着)",
+            "トリリオンボーイ(13人6着)",
+            "ノーブルロジャー(9人7着)",
+            "アルファマム(8人8着)"
+          ],
+          "examples_danger": [
+            "サンライズフレイム(2人5着)",
+            "アルファマム(8人8着)",
+            "ノーブルロジャー(9人7着)",
+            "トリリオンボーイ(13人6着)"
+          ]
+        },
+        {
+          "label": "同距離 × 1番手",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ロードエクレール(10人14着)"
+          ],
+          "examples_danger": [
+            "ロードエクレール(10人14着)"
+          ]
+        },
+        {
+          "label": "延長(100-300m) × 10番手以降",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ジュンウィンダム(11人12着)"
+          ],
+          "examples_danger": [
+            "ジュンウィンダム(11人12着)"
+          ]
+        },
+        {
+          "label": "延長(100-300m) × 2〜4番手",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ケイアイドリー(14人13着)"
+          ],
+          "examples_danger": [
+            "ケイアイドリー(14人13着)"
+          ]
+        },
+        {
+          "label": "短縮(100-300m) × 10番手以降",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "バトルクライ(8人5着)"
+          ],
+          "examples_danger": [
+            "バトルクライ(8人5着)"
+          ]
+        }
+      ],
+      "detail_summary_rows": [
+        {
+          "label": "短縮(100-300m)",
+          "record": "0-1-0-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 165.0,
+          "examples": [
+            "メイショウハチロー(6人2着)",
+            "バトルクライ(8人5着)"
+          ],
+          "examples_danger": [
+            "バトルクライ(8人5着)",
+            "メイショウハチロー(6人2着)"
+          ]
+        },
+        {
+          "label": "短縮(400m~)",
+          "record": "1-0-0-1",
+          "n": 2,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 375.0,
+          "place_roi": 135.0,
+          "examples": [
+            "ヤマニンウルス(4人1着)",
+            "オメガギネス(5人4着)"
+          ],
+          "examples_danger": [
+            "オメガギネス(5人4着)",
+            "ヤマニンウルス(4人1着)"
+          ]
+        },
+        {
+          "label": "同距離",
+          "record": "0-1-2-14",
+          "n": 17,
+          "win": 0,
+          "top3": 3,
+          "top3_rate": 17.6,
+          "win_roi": 0.0,
+          "place_roi": 27.1,
+          "examples": [
+            "インユアパレス(3人2着)",
+            "ドンインザムード(1人3着)",
+            "ビダーヤ(1人3着)",
+            "サンライズフレイム(2人5着)",
+            "トリリオンボーイ(13人6着)"
+          ],
+          "examples_danger": [
+            "サンライズフレイム(2人5着)",
+            "ドラゴンテイラー(3人14着)",
+            "ベルジュロネット(4人9着)",
+            "インユアパレス(5人4着)",
+            "コンクイスタ(6人6着)"
+          ]
+        },
+        {
+          "label": "延長(100-300m)",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ジュンウィンダム(11人12着)",
+            "ケイアイドリー(14人13着)"
+          ],
+          "examples_danger": [
+            "ジュンウィンダム(11人12着)",
+            "ケイアイドリー(14人13着)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "3_lap_profile",
+      "title": "③ ラップ適性（5F＋3F二段判定）",
+      "linked_races": [],
+      "summary_rows": [],
+      "hidden_rows": [],
+      "point": "前後半のバランスから持続力戦か瞬発力戦か、レースの性格を掴む。",
+      "status": "ok",
+      "summary": {
+        "wave": "前傾消耗型",
+        "front_5f": 58.05,
+        "back_5f": 59.45,
+        "diff_5f": 1.4,
+        "front_3f": 34.4,
+        "back_3f": 36.4,
+        "diff_3f": 2.0
+      },
+      "rows": []
+    },
+    {
+      "key": "4_experience_link",
+      "title": "④ 経験リンク（個別重賞の連対実績 ＋ 同競馬場経験 あり/なし）",
+      "linked_races": [
+        {
+          "label": "黒船賞（中央交流） Ｊｐｎ３(G3) 連対経験",
+          "record": "1-0-0-1",
+          "n": 2,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 815.0,
+          "place_roi": 190.0
+        },
+        {
+          "label": "北海道スプリントＣ（中央交流） Ｊｐｎ３(G3) 連対経験",
+          "record": "1-0-0-2",
+          "n": 3,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 33.3,
+          "win_roi": 543.3,
+          "place_roi": 126.7
+        },
+        {
+          "label": "兵庫ＣｈＳ（中央交流） Ｊｐｎ２(G2) 連対経験",
+          "record": "1-0-0-2",
+          "n": 3,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 33.3,
+          "win_roi": 543.3,
+          "place_roi": 126.7
+        },
+        {
+          "label": "兵庫ゴールドＴ（中央交流） Ｊｐｎ３(G3) 連対経験",
+          "record": "1-0-0-3",
+          "n": 4,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 25.0,
+          "win_roi": 407.5,
+          "place_roi": 95.0
+        },
+        {
+          "label": "レパードステークス(G3) 連対経験",
+          "record": "0-0-1-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 55.0
+        }
+      ],
+      "summary_rows": [],
+      "hidden_rows": [],
+      "point": "コース特有の坂・コーナー適性が問われる舞台か判定する。",
+      "status": "ok",
+      "note": "同競馬場での連対経験の有無と個別重賞リンクを表示",
+      "rows": [
+        {
+          "label": "同競馬場経験 あり",
+          "record": "1-2-1-15",
+          "n": 19,
+          "win": 1,
+          "top3": 4,
+          "top3_rate": 21.1,
+          "win_roi": 85.8,
+          "place_roi": 53.2,
+          "examples": [
+            "マテンロウコマンド(7人1着)",
+            "メイショウハチロー(6人2着)",
+            "インユアパレス(3人2着)",
+            "ドンインザムード(1人3着)",
+            "オメガギネス(5人4着)"
+          ],
+          "examples_danger": [
+            "サンライズフレイム(2人5着)",
+            "ダノンフィーゴ(2人10着)",
+            "ドラゴンテイラー(3人14着)",
+            "オメガギネス(5人4着)",
+            "インユアパレス(5人4着)"
+          ]
+        },
+        {
+          "label": "同競馬場経験 なし",
+          "record": "1-0-1-9",
+          "n": 11,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 18.2,
+          "win_roi": 68.2,
+          "place_roi": 39.1,
+          "examples": [
+            "ヤマニンウルス(4人1着)",
+            "ビダーヤ(1人3着)",
+            "トリリオンボーイ(13人6着)",
+            "ノーブルロジャー(9人7着)",
+            "ハッピーマン(10人8着)"
+          ],
+          "examples_danger": [
+            "ベルジュロネット(4人9着)",
+            "ノーブルロジャー(9人7着)",
+            "エートラックス(9人11着)",
+            "ハッピーマン(10人8着)",
+            "ダノンスコーピオン(12人9着)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "5_waku_style",
+      "title": "⑤ 枠順 × 脚質 × 4角位置取り",
+      "linked_races": [],
+      "summary_rows": [],
+      "hidden_rows": [],
+      "point": "実戦で4角どの位置にいれば勝負になるかの勝ちパターンを特定する。",
+      "status": "ok",
+      "note": "脚質 × 4角位置取りを表示中 ※過去10年の枠番はDuckDB未収録のため取込待ち",
+      "rows": [
+        {
+          "label": "先 × 2〜4番手",
+          "record": "2-0-1-5",
+          "n": 8,
+          "win": 2,
+          "top3": 3,
+          "top3_rate": 37.5,
+          "win_roi": 297.5,
+          "place_roi": 95.0,
+          "examples": [
+            "マテンロウコマンド(7人1着)",
+            "ヤマニンウルス(4人1着)",
+            "ドンインザムード(1人3着)",
+            "インユアパレス(5人4着)",
+            "ベルジュロネット(4人9着)"
+          ],
+          "examples_danger": [
+            "ベルジュロネット(4人9着)",
+            "インユアパレス(5人4着)",
+            "エートラックス(9人11着)",
+            "ロードエクレール(10人14着)",
+            "ライツフォル(11人15着)"
+          ]
+        },
+        {
+          "label": "差 × 5〜9番手",
+          "record": "0-1-1-6",
+          "n": 8,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 25.0,
+          "win_roi": 0.0,
+          "place_roi": 43.8,
+          "examples": [
+            "インユアパレス(3人2着)",
+            "ビダーヤ(1人3着)",
+            "コンクイスタ(6人6着)",
+            "ハッピーマン(10人8着)",
+            "ダノンフィーゴ(2人10着)"
+          ],
+          "examples_danger": [
+            "ダノンフィーゴ(2人10着)",
+            "ドラゴンテイラー(3人14着)",
+            "コンクイスタ(6人6着)",
+            "ハッピーマン(10人8着)",
+            "モンドプリューム(12人11着)"
+          ]
+        },
+        {
+          "label": "追 × 10番手以降",
+          "record": "0-0-0-12",
+          "n": 12,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "オメガギネス(5人4着)",
+            "バトルクライ(8人5着)",
+            "サンライズフレイム(2人5着)",
+            "トリリオンボーイ(13人6着)",
+            "ノーブルロジャー(9人7着)"
+          ],
+          "examples_danger": [
+            "サンライズフレイム(2人5着)",
+            "オメガギネス(5人4着)",
+            "サンライズホーク(7人10着)",
+            "バトルクライ(8人5着)",
+            "アルファマム(8人8着)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "6_pop_age",
+      "title": "⑥ 人気帯 × 馬齢（クロス）",
+      "linked_races": [],
+      "summary_rows": [
+        {
+          "label": "7人気",
+          "record": "1-0-0-1",
+          "n": 2,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 815.0,
+          "place_roi": 190.0,
+          "examples": [
+            "マテンロウコマンド(7人1着)",
+            "サンライズホーク(7人10着)"
+          ],
+          "examples_danger": [
+            "サンライズホーク(7人10着)",
+            "マテンロウコマンド(7人1着)"
+          ]
+        },
+        {
+          "label": "6人気",
+          "record": "0-1-0-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 165.0,
+          "examples": [
+            "メイショウハチロー(6人2着)",
+            "コンクイスタ(6人6着)"
+          ],
+          "examples_danger": [
+            "コンクイスタ(6人6着)",
+            "メイショウハチロー(6人2着)"
+          ]
+        },
+        {
+          "label": "4人気",
+          "record": "1-0-0-1",
+          "n": 2,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 375.0,
+          "place_roi": 135.0,
+          "examples": [
+            "ヤマニンウルス(4人1着)",
+            "ベルジュロネット(4人9着)"
+          ],
+          "examples_danger": [
+            "ベルジュロネット(4人9着)",
+            "ヤマニンウルス(4人1着)"
+          ]
+        },
+        {
+          "label": "1人気",
+          "record": "0-0-2-0",
+          "n": 2,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 135.0,
+          "examples": [
+            "ドンインザムード(1人3着)",
+            "ビダーヤ(1人3着)"
+          ],
+          "examples_danger": [
+            "ドンインザムード(1人3着)",
+            "ビダーヤ(1人3着)"
+          ]
+        },
+        {
+          "label": "3人気",
+          "record": "0-1-0-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 95.0,
+          "examples": [
+            "インユアパレス(3人2着)",
+            "ドラゴンテイラー(3人14着)"
+          ],
+          "examples_danger": [
+            "ドラゴンテイラー(3人14着)",
+            "インユアパレス(3人2着)"
+          ]
+        },
+        {
+          "label": "10人気～",
+          "record": "0-0-0-12",
+          "n": 12,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "トリリオンボーイ(13人6着)",
+            "リジル(13人7着)",
+            "ハッピーマン(10人8着)",
+            "ダノンスコーピオン(12人9着)",
+            "モンドプリューム(12人11着)"
+          ],
+          "examples_danger": [
+            "ハッピーマン(10人8着)",
+            "ロードエクレール(10人14着)",
+            "ジュンウィンダム(11人12着)",
+            "ライツフォル(11人15着)",
+            "ダノンスコーピオン(12人9着)"
+          ]
+        },
+        {
+          "label": "2人気",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サンライズフレイム(2人5着)",
+            "ダノンフィーゴ(2人10着)"
+          ],
+          "examples_danger": [
+            "サンライズフレイム(2人5着)",
+            "ダノンフィーゴ(2人10着)"
+          ]
+        },
+        {
+          "label": "5人気",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "オメガギネス(5人4着)",
+            "インユアパレス(5人4着)"
+          ],
+          "examples_danger": [
+            "オメガギネス(5人4着)",
+            "インユアパレス(5人4着)"
+          ]
+        },
+        {
+          "label": "8人気",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "バトルクライ(8人5着)",
+            "アルファマム(8人8着)"
+          ],
+          "examples_danger": [
+            "バトルクライ(8人5着)",
+            "アルファマム(8人8着)"
+          ]
+        },
+        {
+          "label": "9人気",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ノーブルロジャー(9人7着)",
+            "エートラックス(9人11着)"
+          ],
+          "examples_danger": [
+            "ノーブルロジャー(9人7着)",
+            "エートラックス(9人11着)"
+          ]
+        }
+      ],
+      "hidden_rows": [],
+      "point": "1〜9人気と10人気～の着順内訳・回収率と、馬齢帯の答え合わせ。",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "1-3人気 × 4歳",
+          "record": "0-1-2-2",
+          "n": 5,
+          "win": 0,
+          "top3": 3,
+          "top3_rate": 60.0,
+          "win_roi": 0.0,
+          "place_roi": 92.0,
+          "examples": [
+            "インユアパレス(3人2着)",
+            "ドンインザムード(1人3着)",
+            "ビダーヤ(1人3着)",
+            "ダノンフィーゴ(2人10着)",
+            "ドラゴンテイラー(3人14着)"
+          ],
+          "examples_danger": [
+            "ダノンフィーゴ(2人10着)",
+            "ドラゴンテイラー(3人14着)",
+            "ドンインザムード(1人3着)",
+            "ビダーヤ(1人3着)",
+            "インユアパレス(3人2着)"
+          ]
+        },
+        {
+          "label": "4-6人気 × 5歳",
+          "record": "1-0-0-3",
+          "n": 4,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 25.0,
+          "win_roi": 187.5,
+          "place_roi": 67.5,
+          "examples": [
+            "ヤマニンウルス(4人1着)",
+            "オメガギネス(5人4着)",
+            "インユアパレス(5人4着)",
+            "コンクイスタ(6人6着)"
+          ],
+          "examples_danger": [
+            "オメガギネス(5人4着)",
+            "インユアパレス(5人4着)",
+            "コンクイスタ(6人6着)",
+            "ヤマニンウルス(4人1着)"
+          ]
+        },
+        {
+          "label": "10人気~ × 6歳+",
+          "record": "0-0-0-7",
+          "n": 7,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ダノンスコーピオン(12人9着)",
+            "モンドプリューム(12人11着)",
+            "イグザルト(15人12着)",
+            "ジュンウィンダム(11人12着)",
+            "ヴィクティファルス(16人13着)"
+          ],
+          "examples_danger": [
+            "ロードエクレール(10人14着)",
+            "ジュンウィンダム(11人12着)",
+            "ダノンスコーピオン(12人9着)",
+            "モンドプリューム(12人11着)",
+            "ケイアイドリー(14人13着)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "7_style_transition",
+      "title": "⑦ 脚質別推移（前々走 → 前走）",
+      "linked_races": [],
+      "summary_rows": [],
+      "hidden_rows": [],
+      "point": "位置取りの変化（先行化・控えて差し化）のローテ傾向を把握。",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "先→先",
+          "record": "1-1-0-6",
+          "n": 8,
+          "win": 1,
+          "top3": 2,
+          "top3_rate": 25.0,
+          "win_roi": 93.8,
+          "place_roi": 75.0,
+          "examples": [
+            "ヤマニンウルス(4人1着)",
+            "メイショウハチロー(6人2着)",
+            "オメガギネス(5人4着)",
+            "インユアパレス(5人4着)",
+            "ダノンフィーゴ(2人10着)"
+          ],
+          "examples_danger": [
+            "ダノンフィーゴ(2人10着)",
+            "ドラゴンテイラー(3人14着)",
+            "オメガギネス(5人4着)",
+            "インユアパレス(5人4着)",
+            "エートラックス(9人11着)"
+          ]
+        },
+        {
+          "label": "差→差",
+          "record": "0-1-1-3",
+          "n": 5,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 40.0,
+          "win_roi": 0.0,
+          "place_roi": 70.0,
+          "examples": [
+            "インユアパレス(3人2着)",
+            "ビダーヤ(1人3着)",
+            "ハッピーマン(10人8着)",
+            "モンドプリューム(12人11着)",
+            "イグザルト(15人12着)"
+          ],
+          "examples_danger": [
+            "ハッピーマン(10人8着)",
+            "モンドプリューム(12人11着)",
+            "イグザルト(15人12着)",
+            "ビダーヤ(1人3着)",
+            "インユアパレス(3人2着)"
+          ]
+        },
+        {
+          "label": "差→追",
+          "record": "0-0-0-5",
+          "n": 5,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "バトルクライ(8人5着)",
+            "サンライズフレイム(2人5着)",
+            "アルファマム(8人8着)",
+            "ダノンスコーピオン(12人9着)",
+            "ジュンウィンダム(11人12着)"
+          ],
+          "examples_danger": [
+            "サンライズフレイム(2人5着)",
+            "バトルクライ(8人5着)",
+            "アルファマム(8人8着)",
+            "ジュンウィンダム(11人12着)",
+            "ダノンスコーピオン(12人9着)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "8_rote_p1",
+      "title": "⑧-1 ローテ：前走（新馬・未勝利・条件戦集約／勝利数上位5）",
+      "linked_races": [],
+      "summary_rows": [],
+      "hidden_rows": [
+        {
+          "label": "栗東ステークス",
+          "record": "0-0-0-6",
+          "n": 6,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "インユアパレス(5人4着)",
+            "サンライズフレイム(2人5着)",
+            "トリリオンボーイ(13人6着)",
+            "ハッピーマン(10人8着)",
+            "アルファマム(8人8着)"
+          ],
+          "examples_danger": [
+            "サンライズフレイム(2人5着)",
+            "インユアパレス(5人4着)",
+            "アルファマム(8人8着)",
+            "ハッピーマン(10人8着)",
+            "トリリオンボーイ(13人6着)"
+          ]
+        },
+        {
+          "label": "東京スプリント（中央交流） Ｊｐｎ３",
+          "record": "0-0-0-3",
+          "n": 3,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ダノンスコーピオン(12人9着)",
+            "サンライズホーク(7人10着)",
+            "エートラックス(9人11着)"
+          ],
+          "examples_danger": [
+            "サンライズホーク(7人10着)",
+            "エートラックス(9人11着)",
+            "ダノンスコーピオン(12人9着)"
+          ]
+        },
+        {
+          "label": "ポラリスステークス",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "リジル(13人7着)",
+            "ロードエクレール(10人14着)"
+          ],
+          "examples_danger": [
+            "ロードエクレール(10人14着)",
+            "リジル(13人7着)"
+          ]
+        },
+        {
+          "label": "水無月ステークス",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ジュンウィンダム(11人12着)",
+            "ケイアイドリー(14人13着)"
+          ],
+          "examples_danger": [
+            "ジュンウィンダム(11人12着)",
+            "ケイアイドリー(14人13着)"
+          ]
+        },
+        {
+          "label": "オアシスステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "バトルクライ(8人5着)"
+          ],
+          "examples_danger": [
+            "バトルクライ(8人5着)"
+          ]
+        },
+        {
+          "label": "プラチナＣ",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "イグザルト(15人12着)"
+          ],
+          "examples_danger": [
+            "イグザルト(15人12着)"
+          ]
+        },
+        {
+          "label": "未勝利",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ヴィクティファルス(16人13着)"
+          ],
+          "examples_danger": [
+            "ヴィクティファルス(16人13着)"
+          ]
+        },
+        {
+          "label": "豊明ステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ドラゴンテイラー(3人14着)"
+          ],
+          "examples_danger": [
+            "ドラゴンテイラー(3人14着)"
+          ]
+        },
+        {
+          "label": "天保山ステークス",
+          "record": "0-1-0-5",
+          "n": 6,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 16.7,
+          "win_roi": 0.0,
+          "place_roi": 31.7,
+          "examples": [
+            "インユアパレス(3人2着)",
+            "コンクイスタ(6人6着)",
+            "ノーブルロジャー(9人7着)",
+            "ベルジュロネット(4人9着)",
+            "モンドプリューム(12人11着)"
+          ],
+          "examples_danger": [
+            "ベルジュロネット(4人9着)",
+            "コンクイスタ(6人6着)",
+            "ノーブルロジャー(9人7着)",
+            "ライツフォル(11人15着)",
+            "モンドプリューム(12人11着)"
+          ]
+        },
+        {
+          "label": "ＡＲＦ杯薫風ステークス",
+          "record": "0-1-0-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 330.0,
+          "examples": [
+            "メイショウハチロー(6人2着)"
+          ],
+          "examples_danger": [
+            "メイショウハチロー(6人2着)"
+          ]
+        }
+      ],
+      "point": "条件戦をクラス単位に集約して母数を確保。王道ステップを特定。",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "アンタレスステークス",
+          "record": "1-0-0-1",
+          "n": 2,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 375.0,
+          "place_roi": 135.0,
+          "examples": [
+            "ヤマニンウルス(4人1着)",
+            "オメガギネス(5人4着)"
+          ],
+          "examples_danger": [
+            "オメガギネス(5人4着)",
+            "ヤマニンウルス(4人1着)"
+          ]
+        },
+        {
+          "label": "黒船賞（中央交流） Ｊｐｎ３",
+          "record": "1-0-0-1",
+          "n": 2,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 815.0,
+          "place_roi": 190.0,
+          "examples": [
+            "マテンロウコマンド(7人1着)",
+            "ダノンフィーゴ(2人10着)"
+          ],
+          "examples_danger": [
+            "ダノンフィーゴ(2人10着)",
+            "マテンロウコマンド(7人1着)"
+          ]
+        },
+        {
+          "label": "欅ステークス",
+          "record": "0-0-2-0",
+          "n": 2,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 135.0,
+          "examples": [
+            "ドンインザムード(1人3着)",
+            "ビダーヤ(1人3着)"
+          ],
+          "examples_danger": [
+            "ドンインザムード(1人3着)",
+            "ビダーヤ(1人3着)"
+          ]
+        },
+        {
+          "label": "天保山ステークス",
+          "record": "0-1-0-5",
+          "n": 6,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 16.7,
+          "win_roi": 0.0,
+          "place_roi": 31.7,
+          "examples": [
+            "インユアパレス(3人2着)",
+            "コンクイスタ(6人6着)",
+            "ノーブルロジャー(9人7着)",
+            "ベルジュロネット(4人9着)",
+            "モンドプリューム(12人11着)"
+          ],
+          "examples_danger": [
+            "ベルジュロネット(4人9着)",
+            "コンクイスタ(6人6着)",
+            "ノーブルロジャー(9人7着)",
+            "ライツフォル(11人15着)",
+            "モンドプリューム(12人11着)"
+          ]
+        },
+        {
+          "label": "ＡＲＦ杯薫風ステークス",
+          "record": "0-1-0-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 330.0,
+          "examples": [
+            "メイショウハチロー(6人2着)"
+          ],
+          "examples_danger": [
+            "メイショウハチロー(6人2着)"
+          ]
+        },
+        {
+          "label": "栗東ステークス",
+          "record": "0-0-0-6",
+          "n": 6,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "インユアパレス(5人4着)",
+            "サンライズフレイム(2人5着)",
+            "トリリオンボーイ(13人6着)",
+            "ハッピーマン(10人8着)",
+            "アルファマム(8人8着)"
+          ],
+          "examples_danger": [
+            "サンライズフレイム(2人5着)",
+            "インユアパレス(5人4着)",
+            "アルファマム(8人8着)",
+            "ハッピーマン(10人8着)",
+            "トリリオンボーイ(13人6着)"
+          ]
+        },
+        {
+          "label": "東京スプリント（中央交流） Ｊｐｎ３",
+          "record": "0-0-0-3",
+          "n": 3,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ダノンスコーピオン(12人9着)",
+            "サンライズホーク(7人10着)",
+            "エートラックス(9人11着)"
+          ],
+          "examples_danger": [
+            "サンライズホーク(7人10着)",
+            "エートラックス(9人11着)",
+            "ダノンスコーピオン(12人9着)"
+          ]
+        },
+        {
+          "label": "ポラリスステークス",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "リジル(13人7着)",
+            "ロードエクレール(10人14着)"
+          ],
+          "examples_danger": [
+            "ロードエクレール(10人14着)",
+            "リジル(13人7着)"
+          ]
+        },
+        {
+          "label": "水無月ステークス",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ジュンウィンダム(11人12着)",
+            "ケイアイドリー(14人13着)"
+          ],
+          "examples_danger": [
+            "ジュンウィンダム(11人12着)",
+            "ケイアイドリー(14人13着)"
+          ]
+        },
+        {
+          "label": "オアシスステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "バトルクライ(8人5着)"
+          ],
+          "examples_danger": [
+            "バトルクライ(8人5着)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "8_rote_p2",
+      "title": "⑧-2 ローテ：前々走（クラス集約／勝利数上位5）",
+      "linked_races": [],
+      "summary_rows": [],
+      "hidden_rows": [
+        {
+          "label": "ポラリスステークス",
+          "record": "0-0-0-4",
+          "n": 4,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "バトルクライ(8人5着)",
+            "サンライズフレイム(2人5着)",
+            "アルファマム(8人8着)",
+            "アドバンスファラオ(14人16着)"
+          ],
+          "examples_danger": [
+            "サンライズフレイム(2人5着)",
+            "バトルクライ(8人5着)",
+            "アルファマム(8人8着)",
+            "アドバンスファラオ(14人16着)"
+          ]
+        },
+        {
+          "label": "未勝利",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ヴィクティファルス(16人13着)",
+            "ドラゴンテイラー(3人14着)"
+          ],
+          "examples_danger": [
+            "ドラゴンテイラー(3人14着)",
+            "ヴィクティファルス(16人13着)"
+          ]
+        },
+        {
+          "label": "東京スプリント（中央交流） Ｊｐｎ３",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ハッピーマン(10人8着)",
+            "イグザルト(15人12着)"
+          ],
+          "examples_danger": [
+            "ハッピーマン(10人8着)",
+            "イグザルト(15人12着)"
+          ]
+        },
+        {
+          "label": "オータムリーフステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ライツフォル(11人15着)"
+          ],
+          "examples_danger": [
+            "ライツフォル(11人15着)"
+          ]
+        },
+        {
+          "label": "バレンタインステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ロードエクレール(10人14着)"
+          ],
+          "examples_danger": [
+            "ロードエクレール(10人14着)"
+          ]
+        },
+        {
+          "label": "プロキオンステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "オメガギネス(5人4着)"
+          ],
+          "examples_danger": [
+            "オメガギネス(5人4着)"
+          ]
+        },
+        {
+          "label": "マーチステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ダノンスコーピオン(12人9着)"
+          ],
+          "examples_danger": [
+            "ダノンスコーピオン(12人9着)"
+          ]
+        },
+        {
+          "label": "中京スポーツ杯",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "リジル(13人7着)"
+          ],
+          "examples_danger": [
+            "リジル(13人7着)"
+          ]
+        },
+        {
+          "label": "京葉ステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "モンドプリューム(12人11着)"
+          ],
+          "examples_danger": [
+            "モンドプリューム(12人11着)"
+          ]
+        },
+        {
+          "label": "千葉ステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ケイアイドリー(14人13着)"
+          ],
+          "examples_danger": [
+            "ケイアイドリー(14人13着)"
+          ]
+        }
+      ],
+      "point": "2走前にどの格・レースを使っていた馬が勝ち切るか確認。",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "かきつばた記念（中央交流） Ｊｐｎ３",
+          "record": "1-0-0-3",
+          "n": 4,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 25.0,
+          "win_roi": 407.5,
+          "place_roi": 95.0,
+          "examples": [
+            "マテンロウコマンド(7人1着)",
+            "サンライズホーク(7人10着)",
+            "ダノンフィーゴ(2人10着)",
+            "エートラックス(9人11着)"
+          ],
+          "examples_danger": [
+            "ダノンフィーゴ(2人10着)",
+            "サンライズホーク(7人10着)",
+            "エートラックス(9人11着)",
+            "マテンロウコマンド(7人1着)"
+          ]
+        },
+        {
+          "label": "コーラルステークス",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 750.0,
+          "place_roi": 270.0,
+          "examples": [
+            "ヤマニンウルス(4人1着)"
+          ],
+          "examples_danger": [
+            "ヤマニンウルス(4人1着)"
+          ]
+        },
+        {
+          "label": "鎌倉ステークス",
+          "record": "0-1-1-0",
+          "n": 2,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 245.0,
+          "examples": [
+            "メイショウハチロー(6人2着)",
+            "ビダーヤ(1人3着)"
+          ],
+          "examples_danger": [
+            "ビダーヤ(1人3着)",
+            "メイショウハチロー(6人2着)"
+          ]
+        },
+        {
+          "label": "欅ステークス",
+          "record": "0-1-0-2",
+          "n": 3,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 33.3,
+          "win_roi": 0.0,
+          "place_roi": 63.3,
+          "examples": [
+            "インユアパレス(3人2着)",
+            "コンクイスタ(6人6着)",
+            "ノーブルロジャー(9人7着)"
+          ],
+          "examples_danger": [
+            "コンクイスタ(6人6着)",
+            "ノーブルロジャー(9人7着)",
+            "インユアパレス(3人2着)"
+          ]
+        },
+        {
+          "label": "オアシスステークス",
+          "record": "0-0-1-1",
+          "n": 2,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 0.0,
+          "place_roi": 55.0,
+          "examples": [
+            "ドンインザムード(1人3着)",
+            "トリリオンボーイ(13人6着)"
+          ],
+          "examples_danger": [
+            "トリリオンボーイ(13人6着)",
+            "ドンインザムード(1人3着)"
+          ]
+        },
+        {
+          "label": "ポラリスステークス",
+          "record": "0-0-0-4",
+          "n": 4,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "バトルクライ(8人5着)",
+            "サンライズフレイム(2人5着)",
+            "アルファマム(8人8着)",
+            "アドバンスファラオ(14人16着)"
+          ],
+          "examples_danger": [
+            "サンライズフレイム(2人5着)",
+            "バトルクライ(8人5着)",
+            "アルファマム(8人8着)",
+            "アドバンスファラオ(14人16着)"
+          ]
+        },
+        {
+          "label": "未勝利",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ヴィクティファルス(16人13着)",
+            "ドラゴンテイラー(3人14着)"
+          ],
+          "examples_danger": [
+            "ドラゴンテイラー(3人14着)",
+            "ヴィクティファルス(16人13着)"
+          ]
+        },
+        {
+          "label": "東京スプリント（中央交流） Ｊｐｎ３",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ハッピーマン(10人8着)",
+            "イグザルト(15人12着)"
+          ],
+          "examples_danger": [
+            "ハッピーマン(10人8着)",
+            "イグザルト(15人12着)"
+          ]
+        },
+        {
+          "label": "オータムリーフステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ライツフォル(11人15着)"
+          ],
+          "examples_danger": [
+            "ライツフォル(11人15着)"
+          ]
+        },
+        {
+          "label": "バレンタインステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ロードエクレール(10人14着)"
+          ],
+          "examples_danger": [
+            "ロードエクレール(10人14着)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "8_rote_cross",
+      "title": "⑧-3 ローテ：前々走 × 前走クロス（勝利数上位5）",
+      "linked_races": [],
+      "summary_rows": [],
+      "hidden_rows": [
+        {
+          "label": "ポラリスステークス → 栗東ステークス",
+          "record": "0-0-0-3",
+          "n": 3,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サンライズフレイム(2人5着)",
+            "アルファマム(8人8着)",
+            "アドバンスファラオ(14人16着)"
+          ],
+          "examples_danger": [
+            "サンライズフレイム(2人5着)",
+            "アルファマム(8人8着)",
+            "アドバンスファラオ(14人16着)"
+          ]
+        },
+        {
+          "label": "かきつばた記念（中央交流） Ｊｐｎ３ → 東京スプリント（中央交流） Ｊｐｎ３",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サンライズホーク(7人10着)",
+            "エートラックス(9人11着)"
+          ],
+          "examples_danger": [
+            "サンライズホーク(7人10着)",
+            "エートラックス(9人11着)"
+          ]
+        },
+        {
+          "label": "オアシスステークス → 栗東ステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "トリリオンボーイ(13人6着)"
+          ],
+          "examples_danger": [
+            "トリリオンボーイ(13人6着)"
+          ]
+        },
+        {
+          "label": "オータムリーフステークス → 天保山ステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ライツフォル(11人15着)"
+          ],
+          "examples_danger": [
+            "ライツフォル(11人15着)"
+          ]
+        },
+        {
+          "label": "バレンタインステークス → ポラリスステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ロードエクレール(10人14着)"
+          ],
+          "examples_danger": [
+            "ロードエクレール(10人14着)"
+          ]
+        },
+        {
+          "label": "プロキオンステークス → アンタレスステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "オメガギネス(5人4着)"
+          ],
+          "examples_danger": [
+            "オメガギネス(5人4着)"
+          ]
+        },
+        {
+          "label": "ポラリスステークス → オアシスステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "バトルクライ(8人5着)"
+          ],
+          "examples_danger": [
+            "バトルクライ(8人5着)"
+          ]
+        },
+        {
+          "label": "マーチステークス → 東京スプリント（中央交流） Ｊｐｎ３",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ダノンスコーピオン(12人9着)"
+          ],
+          "examples_danger": [
+            "ダノンスコーピオン(12人9着)"
+          ]
+        },
+        {
+          "label": "中京スポーツ杯 → ポラリスステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "リジル(13人7着)"
+          ],
+          "examples_danger": [
+            "リジル(13人7着)"
+          ]
+        },
+        {
+          "label": "京葉ステークス → 天保山ステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "モンドプリューム(12人11着)"
+          ],
+          "examples_danger": [
+            "モンドプリューム(12人11着)"
+          ]
+        }
+      ],
+      "point": "王道の2戦ローテ（ステップの組み合わせ）を一覧化。",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "かきつばた記念（中央交流） Ｊｐｎ３ → 黒船賞（中央交流） Ｊｐｎ３",
+          "record": "1-0-0-1",
+          "n": 2,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 815.0,
+          "place_roi": 190.0,
+          "examples": [
+            "マテンロウコマンド(7人1着)",
+            "ダノンフィーゴ(2人10着)"
+          ],
+          "examples_danger": [
+            "ダノンフィーゴ(2人10着)",
+            "マテンロウコマンド(7人1着)"
+          ]
+        },
+        {
+          "label": "コーラルステークス → アンタレスステークス",
+          "record": "1-0-0-0",
+          "n": 1,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 750.0,
+          "place_roi": 270.0,
+          "examples": [
+            "ヤマニンウルス(4人1着)"
+          ],
+          "examples_danger": [
+            "ヤマニンウルス(4人1着)"
+          ]
+        },
+        {
+          "label": "欅ステークス → 天保山ステークス",
+          "record": "0-1-0-2",
+          "n": 3,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 33.3,
+          "win_roi": 0.0,
+          "place_roi": 63.3,
+          "examples": [
+            "インユアパレス(3人2着)",
+            "コンクイスタ(6人6着)",
+            "ノーブルロジャー(9人7着)"
+          ],
+          "examples_danger": [
+            "コンクイスタ(6人6着)",
+            "ノーブルロジャー(9人7着)",
+            "インユアパレス(3人2着)"
+          ]
+        },
+        {
+          "label": "オアシスステークス → 欅ステークス",
+          "record": "0-0-1-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 110.0,
+          "examples": [
+            "ドンインザムード(1人3着)"
+          ],
+          "examples_danger": [
+            "ドンインザムード(1人3着)"
+          ]
+        },
+        {
+          "label": "鎌倉ステークス → 欅ステークス",
+          "record": "0-0-1-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 160.0,
+          "examples": [
+            "ビダーヤ(1人3着)"
+          ],
+          "examples_danger": [
+            "ビダーヤ(1人3着)"
+          ]
+        },
+        {
+          "label": "鎌倉ステークス → ＡＲＦ杯薫風ステークス",
+          "record": "0-1-0-0",
+          "n": 1,
+          "win": 0,
+          "top3": 1,
+          "top3_rate": 100.0,
+          "win_roi": 0.0,
+          "place_roi": 330.0,
+          "examples": [
+            "メイショウハチロー(6人2着)"
+          ],
+          "examples_danger": [
+            "メイショウハチロー(6人2着)"
+          ]
+        },
+        {
+          "label": "ポラリスステークス → 栗東ステークス",
+          "record": "0-0-0-3",
+          "n": 3,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サンライズフレイム(2人5着)",
+            "アルファマム(8人8着)",
+            "アドバンスファラオ(14人16着)"
+          ],
+          "examples_danger": [
+            "サンライズフレイム(2人5着)",
+            "アルファマム(8人8着)",
+            "アドバンスファラオ(14人16着)"
+          ]
+        },
+        {
+          "label": "かきつばた記念（中央交流） Ｊｐｎ３ → 東京スプリント（中央交流） Ｊｐｎ３",
+          "record": "0-0-0-2",
+          "n": 2,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "サンライズホーク(7人10着)",
+            "エートラックス(9人11着)"
+          ],
+          "examples_danger": [
+            "サンライズホーク(7人10着)",
+            "エートラックス(9人11着)"
+          ]
+        },
+        {
+          "label": "オアシスステークス → 栗東ステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "トリリオンボーイ(13人6着)"
+          ],
+          "examples_danger": [
+            "トリリオンボーイ(13人6着)"
+          ]
+        },
+        {
+          "label": "オータムリーフステークス → 天保山ステークス",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "ライツフォル(11人15着)"
+          ],
+          "examples_danger": [
+            "ライツフォル(11人15着)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "9_kinryo_sex",
+      "title": "⑨ 斤量（斤量帯 × 牡馬牝馬 × 前走比増減）",
+      "linked_races": [],
+      "summary_rows": [],
+      "hidden_rows": [],
+      "point": "ハンデ・別定の負荷や性別差による有利不利を確認。",
+      "status": "ok",
+      "note": "性別（牡/牝/セ）を表示中 ※過去10年の斤量データはDuckDB未収録のため取込待ち",
+      "rows": [
+        {
+          "label": "牡",
+          "record": "2-2-2-17",
+          "n": 23,
+          "win": 2,
+          "top3": 6,
+          "top3_rate": 26.1,
+          "win_roi": 103.5,
+          "place_roi": 62.6,
+          "examples": [
+            "マテンロウコマンド(7人1着)",
+            "ヤマニンウルス(4人1着)",
+            "メイショウハチロー(6人2着)",
+            "インユアパレス(3人2着)",
+            "ドンインザムード(1人3着)"
+          ],
+          "examples_danger": [
+            "サンライズフレイム(2人5着)",
+            "ダノンフィーゴ(2人10着)",
+            "ドラゴンテイラー(3人14着)",
+            "ベルジュロネット(4人9着)",
+            "オメガギネス(5人4着)"
+          ]
+        },
+        {
+          "label": "セ",
+          "record": "0-0-0-4",
+          "n": 4,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "トリリオンボーイ(13人6着)",
+            "コンクイスタ(6人6着)",
+            "サンライズホーク(7人10着)",
+            "ヴィクティファルス(16人13着)"
+          ],
+          "examples_danger": [
+            "コンクイスタ(6人6着)",
+            "サンライズホーク(7人10着)",
+            "トリリオンボーイ(13人6着)",
+            "ヴィクティファルス(16人13着)"
+          ]
+        },
+        {
+          "label": "牝",
+          "record": "0-0-0-3",
+          "n": 3,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "リジル(13人7着)",
+            "アルファマム(8人8着)",
+            "ジュンウィンダム(11人12着)"
+          ],
+          "examples_danger": [
+            "アルファマム(8人8着)",
+            "ジュンウィンダム(11人12着)",
+            "リジル(13人7着)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "10_age_sex",
+      "title": "⑩ 馬齢 × 牡馬牝馬（クロス）",
+      "linked_races": [],
+      "summary_rows": [],
+      "hidden_rows": [],
+      "point": "年齢の勢いか古馬の経験値か、性別とのクロスで見極める。",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "4歳 × 牡",
+          "record": "1-2-2-5",
+          "n": 10,
+          "win": 1,
+          "top3": 5,
+          "top3_rate": 50.0,
+          "win_roi": 163.0,
+          "place_roi": 117.0,
+          "examples": [
+            "マテンロウコマンド(7人1着)",
+            "メイショウハチロー(6人2着)",
+            "インユアパレス(3人2着)",
+            "ドンインザムード(1人3着)",
+            "ビダーヤ(1人3着)"
+          ],
+          "examples_danger": [
+            "ダノンフィーゴ(2人10着)",
+            "ドラゴンテイラー(3人14着)",
+            "ベルジュロネット(4人9着)",
+            "エートラックス(9人11着)",
+            "ハッピーマン(10人8着)"
+          ]
+        },
+        {
+          "label": "5歳 × 牡",
+          "record": "1-0-0-6",
+          "n": 7,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 14.3,
+          "win_roi": 107.1,
+          "place_roi": 38.6,
+          "examples": [
+            "ヤマニンウルス(4人1着)",
+            "オメガギネス(5人4着)",
+            "インユアパレス(5人4着)",
+            "サンライズフレイム(2人5着)",
+            "ノーブルロジャー(9人7着)"
+          ],
+          "examples_danger": [
+            "サンライズフレイム(2人5着)",
+            "オメガギネス(5人4着)",
+            "インユアパレス(5人4着)",
+            "ノーブルロジャー(9人7着)",
+            "ライツフォル(11人15着)"
+          ]
+        },
+        {
+          "label": "6歳+ × 牡",
+          "record": "0-0-0-6",
+          "n": 6,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "バトルクライ(8人5着)",
+            "ダノンスコーピオン(12人9着)",
+            "モンドプリューム(12人11着)",
+            "イグザルト(15人12着)",
+            "ケイアイドリー(14人13着)"
+          ],
+          "examples_danger": [
+            "バトルクライ(8人5着)",
+            "ロードエクレール(10人14着)",
+            "ダノンスコーピオン(12人9着)",
+            "モンドプリューム(12人11着)",
+            "ケイアイドリー(14人13着)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "11_weight_dist",
+      "title": "⑪ 馬体重分布（20kgレンジ・8区分）",
+      "linked_races": [],
+      "summary_rows": [],
+      "hidden_rows": [
+        {
+          "label": "520kg〜",
+          "record": "1-0-0-1",
+          "n": 2,
+          "win": 1,
+          "top3": 1,
+          "top3_rate": 50.0,
+          "win_roi": 375.0,
+          "place_roi": 135.0,
+          "examples": [
+            "ヤマニンウルス(4人1着)",
+            "サンライズフレイム(2人5着)"
+          ],
+          "examples_danger": [
+            "サンライズフレイム(2人5着)",
+            "ヤマニンウルス(4人1着)"
+          ]
+        },
+        {
+          "label": "480-499kg",
+          "record": "0-1-1-5",
+          "n": 7,
+          "win": 0,
+          "top3": 2,
+          "top3_rate": 28.6,
+          "win_roi": 0.0,
+          "place_roi": 50.0,
+          "examples": [
+            "インユアパレス(3人2着)",
+            "ビダーヤ(1人3着)",
+            "コンクイスタ(6人6着)",
+            "リジル(13人7着)",
+            "ロードエクレール(10人14着)"
+          ],
+          "examples_danger": [
+            "コンクイスタ(6人6着)",
+            "ロードエクレール(10人14着)",
+            "ライツフォル(11人15着)",
+            "リジル(13人7着)",
+            "アドバンスファラオ(14人16着)"
+          ]
+        },
+        {
+          "label": "500-519kg",
+          "record": "0-0-0-1",
+          "n": 1,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "オメガギネス(5人4着)"
+          ],
+          "examples_danger": [
+            "オメガギネス(5人4着)"
+          ]
+        }
+      ],
+      "point": "〜399kgから520kg〜まで8区分での好走傾向・回収率を確認。（展開で前走馬体重を表示）",
+      "status": "ok",
+      "rows": []
+    },
+    {
+      "key": "pedigree_sire",
+      "title": "血統：父 (sire)",
+      "linked_races": [],
+      "summary_rows": [],
+      "hidden_rows": [],
+      "point": "コース・距離に強い種牡馬ラインを確認。",
+      "status": "ok",
+      "rows": [
+        {
+          "label": "ロードカナロア",
+          "record": "0-0-0-4",
+          "n": 4,
+          "win": 0,
+          "top3": 0,
+          "top3_rate": 0.0,
+          "win_roi": 0.0,
+          "place_roi": 0.0,
+          "examples": [
+            "コンクイスタ(6人6着)",
+            "ダノンスコーピオン(12人9着)",
+            "ベルジュロネット(4人9着)",
+            "ロードエクレール(10人14着)"
+          ],
+          "examples_danger": [
+            "ベルジュロネット(4人9着)",
+            "コンクイスタ(6人6着)",
+            "ロードエクレール(10人14着)",
+            "ダノンスコーピオン(12人9着)"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pedigree_bms",
+      "title": "血統：母父 (bms)",
+      "linked_races": [],
+      "summary_rows": [],
+      "hidden_rows": [],
+      "point": "底力・時計対応力を支える母父の傾向。",
+      "status": "ok",
+      "rows": []
+    }
+  ]
 }

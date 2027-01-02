@@ -5,10 +5,10 @@ import duckdb
 base_dir = Path(__file__).resolve().parent
 cfg_file = base_dir / "config_notify.json"
 
-def send_discord_text(content: str):
+def send_discord_text(content: str, channel: str = "picks"):
     if not cfg_file.exists(): return
     cfg = json.loads(cfg_file.read_text(encoding="utf-8-sig"))
-    url = cfg.get("discord_webhook_url", "").strip()
+    url = (cfg.get("discord_admin_webhook_url", "") if channel == "admin" else cfg.get("discord_webhook_url", "")).strip() or cfg.get("discord_webhook_url", "").strip()
     if not url: return
     payload = {"username": "Mの法則 AI競馬", "content": content[:1950]}
     req = urllib.request.Request(

@@ -159,6 +159,106 @@ def export_notebooklm_md(race_id: str, forced_override: dict | None = None) -> d
 """
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     safe_name = _safe_filename_part(rname)
-    out_path = OUT_DIR / f"{rdate or 'nodate'}_{race_id}_{safe_name}.md"
-    out_path.write_text(md, encoding="utf-8")
+    out_path = OUT_DIR / f"{rdate or 'nodate'}_{race_id}_{safe_name}.txt"
+    full_txt = build_full_notebooklm_text(data if "data" in locals() else {}, race_id if "race_id" in locals() else ""); md = full_txt; out_path.write_text(full_txt, encoding="utf-8")
     return {"path": str(out_path), "markdown": md}
+
+
+def build_full_notebooklm_text(data: dict, race_id: str = "") -> str:
+    import json
+    race = data.get("race") or {}
+    trend = data.get("past_10_trend") or {}
+    items = trend.get("items") or []
+    formation = data.get("formation") or {}
+    danger = data.get("danger_horses") or []
+    horses = data.get("horses") or []
+    forced_w = data.get("forced_winner_picks") or []
+    forced_o = data.get("forced_opponent_picks") or []
+    rid = race_id or str(race.get("race_id") or "")
+
+    lines = []
+    lines.append("============================================================")
+    lines.append(f"RACE: {race.get('name', '')} ({rid})")
+    lines.append(
+        f"DATE/COURSE: {race.get('date', '')} {race.get('course', '')} "
+        f"{race.get('surface', '')}{race.get('distance', '')}m / "
+        f"{race.get('pace_label', '')} / {race.get('expected_lap_type', '')}"
+    )
+    lines.append(f"REASON: {race.get('pace_reason', '')}")
+    lines.append(
+        f"BENCHMARK: win={race.get('benchmark_win_time', '')} / "
+        f"3f={race.get('benchmark_3f', '')}"
+    )
+    lines.append("============================================================")
+    lines.append("")
+    lines.append("[1. PAST_10_TREND SUMMARY]")
+    lines.append(str(trend.get("summary", "")))
+    lines.append("")
+    lines.append("[2. PAST_10_RESULTS_LAPS_PAYOUTS]")
+    for it in items:
+        p = it.get("payouts") or {}
+        lines.append(
+            f"- {it.get('date')} {it.get('course')} ({it.get('baba')}) | "
+            f"time={it.get('finish_time')} | "
+            f"3F={it.get('front_3f')} / 5F={it.get('front_5f')} - {it.get('back_5f')} / "
+            f"3F={it.get('back_3f')} | lap={it.get('lap_type')}"
+        )
+        top3_str = " / ".join(
+            f"{t.get('finish_pos')}着:{t.get('horse_name')}("
+            f"{t.get('sex_age')},{t.get('odds')}倍,{t.get('popularity')}人,"
+            f"通過{t.get('pass_order')},上3F {t.get('last_3f')},"
+            f"{t.get('jockey')},{t.get('sire_info')}/{t.get('bms_info')})"
+            for t in (it.get("top3") or [])
+        )
+        lines.append(f"  TOP3: {top3_str}")
+        pop1 = it.get("pop1") or {}
+        if pop1:
+            lines.append(
+                f"  1人気: {pop1.get('finish_pos')}着 {pop1.get('horse_name')}("
+                f"{pop1.get('odds')}倍,通過{pop1.get('pass_order')},上3F {pop1.get('last_3f')})"
+            )
+        lines.append(
+            f"  配当: 単勝 {p.get('win','')} / 複勝 {p.get('place','')} / "
+            f"馬連 {p.get('quinella','')} / 馬単 {p.get('exacta','')} / "
+            f"3連複 {p.get('trio','')} / 3連単 {p.get('trifecta','')}"
+        )
+    lines.append("")
+    lines.append("[3. FORMATION]")
+    lines.append(json.dumps(formation, ensure_ascii=False, indent=2))
+    lines.append("")
+    lines.append("[4. DANGER_HORSES]")
+    lines.append(json.dumps(danger, ensure_ascii=False, indent=2))
+    lines.append("")
+    lines.append("[5. FORCED_PICKS]")
+    lines.append(
+        json.dumps(
+            {"forced_winner_picks": forced_w, "forced_opponent_picks": forced_o},
+            ensure_ascii=False,
+            indent=2,
+        )
+    )
+    lines.append("")
+    lines.append(f"[6. HORSES_DETAIL_WITH_PAST_RUNS (COUNT={len(horses)})]")
+    for h in horses:
+        lines.append(
+            f"--- #{h.get('horse_num')} {h.get('horse_name')} ({h.get('sex_age')}) | "
+            f"rank={h.get('rank')} M={h.get('m_score')} "
+            f"odds={h.get('odds')}({h.get('popularity')}人) | "
+            f"{h.get('style_label')}/{h.get('lap_aptitude')}/"
+            f"{h.get('dist_tag')}/{h.get('rote_tag')} ---"
+        )
+        lines.append(
+            f"  血統: 父 {h.get('sire')} / 母父 {h.get('bms')} | "
+            f"traits={json.dumps(h.get('traits', {}), ensure_ascii=False)}"
+        )
+        if h.get("stress_notes"):
+            lines.append("  notes: " + " / ".join(h.get("stress_notes") or []))
+        for r in (h.get("past_runs") or []):
+            lines.append(
+                f"  走歴: {r.get('date')} {r.get('course')} {r.get('race_name')} "
+                f"{r.get('surface')}{r.get('distance')}m({r.get('baba')}) "
+                f"{r.get('finish_pos')}着({r.get('popularity')}人) "
+                f"通過{r.get('pass_order')} 上3F {r.get('last_3f')} lap={r.get('lap_type')}"
+            )
+        lines.append(json.dumps(h, ensure_ascii=False, indent=2))
+    return "\n".join(lines)

@@ -38,6 +38,59 @@ type TicketStat = {
   roi?: number;
 };
 
+type EvMV2TierStat = {
+  tier: string;
+  mode: string;
+  weight: number;
+  bets: number;
+  settled: number;
+  pending: number;
+  wins: number;
+  hit_rate: number;
+  stake: number;
+  ret: number;
+  pnl: number;
+  roi: number;
+};
+
+type EvMV2Summary = {
+  updated_at: string;
+  rule_ver: string;
+  dates: string[];
+  overall: Omit<EvMV2TierStat, "tier" | "mode" | "weight">;
+  tiers: Record<"CORE" | "MIDDLE" | "SNIPER", EvMV2TierStat>;
+  coverage: {
+    total_races: number;
+    settled_races: number;
+    total_horses: number;
+    bet_horses: number;
+    skip_horses: number;
+    no_odds_horses: number;
+    odds_covered_horses: number;
+    odds_coverage_rate: number;
+    bet_rate: number;
+    skip_rate: number;
+    no_odds_rate: number;
+  };
+  by_date: {
+    date: string;
+    total_horses: number;
+    bet_horses: number;
+    skip_horses: number;
+    no_odds_horses: number;
+    no_odds_rate: number;
+    skip_rate: number;
+    settled: number;
+    pending: number;
+    wins: number;
+    stake: number;
+    ret: number;
+    pnl: number;
+    roi: number;
+    tiers: Record<"CORE" | "MIDDLE" | "SNIPER", number>;
+  }[];
+};
+
 type LabStats = {
   updated_at: string;
   confirmed_races: number;
@@ -186,8 +239,23 @@ const TICKET_LABELS: { key: string; label: string }[] = [
 
 const SHOW_RENJIKU_UI = false; // temporary hide (renjiku = honmei internally)
 
+function noOddsBadgeClass(rate: number) {
+  if (rate >= 20) return "bg-rose-900/80 text-rose-200 border-rose-700";
+  if (rate > 0) return "bg-amber-900/80 text-amber-200 border-amber-700";
+  return "bg-emerald-900/80 text-emerald-200 border-emerald-700";
+}
+
+function formatYen(val: number, signed = false) {
+  const num = Number.isInteger(val) ? val.toLocaleString() : val.toLocaleString(undefined, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  if (signed) {
+    return `${val >= 0 ? "+" : ""}${num}円`;
+  }
+  return `${num}円`;
+}
+
 export default function LabPage() {
   const [data, setData] = useState<LabStats | null>(null);
+  const [evSummary, setEvSummary] = useState<EvMV2Summary | null>(null);
   const [err, setErr] = useState<string>("");
 
   useEffect(() => {
@@ -196,13 +264,21 @@ export default function LabPage() {
       window.location.pathname.startsWith("/keiba-m-system")
         ? "/keiba-m-system"
         : "";
-    fetch(`${bp}/data/lab_stats.json?t=${Date.now()}`)
+    const ts = Date.now();
+    fetch(`${bp}/data/lab_stats.json?t=${ts}`)
       .then((r) => {
         if (!r.ok) throw new Error(`HTTP ${r.status}`);
         return r.json();
       })
       .then((d) => setData(d))
       .catch((e) => setErr(String(e)));
+
+    fetch(`${bp}/data/ev_m_v2_summary.json?t=${ts}`)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => {
+        if (d && d.tiers && d.coverage) setEvSummary(d);
+      })
+      .catch(() => {});
   }, []);
 
   if (err) {
@@ -232,6 +308,155 @@ export default function LabPage() {
           ← レース一覧へ
         </Link>
       </div>
+
+      {/* ev_m_v2 シャドウ並走レポート（3枠ROI/損益・SKIP/NO_ODDS分離カバレッジ） */}
+      {evSummary && (
+        <section className="rounded-lg bg-slate-800/90 border border-indigo-700/70 p-4 space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-700/80 pb-2.5">
+            <div>
+              <div className="flex flex-wrap items-center gap-2">
+                <h2 className="text-base font-bold text-indigo-200">
+                  🧪 ev_m_v2 シャドウ並走（3枠ROI・損益）
+                </h2>
+                <span
+                  className={`text-[11px] font-bold px-2 py-0.5 rounded border ${noOddsBadgeClass(
+                    evSummary.coverage.no_odds_rate
+                  )}`}
+                >
+                  NO_ODDS {evSummary.coverage.no_odds_horses}頭 ({evSummary.coverage.no_odds_rate}%)
+                </span>
+              </div>
+              <p className="text-[11px] text-slate-400 mt-0.5">
+                対象日: {evSummary.dates.join(", ") || "-"} ｜ 確定 {evSummary.overall.settled}件 / 未精算 {evSummary.overall.pending}件 ｜ 更新: {evSummary.updated_at}
+              </p>
+            </div>
+            <div className="text-right">
+              <div className={`text-xl font-bold ${roiColor(evSummary.overall.roi)}`}>
+                ROI {evSummary.overall.roi}%
+              </div>
+              <div
+                className={`text-xs font-bold ${
+                  evSummary.overall.pnl >= 0 ? "text-emerald-300" : "text-rose-300"
+                }`}
+              >
+                損益 {formatYen(evSummary.overall.pnl, true)}（投資 {formatYen(evSummary.overall.stake)} / 回収 {formatYen(evSummary.overall.ret)}）
+              </div>
+            </div>
+          </div>
+
+          {/* 3枠カード (CORE / MIDDLE / SNIPER) */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+            {(["CORE", "MIDDLE", "SNIPER"] as const).map((tierKey) => {
+              const t = evSummary.tiers[tierKey];
+              const modeLabel = t.mode === "PLACE" ? "複勝" : "単勝";
+              return (
+                <div
+                  key={tierKey}
+                  className="p-3 rounded bg-slate-900/70 border border-slate-700/80 space-y-1.5"
+                >
+                  <div className="flex items-center justify-between">
+                    <span className="text-sm font-bold text-slate-100">{tierKey}</span>
+                    <span className="text-[11px] px-1.5 py-0.5 rounded bg-slate-800 text-sky-300 border border-slate-700">
+                      {modeLabel} {t.weight}x
+                    </span>
+                  </div>
+                  <div className="flex items-baseline justify-between">
+                    <span className={`text-lg font-bold ${roiColor(t.roi)}`}>{t.roi}%</span>
+                    <span
+                      className={`text-xs font-bold ${
+                        t.pnl >= 0 ? "text-emerald-300" : "text-rose-300"
+                      }`}
+                    >
+                      {formatYen(t.pnl, true)}
+                    </span>
+                  </div>
+                  <div className="text-[11px] text-slate-400 flex justify-between">
+                    <span>的中 {t.wins}/{t.settled} ({t.hit_rate}%)</span>
+                    <span>投資 {formatYen(t.stake)}</span>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+
+          {/* SKIP / NO_ODDS 分離カバレッジ指標 */}
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-2 text-xs">
+            <div className="p-2 rounded bg-slate-900/60 border border-slate-700/70">
+              <div className="text-slate-400">全評価頭数</div>
+              <div className="text-sm font-bold text-slate-100">
+                {evSummary.coverage.total_horses}頭（{evSummary.coverage.total_races}R）
+              </div>
+            </div>
+            <div className="p-2 rounded bg-slate-900/60 border border-slate-700/70">
+              <div className="text-slate-400">ベット対象（3枠計）</div>
+              <div className="text-sm font-bold text-sky-300">
+                {evSummary.coverage.bet_horses}頭（{evSummary.coverage.bet_rate}%）
+              </div>
+            </div>
+            <div className="p-2 rounded bg-slate-900/60 border border-slate-700/70">
+              <div className="text-slate-400">SKIP（オッズ有・条件外）</div>
+              <div className="text-sm font-bold text-slate-200">
+                {evSummary.coverage.skip_horses}頭（{evSummary.coverage.skip_rate}%）
+              </div>
+            </div>
+            <div className="p-2 rounded bg-slate-900/60 border border-slate-700/70">
+              <div className="text-slate-400">NO_ODDS（5mオッズ欠損）</div>
+              <div
+                className={`text-sm font-bold ${
+                  evSummary.coverage.no_odds_rate >= 20
+                    ? "text-rose-300"
+                    : evSummary.coverage.no_odds_rate > 0
+                    ? "text-amber-300"
+                    : "text-emerald-300"
+                }`}
+              >
+                {evSummary.coverage.no_odds_horses}頭（{evSummary.coverage.no_odds_rate}%）
+              </div>
+            </div>
+          </div>
+
+          {evSummary.by_date.length > 0 && (
+            <details className="pt-2 border-t border-slate-700/70 group">
+              <summary className="cursor-pointer select-none text-xs font-bold text-slate-300 hover:text-white list-none flex items-center gap-1.5">
+                <span className="transition-transform group-open:rotate-90 text-[10px] text-slate-400">▶</span>
+                <span>日別内訳（ROI / SKIP / NO_ODDS）</span>
+              </summary>
+              <div className="mt-2 overflow-x-auto">
+                <table className="w-full text-xs border-collapse">
+                  <thead>
+                    <tr className="bg-slate-900/70 text-slate-300">
+                      <th className="p-1.5 text-left border border-slate-700">日付</th>
+                      <th className="p-1.5 text-right border border-slate-700">評価</th>
+                      <th className="p-1.5 text-right border border-slate-700">対象</th>
+                      <th className="p-1.5 text-right border border-slate-700">SKIP</th>
+                      <th className="p-1.5 text-right border border-slate-700">NO_ODDS</th>
+                      <th className="p-1.5 text-right border border-slate-700">損益</th>
+                      <th className="p-1.5 text-right border border-slate-700">ROI</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {evSummary.by_date.map((d) => (
+                      <tr key={d.date} className="hover:bg-slate-700/30">
+                        <td className="p-1.5 border border-slate-700 font-medium">{d.date}</td>
+                        <td className="p-1.5 text-right border border-slate-700">{d.total_horses}頭</td>
+                        <td className="p-1.5 text-right border border-slate-700">{d.bet_horses}頭</td>
+                        <td className="p-1.5 text-right border border-slate-700">{d.skip_horses}頭 ({d.skip_rate}%)</td>
+                        <td className="p-1.5 text-right border border-slate-700 font-bold text-amber-300">
+                          {d.no_odds_horses}頭 ({d.no_odds_rate}%)
+                        </td>
+                        <td className={`p-1.5 text-right border border-slate-700 font-bold ${d.pnl >= 0 ? "text-emerald-300" : "text-rose-300"}`}>
+                          {formatYen(d.pnl, true)}
+                        </td>
+                        <td className={`p-1.5 text-right border border-slate-700 ${roiColor(d.roi)}`}>{d.roi}%</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </details>
+          )}
+        </section>
+      )}
 
       {/* 購入馬・本命馬・連軸馬 3カード（直近メイン／累計折りたたみ） */}
       <section className={`grid grid-cols-1 ${SHOW_RENJIKU_UI ? "lg:grid-cols-3" : "lg:grid-cols-2"} gap-4`}>

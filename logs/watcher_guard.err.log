@@ -1,0 +1,182 @@
+Traceback (most recent call last):
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 624, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 418, in main
+    ensure_ledger_table()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\paper_trader.py", line 26, in ensure_ledger_table
+    con = duckdb.connect(str(db_path))
+_duckdb.IOException: IO Error: Cannot open file "C:\Users\awaji\keiba-m-system\backend\data\keiba.duckdb": プロセスはファイルにアクセスできません。別のプロセスが使用中です。
+
+File is already open in 
+C:\Users\awaji\AppData\Local\Programs\Python\Python314\python.exe (PID 19104)
+Traceback (most recent call last):
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 624, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 418, in main
+    ensure_ledger_table()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\paper_trader.py", line 26, in ensure_ledger_table
+    con = duckdb.connect(str(db_path))
+_duckdb.IOException: IO Error: Cannot open file "C:\Users\awaji\keiba-m-system\backend\data\keiba.duckdb": プロセスはファイルにアクセスできません。別のプロセスが使用中です。
+
+File is already open in 
+C:\Users\awaji\AppData\Local\Programs\Python\Python314\python.exe (PID 19104)
+Traceback (most recent call last):
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 624, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 418, in main
+    ensure_ledger_table()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\paper_trader.py", line 26, in ensure_ledger_table
+    con = duckdb.connect(str(db_path))
+_duckdb.IOException: IO Error: Cannot open file "C:\Users\awaji\keiba-m-system\backend\data\keiba.duckdb": プロセスはファイルにアクセスできません。別のプロセスが使用中です。
+
+File is already open in 
+C:\Users\awaji\AppData\Local\Programs\Python\Python314\python.exe (PID 22676)
+Traceback (most recent call last):
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 624, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 418, in main
+    ensure_ledger_table()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\paper_trader.py", line 26, in ensure_ledger_table
+    con = duckdb.connect(str(db_path))
+_duckdb.IOException: IO Error: Cannot open file "C:\Users\awaji\keiba-m-system\backend\data\keiba.duckdb": プロセスはファイルにアクセスできません。別のプロセスが使用中です。
+
+File is already open in 
+C:\Users\awaji\AppData\Local\Programs\Python\Python314\python.exe (PID 22676)
+Traceback (most recent call last):
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 624, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 418, in main
+    ensure_ledger_table()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\paper_trader.py", line 26, in ensure_ledger_table
+    con = duckdb.connect(str(db_path))
+_duckdb.IOException: IO Error: Cannot open file "C:\Users\awaji\keiba-m-system\backend\data\keiba.duckdb": プロセスはファイルにアクセスできません。別のプロセスが使用中です。
+
+File is already open in 
+C:\Users\awaji\AppData\Local\Programs\Python\Python314\python.exe (PID 22676)
+Traceback (most recent call last):
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 624, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 418, in main
+    ensure_ledger_table()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\paper_trader.py", line 26, in ensure_ledger_table
+    con = duckdb.connect(str(db_path))
+_duckdb.IOException: IO Error: Cannot open file "C:\Users\awaji\keiba-m-system\backend\data\keiba.duckdb": プロセスはファイルにアクセスできません。別のプロセスが使用中です。
+
+File is already open in 
+C:\Users\awaji\AppData\Local\Programs\Python\Python314\python.exe (PID 22676)
+Traceback (most recent call last):
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 624, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 418, in main
+    ensure_ledger_table()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\paper_trader.py", line 26, in ensure_ledger_table
+    con = duckdb.connect(str(db_path))
+_duckdb.IOException: IO Error: Cannot open file "C:\Users\awaji\keiba-m-system\backend\data\keiba.duckdb": プロセスはファイルにアクセスできません。別のプロセスが使用中です。
+
+File is already open in 
+C:\Users\awaji\AppData\Local\Programs\Python\Python314\python.exe (PID 22676)
+Traceback (most recent call last):
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 624, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 418, in main
+    ensure_ledger_table()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\paper_trader.py", line 26, in ensure_ledger_table
+    con = duckdb.connect(str(db_path))
+_duckdb.IOException: IO Error: Cannot open file "C:\Users\awaji\keiba-m-system\backend\data\keiba.duckdb": プロセスはファイルにアクセスできません。別のプロセスが使用中です。
+
+File is already open in 
+C:\Users\awaji\AppData\Local\Programs\Python\Python314\python.exe (PID 22676)
+Traceback (most recent call last):
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 624, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 418, in main
+    ensure_ledger_table()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\paper_trader.py", line 26, in ensure_ledger_table
+    con = duckdb.connect(str(db_path))
+_duckdb.IOException: IO Error: Cannot open file "C:\Users\awaji\keiba-m-system\backend\data\keiba.duckdb": プロセスはファイルにアクセスできません。別のプロセスが使用中です。
+
+File is already open in 
+C:\Users\awaji\AppData\Local\Programs\Python\Python314\python.exe (PID 11848)
+Traceback (most recent call last):
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 624, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 418, in main
+    ensure_ledger_table()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\paper_trader.py", line 26, in ensure_ledger_table
+    con = duckdb.connect(str(db_path))
+_duckdb.IOException: IO Error: Cannot open file "C:\Users\awaji\keiba-m-system\backend\data\keiba.duckdb": プロセスはファイルにアクセスできません。別のプロセスが使用中です。
+
+File is already open in 
+C:\Users\awaji\AppData\Local\Programs\Python\Python314\python.exe (PID 11848)
+Traceback (most recent call last):
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 624, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 418, in main
+    ensure_ledger_table()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\paper_trader.py", line 26, in ensure_ledger_table
+    con = duckdb.connect(str(db_path))
+_duckdb.IOException: IO Error: Cannot open file "C:\Users\awaji\keiba-m-system\backend\data\keiba.duckdb": プロセスはファイルにアクセスできません。別のプロセスが使用中です。
+
+File is already open in 
+C:\Users\awaji\AppData\Local\Programs\Python\Python314\python.exe (PID 11848)
+Traceback (most recent call last):
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 624, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 418, in main
+    ensure_ledger_table()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\paper_trader.py", line 26, in ensure_ledger_table
+    con = duckdb.connect(str(db_path))
+_duckdb.IOException: IO Error: Cannot open file "C:\Users\awaji\keiba-m-system\backend\data\keiba.duckdb": プロセスはファイルにアクセスできません。別のプロセスが使用中です。
+
+File is already open in 
+C:\Users\awaji\AppData\Local\Programs\Python\Python314\python.exe (PID 11848)
+Traceback (most recent call last):
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 624, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 418, in main
+    ensure_ledger_table()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\paper_trader.py", line 26, in ensure_ledger_table
+    con = duckdb.connect(str(db_path))
+_duckdb.IOException: IO Error: Cannot open file "C:\Users\awaji\keiba-m-system\backend\data\keiba.duckdb": プロセスはファイルにアクセスできません。別のプロセスが使用中です。
+
+File is already open in 
+C:\Users\awaji\AppData\Local\Programs\Python\Python314\python.exe (PID 11848)
+Traceback (most recent call last):
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 624, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\core_race_watcher.py", line 418, in main
+    ensure_ledger_table()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\awaji\keiba-m-system\backend\paper_trader.py", line 26, in ensure_ledger_table
+    con = duckdb.connect(str(db_path))
+_duckdb.IOException: IO Error: Cannot open file "C:\Users\awaji\keiba-m-system\backend\data\keiba.duckdb": プロセスはファイルにアクセスできません。別のプロセスが使用中です。
+
+File is already open in 
+C:\Users\awaji\AppData\Local\Programs\Python\Python314\python.exe (PID 11076)
