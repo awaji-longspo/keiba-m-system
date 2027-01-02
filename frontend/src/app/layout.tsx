@@ -45,10 +45,10 @@ export default function RootLayout({
             `,
           }}
         />
-        <div className="print:hidden"><Header /></div>
+        <div className="print:hidden" data-chrome="header"><Header /></div>
         <main className="flex-grow p-4 print:p-0">{children}</main>
-        <div className="print:hidden"><BottomNav /></div>
-      </body>
+        <div className="print:hidden" data-chrome="nav"><BottomNav /></div>
+      <script dangerouslySetInnerHTML={{ __html: `if (location.pathname.indexOf("/awaji-room") !== -1) {  var s = document.createElement("style");  s.textContent = "[data-chrome=header],[data-chrome=nav]{display:none!important}";  document.head.appendChild(s);}` }} /></body>
     </html>
   );
 }
