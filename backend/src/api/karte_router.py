@@ -700,10 +700,10 @@ def get_race_karte(race_id: str):
                     if p0_d >= 2000:
                         if is_p0_front:
                             m_score += 14
-                            stress_notes.append(f"王道短縮({p0_d}m→1600m)×前走先行(4角{p0_c4}番手)")
+                            stress_notes.append(f"王道短縮({p0_d}m→{curr_dist}m)×前走先行(4角{p0_c4}番手)")
                         else:
                             m_score += 12
-                            stress_notes.append(f"王道短縮({p0_d}m→1600m)・距離短縮ショック")
+                            stress_notes.append(f"王道短縮({p0_d}m→{curr_dist}m)・距離短縮ショック")
                     elif p0_d == 1800:
                         if is_p0_front:
                             m_score += 10
@@ -717,10 +717,10 @@ def get_race_karte(race_id: str):
                             stress_notes.append(f"マイル同距離×前走先行(4角{p0_c4}番手)")
                     elif p0_d <= 1200:
                         m_score -= 10
-                        stress_notes.append(f"マイル2F以上延長({p0_d}m→1600m)・スタミナ裏付け不足")
+                        stress_notes.append(f"マイル2F以上延長({p0_d}m→{curr_dist}m)・スタミナ裏付け不足")
                     elif p0_d <= 1400:
                         m_score -= 8
-                        stress_notes.append(f"マイル距離延長({p0_d}m→1600m)・追走ストレス警戒")
+                        stress_notes.append(f"マイル距離延長({p0_d}m→{curr_dist}m)・追走ストレス警戒")
                 elif same_top3 >= 1:
                     # マイル以外の距離: 不適距離凡走後の得意距離戻りショック
                     if abs(p0_d - curr_dist) >= 200 and p0_pos >= 4:
